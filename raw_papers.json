@@ -506931,5 +506931,59 @@
     ],
     "openalex_url": "https://openalex.org/W7235829012",
     "ai_analysis": null
+  },
+  {
+    "id": "W3028125358",
+    "source": "openalex",
+    "title": "Assessment of Impact Rating Class and Deterioration Condition on the Trails in Juwangsan National Park",
+    "abstract": "This study was carried out to maintain, manage and restore the trails by assessing the physical conditions, the patterns of deterioration and the impact rating class of the major trails of Juwangsan National Park. The major trails followed 4 routes including Jubong, Gamaebong, Janggunbong~Geumeungwangi and Woloe. The route length of Jubong was 4.6 ㎞; it was 3.6 ㎞for Gamaebong, 5.6 ㎞for Janggunbong~Geumeungwangi and 5.9 ㎞for Woloe. As for the physical conditions, Jubong was the widest and Janggunbong~Geumeungwangi was the narrowest in trail width. In terms of the bared trail width, Jubong was the widest and Janggunbong~Geumeungwangi was the narrowest. As for the depth of erosion, Gamaebong was the deepest and Woloe was the shallowest. Janggunbong~Geumeungwangi was the steepest and Gamaebong was the gentlest in the slope. Further, Gamaebong showed the highest soil hardness, and Woloe had the lowest hardness. In terms of the times of appearance of deterioration patterns, Jubong recorded 71 times, Gamaebong 62 times, Janggunbong~Geumeungwangi 63 times and Woloe 78 times. In case of the impact rating class, the trail erosion was similar to grades Ⅰand Ⅱgrade; the rest were mostlyⅠgrade and hence considered to be in a generally good condition. For the ongoing management of trails, a comprehensive study needs to be conducted in the light of various environmental factors. Also, a restoration plan for damaged trails should be established with consideration for the surrounding environment and ecosystem.",
+    "authors": [
+      "Yeop Nam",
+      "Ju-Han You",
+      "Sang-Hyun Heo"
+    ],
+    "year": 2015,
+    "journal": "Korean Journal of Environment and Ecology",
+    "cited_by_count": 3,
+    "doi": "https://doi.org/10.13047/kjee.2015.29.4.605",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "National park",
+      "Class (philosophy)",
+      "Geography",
+      "Environmental science",
+      "Environmental resource management",
+      "Computer science"
+    ],
+    "openalex_url": "https://openalex.org/W3028125358",
+    "ai_analysis": null
+  },
+  {
+    "id": "W7226033331",
+    "source": "openalex",
+    "title": "Climate change adaptation for tourism resilience: stakeholder perceptions and critical gaps in Kilimanjaro National Park, Tanzania",
+    "abstract": "Introduction Climate change poses a significant threat to tourism-dependent protected areas; however, adaptation effectiveness fundamentally hinges on stakeholder awareness, involvement, and perceived efficacy for tourism resilience. Guided by Social Exchange Theory (SET) as an interpretive lens, this study posits that community support for adaptation depends on perceived fairness, transparency, and meaningful participation. Methods We assessed stakeholder perceptions of climate change adaptation within Kilimanjaro National Park (KINAPA) using a mixed-methods approach combining a survey of 340 household heads with qualitative interviews and focus group discussions involving 36 key informants. We examined perceptions across five governance dimensions: awareness of climate threats, awareness of adaptation strategies, community participation, transparency and communication, and personal empowerment. Results While 68% of surveyed household heads demonstrated high awareness of climate threats, a critical deficit emerged regarding awareness of adaptation strategies (74.7% unaware). Surveyed household heads reported severe deficiencies in community participation (83.5% perceived non-involvement), transparency (85.6% dissatisfied), and personal empowerment (71.8% felt disempowered). Despite recognizing adaptation's necessity (74.7%) and benefits (73.2%), these governance gaps can fundamentally undermine resilience-building. Conclusion Community perceptions are context-specific and tied to lived experience. Addressing participatory and communicative deficits through inclusive governance frameworks is essential for successful adaptation. Without such transformation, even technically sound strategies may fail.",
+    "authors": [
+      "Lucas Massay",
+      "Abiud Kaswamila",
+      "Kalista Higini Peter"
+    ],
+    "year": 2026,
+    "journal": "Frontiers in Sustainable Tourism",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.3389/frsut.2026.1933032",
+    "is_oa": true,
+    "oa_url": "https://www.frontiersin.org/journals/sustainable-tourism/articles/10.3389/frsut.2026.1933032/pdf",
+    "concepts": [
+      "Stakeholder",
+      "Focus group",
+      "Perception",
+      "Corporate governance",
+      "Climate change",
+      "Transparency (behavior)"
+    ],
+    "openalex_url": "https://openalex.org/W7226033331",
+    "ai_analysis": null
   }
 ]
