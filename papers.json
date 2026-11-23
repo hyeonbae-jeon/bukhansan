@@ -1,16 +1,16 @@
 {
   "meta": {
-    "total": 5757,
-    "analyzed": 5699,
+    "total": 5759,
+    "analyzed": 5709,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3530,
+    "high_applicability_count": 3538,
     "score_distribution": {
-      "1": 90,
+      "1": 91,
       "2": 395,
-      "3": 1683,
-      "4": 2361,
-      "5": 1169
+      "3": 1684,
+      "4": 2364,
+      "5": 1174
     },
     "year_distribution": {
       "1895": 1,
@@ -74,15 +74,15 @@
       "2017": 223,
       "2018": 221,
       "2019": 266,
-      "2020": 318,
+      "2020": 319,
       "2021": 293,
       "2022": 236,
       "2023": 250,
       "2024": 283,
       "2025": 344,
-      "2026": 342
+      "2026": 343
     },
-    "updated_at": "2026-11-22T10:47:39.567666"
+    "updated_at": "2026-11-23T11:50:08.093404"
   },
   "tag_index": {
     "국립공원관리": 312,
@@ -90,20 +90,20 @@
     "생태관광": 219,
     "생물다양성": 200,
     "기후변화": 195,
-    "지역사회참여": 164,
+    "지역사회참여": 165,
     "생태계모니터링": 158,
     "거버넌스": 153,
     "국립공원": 151,
-    "보호지역관리": 139,
+    "보호지역관리": 140,
     "주민참여": 136,
     "생태모니터링": 127,
     "시민과학": 126,
     "탐방로관리": 115,
-    "기후변화적응": 106,
+    "기후변화적응": 107,
     "수질모니터링": 102,
     "생물다양성보전": 101,
     "원격탐사": 100,
-    "외래식물": 91,
+    "외래식물": 92,
     "생태계서비스": 83,
     "국립공원 관리": 80,
     "보호구역관리": 79,
@@ -114,7 +114,7 @@
     "탐방객 관리": 75,
     "서식지관리": 73,
     "역사문화자원": 73,
-    "기후변화대응": 71,
+    "기후변화대응": 72,
     "공원계획": 69,
     "용도지구": 68,
     "생태계복원": 68,
@@ -128,12 +128,12 @@
     "한라산국립공원": 58,
     "생태계 모니터링": 55,
     "지속가능발전": 55,
+    "탐방로 관리": 53,
     "보호지역": 53,
-    "탐방로 관리": 52,
     "산불관리": 52,
+    "오대산국립공원": 50,
     "설악산국립공원": 50,
     "토양침식": 49,
-    "오대산국립공원": 49,
     "환경모니터링": 48,
     "야생동물관리": 48,
     "생태계관리": 48,
@@ -147,22 +147,22 @@
     "태백산분지": 45
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2821,
-    "탐방로·탐방객 관리": 2612,
-    "자원보전·복원": 1904,
-    "지역사회·거버넌스": 1576,
-    "공원계획·구역관리": 1312,
-    "야생생물·서식지 관리": 1261,
+    "생태계 모니터링·조사": 2827,
+    "탐방로·탐방객 관리": 2616,
+    "자원보전·복원": 1907,
+    "지역사회·거버넌스": 1578,
+    "공원계획·구역관리": 1314,
+    "야생생물·서식지 관리": 1265,
     "탐방객 서비스·안전": 680,
     "환경 모니터링": 620,
-    "기후변화 대응": 607,
+    "기후변화 대응": 610,
     "재난·안전 관리": 555,
-    "시설·인프라 관리": 545,
+    "시설·인프라 관리": 546,
     "관광·경제 정책": 533
   },
   "location_index": {
-    "해외": 4539,
-    "국내": 1160
+    "해외": 4543,
+    "국내": 1166
   },
   "papers": [
     {
@@ -17888,6 +17888,95 @@
       }
     },
     {
+      "id": "W2271091929",
+      "source": "openalex",
+      "title": "Relationship between Macrofungi Fruiting and Environmental Factors in Songnisan National Park",
+      "abstract": "버섯발생과 환경요인(강수랑, 토양수분량, 온도, 식생)과의 관계를 이해하기 위하여 2003년부터 2008년까지 6년 동안 매년 6월∼10월에 속리산 국립공원 내 소나무 우점림과 참나무 우점림에서 버섯 발생종을 조사하고 분석하였다. 버섯 발생종은 연간 94종~167종으로 연간 변이가 있었으며 그 중 가장 큰 비중을 차지하는 것은 주로 외생균근성 버섯으로 송이과(Tricholomataceae), 광대버섯과(Amanitaceae), 무당버섯과(Russulaceae), 끈적버섯과(Cortinariaceae), 그물버섯과(Boletaceae)의 종이었으며, 가장 많이 발생한 시기는 7월부터 8월에 l3~90종이었다. 버섯발생종수는 6월∼10월의 강수랑과 r=0.897의 정의 상관관계가 있었고, 장기적으로는 파머가뭄지수와 단기적으로는 표준강수지수와도 관련이 있었다. 또한 토양수분량에 따라 버섯발생종과 수가 달랐다. 토양수분량이 20% 이상인 시기에 버섯발생종수는 50여종이었으나, 10％이하 에서는 5∼20종이었다. 노란젖버섯(Lactarius chrysorrheus), 기와버섯(Russula virescens) 등은 토양수분량이 20% 이상일 때 발생하였다. 발생버섯의 종수는 대기온도와 r=0.77의 상관관계가 있었으며, 21℃~25℃에서 많았다. 대기온도가 25℃이상에서 주로 발생하는 종은 금버섯(Tricholoma flayayirens), 구근광대버섯(Amanita gymnopus), 굴털이젖버섯(Lactarius piperatus), 삿갓땀버섯(Inocybe asteropora), 마른산그물버섯(Xerocomus chrysenteron) 등이었고, 온도변화에 큰 영향을 받지 않고 장기간 발생하는 버섯은 졸각버섯(Laccaria laccata), 독우산 광대버섯(Amanita virosa), 수원무당버섯(Russula mariae) 등이었다. 식생에 따라 발생버섯종이 달랐는데, 소나무 우점림에서만 발생한 종은 황소비단그물버섯(Suillus bovinus), 흰굴뚝버섯(Boletopsis leucomelas) 등 38종이었다. 굴참나무 우점림에서만 발생한 종은 좀벌집버섯(Polyporus arcularius), 노루궁뎅이(Hericium erinaceum) 등 42종이었다. 그리고 졸각버섯(Laccaria laccata), 말불버섯(Lycoperdon perlatum) 등 50종은 두 식생림에서 모두 발생하였다. 결론적으로 버섯 발생종과 종수는 강수량, 토양수분, 온도 그리고 우점 기주수종에 따라 크게 달라졌다.",
+      "authors": [
+        "박용우",
+        "구창덕",
+        "이화용",
+        "류성렬",
+        "Taeheon Kim",
+        "조영걸"
+      ],
+      "year": 2010,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 7,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Lactarius",
+        "Russula",
+        "Biology",
+        "Boletus",
+        "Botany",
+        "Mushroom"
+      ],
+      "openalex_url": "https://openalex.org/W2271091929",
+      "ai_analysis": {
+        "title_ko": "속리산국립공원의 대형버섯 발생과 환경 요인 간의 관계",
+        "abstract_ko": "버섯 발생과 환경 요인(강수량, 토양 수분량, 온도, 식생)과의 관계를 파악하기 위하여 2003년부터 2008년까지 6년 동안 매년 6월부터 10월까지 속리산국립공원 내 소나무 우점림과 참나무 우점림에서 버섯 발생 종을 조사하고 분석하였다. 연간 94~167종의 버섯이 발생하여 연도별 변동을 보였으며, 송이과, 광대버섯과, 무당버섯과, 끈적버섯과, 그물버섯과 등의 외생균근성 버섯이 주를 이루었고, 7~8월에 가장 많은 13~90종이 발생하였다. 버섯 발생 종 수는 6~10월 강수량과 강한 양의 상관관계(r=0.897)를 보였으며, 장기 가뭄지수 및 단기 표준강수지수와도 밀접한 관련이 있었다. 토양 수분량이 20% 이상일 때는 50여 종이 발생했으나 10% 이하에서는 5~20종으로 급감했다. 대기 온도는 21~25℃ 범위에서 버섯 발생 종 수가 가장 많았으며, 온도에 따라 출현하는 주요 종의 차이가 뚜렷했다. 또한 소나무 우점림과 굴참나무 우점림은 각각 고유의 버섯 군낙을 형성하는 등 식생에 따른 차이도 확인되었다. 결론적으로 국립공원 내 버섯 발생은 강수량, 토양 수분, 기온, 우점 수종 등 환경 요인에 따라 크게 좌우된다.",
+        "summary_3lines": [
+          "속리산국립공원을 대상으로 6년간 버섯 발생과 환경 요인 간의 관계를 분석하여 생태계 모니터링 기초 자료를 제공하고자 하였다.",
+          "강수량, 토양 수분량, 대기 온도, 식생(소나무 및 참나무 우점림)이 버섯의 종 다양성과 발생 시기에 결정적인 영향을 미치는 것으로 나타났다.",
+          "본 연구 결과는 기후변화 및 강수 변동에 따른 산림 생태계 건강성 진단과 계절별 자원 모니터링 실무에 활용될 수 있다."
+        ],
+        "research_purpose": "본 연구는 국립공원 내 대표적인 식생(소나무림, 참나무림)에서 기후 및 토양 환경 요인이 대형버섯의 발생 시기와 종 다양성에 미치는 영향을 장기적으로 분석하여, 산림 생태계의 계절적 변화 양상을 이해하고 자원 보전 관리의 기초 자료로 활용하는 것을 목적으로 한다.",
+        "key_findings": [
+          "버섯 발생 종 수는 6~10월 강수량과 강한 양의 상관관계(r=0.897)를 보였으며, 토양 수분량이 20% 이상일 때(50여 종) 10% 이하일 때(5~20종)보다 훨씬 많은 버섯이 발생함",
+          "대기 온도는 21~25℃ 구간에서 버섯 발생 종 수가 가장 많았으며, 25℃ 이상에서 주로 발생하는 종과 온도 변화에 둔감한 종 등 특성에 따른 차이가 존재함",
+          "소나무 우점림과 굴참나무 우점림에 따라 출현하는 버섯 종이 뚜렷하게 구분되어 식생(기주수종)이 버섯 군낙 형성에 중요한 요인으로 작용함"
+        ],
+        "practical_applications": [
+          "강수량과 토양 수분 데이터(가뭄지수 등)를 연계하여 국립공원 내 버섯 발생 성수기를 예측하고 탐방객 대상 버섯 채취 금지 홍보 및 계도 활동 시기를 설정",
+          "소나무림과 참나무림 등 우점 식생별 특성을 고려한 맞춤형 산림 생태계 모니터링 및 종 다양성 조사 매뉴얼 구축",
+          "기후변화로 인한 강수 패턴 변화와 가뭄이 균류 생태계에 미치는 영향을 평가하는 장기 생태 모니터링 지표로 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "한국 국립공원의 대다수를 차지하는 소나무림과 참나무림 식생을 대상으로 하였으며, 기후변화 및 강수량 변동에 따른 생태계 모니터링 실무에 직접적으로 적용할 수 있기 때문입니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제14조"
+        ],
+        "field_checklist": [
+          "조사 대상지의 최근 강수량 및 토양 수분량(20% 기준) 측정 확인",
+          "소나무 우점림과 참나무 우점림 등 식생 유형별 구분에 따른 버섯 조사구 설정",
+          "대기 온도(21~25℃ 범위 등)와 버섯 발생 최성기(7~8월) 일치 여부 모니터링",
+          "불법 채취가 우려되는 성수기 탐방로 주변 버섯 무단 채취 집중 순찰 계획 수립",
+          "독버섯(독우산광대버섯 등) 발생 지역 내 탐방객 안전 주의 안내판 설치 여부 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "토양 수분과 강수량 등 기상 조건은 연도별로 편차가 크므로 단기 조사 결과만으로 일반화하는 것에 주의",
+          "독우산광대버섯 등 맹독성 버섯이 다수 포함되어 있으므로 현장 조사 시 안전사고 및 탐방객의 임산물 불법 채취 행위에 유의"
+        ],
+        "tags": [
+          "대형버섯",
+          "환경요인",
+          "토양수분",
+          "강수량",
+          "식생"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 장기 기온 상승이 외생균근성 버섯의 분포와 식생에 미치는 영향 연구",
+          "주요 국립공원 간 소나무·참나무림 버섯 군낙의 지역별 비교 생태 연구"
+        ],
+        "ai_recommended_topics": [
+          "Macrofungi fruiting environmental factors",
+          "Forest vegetation soil moisture mushrooms"
+        ],
+        "analyzed_at": "2026-11-23T11:50:01Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2563557995",
       "source": "openalex",
       "title": "Vegetation Succession and Vegetation Management of the Pinus densiflora S. et Z. Forest in the Beopjusa Area, Songnisan National Park",
@@ -28902,6 +28991,93 @@
           "생태계교란 야생식물 모니터링"
         ],
         "analyzed_at": "2026-11-19T11:11:41Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W3028125358",
+      "source": "openalex",
+      "title": "Assessment of Impact Rating Class and Deterioration Condition on the Trails in Juwangsan National Park",
+      "abstract": "This study was carried out to maintain, manage and restore the trails by assessing the physical conditions, the patterns of deterioration and the impact rating class of the major trails of Juwangsan National Park. The major trails followed 4 routes including Jubong, Gamaebong, Janggunbong~Geumeungwangi and Woloe. The route length of Jubong was 4.6 ㎞; it was 3.6 ㎞for Gamaebong, 5.6 ㎞for Janggunbong~Geumeungwangi and 5.9 ㎞for Woloe. As for the physical conditions, Jubong was the widest and Janggunbong~Geumeungwangi was the narrowest in trail width. In terms of the bared trail width, Jubong was the widest and Janggunbong~Geumeungwangi was the narrowest. As for the depth of erosion, Gamaebong was the deepest and Woloe was the shallowest. Janggunbong~Geumeungwangi was the steepest and Gamaebong was the gentlest in the slope. Further, Gamaebong showed the highest soil hardness, and Woloe had the lowest hardness. In terms of the times of appearance of deterioration patterns, Jubong recorded 71 times, Gamaebong 62 times, Janggunbong~Geumeungwangi 63 times and Woloe 78 times. In case of the impact rating class, the trail erosion was similar to grades Ⅰand Ⅱgrade; the rest were mostlyⅠgrade and hence considered to be in a generally good condition. For the ongoing management of trails, a comprehensive study needs to be conducted in the light of various environmental factors. Also, a restoration plan for damaged trails should be established with consideration for the surrounding environment and ecosystem.",
+      "authors": [
+        "Yeop Nam",
+        "Ju-Han You",
+        "Sang-Hyun Heo"
+      ],
+      "year": 2015,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.13047/kjee.2015.29.4.605",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Class (philosophy)",
+        "Geography",
+        "Environmental science",
+        "Environmental resource management",
+        "Computer science"
+      ],
+      "openalex_url": "https://openalex.org/W3028125358",
+      "ai_analysis": {
+        "title_ko": "주왕산국립공원 탐방로의 영향 등급 분류 및 훼손 상태 평가",
+        "abstract_ko": "본 연구는 주왕산국립공원의 주요 탐방로를 대상으로 물리적 상태, 훼손 유형 및 영향 등급을 평가하여 탐방로의 유지, 관리 및 복원을 수행하기 위해 진행되었습니다. 주요 탐방로는 주봉, 가메봉, 장군봉~금은광이, 월외 등 4개 노선입니다. 노선별 길이는 주봉 4.6㎞, 가메봉 3.6㎞, 장군봉~금은광이 5.6㎞, 월외 5.9㎞입니다. 물리적 상태 측면에서 탐방로 폭은 주봉이 가장 넓고 장군봉~금은광이가 가장 좁았습니다. 식생이 훼손된 나지 폭 역시 주봉이 가장 넓고 장군봉~금은광이가 가장 좁았습니다. 침식 깊이는 가메봉이 가장 깊고 월외가 가장 얕았습니다. 경사는 장군봉~금은광이가 가장 급하고 가메봉이 가장 완만했습니다. 또한, 토양 경도는 가메봉이 가장 높았고 월외가 가장 낮았습니다. 훼손 유형 발생 횟수는 주봉 71회, 가메봉 62회, 장군봉~금은광이 63회, 월외 78회로 기록되었습니다. 영향 등급의 경우, 탐방로 침식은 1등급과 2등급 수준과 유사했으며, 나머지는 대부분 1등급으로 전반적으로 양호한 상태로 평가되었습니다. 탐방로의 지속적인 관리를 위해서는 다양한 환경 요인을 고려한 종합적인 연구가 수행되어야 합니다. 또한, 훼손된 탐방로는 주변 환경과 생태계를 고려하여 복원 계획이 수립되어야 합니다.",
+        "summary_3lines": [
+          "주왕산국립공원 주요 탐방로의 물리적 훼손 상태와 영향 등급을 평가하여 체계적인 유지·관리 방안을 마련하고자 함.",
+          "4개 노선(주봉, 가메봉, 장군봉~금은광이, 월외)의 폭, 침식 깊이, 경사, 토양 경도 및 훼손 유형을 현장 조사함.",
+          "대체로 양호한 등급이나, 지속적인 관리를 위해 주변 환경과 생태계를 고려한 종합적인 복원 계획 수립이 필요함."
+        ],
+        "research_purpose": "본 연구는 주왕산국립공원 주요 탐방로의 물리적 환경 요인(폭, 침식 깊이, 경사, 토양 경도 등)과 훼손 유형을 정밀 진단하여 현재의 영향 등급을 파악하고, 이를 바탕으로 과학적이고 체계적인 탐방로 유지·관리 및 복원 지침을 도출하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "탐방로 폭과 나지 폭은 주봉 코스가 가장 넓고, 장군봉~금은광이 코스가 가장 좁았음.",
+          "토양 침식 깊이는 가메봉 코스가 가장 깊었으며, 토양 경도는 가메봉이 가장 높고 월외가 가장 낮았음.",
+          "전반적인 영향 등급 평가 결과, 대부분 1~2등급으로 양호한 상태이나 노선별 특성에 맞는 관리가 필요함."
+        ],
+        "practical_applications": [
+          "노선별 지형 특성(경사, 토양 경도 등)에 맞춘 맞춤형 탐방로 유지보수 공법 적용",
+          "나지 폭이 넓은 구간을 대상으로 노면 폭 축소 및 식생 복원 사업 우선 시행",
+          "탐방로 침식 심화 지역에 대한 정기적인 모니터링 및 배수 시설 정비"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원의 대표적인 탐방로 관리 실무에 직접적으로 적용할 수 있는 조사 방법론과 평가 체계를 제시하고 있음.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "생태계 모니터링·조사",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제20조",
+          "자연공원법 제23조"
+        ],
+        "field_checklist": [
+          "탐방로의 유효 폭 및 나지(식생 미부착) 폭 측정",
+          "토양 침식 깊이 및 노면 단차 조사",
+          "탐방로 노면의 경사도 측정",
+          "토양 경도계(Soil Hardness Tester)를 이용한 답압 영향 평가",
+          "노면 유실, 측면 침식 등 훼손 유형별 발생 빈도 기록"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "계절적 요인(해빙기, 우기 등)에 따라 토양 침식 및 경도 수치가 달라질 수 있으므로 조사 시기 고려 필요",
+          "지형 특성을 무시한 일률적인 복원 공법 적용 지양"
+        ],
+        "tags": [
+          "주왕산국립공원",
+          "탐방로",
+          "토양 침식",
+          "영향 등급",
+          "탐방로 관리"
+        ],
+        "recommended_followup_research": [
+          "기후변화 및 강우 특성을 반영한 탐방로 침식 예측 모델 연구",
+          "탐방객 이용 강도와 탐방로 물리적 훼손 간의 상관관계 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방로 영향 등급",
+          "탐방로 토양 침식 및 복원"
+        ],
+        "analyzed_at": "2026-11-23T11:49:34Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -42290,6 +42466,90 @@
       }
     },
     {
+      "id": "W1900849369",
+      "source": "openalex",
+      "title": "Distribution of the Ural Owl Strix uralensis in Odaesan National Park",
+      "abstract": "이 조사는 2009-2010년에 오대산국립공원에서 수행되었다. 긴점박이올빼미(Strix uralensis)가 관찰된 지역은 명계리, 북대사, 동피골, 영감사, 월정사, 방아다리 6개의 12개 지점이었다. 긴점박이올빼미가 빈번하게 관찰된 지역은 월정사 지역이었다.",
+      "authors": [
+        "김창회",
+        "강종현",
+        "원혁재",
+        "김남호",
+        "김동원"
+      ],
+      "year": 2011,
+      "journal": "한국조류학회지",
+      "cited_by_count": 1,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Computer science"
+      ],
+      "openalex_url": "https://openalex.org/W1900849369",
+      "ai_analysis": {
+        "title_ko": "오대산국립공원 내 긴점박이올빼미(Strix uralensis)의 분포 현황",
+        "abstract_ko": "본 조사는 2009년부터 2010년까지 오대산국립공원에서 수행되었습니다. 조사 결과 긴점박이올빼미(Strix uralensis)가 관찰된 지역은 명계리, 북대사, 동피골, 영감사, 월정사, 방아다리 등 6개 지역의 총 12개 지점으로 확인되었습니다. 이 중 긴점박이올빼미가 가장 빈번하게 관찰된 지역은 월정사 주변 지역이었습니다.",
+        "summary_3lines": [
+          "오대산국립공원 내 멸종위기종 및 주요 맹금류인 긴점박이올빼미의 서식 분포를 파악하기 위해 조사가 수행되었습니다.",
+          "2009년부터 2010년까지 조사를 실시한 결과, 6개 지역 12개 지점에서 긴점박이올빼미가 관찰되었으며 월정사 지역에서 가장 빈번히 출현했습니다.",
+          "확인된 주요 서식 및 출현지를 중심으로 한 집중적인 모니터링과 서식지 보호 대책 수립이 필요합니다."
+        ],
+        "research_purpose": "오대산국립공원 내 긴점박이올빼미의 서식 실태와 분포 현황을 파악하여, 향후 공원 내 맹금류 보호 및 관리 정책 수립을 위한 기초 자료를 제공하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "오대산국립공원 내 6개 지역(명계리, 북대사, 동피골, 영감사, 월정사, 방아다리)에서 긴점박이올빼미의 서식이 확인됨",
+          "총 12개 조사 지점에서 긴점박이올빼미가 관찰되어 공원 전반에 걸쳐 국지적 분포를 보임",
+          "월정사 주변 지역에서 긴점박이올빼미의 관찰 빈도가 가장 높게 나타남"
+        ],
+        "practical_applications": [
+          "월정사 등 빈출 지역 주변의 탐방로 정비 및 신규 탐방 시설 설치 시 맹금류 서식 영향 저감 방안 마련",
+          "긴점박이올빼미 주요 출현지에 대한 정기적인 번식 및 서식 현황 모니터링 체계 구축",
+          "탐방객 밀집 지역 인근 서식지 보호를 위한 야간 탐방 제한 및 소음 저감 홍보 강화"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원인 오대산국립공원을 직접 대상으로 수행된 조사로, 국내 국립공원의 생물다양성 관리 및 법정보호종 보호 업무에 즉시 활용할 수 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "야생생물 보호 및 관리에 관한 법률 제8조"
+        ],
+        "field_checklist": [
+          "월정사 및 주요 출현지 주변 맹금류 울음소리 및 흔적 모니터링 실시 여부",
+          "주요 출현 지역 내 인위적 교란 요인(공사, 탐방객 소음 등) 존재 여부 확인",
+          "번식기(봄철) 긴점박이올빼미 서식지 주변 탐방객 출입 통제 대책 마련 여부",
+          "조사 지점별 개체수 변화 및 먹이원 가용성 주기적 확인",
+          "서식지 인근 불법 시설물 및 올무·덫 등 밀어구 설치 여부 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "맹금류 번식기 조사 시 인위적 교란으로 인한 번식 포기 등의 부작용 발생에 유의",
+          "야간 모니터링 작업 시 안전사고 예방 및 야생동물 자극 최소화 준수"
+        ],
+        "tags": [
+          "긴점박이올빼미",
+          "오대산국립공원",
+          "조류조사",
+          "서식지분포",
+          "맹금류모니터링"
+        ],
+        "recommended_followup_research": [
+          "오대산국립공원 내 긴점박이올빼미의 번식 성공률 및 번식 생태 조사",
+          "기후변화 및 서식지 환경 변화에 따른 긴점박이올빼미 분포 변화 추이 연구"
+        ],
+        "ai_recommended_topics": [
+          "긴점박이올빼미 서식지 특성",
+          "국립공원 조류 모니터링 기법",
+          "맹금류 보호구역 설정"
+        ],
+        "analyzed_at": "2026-11-23T11:49:44Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W3005513525",
       "source": "openalex",
       "title": "Evaluation of Slope Stability of Taebaeksan National Park using Detailed Soil Map",
@@ -42374,6 +42634,89 @@
           "정밀토양도 기반 사면안정성"
         ],
         "analyzed_at": "2026-11-20T11:00:49Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W3008522732",
+      "source": "openalex",
+      "title": "Vascular Plants Distributed in Honam-Jeongmeak(Mandeoksan, Chuwolsan, Cheonunsan, Jeamsan) and Geumnamhonam-Jeongmaek(Jangansan, Palgongsan)",
+      "abstract": "The purpose of this study is to present the basic data for establishing the management plan of forest ecosystem in Honam-Jeongmeak and Geumnamhonam-Jeongmaek by surveying and analysing the vascular plants distributed in Jangansan(A-site), Palgongsan(B-site), Mandeoksan(C-site), Chuwolsan (D-site), Cheonunsan(E-site) and Jeamsan(F-site). The numbers of flora were 813 taxa including 115 families, 406 genera, 700 species, 4 subspecies, 94 varieties and 15 forms. There were 500 taxa in A-site, 427 taxa in B-site, 402 taxa in C-site, 449 taxa in D-site, 345 taxa in E-site and 524 taxa in F-site. The rare plants were 12 taxa including Paeonia japonica, Iris minutoaurea, Chloranthus fortunei and so forth. In IUCN Red List categories, there were 1 taxon of EN, 2 taxa of VU, 8 taxa of LC and 1 taxon of DD. The Korean endemic plants were 20 taxa including Salix koriyanagi, Thalictrum actaefolium var. brevistylum, Saussurea pseudogracilis and so forth. The specific plants by floristic region were 108 taxa including 58 taxa of grade I, 30 taxa of grade II, 16 taxa of grade III, 2 taxa of grade IV and grade V, respectively. The plants adaptable to climate change were 18 taxa including 11 taxa of southern plant and 7 taxa of northern plants. The naturalized plants were 49 taxa including Rumex nipponicus, Brassica juncea, Trifolium repens and so forth. The invasive alien plants were 4 taxa including Rumex acetocella, Solanum carolinense, Ambrosia artemisiifolia and Aster pilosus.",
+      "authors": [
+        "Hyun‐Kyung Oh",
+        "You Ju Han"
+      ],
+      "year": 2019,
+      "journal": "Journal of the Korea Society of Environmental Restoration Technology",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.13087/kosert.2019.22.3.31",
+      "is_oa": true,
+      "oa_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002483253",
+      "concepts": [
+        "Biology"
+      ],
+      "openalex_url": "https://openalex.org/W3008522732",
+      "ai_analysis": {
+        "title_ko": "호남정맥(만덕산, 추월산, 천운산, 제암산) 및 금남호남정맥(장안산, 팔공산)의 관속식물 분포 특성",
+        "abstract_ko": "본 연구의 목적은 장안산(A지역), 팔공산(B지역), 만덕산(C지역), 추월산(D지역), 천운산(E지역), 제암산(F지역)에 분포하는 관속식물을 조사하고 분석하여 호남정맥과 금남호남정맥의 삼림생태계 관리 계획 수립을 위한 기초 자료를 제시하는 것입니다. 조사된 식물상은 총 115과 406속 700종 4아종 94변종 15품종을 포함하여 총 813분류군이었습니다. 지역별 분류군 수는 A지역 500탁사, B지역 427탁사, C지역 402탁사, D지역 449탁사, E지역 345탁사, F지역 524탁사였습니다. 희귀식물은 백작약, 노랑붓꽃, 홀아비바람꽃 등을 포함하여 12분류군이 확인되었습니다. IUCN 적색목록 범주에 따르면 EN 1분류군, VU 2분류군, LC 8분류군, DD 1분류군이 있었습니다. 한국 특산식물은 갯버들변종, 개구리갓, 고려산기풀 등을 포함하여 20분류군이었습니다. 식물구역별 특산식물은 I등급 58분류군, II등급 30분류군, III등급 16분류군, IV등급 및 V등급 각 2분류군을 포함하여 총 108분류군이었습니다. 기후변화 적응 식물은 남방계 식물 11분류군과 북방계 식물 7분류군을 포함하여 18분류군이었습니다. 귀화식물은 소루쟁이, 겨자, 토끼풀 등을 포함하여 49분류군이었으며, 생태계교란 야생식물 등 침입외래식물은 애기수영, 도깨비가지, 미국쑥부쟁이 등 4분류군이었습니다.",
+        "summary_3lines": [
+          "호남정맥 및 금남호남정맥 주요 산림 지역의 관속식물 분포 현황을 조사하여 생태계 관리의 기초 자료를 제공하고자 했다.",
+          "총 813분류군의 관속식물이 확인되었으며 희귀식물, 특산식물, 식물구역별 특산식물 및 귀화식물의 분포 특성이 분석되었다.",
+          "확인된 생태계교란식물과 기후변화 적응 식물에 대한 체계적인 모니터링과 현장 맞춤형 식생 관리 대책 수립이 필요하다."
+        ],
+        "research_purpose": "본 연구는 호남정맥과 금남호남정맥 주요 산(장안산, 팔공산, 만덕산, 추월산, 천운산, 제암산)의 관속식물 상을 정밀 조사하여 산림 생태계 보전 및 관리 계획 수립을 위한 기초 생태 자료를 제공하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "총 813분류군의 관속식물이 확인되었으며, 지역별로 345~524탁사의 식생 분포를 보였다.",
+          "희귀식물 12분류군과 한국 특산식물 20분류군, 식물구역별 특정식물 108분류군이 서식하는 것으로 나타났다.",
+          "기후변화 적응 식물 18분류군과 함께 외래식물 49분류군(침입외래식물 4분류군 포함)이 확인되어 지속적인 모니터링이 요구된다."
+        ],
+        "practical_applications": [
+          "국립공원 내 희귀 및 특산식물 자생지에 대한 정기적인 정밀 모니터링을 실시하여 서식지를 보전한다.",
+          "탐방로 주변 및 훼손지에 유입된 귀화식물 및 생태계교란 야생식물을 조기에 제거하는 방제 계획을 수립한다.",
+          "기후변화 취약 식물종의 분포 변화 추이를 파악하고 적응성 향상을 위한 복원 사업을 추진한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 산림 정맥 및 국립공원 주변 산악 지역의 식생 분포와 자생종·외래종 현황을 다루어 국내 국립공원 식물자원 보전 및 생태계 관리 업무에 직접 활용 가능합니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제16조",
+          "산림자원의 조성 및 관리에 관한 법률 제45조"
+        ],
+        "field_checklist": [
+          "조사 구역 내 법정보호종(희귀·특산식물)의 생육 상태 및 개체수 변화 확인",
+          "탐방로변 및 계곡부 주변 생태계교란 야생식물(애기수영, 미국쑥부쟁이 등) 유입 여부 점검",
+          "기후변화 지표종(남방계·북방계 식물)의 분포 범위 이동 및 생육 환경 모니터링",
+          "식물구역별 특정식물 등급에 따른 핵심 보호 구역 설정 및 훼손 여부 확인",
+          "외래식물 제거 작업 후 자생종 식생의 자연 회복 여부 추적 조사"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "식물 조사 시 계절적 특성(춘계, 추계 등)에 따른 종 구성 변화를 고려하여야 함",
+          "외래식물 제거 시 자생 식생에 미치는 2차 피해가 발생하지 않도록 주의 필요"
+        ],
+        "tags": [
+          "관속식물",
+          "정맥생태계",
+          "특산식물",
+          "희귀식물",
+          "외래식물"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 산악 지역 식물상의 장기 생태계 변화 추이 연구",
+          "국립공원 및 인접 정맥 지역의 식물상 연계성 및 단절 구간 복원 방안 연구"
+        ],
+        "ai_recommended_topics": [
+          "정맥 식물상 분포",
+          "산림생태계 외래식물 모니터링",
+          "국립공원 식물다양성 조사"
+        ],
+        "analyzed_at": "2026-11-23T11:49:18Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -93278,6 +93621,92 @@
           "식물계절 및 유전적 다양성 기반 복원"
         ],
         "analyzed_at": "2026-11-21T10:43:14Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W3042568380",
+      "source": "openalex",
+      "title": "Wind Castle: The Natural Intelligence Control of Hallasan-Oreum-Batdam I",
+      "abstract": "제주 윈드캐슬을 정의하고 그 주체인 한라산-오름-밭담의 상호관계를 최초로 분석했다. 제주에는 높이 1.5m의 밭담(Black Silk Road), 368개의 오름, 한라산 1950m, 모두 유니크한 풍광이다. 본 논문의 검증은 삼다수 지하수 채취 해수면이 한라산 높이와 같고 중성대 이론에서 이 문제를 수학적으로 완전하게 증명한다. 돈내코(해발700m)-백록담동릉-진달레밭-성판악-교래(453m)-윗세오름(1700m)은 Rain belt로 남동쪽에서 올라오는 북태평양 습도를 먹은 저기압 기단과 한라산 봉우리의 고기압의 찬공기가 부딪치는 -와+가 합해져서 제로가 되는 중성대이기 때문에 비가 많이 온다. 제주역사에서 한라산을 진산(鎭山)이라고 하는데 그 답은 윈드캐슬이다. 제주 오름 수는 한라산 포함 369이며 50m/s이상 불어오는 태풍에도 약 1.5m 높이인 밭담은 무너지지 않는다. 윈드캐슬의 핵(核)은 밭담 1.5m이고 그것은 삼각수이기 때문이다. We defined Jeju Wind Castle and analyzed the relationship between Hallasan-Oreum-Batdam, the main subject, for the first time. In Jeju, 1.5m high Batdam(Black Silk Road), 368 Oreums, Hallasan Mountain 1950m are all unique scenery. The verification of this paper demonstrates that Samdasoo's groundwater extraction sea level is equal to the height of Hallasan and that this problem is mathematically complete in neutral plane theory. Donnaeko(700meters above sea level)-Baeknokdamdongneung-Jindallebat-Seongpanak-Gyorae(453 meters)-Witsaeoreum(1700meters) is a rain belt that hits the low-air pressure air-conditioned North Pacific humidity rising from the southeast and the high-pressure cold air of Hallasan Peak. It rains a lot because - and + are neutral plane, which adds to zero. Hallasan is called Jinsan in Jeju history. The answer is Wind Castle. The number of Oreum in Jeju is 369 including Hallasan, and Batdam, which is about 1.5m high, does not collapse even with a typhoon blowing over 50m/s. Because the wind castle's core is 1.5 meters of Batdam and it is a triangular number.",
+      "authors": [
+        "Moon-Ho Lee",
+        "Jeong-Su Kim"
+      ],
+      "year": 2020,
+      "journal": "The Journal of the Institute of Webcasting, Internet and Telecommunication",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.7236/jiibc.2020.20.3.105",
+      "is_oa": true,
+      "oa_url": "https://www.earticle.net/Article/A377926",
+      "concepts": [
+        "Natural (archaeology)",
+        "Environmental science",
+        "Meteorology",
+        "Marine engineering",
+        "Aeronautics",
+        "Engineering"
+      ],
+      "openalex_url": "https://openalex.org/W3042568380",
+      "ai_analysis": {
+        "title_ko": "윈드 캐슬: 한라산-오름-밭담의 자연 지능 제어 I",
+        "abstract_ko": "제주 윈드캐슬을 정의하고 그 주체인 한라산, 오름, 밭담의 상호관계를 최초로 분석했다. 제주에는 높이 1.5m의 밭담(블랙 실크로드), 368개의 오름, 1950m의 한라산이 어우러진 독특한 풍광이 존재한다. 본 논문은 삼다수 지하수 채취 해수면이 한라산 높이와 같으며, 중성대 이론을 통해 이 문제를 수학적으로 완벽하게 증명한다. 돈내코(700m)-백록담동릉-진달래밭-성판악-교래(453m)-윗세오름(1700m) 구간은 남동쪽에서 유입되는 북태평양 습윤 저기압 기단과 한라산 봉우리의 고기압성 찬 공기가 충돌하여 음(-)과 양(+)의 세력이 상쇄되는 제로 지점(중성대)을 형성하므로 강수량이 많다. 제주 역사에서 한라산을 진산으로 여긴 이유의 답은 윈드캐슬에 있다. 한라산을 포함한 제주 오름의 수는 369개이며, 50m/s 이상의 태풍에도 높이 약 1.5m의 밭담이 무너지지 않는 이유는 윈드캐슬의 핵인 밭담이 삼각수 구조를 이루고 있기 때문이다.",
+        "summary_3lines": [
+          "한라산, 오름, 밭담의 상호관계를 분석하여 제주 전통 경관과 기후·지하수 시스템 간의 자연 지능 제어 원리를 규명하고자 함",
+          "중성대 이론과 수학적 모델링을 통해 한라산 강수대와 지하수위, 그리고 태풍에 견디는 밭담의 구조적 안정성을 검증함",
+          "제주 전통 석축 구조물의 역학적 우수성과 기후 지형 상호작용을 공원 내 전통 경관 보전 및 탐방 시설물 설계에 활용할 수 있음"
+        ],
+        "research_purpose": "본 연구는 제주도의 상징적 지형 경관인 한라산, 오름, 밭담을 아우르는 '윈드 캐슬' 개념을 정의하고, 이들 요소 간의 역학적·기후적 상호관계를 최초로 분석하는 것을 목적으로 한다. 특히 밭담의 태풍 저항성, 한라산 주변의 강수 집중 현상(중성대 이론), 그리고 지하수 시스템 간의 상관관계를 자연 지능 제어 관점에서 수학적으로 증명하고자 한다.",
+        "key_findings": [
+          "한라산과 오름, 밭담은 단순한 지형 요소를 넘어 기후와 바람을 제어하는 유기적인 '윈드 캐슬' 시스템을 형성함",
+          "한라산 일대의 특정 고도 구간은 남동쪽 습윤 공기와 고기압성 찬 공기가 충돌하여 중성대를 이루며 다우지(Rain belt)를 형성함",
+          "높이 약 1.5m의 밭담은 삼각수 구조를 기반으로 하여 초속 50m 이상의 강풍과 태풍에도 붕괴하지 않는 탁월한 구조적 안정성을 지님"
+        ],
+        "practical_applications": [
+          "한라산국립공원 내 탐방로 주변의 돌담 및 시설물 정비 시, 전통 밭담의 삼각수 구조 원리를 적용하여 내풍압성을 강화함",
+          "공원 내 기후 변화에 따른 강수대 특성과 지형적 상호작용을 고려한 탐방객 안전 관리 및 재난 대응 매뉴얼을 보완함",
+          "제주 국립공원 및 보호지역 내 전통 경관 자원(오름, 밭담)의 학술적 가치를 활용한 생태·문화 탐방 프로그램 개발"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "연구 대상지가 한라산국립공원 및 제주도 일원으로, 국내 국립공원의 지형 경관 보전 및 탐방 시설 설계, 기후 적응 관리 실무에 직접적으로 적용할 수 있기 때문",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "시설·인프라 관리",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "자연공원법 제23조"
+        ],
+        "field_checklist": [
+          "공원 내 전통 석축 및 탐방로 시설물의 높이와 구조(삼각수 원리 적용 여부) 확인",
+          "태풍 내습 시 강풍에 취약한 탐방 시설물의 파손 여부 사전 점검",
+          "한라산 고도별 기상(강수량, 풍속) 모니터링 데이터와 중성대 이론 연계 분석",
+          "지하수 및 수자원 함양 구역 주변의 생태 경관 변화 관찰",
+          "오름 탐방로 주변 침식 방지 시설물의 구조적 안정성 평가"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "전통 밭담 구조의 공학적 설계를 현대 국립공원 시설물에 무분별하게 도입할 경우 문화재 현상변경 허가 등 관련 규정 저촉 여부 확인 필요",
+          "국지적 기상 조건과 지형에 따라 중성대 이론 적용 시 현장 여건을 면밀히 검토해야 함"
+        ],
+        "tags": [
+          "한라산",
+          "오름",
+          "밭담",
+          "윈드캐슬",
+          "중성대이론"
+        ],
+        "recommended_followup_research": [
+          "한라산국립공원 내 미기후 형성에 따른 오름별 풍속 저감 효과 정량화 연구",
+          "전통 밭담 구조물의 역학적 안정성 수치 해석 및 현대 탐방 인프라 적용 방안 연구"
+        ],
+        "ai_recommended_topics": [
+          "제주 밭담 구조역학",
+          "한라산 기후 지형 상호작용"
+        ],
+        "analyzed_at": "2026-11-23T11:48:55Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -185395,6 +185824,95 @@
           "Urban forest recreational benefit estimation"
         ],
         "analyzed_at": "2026-08-21T04:00:51Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W3113537769",
+      "source": "openalex",
+      "title": "A review of research on national park recreation in the past 20 years",
+      "abstract": "The research on national park recreation is of great significance for protecting the national park ecosystem and meeting public recreation needs, and has recently become a hotspot in resource economics and recreation ecology. This article summarized and reviewed the status and achievements of national park recreation research between 2000 and 2019. The results show that: (1) Research on national park recreation in China and internationally has received extensive attention and the number of publications has shown a rapid growth. The existing research mainly focuses on the following seven aspects: national park recreation functional zoning, recreation industry, construction of recreation facilities, recreationist, recreation evaluation, environmental impact, and management. A research framework of “one foundation, four major themes, and two tools” was formed. (2) National park recreation research is mainly based on quantitative methods, supplemented by qualitative research. Research using a combination of qualitative and quantitative methods based on national park big data and GIS spatial analysis technology needs to be focused on in the future. (3) Research on national park recreation in Europe and the United States developed earlier than in China, and a relatively complete set of national park recreation theories and management frameworks has been established. In contrast, research in China is still in the exploratory phase. More localized explorations have been carried out in the field of national parks recreation, providing Chinese cases for international research, but theoretical development is relatively insufficient. Based on these findings, the article proposed the following research focus on national park recreation in China in the future: strengthening basic theoretical research, improving evaluation methods, conducting multidisciplinary research on visitors, and improving research on recreation management. It is hoped that this study will contribute to enriching the research on China’s national parks and providing some guidance for Chinese national park recreation management.",
+      "authors": [
+        "Hong‐Yi Li",
+        "WU Rulian",
+        "Fengjun TIAN"
+      ],
+      "year": 2020,
+      "journal": "资源科学",
+      "cited_by_count": 10,
+      "doi": "https://doi.org/10.18402/resci.2020.11.13",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.18402/resci.2020.11.13",
+      "concepts": [
+        "Recreation",
+        "National park",
+        "Geography",
+        "Environmental planning",
+        "Environmental resource management",
+        "Environmental protection"
+      ],
+      "openalex_url": "https://openalex.org/W3113537769",
+      "ai_analysis": {
+        "title_ko": "지난 20년간 국립공원 탐방(레크리에이션) 연구 동향 고찰",
+        "abstract_ko": "국립공원 탐방 연구는 공원 생태계 보전과 대중의 탐방 수요 충족을 위해 매우 중요하며, 최근 자원경제학과 탐방생태학 분야의 핵심 화두로 떠올랐습니다. 본 논문은 2000년부터 2019년 사이의 국립공원 탐방 연구 현황과 성과를 종합하고 검토했습니다. 연구 결과는 다음과 같습니다. (1) 국내외 국립공원 탐방 연구는 광범위한 관심을 받았으며 출판물이 급증했습니다. 기존 연구는 탐방 기능 구역화, 탐방 산업, 탐방 시설 건설, 탐방객, 탐방 평가, 환경 영향, 관리의 7가지 측면을 주로 다루고 있으며 '1개 기반, 4대 주제, 2개 도구'라는 연구 프레임워크를 형성했습니다. (2) 탐방 연구는 주로 정량적 방법에 의존하며 정성적 연구가 보완되는 형태입니다. 향후에는 국립공원 빅데이터와 GIS 공간 분석 기술을 바탕으로 정성적·정량적 방법이 결합된 연구에 집중할 필요가 있습니다. (3) 구미 지역의 국립공원 탐방 연구는 중국보다 일찍 발전하여 비교적 완성도 높은 이론과 관리 체계를 갖춘 반면, 중국은 아직 탐방 연구가 탐색 단계에 머물러 있습니다. 국립공원 탐방 분야에서 보다 지역화된 탐색이 이루어져 국제 연구에 중국의 사례를 제공하고 있으나, 이론적 발달은 상대적으로 미흡한 실정입니다. 이러한 결과를 바탕으로 본 논문은 향후 중국의 국립공원 탐방 연구 방향으로 기초 이론 연구 강화, 평가 방법 개선, 탐방객에 대한 다학제적 연구 수행, 탐방 관리 연구 개선을 제안했습니다. 본 연구가 중국 국립공원 연구를 풍부하게 하고 국내(중국) 국립공원 탐방 관리에 지침을 제공하기를 기대합니다.",
+        "summary_3lines": [
+          "지난 20년간 국내외 국립공원 탐방 연구의 동향과 성과를 분석하여 향후 연구 방향과 관리 시사점을 도출하고자 했습니다.",
+          "문헌 검토 결과 탐방은 7대 주요 영역으로 분류되며, 정량 중심의 연구에서 빅데이터와 GIS를 활용한 융합 연구로 진화하고 있음을 확인했습니다.",
+          "체계적인 탐방 관리를 위해 기초 이론 강화, 탐방객 다학제적 분석, 현장 맞춤형 평가 체계 도입이 필요함을 제안했습니다."
+        ],
+        "research_purpose": "본 연구는 2000년부터 2019년까지 발표된 국립공원 탐방 관련 학술 문헌을 체계적으로 검토하여 연구의 주요 주제와 방법론적 동향을 파악하고자 했습니다. 이를 통해 기존 연구의 성과를 종합하고, 향후 국립공원 탐방 관리 및 정책 수립을 위한 발전 방향을 제시하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "국립공원 탐방 연구는 탐방 구역화, 산업, 시설, 탐방객, 평가, 환경 영향, 관리의 7대 핵심 주제로 범주화됨",
+          "연구 방법론은 통계 기반의 정량적 연구가 주를 이루며, 최근에는 공간 분석 및 빅데이터 활용의 중요성이 대두됨",
+          "선진국의 경우 체계적인 탐방 관리 이론과 프레임워크를 갖춘 반면, 개도국 등은 현장 사례 중심의 탐색 단계에 머물러 있음"
+        ],
+        "practical_applications": [
+          "국립공원 탐방객의 특성과 행태 분석을 위한 설문 및 빅데이터(통신, 내비게이션 등) 활용 방안 도입",
+          "탐방수용력 및 환경 영향 평가 기법을 적용하여 훼손 우려 지역의 탐방 구역 재조정",
+          "탐방 시설 배치 및 관리 정책 수립 시 생태계 보전과 이용객 만족도를 동시에 고려하는 통합 프레임워크 적용"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 탐방객 집중으로 인한 생태계 훼손과 탐방 수요 증가라는 이중 과제를 안고 있어, 본문에서 제시한 탐방 관리 영역 및 평가 방법론을 현장 관리 지침에 직접 활용하기에 매우 적합합니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "공원계획·구역관리",
+          "생태계 모니터링·조사"
+        ],
+        "related_laws": [
+          "자연공원법 제20조",
+          "자연공원법 제28조"
+        ],
+        "field_checklist": [
+          "주요 탐방로별 일일 탐방객 수 및 밀집도 현황 파악 여부",
+          "탐방객 집중으로 인한 식생 훼손 및 토양 침식 모니터링 실시 여부",
+          "기존 탐방 시설의 노후화 및 수용력 적정성 검토 여부",
+          "GIS 기반의 공간 분석을 통한 탐방 압력 지역 식별 여부",
+          "탐방객 만족도 및 공원 관리 정책에 대한 피드백 수집 체계 마련 여부"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "해외 문헌 고찰 결과이므로 국내 국립공원의 고유한 법적 제도와 지형적 특성에 맞춰 수정 적용 필요",
+          "대규모 빅데이터 분석 도입 시 개인정보 보호 및 데이터 확보 비용 고려 필요"
+        ],
+        "tags": [
+          "탐방관리",
+          "연구동향",
+          "탐방수용력",
+          "GIS분석",
+          "생태영향"
+        ],
+        "recommended_followup_research": [
+          "국내 국립공원 탐방객 빅데이터를 활용한 시공간적 이용 패턴 분석",
+          "탐방로 유형별 생태계 영향 평가 및 수용력 산정 모델 구축 연구"
+        ],
+        "ai_recommended_topics": [
+          "National park recreation management",
+          "Visitor use management in protected areas",
+          "Recreation ecology",
+          "GIS-based visitor monitoring"
+        ],
+        "analyzed_at": "2026-11-23T11:49:06Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -310964,6 +311482,179 @@
           "자연공원 역사문화자원 활용"
         ],
         "analyzed_at": "2026-11-19T11:12:11Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7226033331",
+      "source": "openalex",
+      "title": "Climate change adaptation for tourism resilience: stakeholder perceptions and critical gaps in Kilimanjaro National Park, Tanzania",
+      "abstract": "Introduction Climate change poses a significant threat to tourism-dependent protected areas; however, adaptation effectiveness fundamentally hinges on stakeholder awareness, involvement, and perceived efficacy for tourism resilience. Guided by Social Exchange Theory (SET) as an interpretive lens, this study posits that community support for adaptation depends on perceived fairness, transparency, and meaningful participation. Methods We assessed stakeholder perceptions of climate change adaptation within Kilimanjaro National Park (KINAPA) using a mixed-methods approach combining a survey of 340 household heads with qualitative interviews and focus group discussions involving 36 key informants. We examined perceptions across five governance dimensions: awareness of climate threats, awareness of adaptation strategies, community participation, transparency and communication, and personal empowerment. Results While 68% of surveyed household heads demonstrated high awareness of climate threats, a critical deficit emerged regarding awareness of adaptation strategies (74.7% unaware). Surveyed household heads reported severe deficiencies in community participation (83.5% perceived non-involvement), transparency (85.6% dissatisfied), and personal empowerment (71.8% felt disempowered). Despite recognizing adaptation's necessity (74.7%) and benefits (73.2%), these governance gaps can fundamentally undermine resilience-building. Conclusion Community perceptions are context-specific and tied to lived experience. Addressing participatory and communicative deficits through inclusive governance frameworks is essential for successful adaptation. Without such transformation, even technically sound strategies may fail.",
+      "authors": [
+        "Lucas Massay",
+        "Abiud Kaswamila",
+        "Kalista Higini Peter"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Sustainable Tourism",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.3389/frsut.2026.1933032",
+      "is_oa": true,
+      "oa_url": "https://www.frontiersin.org/journals/sustainable-tourism/articles/10.3389/frsut.2026.1933032/pdf",
+      "concepts": [
+        "Stakeholder",
+        "Focus group",
+        "Perception",
+        "Corporate governance",
+        "Climate change",
+        "Transparency (behavior)"
+      ],
+      "openalex_url": "https://openalex.org/W7226033331",
+      "ai_analysis": {
+        "title_ko": "관광 회복력을 위한 기후변화 적응: 탄자니아 킬리만자로 국립공원의 이해관계자 인식과 주요 격차",
+        "abstract_ko": "서론 기후변화는 관광 의존형 보호지역에 심각한 위협이 되지만, 적응의 실효성은 본질적으로 이해관계자의 인식, 참여, 그리고 관광 회복력에 대한 효능감에 달려 있습니다. 사회교환이론(SET)을 해석적 틀로 삼아, 본 연구는 적응에 대한 지역사회의 지지가 인지된 공정성, 투명성, 그리고 의미 있는 참여에 좌우된다고 가정했습니다. 방법 가구주 340명을 대상으로 한 설문조사와 36명의 주요 정보 제공자를 대상으로 한 심층 면담 및 표적집단면접을 결합한 혼합 연구 방법을 사용하여 킬리만자로 국립공원(KINAPA) 내 기후변화 적응에 대한 이해관계자의 인식을 평가했습니다. 우리는 기후 위협 인식, 적응 전략 인식, 지역사회 참여, 투명성 및 소통, 그리고 개인적 역량 강화라는 5가지 거버넌스 차원에서 인식을 조사했습니다. 결과 설문 대상 가구주의 68%가 기후 위협에 대해 높은 인식을 보였으나, 적응 전략에 대한 인식은 심각한 부족(74.7%가 인지하지 못함)을 나타냈습니다. 또한 설문 가구주들은 지역사회 참여(83.5%가 참여하지 못한다고 느낌), 투명성(85.6%가 불만족), 그리고 개인적 역량 강화(71.8%가 권한이 박탈되었다고 느낌) 측면에서 심각한 결핍을 보고했습니다. 적응의 필요성(74.7%)과 편익(73.2%)을 인식하고 있음에도 불구하고, 이러한 거버넌스상의 격차는 회복력 구축 기반을 근본적으로 훼손할 수 있습니다. 결론 지역사회의 인식은 맥락 의존적이며 실제 삶의 경험과 연결되어 있습니다. 포용적인 거버넌스 프레임을 통해 참여 및 소통의 결함을 해결하는 것은 성공적인 적응을 위해 필수적입니다. 이러한 전환이 없다면, 기술적으로 완벽한 전략조차 실패할 수 있습니다.",
+        "summary_3lines": [
+          "탄자니아 킬리만자로 국립공원을 대상으로 기후변화 적응 과정에서 지역사회 참여와 소통 거버넌스의 실태를 분석하고자 하였다.",
+          "설문과 면담 결과, 주민들은 기후 위협의 심각성은 높게 인지하였으나 구체적인 적응 전략이나 참여 기회에 대해서는 심각한 정보 부족과 소외감을 느끼고 있는 것으로 나타났다.",
+          "기술적으로 우수한 기후 적응 대책이라도 투명한 소통과 포용적 거버넌스가 뒷받침되지 않으면 실패할 수 있으므로 지역사회 중심의 정책 전환이 필수적이다."
+        ],
+        "research_purpose": "본 연구는 관광 의존형 국립공원에서 기후변화 적응 전략의 성공 여부가 이해관계자의 인식과 참여에 어떻게 좌우되는지 규명하고자 했다. 특히 사회교환이론을 바탕으로, 지역사회의 공정성·투명성·참여도 인식이 기후 적응 지지에 미치는 영향을 실증적으로 평가하는 것을 목적으로 했다.",
+        "key_findings": [
+          "설문 대상 가구주의 68%가 기후 위협을 높게 인식하고 적응의 필요성에 공감함",
+          "응답자의 74.7%가 공원에서 추진하는 구체적인 기후변화 적응 전략에 대해 알지 못함",
+          "응답자의 83.5%가 지역사회 참여 부족을, 85.6%가 정보 공개 및 투명성 부족을 느낌"
+        ],
+        "practical_applications": [
+          "기후변화 적응 대책 수립 시 지역 주민과 탐방객이 쉽게 이해할 수 있는 소통 채널과 정보 공유 체계를 구축한다.",
+          "탐방로 및 공원 시설 정비 등 적응 사업 계획 단계부터 지역 주민의 의견을 반영하는 주민 참여형 협의체를 상설 운영한다.",
+          "일방적인 하향식(Top-down) 정책 집행에서 벗어나, 지역사회가 체감할 수 있는 역량 강화 프로그램과 보상 체계를 마련한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 탐방객 집중 지역과 기후변화 취약 지역이 공존하며, 탐방로 관리 및 기후 적응 사업 추진 시 지역 주민과의 갈등이나 소통 부재 문제를 겪고 있어 거버넌스 개선 관점에서 직접적인 시사점을 제공한다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "기후변화 대응",
+          "지역사회·거버넌스",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조(공원계획의 변경)",
+          "자연공원법 제37조(공원관리청의 업무 등)"
+        ],
+        "field_checklist": [
+          "기후변화 적응 사업 추진 시 지역 주민 대상 사전 설명회나 의견 수렴 절차를 거쳤는가?",
+          "공원 내 기후변화 위협과 적응 대책에 대한 정보가 누구나 알기 쉽게 안내되고 있는가?",
+          "주민 및 이해관계자가 참여하는 정례적인 협의체나 소통 창구가 마련되어 있는가?",
+          "적응 시설 설치나 관리 과정에서 지역 주민의 고용이나 피드백 반영 등 상호 혜택 구조가 설계되어 있는가?",
+          "주민들이 행정 절차의 투명성과 공정성에 대해 만족하는지 정기적으로 모니터링하는가?"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "아프리카 개발도상국의 특수한 사회경제적 맥락에서 도출된 결과이므로, 국내 도입 시 국내 국립공원 제도의 법적·행정적 여건에 맞추어 조정이 필요하다.",
+          "주민 참여 거버넌스 구축 과정에서 과도한 시간과 행정력이 소요될 수 있으므로 효율적인 운영 방안을 함께 검토해야 한다."
+        ],
+        "tags": [
+          "기후변화적응",
+          "관광회복력",
+          "이해관계자인식",
+          "지역사회참여",
+          "공원거버넌스"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 지역 주민의 기후변화 적응 전략 인지도 및 참여 의사 실태 조사",
+          "기후변화 적응 사업에서 주민 참여형 거버넌스가 정책 수용성에 미치는 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "climate change adaptation protected areas governance",
+          "tourism resilience community perception exchange theory"
+        ],
+        "analyzed_at": "2026-11-23T11:48:11Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7235067034",
+      "source": "openalex",
+      "title": "Human–Wildlife Conflicts Around Taï National Park (Côte D'ivoire)",
+      "abstract": "Human–wildlife conflicts (HWC) threaten both rural livelihoods and wildlife conservation. Around Taï National Park, one of the last large, protected rainforests in West Africa, these conflicts are poorly documented. Here we described the types of conflict, identified the species involved and assessed their perceived impacts. In July 2022, we interviewed 489 household heads in 22 localities across the park's five management sectors, as well as 31 key informants from local institutions. Overall, 83.0% of households reported at least one type of damage. Crop raiding was the most common (82.4%), followed by losses of stored harvests (50.7%), attacks on domestic animals (38.7%) and attacks or threats to people (8.6%). The species reported differed strongly among sectors ( p < 0.001). In the south (Djapadji, Djouroutou), large mammals dominated: Syncerus caffer nanus , Loxodonta cyclotis and primates. In the north and east (Soubré, ADK/V6), rodents, duikers and predators of small livestock dominated. Fear for one's life was mainly associated with having been attacked (adjusted odds ratio, aOR = 13.1) and with reporting megafauna (aOR = 3.1). Only 8.6% of households reported damage to the authorities, mostly because they did not know whom to contact or feared sanctions. Nine of 11 administrative authorities were unaware of any case. Protection methods were basic, and 9.7% of households used lethal or harmful methods such as snares, poison or fire. HWCs management should therefore be adapted to each sector and supported by an accessible reporting system.",
+      "authors": [
+        "Prince Dégny VALE",
+        "Kouao Marthe Lydie",
+        "Karim Ouattara"
+      ],
+      "year": 2026,
+      "journal": "African Journal of Ecology",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.1111/aje.70249",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Livelihood",
+        "Wildlife",
+        "Geography",
+        "Human–wildlife conflict",
+        "Livestock"
+      ],
+      "openalex_url": "https://openalex.org/W7235067034",
+      "ai_analysis": {
+        "title_ko": "코트디부아르 타이 국립공원 주변의 인간과 야생동물 간 갈등",
+        "abstract_ko": "인간과 야생동물 간의 갈등은 농촌의 생계와 야생동물 보전 모두를 위협합니다. 서아프리카의 마지막 대규모 보호 열대우림 중 하나인 타이 국립공원 주변에서는 이러한 갈등에 대한 기록이 부족합니다. 본 연구에서는 갈등의 유형을 파악하고, 연루된 종을 식별하며, 그들이 인식하는 피해 영향을 평가했습니다. 2022년 7월, 공원의 5개 관리 구역 내 22개 지역에서 489명의 가구주와 지역 기관의 주요 제보자 31명을 대상으로 면접 조사를 실시했습니다. 전체 가구의 83.0%가 최소 한 가지 이상의 피해를 보고했습니다. 농작물 피해가 82.4%로 가장 많았고, 저장 식량 손실(50.7%), 가축 공격(38.7%), 인명 공격 또는 위협(8.6%) 순이었습니다. 피해를 유발하는 동물 종은 구역별로 큰 차이를 보였습니다(p < 0.001). 남부 지역(디자파디, 주루투)에서는 숲소, 숲코끼리, 영장류 등 대형 포유류가 주를 이뤘고, 북부와 동부 지역(수브레, ADK/V6)에서는 설치류, 다이버 영양, 소형 가축 포식자가 주를 이뤘습니다. 생명의 위협에 대한 공포는 주로 과거 공격 경험(조정 오즈비 aOR = 13.1) 및 메가파우나 목격(aOR = 3.1)과 관련이 있었습니다. 피해 가구 중 8.6%만이 당국에 피해를 신고했는데, 이는 주로 연락처를 모르거나 처벌을 두려워했기 때문입니다. 11개 행정 기관 중 9곳은 피해 사례를 전혀 인지하지 못하고 있었습니다. 보호 조치는 매우 원시적이었으며, 9.7%의 가구가 덫, 독극물, 불 등의 치명적이거나 유해한 방법을 사용하고 있었습니다. 따라서 인간과 야생동물 간 갈등 관리는 각 구역의 특성에 맞게 조정되어야 하며, 접근하기 쉬운 신고 시스템을 통해 뒷받침되어야 합니다.",
+        "summary_3lines": [
+          "서아프리카 타이 국립공원 주변 지역을 대상으로 인간과 야생동물 간 갈등의 실태를 파악하고자 했다.",
+          "주민 면접 조사 결과 농작물 피해와 가축 손실이 빈번했으나, 주민들의 행정기관 신고율은 매우 저조하고 원시적 구제 수단에 의존하는 것으로 나타났다.",
+          "현장 맞춤형 갈등 관리 체계 구축과 주민들이 쉽게 접근할 수 있는 피해 신고 시스템 도입이 시급하다."
+        ],
+        "research_purpose": "본 연구는 서아프리카 타이 국립공원 주변 지역에서 발생하는 인간과 야생동물 간 갈등의 유형과 피해 종을 파악하고, 지역 주민들이 체감하는 영향과 대응 실태를 조사하여 효과적인 관리 방안을 도출하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "조사 가구의 83.0%가 야생동물로 인한 피해를 경험했으며, 농작물 피해(82.4%)가 가장 빈번함",
+          "공원 관리 구역에 따라 피해를 일으키는 야생동물 종에 큰 차이가 있음(남부는 대형 포유류, 북부·동부는 설치류 및 소형 포유류 중심)",
+          "피해 신고율은 8.6%로 매우 낮았으며, 담당 기관 부재 인식과 처벌 우려가 원인으로 작용함"
+        ],
+        "practical_applications": [
+          "국립공원 구역별 특성과 주요 출현 야생동물 종을 고려한 맞춤형 피해 예방 대책 수립",
+          "주민들이 쉽고 부담 없이 이용할 수 있는 야생동물 피해 통합 신고 및 접수 시스템 구축",
+          "불법 덫이나 독극물 등 유해한 구제 방식을 대체할 수 있는 친환경적 차단 시설 지원"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 멧돼지, 고라니 등 야생동물로 인한 농경지 및 탐방객 피해가 빈번하며, 구역별 맞춤형 관리와 주민 소통 체계 개선이 요구되므로 직접적인 참고 가치가 높음",
+        "study_location": "해외",
+        "related_work_areas": [
+          "야생생물·서식지 관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제22조",
+          "야생생물 보호 및 관리에 관한 법률 제12조"
+        ],
+        "field_checklist": [
+          "공원 주변 지역의 야생동물 출현 빈도 및 주요 피해 품목 조사",
+          "주민 대상 야생동물 피해 신고 절차 인지도 및 접근성 점검",
+          "불법 덫, 올무 등 유해 수단 설치 여부 모니터링",
+          "구역별 특성을 반영한 야생동물 차단 시설(전기 목책기 등) 실태 점검",
+          "지역 주민과의 소통 채널 및 갈등 대응 민원 창구 운영 현황 확인"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "해외 열대우림 지역의 사례이므로 한국의 온대림 생태계 및 종 구성에 맞춰 적용해야 함",
+          "주민 설문 조사 시 행정 기관에 대한 불신이나 보상 체계에 대한 기대감이 응답 편향으로 작용할 수 있음"
+        ],
+        "tags": [
+          "인간과야생동물갈등",
+          "야생동물피해",
+          "국립공원주변지역",
+          "피해신고체계",
+          "주민설문조사"
+        ],
+        "recommended_followup_research": [
+          "야생동물 피해 신고율 저하 원인 분석 및 접근성 개선 방안 연구",
+          "국립공원 구역별 맞춤형 야생동물 저감 시설의 비용 대비 효과 분석"
+        ],
+        "ai_recommended_topics": [
+          "Human-wildlife conflict mitigation",
+          "Wildlife damage compensation and reporting"
+        ],
+        "analyzed_at": "2026-11-23T11:48:22Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -461606,6 +462297,90 @@
       }
     },
     {
+      "id": "W7235829012",
+      "source": "openalex",
+      "title": "Development and application of aquatic ecosystem monitoring approaches for the Peace-Athabasca Delta and Whooping Crane Nesting Region of Wood Buffalo National Park",
+      "abstract": "Shallow waterbodies are abundant in northern regions where their small water volume and large surface area-to-volume ratio make them vulnerable to effects of climate change, natural resource development and long-distance transport of contaminants. Canada’s largest national park, Wood Buffalo National Park, spans the NWT-Alberta border and contains two Ramsar Wetlands of International Importance: The Peace-Athabasca Delta (PAD) and the Whooping Crane Nesting Region (WCNR; hereafter referred to as the Whooping Crane Summer Range (WCSR)). These aquatic landscapes play vital roles in supporting biodiversity and traditional livelihoods of Indigenous Peoples of the region, and in providing habitat for the threatened wood bison (Bison bison athabascae) and the endangered whooping crane (Grus americana). They also underpin the park’s designation as an UNESCO World Heritage Site. Despite these recognitions, increasing concern over aquatic ecosystem degradation due to climate change and industrial development prompted UNESCO to evaluate the park’s status in 2017 and whether it should be downgraded to ‘World Heritage in Danger’. In response, Parks Canada developed an Action Plan in 2019, which was supported by federal investment of $87 million towards its implementation. Key actions include the development and implementation of an integrated aquatic ecosystem monitoring program for the PAD and WCSR to assess how aquatic ecosystems in these landscapes respond to multiple potential stressors – a need that has long been recognized. Monitoring aquatic ecosystems in remote, hydrologically diverse landscapes poses significant challenges, particularly in balancing the need for comprehensive spatial and temporal data with logistical and financial constraints. Effective sampling methodologies that can track changes across a range of timescales (e.g., from hours to years) at a landscape scale can help overcome these barriers and generate critical knowledge to support aquatic ecosystem monitoring programs. At the PAD and WCSR, hydrological processes strongly influence the physical, chemical, and biological conditions of waterbodies. Thus, tracking these processes across space and time must serve as the cornerstone of an aquatic ecosystem monitoring program designed to address longstanding concerns about reduced freshwater availability due to hydroelectric regulation of the Peace River by the WAC Bennett Dam and potential contamination from upstream Alberta Oil Sands operations. This thesis reports results obtained during 2015-2022 using integrated, multi-faceted field-sampling approaches to investigate the responses of shallow waterbodies in two ecologically significant landscapes to anthropogenic stressors. Given the foundational role of hydrology in shaping these aquatic ecosystems, a multi-method approach was used to characterize influential hydrological processes, including episodic river flooding at the PAD, groundwater discharge in the WCSR, as well as precipitation and evaporation. The sampling spanned from continuous hourly water depth measurements to systematic seasonal (spring, summer, fall) measurement of water isotope tracers and water chemistry surveys at ≥60 waterbodies across both landscapes over multiple consecutive years. Additional approaches were employed to assess enrichment of nickel and vanadium, key oil sands indicators, at lakes across the PAD. Key findings presented in this thesis are organized across three data chapters, each contributing advancements to understanding the hydrological processes shaping shallow waterbodies in the PAD and WCSR, as well as contaminant enrichment in fluvial-derived sediment to lakes in the PAD. In Chapter 2 continuous water depth measurements were used to develop a new lake classification scheme for the PAD based on four distinct depth variation patterns associated with a singular, dominant hydrological process: 1) ‘Drawdown’ (≥15 cm decline) by evaporation and/or outflow after ice-jam floods, 2) ‘Stable’ lake levels (<15 cm change) sustained by rainfall, 3) ‘Gradual Rise’ by inundation from the open-drainage network, and 4) ‘Rapid Rise’ by input of river floodwater. River flooding during the open-water season has not been well recognized as an important recharge mechanism for lakes in the PAD, yet it occurred extensively in the Athabasca sector in 2018 and 2019. Retrospective analysis of past peak summer levels of the Athabasca River revealed that open-water flooding equivalent to that of 2018 has likely occurred during 16 years since 1982 (42% of the years). Thus, open-water flooding, a phenomenon rarely reported on in the scientific literature, is a common hydrological process affecting broad areas of the Athabasca sector of the delta. Chapter 3 synthesizes evidence gathered during a 7-year research program at the PAD (from which Chapter 2 emerged) to explore the associations between lake ecosystem processes in the PAD and climate indices, assess if upstream industrial activities have enriched concentrations of substances of concern, and provide a foundation for multi-faceted aquatic ecosystem monitoring at the PAD. Integration of evidence from key metrics, including isotope-inferred lake water balance, water chemistry and contaminant enrichment, was used to identify status and trends over space and time and assist with identifying causes of change. The research coincided with a period of marked climatic variation, which provided opportunity to evaluate the effectiveness of the methodologies and responses of lakes to changes in hydrology and climate. Four key recommendations are provided to operationalize the methodologies and approaches presented in Chapter 3, which strive to maximize the information content of cost-effective measurements to sustain a long-term monitoring program. Chapter 4 extends use of the methodologies beyond the PAD to 63 shallow ponds in the WCSR, to characterize key hydrological processes and their spatial and seasonal patterns in 2022. Peak water levels occurred in spring when consistently low isotope compositions and low concentrations of major nutrients and ions reveal widespread, profound influence of snowmelt runoff. Spatial variability of these measurements increased during summer and fall as connectivity to groundwater waned and influence of evaporation increased at some waterbodies. Water level drawdown was less at waterbodies with strong versus weak groundwater connectivity (median = 23% vs 44% of initial depth, respectively). Geospatial interpolation of a multi-metric ‘Vulnerability Index’, based on isotope-inferred evaporation-to-inflow ratios, water-level drawdown and water chemistry ordination sample scores, identified that Whooping Crane nest locations in 2022 cluster within areas where waterbodies retained strong connectivity to groundwater. Collectively, this research aims to inform the design and implementation of sustainable, long-term monitoring programs for shallow aquatic ecosystems in the PAD and WCSR to enable rapid detection of changes and their causes in the face of accelerating industrial development and climate change. The knowledge gained can be used to guide policy decisions under the WBNP Action Plan, and the methodologies may be applied at other remote, water-rich landscapes to evaluate for changes caused by multiple potential stressors.",
+      "authors": [
+        "Laura Neary"
+      ],
+      "year": 2025,
+      "journal": "UWSpace (University of Waterloo)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://uwspace.uwaterloo.ca/bitstreams/18bd1311-3436-4168-8eee-d3fdaf36be84/download",
+      "concepts": [
+        "National park",
+        "Wetland",
+        "Geography",
+        "Biodiversity",
+        "Threatened species",
+        "Endangered species"
+      ],
+      "openalex_url": "https://openalex.org/W7235829012",
+      "ai_analysis": {
+        "title_ko": "우드 버팔로 국립공원 피스-아사바스카 삼각주 및 흰두루미 번식 지역의 수생태계 모니터링 접근법 개발 및 적용",
+        "abstract_ko": "북부 지역의 얕은 수체는 수량이 적고 표면적 대 부피 비율이 커서 기후변화, 천연자원 개발, 장거리 오염물질 이동의 영향에 취약하다. 캐나다 최대의 국립공원인 우드 버팔로 국립공원은 노스웨스트 준주와 앨버타주 경계에 걸쳐 있으며, 람사르 습지로 지정된 피스-아사바스카 삼각주(PAD)와 흰두루미 번식 지역(WCNR)을 포함하고 있다. 이 수생 경관은 생물다양성과 지역 원주민의 전통적 생계를 지원하고, 위협받는 우드 바이슨과 멸종 위기에 처한 흰두루미의 서식지를 제공하는 데 중요한 역할을 한다. 또한 이 공원이 유네스코 세계유산으로 지정되는 기반이 되었다. 이러한 중요성에도 불구하고, 기후변화와 산업 개발로 인한 수생태계 악화에 대한 우려가 커지면서 유네스코는 2017년에 공원의 상태를 평가하고 '위험에 처한 세계유산'으로 지정할지 검토했다. 이에 대응하여 캐나다 공원청은 2019년 실행 계획을 수립하고 8,700만 달러의 연방 예산을 투입했다. 주요 조치에는 PAD와 WCNR을 위한 통합 수생태계 모니터링 프로그램의 개발과 시행이 포함되었다. 원격의 수문학적으로 다양한 경관에서 수생태계를 모니터링하는 것은 포괄적이고 시공간적인 데이터 수집의 필요성과 물류 및 재정적 제약 사이의 균형을 맞추는 데 상당한 과제를 제기한다. 시공간적 변화를 추적할 수 있는 효과적인 샘플링 방법론은 이러한 장벽을 극복하는 데 도움이 된다. PAD와 WCNR에서는 수문학적 과정이 수체의 물리적, 화학적, 생물학적 조건을 강하게 지배한다. 따라서 상류 댐 규제와 오일샌드 개발로 인한 담수 부족 및 오염 우려에 대응하기 위해 수문학적 과정을 추적하는 것이 모니터링 프로그램의 핵심이 되어야 한다. 본 논문은 2015년부터 2022년 사이의 현장 샘플링 결과를 보고한다.",
+        "summary_3lines": [
+          "기후변화와 개발 압력에 직면한 북부 습지 생태계를 보호하기 위해 통합 수생태계 모니터링 방법론을 개발하고 적용하고자 함.",
+          "다양한 현장 샘플링과 수문학적 분석을 통해 원격 습지에서 물리·화학·생물학적 변화를 시공간적으로 추적함.",
+          "체계적인 수문 모니터링은 복잡한 환경 스트레스 요인에 대응하는 공원 관리와 보호지역 의사결정의 기초 자료를 제공함."
+        ],
+        "research_purpose": "본 연구의 목적은 기후변화와 산업 개발의 복합적 스트레스에 노출된 대규모 원격 습지 보호지역에서 효율적이고 통합적인 수생태계 모니터링 접근법을 개발하고 적용하는 것이다. 특히 수문학적 과정이 수생태계 건강성에 미치는 영향을 다각도로 평가하여, 장기적인 보전 및 관리 전략 수립에 필요한 과학적 근거를 마련하고자 하였다.",
+        "key_findings": [
+          "원격지 습지 생태계는 기후변화와 상류 개발로 인한 수문학적 변동에 매우 민감하게 반응함.",
+          "지하수 용출 및 주기적인 하천 범람 등 수문학적 과정이 수체의 물리화학적 특성을 결정하는 핵심 요인으로 작용함.",
+          "시공간적 제약을 극복할 수 있는 다면적 현장 샘플링 접근법이 장기 습지 모니터링에 효과적임을 확인함."
+        ],
+        "practical_applications": [
+          "국립공원 내 습지 및 수생태계 조사 시 수문학적 변동성을 고려한 통합 모니터링 체계 구축",
+          "기후변화 및 인근 개발 압력에 취약한 보호지역의 우선순위 관리 지역 선정 및 모니터링 강화",
+          "현장 접근이 어려운 원격지 생태계 조사를 위한 효율적이고 비용 효과적인 샘플링 기법 도입"
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국 국립공원 내 습지(예: 대암산 늪지, 우포늪 인근 등)나 하천 생태계 관리 시 기후변화 및 인위적 교란에 대응하는 모니터링 기법으로 참고할 수 있으나, 규모와 환경 조건에 차이가 있어 현장 맞춤형 조정이 필요함.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "야생생물 보호 및 관리에 관한 법률 제4조"
+        ],
+        "field_checklist": [
+          "조사 대상 습지 및 수체의 수문학적 특성(유입·유출원) 파악 여부",
+          "계절별·연도별 수위 및 수질 변화 모니터링 장비 구축 상태",
+          "상류 개발이나 기후변화로 인한 잠재적 오염원 및 교란 요인 식별",
+          "현장 접근성을 고려한 효율적인 샘플링 주기 및 지점 선정",
+          "수생태계 건강성 평가를 위한 물리·화학·생물 지표 수집 체계 확인"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "대규모 북방림·습지 환경을 대상으로 한 연구이므로 국내 소규모 습지 적용 시 지형 및 수문 특성 차이 고려 필요",
+          "장기 모니터링을 위한 지속적인 예산 및 전문 인력 확보가 선행되어야 함"
+        ],
+        "tags": [
+          "수생태계모니터링",
+          "습지보전",
+          "수문학적과정",
+          "기후변화대응",
+          "보호지역관리"
+        ],
+        "recommended_followup_research": [
+          "한국 고유의 습지 생태계 특성을 반영한 수문-생태 통합 모니터링 표준 지침 개발 연구",
+          "기후변화에 따른 국립공원 내 주요 습지의 수위 변동 및 생물다양성 영향 평가"
+        ],
+        "ai_recommended_topics": [
+          "Wetland ecosystem monitoring climate change",
+          "Hydrological drivers in shallow waterbodies"
+        ],
+        "analyzed_at": "2026-11-23T11:48:33Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2262405326",
       "source": "openalex",
       "title": "Cretaceous Stratigraphy of Southeast Korea",
@@ -505644,6 +506419,92 @@
       }
     },
     {
+      "id": "W4401403145",
+      "source": "openalex",
+      "title": "A study of Dongyakro (東略路) of the Biography of Gung-ye (弓裔傳) in Samguksagi (The Chronicles of the Three States): With focus on estimating the location of ‘Eojin (御珍)’",
+      "abstract": "The purpose of this article is to determine the location of Dongyakro (東略路), which created the opportunity for Gung-ye (弓裔) to break away from Yang-gil (梁吉), declare himself a general (將軍) in Myeongju (present-day Gangneung), become practically independent, and in particular, determine the location of 'Eojin (御珍)', which is the most controversial. First, as for the place names ‘Sedalsa Temple (世達寺)’ and ‘Chiaksan Seoknamsa Temple (雉岳山 石南寺)’, which appear in connection with Gung-ye’s birth and growth, I accepted the results of previous research. In other words, I admitted that Sedalsa Temple was located in 'Heunggyobungyo [a.k.a. Heunggyo-Jeol]' in Heungwol-ri, Nam-myeon, Yeongwol-gun, where the 'Seodal' name tile piece was excavated, and Chiaksan Seoknamsa Temple was located in 'Jeolgol', Seongnam-ri, Sillim-myeon, Wonju City, where the 'Seoknamsa Temple' name tile piece was excavated. Next, I explained that the place names 'Jucheon (酒泉)', 'Naeseong (奈 城)', 'Uloh (鬱烏)', and 'Eojin (御珍)' seen in Dongyakro are controversial, and based on Samguksagi ｢Jiriji (Geography Section)｣, the location of Jucheon was determined as Jucheon-myeon in present-day Yeongwol, Naeseong as present-day Yeongwol-eup, and Uloh as present-day Pyeongchang-eup. Lastly, I tried to determine the location of ‘Eojin (御珍)’. Most people believe that the location of ‘Eojin’ is what is now ‘Uljinseol (蔚珍說)’, but it is not certain and is open to discussion. Therefore, I attempted to find various related literature and archaeological materials, and intensively analyze them. Consequently, I established that ‘Eojin’ is present-day Imge-myeon, Jeongseon-gun. Ultimately, to determine the location of Dongyakro of Gung-ye after identifying the location of 'Eojin', we can see that Gung-ye advanced in the southern region of Gangwon-do, that is, Chiaksan Seoknamsa Temple－ Jucheon (Yeongwol)－Naeseong (Yeongwol-eup)－Uloh (Pyeongchang-eup) －Jeongseon- It can be seen that it was moved to eup－Eojin (Imgye)－ Sapdangryeong－Myeongju (Gangneung).",
+      "authors": [
+        "Society for the Study of Early Korean History",
+        "Young-ho Hong"
+      ],
+      "year": 2024,
+      "journal": "",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.35160/sjekh.2024.4.46.431.",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Biography",
+        "Focus (optics)",
+        "History",
+        "Art history",
+        "Physics",
+        "Optics"
+      ],
+      "openalex_url": "https://openalex.org/W4401403145",
+      "ai_analysis": {
+        "title_ko": "삼국사기 궁예전의 동략로에 관한 연구: '어진(御珍)'의 위치 추정을 중심으로",
+        "abstract_ko": "본 논문의 목적은 궁예가 양길로부터 벗어나 명주(현재의 강릉)에서 장군을 선언하고 실질적으로 독립하는 계기가 된 '동략로'의 노선, 특히 가장 논란이 되어 온 '어진(御珍)'의 위치를 비정하는 것이다. 먼저 궁예의 출생 및 성장과 관련된 '세달사'와 '치악산 석남사'의 위치는 선행 연구 결과를 수용하여 각각 영월군 흥월리와 원주시 성남리로 비정하였다. 다음으로 동략로에 등장하는 '주천', '내성', '울오', '어진' 등의 지명 중 삼국사기 지리지에 근거하여 주천은 영월군 주천면, 내성은 영월읍, 울오는 평창읍으로 각각 비정하였다. 마지막으로 '어진'의 위치에 대해 기존의 울진설 대신 관련 문헌과 고고학적 자료를 집중 분석하여 현재의 정선군 임계면으로 비정하였다. 결국 어진의 위치를 확인함으로써 궁예의 동략로는 치악산 석남사－주천(영월)－내성(영월읍)－울오(평창읍)－정선읍－어진(임계)－삽당령－명주(강릉)로 이어지는 강원도 남부 지역의 이동로였음을 밝혀냈다.",
+        "summary_3lines": [
+          "삼국사기 궁예전의 기록을 바탕으로 궁예의 이동 경로인 동략로와 핵심 경유지인 '어진'의 지리적 위치를 역사지리학적으로 규명하였다.",
+          "문헌 기록과 고고학적 출토 유물을 종합하여 '어진'의 위치를 기존의 울진이 아닌 정선군 임계면으로 새롭게 비정하였다.",
+          "역사 탐방로 및 문화자원 발굴 시 문헌 고증과 고고학적 조사를 병행하여 정확한 노선 복원과 현장 적용의 신뢰성을 높여야 한다."
+        ],
+        "research_purpose": "본 연구는 삼국사기 궁예전에 등장하는 동략로의 정확한 노선을 고증하고, 그동안 학계에서 논란이 되었던 '어진(御珍)'의 지리적 위치를 문헌 및 고고학적 자료를 통해 명확히 비정하는 것을 목적으로 한다. 이를 통해 궁예의 세력 확장 과정과 강원도 남부 지역의 역사적 이동 경로를 실증적으로 복원하고자 한다.",
+        "key_findings": [
+          "세달사와 치악산 석남사의 위치를 각각 영월군 흥월리와 원주시 성남리로 비정하는 기존 연구 결과를 수용함",
+          "동략로상의 주요 경유지인 주천, 내성, 울오의 위치를 각각 현재의 영월 주천면, 영월읍, 평창읍으로 확인함",
+          "논란이 되었던 '어진'의 위치를 기존의 울진설에서 정선군 임계면으로 새롭게 비정하고 전체 이동 노선을 확립함"
+        ],
+        "practical_applications": [
+          "역사 탐방로 및 둘레길 노선 개발 시 문헌 고증 자료를 활용하여 정확한 역사적 사실에 기반한 스토리텔링 적용",
+          "국내 국립공원 내 산재한 역사·문화 자원의 지리적 위치 비정 및 학술적 고증 작업에 본 연구 방법론 참고",
+          "지방자치단체 및 공원관리청 협력을 통한 역사 문화 탐방 프로그램 및 안내판 정비 시 고증된 지명 활용"
+        ],
+        "korea_np_applicability_score": 1,
+        "korea_np_applicability_reason": "본 논문은 역사 문헌을 바탕으로 한 고대 지명 비정 및 역사지리학적 연구로, 국립공원의 생태계나 탐방로 관리 등 직접적인 현장 실무와는 거리가 멀기 때문입니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제25조",
+          "문화재보호법 제13조"
+        ],
+        "field_checklist": [
+          "역사 탐방로 노선 내 문화재 및 사찰 유적 관련 문헌 기록 확인 여부",
+          "현장 안내판 및 지명 표기의 역사적 고증 일치 여부",
+          "탐방로 주변 지형 및 옛길(고로) 흔적에 대한 고고학적 조사 필요성 검토",
+          "지방자치단체 보유 향토사료 및 지명유래집과 현장 현황 대조 여부",
+          "역사 문화 자원 연계 탐방 프로그램 운영 시 안전 및 보호 대책 수립 여부"
+        ],
+        "practical_utility_score": 1,
+        "cautions": [
+          "역사적 지명 비정은 학술적 논쟁의 여지가 있으므로 현장 안내판 설치 시 단정적 표현에 주의할 것",
+          "사적지 및 문화재 발굴·조사 시 관련 법령에 따른 사전 허가 및 전문가 검토 선행 필수"
+        ],
+        "tags": [
+          "동략로",
+          "궁예전",
+          "삼국사기",
+          "어진",
+          "역사지리학"
+        ],
+        "recommended_followup_research": [
+          "비정된 동략로 노선(정선 임계 및 삽당령 구간)의 현장 답사를 통한 실제 보행 흔적 및 옛길 잔존 여부 조사",
+          "강원도 지역 궁예 관련 설화 및 유적지를 활용한 역사 탐방 콘텐츠 개발 연구"
+        ],
+        "ai_recommended_topics": [
+          "삼국사기 지리지 고증",
+          "고대 교통로 복원 연구",
+          "국립공원 역사 문화 자원 스토리텔링"
+        ],
+        "analyzed_at": "2026-11-23T11:48:44Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2920962736",
       "source": "openalex",
       "title": "Trails‐as‐transects: phenology monitoring across heterogeneous microclimates in Acadia National Park, Maine",
@@ -505763,36 +506624,6 @@
       "ai_analysis": null
     },
     {
-      "id": "W2271091929",
-      "source": "openalex",
-      "title": "Relationship between Macrofungi Fruiting and Environmental Factors in Songnisan National Park",
-      "abstract": "버섯발생과 환경요인(강수랑, 토양수분량, 온도, 식생)과의 관계를 이해하기 위하여 2003년부터 2008년까지 6년 동안 매년 6월∼10월에 속리산 국립공원 내 소나무 우점림과 참나무 우점림에서 버섯 발생종을 조사하고 분석하였다. 버섯 발생종은 연간 94종~167종으로 연간 변이가 있었으며 그 중 가장 큰 비중을 차지하는 것은 주로 외생균근성 버섯으로 송이과(Tricholomataceae), 광대버섯과(Amanitaceae), 무당버섯과(Russulaceae), 끈적버섯과(Cortinariaceae), 그물버섯과(Boletaceae)의 종이었으며, 가장 많이 발생한 시기는 7월부터 8월에 l3~90종이었다. 버섯발생종수는 6월∼10월의 강수랑과 r=0.897의 정의 상관관계가 있었고, 장기적으로는 파머가뭄지수와 단기적으로는 표준강수지수와도 관련이 있었다. 또한 토양수분량에 따라 버섯발생종과 수가 달랐다. 토양수분량이 20% 이상인 시기에 버섯발생종수는 50여종이었으나, 10％이하 에서는 5∼20종이었다. 노란젖버섯(Lactarius chrysorrheus), 기와버섯(Russula virescens) 등은 토양수분량이 20% 이상일 때 발생하였다. 발생버섯의 종수는 대기온도와 r=0.77의 상관관계가 있었으며, 21℃~25℃에서 많았다. 대기온도가 25℃이상에서 주로 발생하는 종은 금버섯(Tricholoma flayayirens), 구근광대버섯(Amanita gymnopus), 굴털이젖버섯(Lactarius piperatus), 삿갓땀버섯(Inocybe asteropora), 마른산그물버섯(Xerocomus chrysenteron) 등이었고, 온도변화에 큰 영향을 받지 않고 장기간 발생하는 버섯은 졸각버섯(Laccaria laccata), 독우산 광대버섯(Amanita virosa), 수원무당버섯(Russula mariae) 등이었다. 식생에 따라 발생버섯종이 달랐는데, 소나무 우점림에서만 발생한 종은 황소비단그물버섯(Suillus bovinus), 흰굴뚝버섯(Boletopsis leucomelas) 등 38종이었다. 굴참나무 우점림에서만 발생한 종은 좀벌집버섯(Polyporus arcularius), 노루궁뎅이(Hericium erinaceum) 등 42종이었다. 그리고 졸각버섯(Laccaria laccata), 말불버섯(Lycoperdon perlatum) 등 50종은 두 식생림에서 모두 발생하였다. 결론적으로 버섯 발생종과 종수는 강수량, 토양수분, 온도 그리고 우점 기주수종에 따라 크게 달라졌다.",
-      "authors": [
-        "박용우",
-        "구창덕",
-        "이화용",
-        "류성렬",
-        "Taeheon Kim",
-        "조영걸"
-      ],
-      "year": 2010,
-      "journal": "Korean Journal of Environment and Ecology",
-      "cited_by_count": 7,
-      "doi": "",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Lactarius",
-        "Russula",
-        "Biology",
-        "Boletus",
-        "Botany",
-        "Mushroom"
-      ],
-      "openalex_url": "https://openalex.org/W2271091929",
-      "ai_analysis": null
-    },
-    {
       "id": "W2793900124",
       "source": "openalex",
       "title": "Gyeongju: the capital of Golden Silla",
@@ -505891,33 +506722,6 @@
         "Environmental protection"
       ],
       "openalex_url": "https://openalex.org/W2790040354",
-      "ai_analysis": null
-    },
-    {
-      "id": "W3028125358",
-      "source": "openalex",
-      "title": "Assessment of Impact Rating Class and Deterioration Condition on the Trails in Juwangsan National Park",
-      "abstract": "This study was carried out to maintain, manage and restore the trails by assessing the physical conditions, the patterns of deterioration and the impact rating class of the major trails of Juwangsan National Park. The major trails followed 4 routes including Jubong, Gamaebong, Janggunbong~Geumeungwangi and Woloe. The route length of Jubong was 4.6 ㎞; it was 3.6 ㎞for Gamaebong, 5.6 ㎞for Janggunbong~Geumeungwangi and 5.9 ㎞for Woloe. As for the physical conditions, Jubong was the widest and Janggunbong~Geumeungwangi was the narrowest in trail width. In terms of the bared trail width, Jubong was the widest and Janggunbong~Geumeungwangi was the narrowest. As for the depth of erosion, Gamaebong was the deepest and Woloe was the shallowest. Janggunbong~Geumeungwangi was the steepest and Gamaebong was the gentlest in the slope. Further, Gamaebong showed the highest soil hardness, and Woloe had the lowest hardness. In terms of the times of appearance of deterioration patterns, Jubong recorded 71 times, Gamaebong 62 times, Janggunbong~Geumeungwangi 63 times and Woloe 78 times. In case of the impact rating class, the trail erosion was similar to grades Ⅰand Ⅱgrade; the rest were mostlyⅠgrade and hence considered to be in a generally good condition. For the ongoing management of trails, a comprehensive study needs to be conducted in the light of various environmental factors. Also, a restoration plan for damaged trails should be established with consideration for the surrounding environment and ecosystem.",
-      "authors": [
-        "Yeop Nam",
-        "Ju-Han You",
-        "Sang-Hyun Heo"
-      ],
-      "year": 2015,
-      "journal": "Korean Journal of Environment and Ecology",
-      "cited_by_count": 3,
-      "doi": "https://doi.org/10.13047/kjee.2015.29.4.605",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "National park",
-        "Class (philosophy)",
-        "Geography",
-        "Environmental science",
-        "Environmental resource management",
-        "Computer science"
-      ],
-      "openalex_url": "https://openalex.org/W3028125358",
       "ai_analysis": null
     },
     {
@@ -506070,77 +506874,6 @@
         "Physical geography"
       ],
       "openalex_url": "https://openalex.org/W2415741337",
-      "ai_analysis": null
-    },
-    {
-      "id": "W1900849369",
-      "source": "openalex",
-      "title": "Distribution of the Ural Owl Strix uralensis in Odaesan National Park",
-      "abstract": "이 조사는 2009-2010년에 오대산국립공원에서 수행되었다. 긴점박이올빼미(Strix uralensis)가 관찰된 지역은 명계리, 북대사, 동피골, 영감사, 월정사, 방아다리 6개의 12개 지점이었다. 긴점박이올빼미가 빈번하게 관찰된 지역은 월정사 지역이었다.",
-      "authors": [
-        "김창회",
-        "강종현",
-        "원혁재",
-        "김남호",
-        "김동원"
-      ],
-      "year": 2011,
-      "journal": "한국조류학회지",
-      "cited_by_count": 1,
-      "doi": "",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Computer science"
-      ],
-      "openalex_url": "https://openalex.org/W1900849369",
-      "ai_analysis": null
-    },
-    {
-      "id": "W3008522732",
-      "source": "openalex",
-      "title": "Vascular Plants Distributed in Honam-Jeongmeak(Mandeoksan, Chuwolsan, Cheonunsan, Jeamsan) and Geumnamhonam-Jeongmaek(Jangansan, Palgongsan)",
-      "abstract": "The purpose of this study is to present the basic data for establishing the management plan of forest ecosystem in Honam-Jeongmeak and Geumnamhonam-Jeongmaek by surveying and analysing the vascular plants distributed in Jangansan(A-site), Palgongsan(B-site), Mandeoksan(C-site), Chuwolsan (D-site), Cheonunsan(E-site) and Jeamsan(F-site). The numbers of flora were 813 taxa including 115 families, 406 genera, 700 species, 4 subspecies, 94 varieties and 15 forms. There were 500 taxa in A-site, 427 taxa in B-site, 402 taxa in C-site, 449 taxa in D-site, 345 taxa in E-site and 524 taxa in F-site. The rare plants were 12 taxa including Paeonia japonica, Iris minutoaurea, Chloranthus fortunei and so forth. In IUCN Red List categories, there were 1 taxon of EN, 2 taxa of VU, 8 taxa of LC and 1 taxon of DD. The Korean endemic plants were 20 taxa including Salix koriyanagi, Thalictrum actaefolium var. brevistylum, Saussurea pseudogracilis and so forth. The specific plants by floristic region were 108 taxa including 58 taxa of grade I, 30 taxa of grade II, 16 taxa of grade III, 2 taxa of grade IV and grade V, respectively. The plants adaptable to climate change were 18 taxa including 11 taxa of southern plant and 7 taxa of northern plants. The naturalized plants were 49 taxa including Rumex nipponicus, Brassica juncea, Trifolium repens and so forth. The invasive alien plants were 4 taxa including Rumex acetocella, Solanum carolinense, Ambrosia artemisiifolia and Aster pilosus.",
-      "authors": [
-        "Hyun‐Kyung Oh",
-        "You Ju Han"
-      ],
-      "year": 2019,
-      "journal": "Journal of the Korea Society of Environmental Restoration Technology",
-      "cited_by_count": 1,
-      "doi": "https://doi.org/10.13087/kosert.2019.22.3.31",
-      "is_oa": true,
-      "oa_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002483253",
-      "concepts": [
-        "Biology"
-      ],
-      "openalex_url": "https://openalex.org/W3008522732",
-      "ai_analysis": null
-    },
-    {
-      "id": "W3042568380",
-      "source": "openalex",
-      "title": "Wind Castle: The Natural Intelligence Control of Hallasan-Oreum-Batdam I",
-      "abstract": "제주 윈드캐슬을 정의하고 그 주체인 한라산-오름-밭담의 상호관계를 최초로 분석했다. 제주에는 높이 1.5m의 밭담(Black Silk Road), 368개의 오름, 한라산 1950m, 모두 유니크한 풍광이다. 본 논문의 검증은 삼다수 지하수 채취 해수면이 한라산 높이와 같고 중성대 이론에서 이 문제를 수학적으로 완전하게 증명한다. 돈내코(해발700m)-백록담동릉-진달레밭-성판악-교래(453m)-윗세오름(1700m)은 Rain belt로 남동쪽에서 올라오는 북태평양 습도를 먹은 저기압 기단과 한라산 봉우리의 고기압의 찬공기가 부딪치는 -와+가 합해져서 제로가 되는 중성대이기 때문에 비가 많이 온다. 제주역사에서 한라산을 진산(鎭山)이라고 하는데 그 답은 윈드캐슬이다. 제주 오름 수는 한라산 포함 369이며 50m/s이상 불어오는 태풍에도 약 1.5m 높이인 밭담은 무너지지 않는다. 윈드캐슬의 핵(核)은 밭담 1.5m이고 그것은 삼각수이기 때문이다. We defined Jeju Wind Castle and analyzed the relationship between Hallasan-Oreum-Batdam, the main subject, for the first time. In Jeju, 1.5m high Batdam(Black Silk Road), 368 Oreums, Hallasan Mountain 1950m are all unique scenery. The verification of this paper demonstrates that Samdasoo's groundwater extraction sea level is equal to the height of Hallasan and that this problem is mathematically complete in neutral plane theory. Donnaeko(700meters above sea level)-Baeknokdamdongneung-Jindallebat-Seongpanak-Gyorae(453 meters)-Witsaeoreum(1700meters) is a rain belt that hits the low-air pressure air-conditioned North Pacific humidity rising from the southeast and the high-pressure cold air of Hallasan Peak. It rains a lot because - and + are neutral plane, which adds to zero. Hallasan is called Jinsan in Jeju history. The answer is Wind Castle. The number of Oreum in Jeju is 369 including Hallasan, and Batdam, which is about 1.5m high, does not collapse even with a typhoon blowing over 50m/s. Because the wind castle's core is 1.5 meters of Batdam and it is a triangular number.",
-      "authors": [
-        "Moon-Ho Lee",
-        "Jeong-Su Kim"
-      ],
-      "year": 2020,
-      "journal": "The Journal of the Institute of Webcasting, Internet and Telecommunication",
-      "cited_by_count": 1,
-      "doi": "https://doi.org/10.7236/jiibc.2020.20.3.105",
-      "is_oa": true,
-      "oa_url": "https://www.earticle.net/Article/A377926",
-      "concepts": [
-        "Natural (archaeology)",
-        "Environmental science",
-        "Meteorology",
-        "Marine engineering",
-        "Aeronautics",
-        "Engineering"
-      ],
-      "openalex_url": "https://openalex.org/W3042568380",
       "ai_analysis": null
     },
     {
@@ -507072,84 +507805,6 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
-      "ai_analysis": null
-    },
-    {
-      "id": "W4401403145",
-      "source": "openalex",
-      "title": "A study of Dongyakro (東略路) of the Biography of Gung-ye (弓裔傳) in Samguksagi (The Chronicles of the Three States): With focus on estimating the location of ‘Eojin (御珍)’",
-      "abstract": "The purpose of this article is to determine the location of Dongyakro (東略路), which created the opportunity for Gung-ye (弓裔) to break away from Yang-gil (梁吉), declare himself a general (將軍) in Myeongju (present-day Gangneung), become practically independent, and in particular, determine the location of 'Eojin (御珍)', which is the most controversial. First, as for the place names ‘Sedalsa Temple (世達寺)’ and ‘Chiaksan Seoknamsa Temple (雉岳山 石南寺)’, which appear in connection with Gung-ye’s birth and growth, I accepted the results of previous research. In other words, I admitted that Sedalsa Temple was located in 'Heunggyobungyo [a.k.a. Heunggyo-Jeol]' in Heungwol-ri, Nam-myeon, Yeongwol-gun, where the 'Seodal' name tile piece was excavated, and Chiaksan Seoknamsa Temple was located in 'Jeolgol', Seongnam-ri, Sillim-myeon, Wonju City, where the 'Seoknamsa Temple' name tile piece was excavated. Next, I explained that the place names 'Jucheon (酒泉)', 'Naeseong (奈 城)', 'Uloh (鬱烏)', and 'Eojin (御珍)' seen in Dongyakro are controversial, and based on Samguksagi ｢Jiriji (Geography Section)｣, the location of Jucheon was determined as Jucheon-myeon in present-day Yeongwol, Naeseong as present-day Yeongwol-eup, and Uloh as present-day Pyeongchang-eup. Lastly, I tried to determine the location of ‘Eojin (御珍)’. Most people believe that the location of ‘Eojin’ is what is now ‘Uljinseol (蔚珍說)’, but it is not certain and is open to discussion. Therefore, I attempted to find various related literature and archaeological materials, and intensively analyze them. Consequently, I established that ‘Eojin’ is present-day Imge-myeon, Jeongseon-gun. Ultimately, to determine the location of Dongyakro of Gung-ye after identifying the location of 'Eojin', we can see that Gung-ye advanced in the southern region of Gangwon-do, that is, Chiaksan Seoknamsa Temple－ Jucheon (Yeongwol)－Naeseong (Yeongwol-eup)－Uloh (Pyeongchang-eup) －Jeongseon- It can be seen that it was moved to eup－Eojin (Imgye)－ Sapdangryeong－Myeongju (Gangneung).",
-      "authors": [
-        "Society for the Study of Early Korean History",
-        "Young-ho Hong"
-      ],
-      "year": 2024,
-      "journal": "",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.35160/sjekh.2024.4.46.431.",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Biography",
-        "Focus (optics)",
-        "History",
-        "Art history",
-        "Physics",
-        "Optics"
-      ],
-      "openalex_url": "https://openalex.org/W4401403145",
-      "ai_analysis": null
-    },
-    {
-      "id": "W7235829012",
-      "source": "openalex",
-      "title": "Development and application of aquatic ecosystem monitoring approaches for the Peace-Athabasca Delta and Whooping Crane Nesting Region of Wood Buffalo National Park",
-      "abstract": "Shallow waterbodies are abundant in northern regions where their small water volume and large surface area-to-volume ratio make them vulnerable to effects of climate change, natural resource development and long-distance transport of contaminants. Canada’s largest national park, Wood Buffalo National Park, spans the NWT-Alberta border and contains two Ramsar Wetlands of International Importance: The Peace-Athabasca Delta (PAD) and the Whooping Crane Nesting Region (WCNR; hereafter referred to as the Whooping Crane Summer Range (WCSR)). These aquatic landscapes play vital roles in supporting biodiversity and traditional livelihoods of Indigenous Peoples of the region, and in providing habitat for the threatened wood bison (Bison bison athabascae) and the endangered whooping crane (Grus americana). They also underpin the park’s designation as an UNESCO World Heritage Site. Despite these recognitions, increasing concern over aquatic ecosystem degradation due to climate change and industrial development prompted UNESCO to evaluate the park’s status in 2017 and whether it should be downgraded to ‘World Heritage in Danger’. In response, Parks Canada developed an Action Plan in 2019, which was supported by federal investment of $87 million towards its implementation. Key actions include the development and implementation of an integrated aquatic ecosystem monitoring program for the PAD and WCSR to assess how aquatic ecosystems in these landscapes respond to multiple potential stressors – a need that has long been recognized. Monitoring aquatic ecosystems in remote, hydrologically diverse landscapes poses significant challenges, particularly in balancing the need for comprehensive spatial and temporal data with logistical and financial constraints. Effective sampling methodologies that can track changes across a range of timescales (e.g., from hours to years) at a landscape scale can help overcome these barriers and generate critical knowledge to support aquatic ecosystem monitoring programs. At the PAD and WCSR, hydrological processes strongly influence the physical, chemical, and biological conditions of waterbodies. Thus, tracking these processes across space and time must serve as the cornerstone of an aquatic ecosystem monitoring program designed to address longstanding concerns about reduced freshwater availability due to hydroelectric regulation of the Peace River by the WAC Bennett Dam and potential contamination from upstream Alberta Oil Sands operations. This thesis reports results obtained during 2015-2022 using integrated, multi-faceted field-sampling approaches to investigate the responses of shallow waterbodies in two ecologically significant landscapes to anthropogenic stressors. Given the foundational role of hydrology in shaping these aquatic ecosystems, a multi-method approach was used to characterize influential hydrological processes, including episodic river flooding at the PAD, groundwater discharge in the WCSR, as well as precipitation and evaporation. The sampling spanned from continuous hourly water depth measurements to systematic seasonal (spring, summer, fall) measurement of water isotope tracers and water chemistry surveys at ≥60 waterbodies across both landscapes over multiple consecutive years. Additional approaches were employed to assess enrichment of nickel and vanadium, key oil sands indicators, at lakes across the PAD. Key findings presented in this thesis are organized across three data chapters, each contributing advancements to understanding the hydrological processes shaping shallow waterbodies in the PAD and WCSR, as well as contaminant enrichment in fluvial-derived sediment to lakes in the PAD. In Chapter 2 continuous water depth measurements were used to develop a new lake classification scheme for the PAD based on four distinct depth variation patterns associated with a singular, dominant hydrological process: 1) ‘Drawdown’ (≥15 cm decline) by evaporation and/or outflow after ice-jam floods, 2) ‘Stable’ lake levels (<15 cm change) sustained by rainfall, 3) ‘Gradual Rise’ by inundation from the open-drainage network, and 4) ‘Rapid Rise’ by input of river floodwater. River flooding during the open-water season has not been well recognized as an important recharge mechanism for lakes in the PAD, yet it occurred extensively in the Athabasca sector in 2018 and 2019. Retrospective analysis of past peak summer levels of the Athabasca River revealed that open-water flooding equivalent to that of 2018 has likely occurred during 16 years since 1982 (42% of the years). Thus, open-water flooding, a phenomenon rarely reported on in the scientific literature, is a common hydrological process affecting broad areas of the Athabasca sector of the delta. Chapter 3 synthesizes evidence gathered during a 7-year research program at the PAD (from which Chapter 2 emerged) to explore the associations between lake ecosystem processes in the PAD and climate indices, assess if upstream industrial activities have enriched concentrations of substances of concern, and provide a foundation for multi-faceted aquatic ecosystem monitoring at the PAD. Integration of evidence from key metrics, including isotope-inferred lake water balance, water chemistry and contaminant enrichment, was used to identify status and trends over space and time and assist with identifying causes of change. The research coincided with a period of marked climatic variation, which provided opportunity to evaluate the effectiveness of the methodologies and responses of lakes to changes in hydrology and climate. Four key recommendations are provided to operationalize the methodologies and approaches presented in Chapter 3, which strive to maximize the information content of cost-effective measurements to sustain a long-term monitoring program. Chapter 4 extends use of the methodologies beyond the PAD to 63 shallow ponds in the WCSR, to characterize key hydrological processes and their spatial and seasonal patterns in 2022. Peak water levels occurred in spring when consistently low isotope compositions and low concentrations of major nutrients and ions reveal widespread, profound influence of snowmelt runoff. Spatial variability of these measurements increased during summer and fall as connectivity to groundwater waned and influence of evaporation increased at some waterbodies. Water level drawdown was less at waterbodies with strong versus weak groundwater connectivity (median = 23% vs 44% of initial depth, respectively). Geospatial interpolation of a multi-metric ‘Vulnerability Index’, based on isotope-inferred evaporation-to-inflow ratios, water-level drawdown and water chemistry ordination sample scores, identified that Whooping Crane nest locations in 2022 cluster within areas where waterbodies retained strong connectivity to groundwater. Collectively, this research aims to inform the design and implementation of sustainable, long-term monitoring programs for shallow aquatic ecosystems in the PAD and WCSR to enable rapid detection of changes and their causes in the face of accelerating industrial development and climate change. The knowledge gained can be used to guide policy decisions under the WBNP Action Plan, and the methodologies may be applied at other remote, water-rich landscapes to evaluate for changes caused by multiple potential stressors.",
-      "authors": [
-        "Laura Neary"
-      ],
-      "year": 2025,
-      "journal": "UWSpace (University of Waterloo)",
-      "cited_by_count": 0,
-      "doi": "",
-      "is_oa": true,
-      "oa_url": "https://uwspace.uwaterloo.ca/bitstreams/18bd1311-3436-4168-8eee-d3fdaf36be84/download",
-      "concepts": [
-        "National park",
-        "Wetland",
-        "Geography",
-        "Biodiversity",
-        "Threatened species",
-        "Endangered species"
-      ],
-      "openalex_url": "https://openalex.org/W7235829012",
-      "ai_analysis": null
-    },
-    {
-      "id": "W7226033331",
-      "source": "openalex",
-      "title": "Climate change adaptation for tourism resilience: stakeholder perceptions and critical gaps in Kilimanjaro National Park, Tanzania",
-      "abstract": "Introduction Climate change poses a significant threat to tourism-dependent protected areas; however, adaptation effectiveness fundamentally hinges on stakeholder awareness, involvement, and perceived efficacy for tourism resilience. Guided by Social Exchange Theory (SET) as an interpretive lens, this study posits that community support for adaptation depends on perceived fairness, transparency, and meaningful participation. Methods We assessed stakeholder perceptions of climate change adaptation within Kilimanjaro National Park (KINAPA) using a mixed-methods approach combining a survey of 340 household heads with qualitative interviews and focus group discussions involving 36 key informants. We examined perceptions across five governance dimensions: awareness of climate threats, awareness of adaptation strategies, community participation, transparency and communication, and personal empowerment. Results While 68% of surveyed household heads demonstrated high awareness of climate threats, a critical deficit emerged regarding awareness of adaptation strategies (74.7% unaware). Surveyed household heads reported severe deficiencies in community participation (83.5% perceived non-involvement), transparency (85.6% dissatisfied), and personal empowerment (71.8% felt disempowered). Despite recognizing adaptation's necessity (74.7%) and benefits (73.2%), these governance gaps can fundamentally undermine resilience-building. Conclusion Community perceptions are context-specific and tied to lived experience. Addressing participatory and communicative deficits through inclusive governance frameworks is essential for successful adaptation. Without such transformation, even technically sound strategies may fail.",
-      "authors": [
-        "Lucas Massay",
-        "Abiud Kaswamila",
-        "Kalista Higini Peter"
-      ],
-      "year": 2026,
-      "journal": "Frontiers in Sustainable Tourism",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.3389/frsut.2026.1933032",
-      "is_oa": true,
-      "oa_url": "https://www.frontiersin.org/journals/sustainable-tourism/articles/10.3389/frsut.2026.1933032/pdf",
-      "concepts": [
-        "Stakeholder",
-        "Focus group",
-        "Perception",
-        "Corporate governance",
-        "Climate change",
-        "Transparency (behavior)"
-      ],
-      "openalex_url": "https://openalex.org/W7226033331",
       "ai_analysis": null
     }
   ]
