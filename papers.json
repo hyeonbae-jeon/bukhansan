@@ -1,15 +1,15 @@
 {
   "meta": {
-    "total": 5759,
-    "analyzed": 5709,
+    "total": 5763,
+    "analyzed": 5710,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3538,
+    "high_applicability_count": 3539,
     "score_distribution": {
       "1": 91,
       "2": 395,
       "3": 1684,
-      "4": 2364,
+      "4": 2365,
       "5": 1174
     },
     "year_distribution": {
@@ -73,16 +73,16 @@
       "2016": 246,
       "2017": 223,
       "2018": 221,
-      "2019": 266,
-      "2020": 319,
+      "2019": 267,
+      "2020": 320,
       "2021": 293,
       "2022": 236,
-      "2023": 250,
+      "2023": 251,
       "2024": 283,
       "2025": 344,
-      "2026": 343
+      "2026": 344
     },
-    "updated_at": "2026-11-23T11:50:08.093404"
+    "updated_at": "2026-11-24T13:22:00.981352"
   },
   "tag_index": {
     "국립공원관리": 312,
@@ -115,7 +115,7 @@
     "서식지관리": 73,
     "역사문화자원": 73,
     "기후변화대응": 72,
-    "공원계획": 69,
+    "공원계획": 70,
     "용도지구": 68,
     "생태계복원": 68,
     "생태복원": 66,
@@ -149,9 +149,9 @@
   "work_area_index": {
     "생태계 모니터링·조사": 2827,
     "탐방로·탐방객 관리": 2616,
-    "자원보전·복원": 1907,
-    "지역사회·거버넌스": 1578,
-    "공원계획·구역관리": 1314,
+    "자원보전·복원": 1908,
+    "지역사회·거버넌스": 1579,
+    "공원계획·구역관리": 1315,
     "야생생물·서식지 관리": 1265,
     "탐방객 서비스·안전": 680,
     "환경 모니터링": 620,
@@ -161,7 +161,7 @@
     "관광·경제 정책": 533
   },
   "location_index": {
-    "해외": 4543,
+    "해외": 4544,
     "국내": 1166
   },
   "papers": [
@@ -174949,6 +174949,94 @@
           "Carrying capacity recreation management"
         ],
         "analyzed_at": "2026-10-23T08:37:15Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W4364861570",
+      "source": "openalex",
+      "title": "Discussion on method of controlled zoning and functional zoning of national parks：Take Shennongjia National Park System Pilot Area as an example",
+      "abstract": "Scientific zoning is an important step for national parks to maintain the integrity and stability of natural ecosystem and achieve multi-objective integrated management, which is conducive to the efficient management and protection of natural resources. As a new mode of national park practice in China, \"controlled zoning and functional zoning\" aims to realize the hierarchical transmission from unified management and control of land space to classified management and protection of park resources, and make up for the deficiency of the controlled zoning, such as extensive planning and management. By analyzing the national park zoning experience in China, the two-level zoning model has three characteristics \"consistency, difference and resilience\". There are complex and diverse problems in the spatial relationship between the two types of zoning in the practice of two-level zoning model of national parks in China. After combing the connotation and management and control requirements of the two types, we find that they have three characteristics of consistency, difference and elasticity. Based on the three characteristics of the two-level zoning model, this paper establishes an evaluation index system of ecological importance, ecological sensitivity, recreation suitability and community development suitability. Selecting Shennongjia National Park system pilot area as the study area, we proposed the technical process of demarcation of the two-level zoning model. Considering the comprehensive analysis and evaluation results, the controlled zoning of Shennongjia National Park can be divided into core protected area and general controlled area; the functional zoning of the park can be divided into strict protection area, ecological conservation area, traditional using area and recreational area. In order to coordinate the relationship between ecological protection, community and recreational utilization, this paper further expounds the zoning demarcation and planning strategy of the area where the contradiction between man and land is prominent. This method of the two-level zoning provides reference for the demarcation of the secondary zoning of national parks.",
+      "authors": [
+        "Ya-hui YE",
+        "Jing-ya ZHANG"
+      ],
+      "year": 2023,
+      "journal": "自然资源学报",
+      "cited_by_count": 13,
+      "doi": "https://doi.org/10.31497/zrzyxb.20230416",
+      "is_oa": true,
+      "oa_url": "http://www.jnr.ac.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=53677",
+      "concepts": [
+        "Zoning",
+        "National park",
+        "Geography",
+        "Environmental planning",
+        "Archaeology",
+        "Civil engineering"
+      ],
+      "openalex_url": "https://openalex.org/W4364861570",
+      "ai_analysis": {
+        "title_ko": "국립공원 통제구역 및 기능구역 설정 방법에 관한 고찰: 선농자이 국립공원 체계 시범 구역을 사례로",
+        "abstract_ko": "과학적인 구역 설정은 국립공원이 자연생태계의 무결성과 안정성을 유지하고 다목적 통합 관리를 달성하기 위한 중요한 단계로, 자연자원의 효율적인 관리와 보호에 기여합니다. 중국 국립공원 실천의 새로운 방식인 '통제구역과 기능구역'은 국토 공간의 통일된 관리·통제로부터 공원 자원의 분류별 관리·보호로의 계층적 전달을 실현하고, 광범위한 계획 및 관리와 같은 통제구역의 한계를 보완하는 것을 목표로 합니다. 중국의 국립공원 구역 설정 경험을 분석한 결과, 이 두 가지 수준의 구역 모델은 '일치성, 차별성, 탄력성'이라는 세 가지 특성을 가지고 있습니다. 중국 국립공원의 2단계 구역 모델 실행 과정에서 두 가지 유형의 구역 간 공간적 관계에는 복잡하고 다양한 문제가 존재합니다. 두 유형의 개념과 관리·통제 요구사항을 종합한 결과, 일치성, 차별성, 탄력성이라는 세 가지 특성이 있음을 확인했습니다. 본 연구는 이 두 가지 수준의 구역 모델의 세 가지 특성을 바탕으로 생태적 중요성, 생태적 민감성, 탐방 적합성, 지역사회 발전 적합성의 평가 지표 체계를 구축했습니다. 선농자이 국립공원 시범 구역을 연구 대상지로 선정하여 2단계 구역 모델의 구획 기술 프로세스를 제안했습니다. 종합 분석 및 평가 결과를 고려할 때, 선농자이 국립공원의 통제구역은 핵심보호구역과 일반통제구역으로 나눌 수 있으며, 기능구역은 엄격보호구역, 생태보전구역, 전통이용구역, 탐방이용구역으로 나눌 수 있습니다. 생태 보호, 지역사회, 탐방 이용 간의 관계를 조화시키기 위해 본 연구는 인간과 토지의 갈등이 두드러지는 지역의 구역 구획 및 계획 전략을 추가로 규명했습니다. 이러한 2단계 구역 설정 방법은 국립공원의 2차 구역 설정을 위한 참고 자료를 제공합니다.",
+        "summary_3lines": [
+          "국립공원의 효율적인 자원 보호와 이용 갈등 조화를 위해 통제구역과 기능구역을 결합한 2단계 구역 설정 모델의 도입 방안을 연구함",
+          "생태적 중요성과 민감성, 탐방 및 지역사회 발전 적합성을 평가 지표로 활용하여 선농자이 국립공원 사례에 적용하고 구체적인 구획 기술 프로세스를 도출함",
+          "핵심보호구역-일반통제구역 및 기능별 세부 구역 설계를 통해 생태 보전과 지역사회 공존을 위한 실무적 구역관리 전략을 제시함"
+        ],
+        "research_purpose": "본 연구는 국립공원의 거시적 공간 통제와 미시적 자원 보호의 간극을 좁히기 위해 통제구역과 기능구역을 연계한 2단계 구역 설정 모델을 정립하는 것을 목적으로 합니다. 특히 생태계 보호와 지역사회 발전, 탐방객 이용 간의 공간적 갈등이 심화되는 지역에서 과학적이고 정교한 구역 설계를 수행할 수 있는 평가 체계와 기술적 절차를 제공하고자 합니다.",
+        "key_findings": [
+          "국립공원 구역 설정 모델은 일치성, 차별성, 탄력성이라는 세 가지 핵심 특성을 지녀야 함을 규명함",
+          "생태적 중요성, 생태적 민감성, 탐방 적합성, 지역사회 발전 적합성을 축으로 하는 종합 평가 지표 체계를 구축함",
+          "통제구역(핵심보호구역·일반통제구역)과 기능구역(엄격보호구역·생태보전구역·전통이용구역·탐방구역)을 계층적으로 연계하는 실무 프로세스를 제안함"
+        ],
+        "practical_applications": [
+          "공원 구역 조정 및 용도지구 재정비 시 생태적 가치와 지역사회 이용 수요를 동시에 반영하는 다차원 평가 기법 활용",
+          "인간과 토지의 갈등이 두드러지는 지역주민 거주지 주변의 완충 공간에 대한 세부 기능구역 설정 방안 적용",
+          "상위의 통제구역(보전·통제)과 하위의 기능구역(이용·관리) 간의 공간적 정합성을 높이는 관리계획 수립 지침 마련"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 공원구역 내 사유지 및 지역주민 거주 지역이 포함되어 있어 보전과 이용의 갈등이 크며, 용도지구(공원자원보전지구 등) 개편 시 생태 가치와 탐방·지역사회 수요를 조화시키는 방법론을 직접 원용할 수 있기 때문입니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "공원계획·구역관리",
+          "자원보전·복원",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "자연공원법 제19조",
+          "야생생물 보호 및 관리에 관한 법률 제33조"
+        ],
+        "field_checklist": [
+          "대상지의 생태적 중요성(멸종위기종 서식지 등)과 민감성(훼손 취약성) 공간 데이터가 구축되어 있는가",
+          "탐방객 이용 수요와 지역주민 생계 활동 공간(전통이용구역 등)이 공간적으로 식별되었는가",
+          "상위 구역계획(통제구역)과 하위 이용계획(기능구역) 간의 정책적·공간적 정합성이 검토되었는가",
+          "인간과 자연의 갈등이 첨예한 지역에 대한 완충 및 갈등 관리 대책이 마련되었는가",
+          "구역 설정에 따른 지역사회 영향과 생태계 보전 효과가 정량적으로 평가되었는가"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "해외 제도의 명칭과 한국 자연공원법상의 용도지구 체계 간 법적 정의의 차이를 고려하여 적용해야 함",
+          "공간 평가를 위한 대규모 지리정보(GIS) 데이터 구축에 상당한 시간과 인력이 소요될 수 있음"
+        ],
+        "tags": [
+          "국립공원 구역설정",
+          "기능구역",
+          "통제구역",
+          "공원계획",
+          "생태평가"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 용도지구 체계와 2단계 구역 설정 모델의 정합성 비교 연구",
+          "GIS 기반 생태적 민감도와 탐방 적합성을 통합한 다기준 의사결정 모델 고도화"
+        ],
+        "ai_recommended_topics": [
+          "National park zoning method",
+          "Functional zoning ecological evaluation",
+          "Protected area spatial planning"
+        ],
+        "analyzed_at": "2026-11-24T13:21:35Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -506539,6 +506627,34 @@
       }
     },
     {
+      "id": "W2923587442",
+      "source": "openalex",
+      "title": "Assessment of recreational use suitability of Qianjiangyuan National Park Pilot under the zoning constraints",
+      "abstract": "National park zoning is an integrated approach for classifying different areas according to their ecosystem and cultural resources protection requirements and controlling recreational use types and intensity. Qianjiangyuan National Park Pilot (hereinafter referred to as Qianjiangyuan National Park, QNP) was used as a case study to explore the recreation suitability assessment system under constraints of zoning. This paper proposed an evaluation index system that combined the use of Delphi and Analytic Hierarchy Process (AHP) methods to determine the suitable recreation sites of QNP. Attributes selected to represent recreation suitability in the national park included natural recreation resources, scenic beauty, human recreation resources, recreation use aptitude, ecological environment carrying capacity, and social condition. All obtained data were evaluated and integrally overlapped in the Geographical Information Systems base. Thus, a recreation suitability map was created manually on a scale of I to IV, with I being \"not suitable at all.\" Results suggested that recreation suitability levels in QNP tended to have an olive-like distribution. Based on the results of recreational use suitability assessment and management requirements of zonings in the national park, this study identified six types of recreational use and proposed dominant service functions and management measures for those recreation use areas. The results of this study will provide guidance regarding planning and management in national parks.",
+      "authors": [
+        "肖练练 XIAO Lianlian",
+        "钟林生 ZHONG Linsheng",
+        "虞虎 YU Hu",
+        "周睿 ZHOU Rui"
+      ],
+      "year": 2019,
+      "journal": "Acta Ecologica Sinica",
+      "cited_by_count": 13,
+      "doi": "https://doi.org/10.5846/stxb201808241811",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Recreation",
+        "Zoning",
+        "National park",
+        "Geography",
+        "Environmental resource management",
+        "Natural resource"
+      ],
+      "openalex_url": "https://openalex.org/W2923587442",
+      "ai_analysis": null
+    },
+    {
       "id": "W1971466649",
       "source": "openalex",
       "title": "Corrigendum: Good governance and tourism development in protected areas: The case of Phong Nha-Ke Bang National Park, central Vietnam",
@@ -506874,6 +506990,32 @@
         "Physical geography"
       ],
       "openalex_url": "https://openalex.org/W2415741337",
+      "ai_analysis": null
+    },
+    {
+      "id": "W3010602181",
+      "source": "openalex",
+      "title": "A Basic Study on a Plan to Improve the Management of the Maritime or Coastal National Parks Based on the Change of the National Park Zoning and the Establishment of the Use-specific Districts",
+      "abstract": "The national parks of South Korea take up an area of 6,726 km 2 , which accounts for 6.7% of the national land. They are national conservation areas with their area made up of 59.1% of land (3,972.6 km 2 ) and 40.9% of seawaters (2,753.7 km 2 ). And in 2019, the national parks are classified by type into 17 mountainous, 4 maritime or coastal, and 1 historical site. Here, the maritime or coastal nation parks are lately spotlighted as landmarks in maritime tourism. However, the area of the maritime or coastal national parks is continuously dwindling due to conflicts between the residents in the parks and Korea national park service, the continued pressure with respect to the regional tourism development and private investments, and the abolition of parks in relation to allegedly breached private properties. This study identifies the issues with the operation and management of national parks as caused by the abolition of parks and the reduction of areas, and goes from there to do research with the aim of suggesting an institutionalized improvement plan with a view to more useful operation and management of the maritime or coastal national parks. As a result, the natural resources in the sea and on land should be surveyed again to establish the standard for use-specific zoning and reorganize the park areas in adjusting the national park areas. Second, the use-specific districts need to be reviewed for their reorganization that meets the designation requirements by focusing on the characteristics of the different national parks with a view to ensuring reasonable natural conservation in the maritime or coastal national parks. Third, various support facilities for residents such as public path, lodgings, and rentals need to be created to reduce the conflicts between Korea national park service and those who live in the parks.",
+      "authors": [
+        "Heewon Lee",
+        "Sung-Jin Yeom"
+      ],
+      "year": 2020,
+      "journal": "Journal of Environmental Science International",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.5322/jesi.2020.29.2.133",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Zoning",
+        "National park",
+        "Plan (archaeology)",
+        "Environmental planning",
+        "Environmental resource management",
+        "Geography"
+      ],
+      "openalex_url": "https://openalex.org/W3010602181",
       "ai_analysis": null
     },
     {
@@ -507805,6 +507947,31 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7236976006",
+      "source": "openalex",
+      "title": "Visitor Experiences in Fulufjället National Park: Zoning, Crowding and Management Goals",
+      "abstract": "This study examines how visitor experiences differ across zones in Fulufjället National Park and how these experiences compare with the goals in the management plan. It also examines visitors' perceptions of crowding in Zone IV, the most visited area of the park. The research uses a mixed-method approach, combining survey data with qualitative interviews. To analyse factors contributing to visitor experiences, descriptive and regression analyses were conducted. Cross-sectional analysis was used to examine the relationship between perceived crowding and perceived encounters. The findings indicate that visitor experiences vary across zones and generally aligns with the goals of each zone in the management plan. Zone I offer a recreational environment focused on solitude and minimal encounters, while Zone III features a broader range of settings and experiences due to its mixed-use nature. Zone IV were different from Zones I and III, and showed higher levels of perceived crowding. Further examination of Zone IV reveals that perceived crowding is related to perceived encounters and is also influenced by expectations and contextual factors. A clear threshold effect was identified in this high-use area, where perceptions of crowding increase significantly once perceived encounter levels exceed approximately 50 people. The findings indicate that experiences across zones align well with Fulufjället's zoning system and the goals of the management plan, though variations within zones highlight the role of individual differences and other environmental factors affecting visitor experiences. This study contributes to the broader understanding of visitor perceptions of crowding and experiences in protected areas and support the continued use of ROS-based zoning as a useful management approach.",
+      "authors": [
+        "Simon Bernard"
+      ],
+      "year": 2026,
+      "journal": "NVA (Nasjonalt vitenarkiv)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://hdl.handle.net/11250/5554938",
+      "concepts": [
+        "Visitor pattern",
+        "Crowding",
+        "Perception",
+        "Recreation",
+        "Zoning",
+        "National park"
+      ],
+      "openalex_url": "https://openalex.org/W7236976006",
       "ai_analysis": null
     }
   ]

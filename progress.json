@@ -100,12 +100,12 @@
     "national park governance": 5,
     "national park restoration ecology": 5,
     "national park human wildlife conflict": 5,
-    "national park visitor experience": 4,
-    "national park ranger management": 4,
-    "national park tourism impact": 4,
-    "national park boundary encroachment": 4,
-    "national park zoning planning": 4,
-    "national park cultural heritage management": 4,
+    "national park visitor experience": 5,
+    "national park ranger management": 5,
+    "national park tourism impact": 5,
+    "national park boundary encroachment": 5,
+    "national park zoning planning": 5,
+    "national park cultural heritage management": 5,
     "national park entrance fee policy": 4,
     "national park signage interpretation": 4,
     "national park camping impact": 4,
@@ -120,5 +120,5 @@
     "national park landscape connectivity corridor": 4,
     "national park disaster risk management": 4
   },
-  "updated_at": "2026-11-23T11:48:00.101007"
+  "updated_at": "2026-11-24T13:21:15.544863"
 }
