@@ -507806,6 +507806,291 @@
       "National park"
     ],
     "openalex_url": "https://openalex.org/W7236976006",
+    "ai_analysis": {
+      "title_ko": "풀루피엘레 국립공원의 탐방객 체험: 용도지구 지정, 혼잡도 및 관리 목표",
+      "abstract_ko": "본 연구는 풀루피엘레 국립공원의 용도지구별 탐방객 체험 차이를 분석하고, 이것이 공원 관리계획의 목표와 어떻게 부합하는지 조사했다. 또한 공원에서 가장 방문객이 많은 제4구역의 혼잡도 지각을 분석했다. 연구에는 설문조사 데이터와 질적 인터뷰를 결합한 혼합 연구 방법이 사용되었으며, 탐방객 체험에 영향을 미치는 요인을 파악하기 위해 기술통계 및 회귀분석을 실시했다. 교차 분석을 통해 지각된 혼잡도와 실제 마주친 탐방객 수 간의 관계를 분석했다. 연구 결과, 탐방객 체험은 용도지구에 따라 다르며 전반적으로 관리계획의 구역별 목표와 일치하는 것으로 나타났다. 제1구역은 고요함과 최소한의 접촉을 중심에 둔 레크리에이션 환경을 제공하는 반면, 제3구역은 복합적 성격으로 인해 더 다양한 환경과 체험을 제공했다. 제4구역은 제1, 3구역과 달리 더 높은 수준의 혼잡도 지각을 보였다. 제4구역에 대한 추가 분석 결과, 지각된 혼잡도는 마주친 탐방객 수와 관련이 있으며 기대치와 맥락적 요인의 영향을 받는 것으로 나타났다. 이 고이용 지역에서는 마주친 탐방객 수가 약 50명을 초과할 때 혼잡도 인식이 급격히 증가하는 명확한 임계점 효과가 확인되었다. 결과적으로 각 구역의 체험은 공원의 용도지구 시스템 및 관리계획 목표와 잘 부합하나, 구역 내 변동성은 개인차와 환경적 요인이 탐방객 체험에 미치는 역할을 보여준다. 본 연구는 보호지역 내 혼잡도와 탐방객 체험에 대한 이해를 넓히고, 여가기회통영(ROS) 기반 용도지구 지정의 지속적인 유효성을 뒷받침한다.",
+      "summary_3lines": [
+        "국립공원 용도지구별 탐방객의 혼잡도 인식이 관리계획 목표와 어떻게 부합하는지 분석했다.",
+        "설문조사와 통계 분석 결과, 마주친 탐방객이 약 50명을 넘어서면 혼잡도 인식이 급증하는 임계점이 확인되었다.",
+        "현장 관리자는 탐방객 총량 관리 및 용도지구별 특성에 맞는 수용력(Capping) 설정에 이 결과를 활용해야 한다."
+      ],
+      "research_purpose": "본 연구의 목적은 국립공원 내 용도지구별 탐방객 체험의 차이를 분석하고, 이것이 공원 관리계획의 목표와 얼마나 일치하는지 평가하는 것이다. 특히 고이용 탐방 구역에서 탐방객이 느끼는 혼잡도의 결정 요인과 임계점을 파악하여, 향후 보호지역의 탐방객 수용력 관리 및 용도지구 운영에 실무적인 개선 방안을 제시하고자 한다.",
+      "key_findings": [
+        "탐방객의 체험과 혼잡도 지각은 용도지구별 관리 목표와 전반적으로 일치함",
+        "고이용 지역(제4구역)에서는 마주친 탐방객 수가 약 50명을 초과할 때 혼잡도 인식이 급격히 증가하는 명확한 임계점 효과가 나타남",
+        "지각된 혼잡도는 단순한 탐방객 수뿐만 아니라 개인의 기대치와 환경적 맥락 요인에 큰 영향을 받음"
+      ],
+      "practical_applications": [
+        "고이용 탐방로 및 정상부에 실시간 탐방객 계수기를 설치하여 마주침 인원 50명 기준의 혼잡 임계점 모니터링",
+        "용도지구별 관리 목표에 맞추어 특정 구역의 탐방객 총량제(예약제)나 분산 유도 정책을 차등 적용",
+        "탐방객 사전 안내판과 모바일 앱을 통해 해당 구역의 혼잡 예상 정보를 제공하여 기대치 조율"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "한국 국립공원 역시 공원구역(자연보존지구, 자연환경지구 등)별로 탐방인프라와 관리 목표가 다르고, 주말 성수기 북한산이나 설악산 등 주요 탐방로에서 극심한 혼잡과 탐방객 간 마찰이 발생하므로 본 연구의 혼잡도 임계점 개념을 즉시 적용할 수 있다.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "탐방로·탐방객 관리",
+        "공원계획·구역관리"
+      ],
+      "related_laws": [
+        "자연공원법 제18조(공원구역의 용도지구 지정)",
+        "자연공원법 제28조(탐방로의 지정 및 관리)"
+      ],
+      "field_checklist": [
+        "핵심 탐방로별 일일 탐방객 수 및 시간대별 집중도 파악 여부",
+        "탐방객이 동시간대 마주치는 인원(조우 빈도)에 대한 현장 모니터링 체계 구축 여부",
+        "용도지구별(예: 자연보존지구 vs 밀집이용지역) 탐방객 만족도 및 혼잡도 설문조사 실시 여부",
+        "혼잡 임계점(예: 50명 초과 구간)을 초과하는 병목 구간 및 탐방로 지정 여부",
+        "탐방객의 사전 기대치 조율을 위한 안내판 및 온라인 정보 제공 상태 점검"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "혼잡도 임계점(50명 등)은 공원의 지형, 탐방로 폭, 문화적 특성에 따라 달라질 수 있으므로 한국 국립공원 현장에 맞게 재조사 필요",
+        "탐방객 총량제나 입산제한 조치 시행 시 지역주민 및 상인들과의 갈등 관리가 선행되어야 함"
+      ],
+      "tags": [
+        "탐방객 혼잡도",
+        "용도지구",
+        "수용력 관리",
+        "임계점 효과",
+        "탐방 체험"
+      ],
+      "recommended_followup_research": [
+        "한국 국립공원 주요 탐방로의 조우 인원별 탐방객 심리적 혼잡도 임계점 규명 연구",
+        "용도지구별 탐방객 분산 정책이 생태계 건전성과 탐방 만족도에 미치는 영향 분석"
+      ],
+      "ai_recommended_topics": [
+        "Visitor carrying capacity in national parks",
+        "Perceived crowding and encounter norms in protected areas"
+      ],
+      "analyzed_at": "2026-11-25T12:09:44Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W7236610812",
+    "source": "openalex",
+    "title": "AirNow Air Quality Monitoring Site Data (Current)",
+    "abstract": "This US EPA feature layer is updated hourly and reflects the latest hour of air quality data received from monitoring sites that report to AirNow. This United States Environmental Protection Agency (US EPA) feature layer represents monitoring site data, updated hourly concentrations and Air Quality Index (AQI) values for the latest hour received from monitoring sites that report to AirNow. Map and forecast data are collected using federal reference or equivalent monitoring techniques or techniques approved by the state, local or tribal monitoring agencies. To maintain \"real-time\" maps, the data are displayed after the end of each hour. Although preliminary data quality assessments are performed, the data in AirNow are not fully verified and validated through the quality assurance procedures monitoring organizations used to officially submit and certify data on the EPA Air Quality System (AQS). This data sharing, and centralization creates a one-stop source for real-time and forecast air quality data. The benefits include quality control, national reporting consistency, access to automated mapping methods, and data distribution to the public and other data systems. The U.S. Environmental Protection Agency, National Oceanic and Atmospheric Administration, National Park Service, tribal, state, and local agencies developed the AirNow system to provide the public with easy access to national air quality information. State and local agencies report the Air Quality Index (AQI) for cities across the US and parts of Canada and Mexico. AirNow data are used only to report the AQI, not to formulate or support regulation, guidance or any other EPA decision or position.",
+    "authors": [
+      "Environmental Protection Agency"
+    ],
+    "year": 2026,
+    "journal": "ICPSR Data Holdings",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.3886/e261927",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.3886/e261927",
+    "concepts": [
+      "Air quality index",
+      "Quality assurance",
+      "Data quality",
+      "National Ambient Air Quality Standards",
+      "Agency (philosophy)",
+      "Air monitoring"
+    ],
+    "openalex_url": "https://openalex.org/W7236610812",
+    "ai_analysis": null
+  },
+  {
+    "id": "W2532782282",
+    "source": "openalex",
+    "title": "WATER QUALITY MONITORING IN HOT SPRINGS NATIONAL PARK, ARKANSAS",
+    "abstract": "The thermal waters of Hot Springs National Park are an invaluable resource for the park and the city of Hot Springs, Arkansas. The allure of the hot springs is dependent on the protection and maintenance of their quality and quantity. To preserve this unique natural resource it is necessary to continuously monitor spring characteristics, most importantly temperature. The thermal waters consist of a primary, older hot-water component and a secondary, younger cold-water component. Contamination is a concern for the thermal springs due to the urban setting of the park and the cold-water contribution to discharge. We conducted weekly water quality testing on 35 hot springs, and monthly testing on three creeks in the park. The 2016 running average temperature of the measured hot springs is 55.3⁰C (131.6⁰F), specific conductivity is 288.06 µS/cm, pH is 7.37, and alkalinity is 131.7 mg/L as CaCO3. Due to our sampling process, the temperature we measure weekly is lower than the true spring temperature. Thermistors are installed for week-long periods in order to determine the difference between the measured spring temperature and the true spring temperature. Current data was compared to data collected by previous Geoscientists-in-the-Park as well as historical data in order to discern trends and changes in the thermal waters.",
+    "authors": [
+      "Kelly Sokolosky"
+    ],
+    "year": 2016,
+    "journal": "Abstracts with programs - Geological Society of America",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.1130/abs/2016am-286804",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "National park",
+      "Water quality",
+      "Environmental science",
+      "Quality (philosophy)",
+      "Hydrology (agriculture)",
+      "Remote sensing"
+    ],
+    "openalex_url": "https://openalex.org/W2532782282",
+    "ai_analysis": null
+  },
+  {
+    "id": "W7234648919",
+    "source": "openalex",
+    "title": "Lake Mburo National Park Water quality and hydrological monitoring (April 2024–April 2025)",
+    "abstract": "Abstract: The one year monitoring campaign of water quality in the Lake Mburo – River Rwizi system shows clear signs of high turbidity and eutrophication. Persistent low oxygen levels and recurring nitrogen and phosphorus spikes are found at specific lake sites. Water levels in the lake are shallow (1 – 3.5m). Flow in downstream rivers is close to zero in the dry season. The wetlands at the inflow zones play an important role in ecosystem functioning of the Lake Mburo – River Rwizi system. Restoration efforts should hence target wetland areas around in- and outflow zones. A long-term monitoring campaign is necessary to track trends over time, detect changes in both water quality and hydrology, and evaluate the effectiveness of management interventions. The monitoring campaign was conducted by the Universities of Mbarara (MUST, Uganda) and Antwerp (UA, Belgium) under the UCoBS programma, financed by VLIRUOS in Flanders, Belgium. Monthly water quality assessments were done at 11 key sites in Lake Mburo National Park and the southern Isingiro region, covering the Rwizi and Nyarutengura rivers and Lake Mburo (Fig. 1). This document presents the main findings from the first year of monitoring, with the purpose of disseminating results to Lake Mburo Park Authorities (UWA), regional water managers, and other stakeholders. More information is provided in the report by Lodi et al. (2025).",
+    "authors": [
+      "Patience Ayesiga",
+      "Giulia Lodi",
+      "Rogers Tinkasimire",
+      "Medard Twinamatsiko",
+      "Ronald Twongyirwe",
+      "Tom Ogwang",
+      "Jane Yatuha",
+      "Jan Cools",
+      "Jonas Schoelynck"
+    ],
+    "year": 2026,
+    "journal": "Institutional Repository University of Antwerp (University of Antwerp)",
+    "cited_by_count": 0,
+    "doi": "",
+    "is_oa": true,
+    "oa_url": "https://hdl.handle.net/10067/2213920151162165141",
+    "concepts": [
+      "Water quality",
+      "National park",
+      "Wetland",
+      "Environmental science",
+      "Hydrology (agriculture)",
+      "Inflow"
+    ],
+    "openalex_url": "https://openalex.org/W7234648919",
+    "ai_analysis": null
+  },
+  {
+    "id": "W7234657264",
+    "source": "openalex",
+    "title": "Lake Mburo National Park Water quality and hydrological monitoring (April 2024 – April 2025)",
+    "abstract": "Abstract: Wetland ecosystems in East Africa are under increasing pressure from climate variability, land use change, and nutrient loading, yet long-term water quality and hydrological data remain often scarce. This study presents one year of monthly monitoring (April 2024 – April 2025) from Lake Mburo and the River Rwizi in western Uganda, a key savanna-wetland interface within Lake Mburo National Park. Eleven sites were sampled for physical and chemical parameters, including temperature, dissolved oxygen, pH, total dissolved inorganic nitrogen, phosphate, and flow velocity. Additional pressure loggers and sonar measurements were used to reconstruct water depth dynamics and produce a bathymetric map of the lake. Results show clear seasonal patterns linked to rainfall, with temperature and flow increases following wet periods. Upstream sites exhibited higher flow and oxygen levels, while downstream sites experienced persistently low dissolved oxygen, frequently below the 40% ecological threshold, indicating vulnerability to hypoxia. Within Lake Mburo, spatial variability in total dissolved inorganic nitrogen and dissolved oxygen revealed localized eutrophication potential, particularly at location 4. Although phosphate concentrations remained below the eutrophication threshold, episodic peaks were observed near inflow zones. The bathymetric profile revealed a shallow-sloped basin with deeper depressions that may influence thermal stratification and nutrient retention. These findings provide a valuable ecological baseline for the Lake Mburo–River Rwizi system and emphasize the importance of integrated water quality and hydrological monitoring for managing wetland resilience in the face of ongoing environmental change.",
+    "authors": [
+      "Giulia Lodi",
+      "Patience Ayesiga",
+      "Rogers Tinkasimire",
+      "Medard Twinamatsiko",
+      "Ronald Twongyirwe",
+      "Tom Ogwang",
+      "Jane Yatuha",
+      "Jonas Schoelynck"
+    ],
+    "year": 2025,
+    "journal": "Institutional Repository University of Antwerp (University of Antwerp)",
+    "cited_by_count": 0,
+    "doi": "",
+    "is_oa": true,
+    "oa_url": "https://hdl.handle.net/10067/2213930151162165141",
+    "concepts": [
+      "Environmental science",
+      "Eutrophication",
+      "Water quality",
+      "Wetland",
+      "Hydrology (agriculture)",
+      "Bathymetry"
+    ],
+    "openalex_url": "https://openalex.org/W7234657264",
+    "ai_analysis": null
+  },
+  {
+    "id": "W2315352565",
+    "source": "openalex",
+    "title": "COLLECTION AND MONITORING OF PHYSICAL AND CHEMICAL WATER QUALITY PARAMETERS IN THERMAL AND COLD WATER SPRINGS, HOT SPRINGS NATIONAL PARK, ARKANSAS",
+    "abstract": "Within the boundaries of Hot Springs National Park, geothermally heated springs provide water for both commercial and public uses. The National Park Service has been charged with preserving the quantity and quality of the thermal waters in perpetuity. Over the course of nine weeks, two water quality teams utilized global positioning system (GPS) technologies to locate and plot all known actively discharging spring sources on illustrated and aerial maps. The teams simultaneously implemented the first long-term spring monitoring project by collecting and recording parameters such as pH, specific conductivity, dissolved oxygen and temperature in both hot and cold springs. Measurements of water parameters were collected by continuously pumping spring water to the land surface and into a sampling container. Discrete water samples were then analyzed using a multi-probe water quality sonde. These measurements are useful for quantifying the degree of mixing between shallow and deep flow path waters, determining the impact of seasonal variability in precipitation abundance and surface temperatures, and predicting the effects of climate change on this naturally dynamic system.",
+    "authors": [
+      "William Miles Harmon",
+      "Aryana Renee Henthorne",
+      "Justin L. Hobart",
+      "Bradley J. Griffeth",
+      "Phillip D. Hays"
+    ],
+    "year": 2016,
+    "journal": "Abstracts with programs - Geological Society of America",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.1130/abs/2016sc-273992",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "National park",
+      "Environmental science",
+      "Water quality",
+      "Hydrology (agriculture)",
+      "Meteorology",
+      "Remote sensing"
+    ],
+    "openalex_url": "https://openalex.org/W2315352565",
+    "ai_analysis": null
+  },
+  {
+    "id": "W2536013840",
+    "source": "openalex",
+    "title": "WESTSIDE ROAD: SOIL BIOENGINEERING FLOOD PROTECTION AT MOUNT RAINIER NATIONAL PARK",
+    "abstract": "Recent years have witnessed consistent aggradation of the Westside Road from severe annual floods and debris flows down Tahoma Creek. Westside Road is the main access to several popular trail heads on the western face of Mount Rainier, and is no longer accessible to personal vehicles because of outburst floods born from Tahoma Glacier in response to a changing climate. These floods, along with past road construction, have led to the degradation of critical riparian gallery forests alongside Tahoma Creek. Applied geomorphic-conscious construction leave a new landscape that is barren and more difficult for natural riparian succession to begin. In this novel experiment at Mount Rainier National Park, we seek to integrate phyto-engineering construction principles using Sitka willow (Salix sitchensis) and Black cottonwood (Populus trichocarpa) with the geologic engineering method of building Large Woody Structures (LWS) to mitigate road edge erosion. Our soil bioengineering flood protection methods include building willow wattle fences, using live willow stakes to entrain loose channel silt in the Tahoma Creek bed, and planting native species specific to erosion control. Using living structures that will continue to grow is a sustainable and more cost-effective method of construction. Our design takes advantage of the natural asexual dispersal methods, high tolerance to disturbance on site, and high flexibility of growth conditions of pioneer species, S. sitchensis and P. trichocarpa. Both species play a key role in the successional development of a riparian system on our site, and provide slope stabilization via a network of roots. Live willow stakes also contribute to the rock armament by quickly and effectively rooting throughout the LWS. This new ecological restoration approach will be a partnership of both living wood and rock flood mitigation methods, creatively seeking to restore the integrity of the Westside Road to its former popularity while repairing its crucial ecological system and creating an overall stronger solution. This study also serves as an introduction to the restoration theory of adaptive management by effectively testing our design approach on a high profile, highly volatile area of Mount Rainier National Park.",
+    "authors": [
+      "National Park Service",
+      "Jennifer Chan"
+    ],
+    "year": 2016,
+    "journal": "Abstracts with programs - Geological Society of America",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.1130/abs/2016am-288009",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "National park",
+      "Mount",
+      "Flood myth",
+      "Environmental science",
+      "Geology",
+      "Geography"
+    ],
+    "openalex_url": "https://openalex.org/W2536013840",
+    "ai_analysis": null
+  },
+  {
+    "id": "W166164123",
+    "source": "openalex",
+    "title": "Geology of the Great Smoky Mountains National Park, Tennessee and North Carolina",
+    "abstract": "The boundary between Tennessee and North Carolina is delimited for about 50 miles in midlength by the crests of the Great Smoky Mountains, which include some of the highest summits in the southeastern United States, and which culminate in Clingmans Dome (alt 6,642 ft). Ramifying spurs and foothills descend northwestward from the State line divide toward the Appalachian Valley in Tennessee, as well as southeastward toward the less regularly disposed mountains of the main part of the Blue Ridge in North Carolina. All the Great Smoky Mountains are heavily forested, the higher summits being covered by spruce and fir, and the lower slopes, by a great variety of hardwoods. Much of this forested mountain wilderness has been set aside for public benefit and enjoyment as Great Smoky Mountains National Park. For most visitors to Great Smoky Mountains National Park, prime attractions are its noble forests, its open coves set gemlike amongst them, the animals of the forests and coves, and the relics of the mountaineers who have made their homes there. Only now and then, when the visitor's trail through the forest must circuit a rough ledge of rock, can he realize that the forest and the soil on which it grows are a mere veneer—a thin cover over the ancient rocks of the mountains. In the Yosemite, the Grand Canyon, and most of our other national parks in the West, the situation is very different; there, the impact of the bedrock of the parks is overwhelming in relation to the plants and animals that live on the bedrock. The terrain of the Great Smoky Mountains, their soils, unconsolidated deposits, and details of slope sculpture tell a geologic story of the last few million years of earth history, a story dominated by the drastic fluctuations of the ice-age climate. Although the mountains themselves were not covered with glacial ice, the climate at this latitude approached glacial conditions, and the mountaintops were occasionally above tree line. Deposits of debris that resulted from the associated accelerated erosion of the hillsides during glacial intervals and the deeply weathered soils produced during the episodes of warm and humid interglacial climate are evident at many places. These climatic oscillations also controlled the flora and fauna. The complex process of adjustment of plants and animals to the prevailing climate is one of the factors that has produced their present great diversity. This latest phase of the geologic history is not further treated in this publication. Maps showing the younger deposits and interpretations based on them are included in the several recent U.S. Geological Survey Professional Papers referred to below. Our concern in this text and its accompanying map (pl. 1) is with the bedrock geology of the Great Smoky Mountains and their surroundings, and with the story of far earlier times in earth history—when there were no Great Smoky Mountains, and when the geography and the landscape were very different from those today. Because of the forest cover and the scantiness of rock outcrops, the bedrock geology of the Great Smoky Mountains is not easy to decipher, and this difficulty is compounded by the enigmatic nature of most of the rocks themselves. It thus has come about that knowledge of the geology of the mountains has lagged behind that in surrounding regions. Following pioneer investigations of Safford (1869) and of Keith (1895, 1896), little further geologic study of the mountains was made until after World War II. The present text and map summarize the results of the more recent investigations, details of which are given at much greater length in a set of U.S. Geological Survey Professional Papers (Hamilton, 1961; Hadley and Goldsmith, 1963; King, 1964; Neuman and Nelson, 1965).",
+    "authors": [
+      "Philip B. King",
+      "Robert B. Neuman",
+      "Jarvis B. Hadley"
+    ],
+    "year": 1968,
+    "journal": "USGS professional paper",
+    "cited_by_count": 110,
+    "doi": "https://doi.org/10.3133/pp587",
+    "is_oa": true,
+    "oa_url": "https://pubs.usgs.gov/pp/0587/report.pdf",
+    "concepts": [
+      "National park",
+      "Canyon",
+      "Cove",
+      "Archaeology",
+      "Foothills",
+      "San Joaquin"
+    ],
+    "openalex_url": "https://openalex.org/W166164123",
+    "ai_analysis": null
+  },
+  {
+    "id": "W2775707395",
+    "source": "openalex",
+    "title": "SOILS AND GEOMORPHOLOGY OF FIVE RECLAIMED SURFACE MINE SITES IN THE CUYAHOGA VALLEY NATIONAL PARK, OHIO",
+    "abstract": "Abandoned mine lands are common to human-altered landscapes. Despite the improvement of remediation techniques, the geomorphic and ecological function of historical abandoned mines persist as a concern to many regions. Cuyahoga Valley National Park (CVNP) is home to ~50 abandoned gravel, sand, and topsoil mines. After mining ceased, these sites were backfilled, compacted, and seeded. Following reclamation, rills and gullies appeared on some steep slopes within the sites. Additionally, reforestation efforts at these sites have not been successful. The causes of these failures are not well understood. Previous studies of coal mines have pointed toward altered chemical properties as a cause of reforestation failure. However, since the CVNP sites lack coal and associated tailings, further research is required to understand how the mining and reclamation affect erosion control and reforestation efforts. Our research is investigating the geomorphology and soil quality of five of the abandoned mine sites within CVNP relative to four reference sites with similar slope and aspect, but mature forest. We aim to (1) determine the quality of the soils within the sites in comparison to the reference locations, (2) determine if the sites are currently undergoing erosion in exceedance of the reference locations, and (3) inform future reclamation projects to assist in the creation of successful practices. We have collected ~250 soil samples from the five sites and four reference locations to analyze for grain size distribution, soil pH, concentrations of extractable Al, Ca, Fe, K, Mg, and P, and total C and N. Preliminary results indicate a marked difference in soil pH between the mined (pH 7-8) and forested reference (pH 3.6-6) sites. Measurements of infiltration capacity and bulk density are underway. Preliminary results of bulk density indicate that the density is very high (>2000 kg/m3) in the mined sites, which may be impeding plant growth and promoting overland water flow. Pressure transducers in three gullies on the mined sites indicate water flow during and following intense rainfall, and silt fences are allowing us to quantify sediment flux. Mapping of gully long profiles and cross-sections will enable us to calculate the volume of sediment removed by the gullies since reclamation occurred.",
+    "authors": [
+      "Catherine T. Ruhm",
+      "Anne J. Jefferson",
+      "Christopher B. Blackwood",
+      "Anthony J. Minerovic",
+      "Christopher E. Davis"
+    ],
+    "year": 2017,
+    "journal": "Abstracts with programs - Geological Society of America",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.1130/abs/2017am-303598",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "National park",
+      "Soil water",
+      "Surface mining",
+      "Geology",
+      "Geomorphology",
+      "Mining engineering"
+    ],
+    "openalex_url": "https://openalex.org/W2775707395",
     "ai_analysis": null
   }
 ]
