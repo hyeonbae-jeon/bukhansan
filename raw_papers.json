@@ -507781,7 +507781,68 @@
       "Natural resource"
     ],
     "openalex_url": "https://openalex.org/W2923587442",
-    "ai_analysis": null
+    "ai_analysis": {
+      "title_ko": "구역 지정 제약을 고려한 치엔장위안 국립공원 시범사업의 탐방 적합성 평가",
+      "abstract_ko": "국립공원 구역 지정은 생태계 및 문화자원 보호 요구에 따라 구역을 분류하고 탐방 이용 형태와 강도를 통제하는 통합적인 접근 방식입니다. 본 연구는 치엔장위안 국립공원 시범사업(이하 치엔장위안 국립공원, QNP)을 사례로 삼아 구역 지정 제약 하에서의 탐방 적합성 평가 체계를 탐색했습니다. 델파이법과 계층화분석법(AHP)을 결합하여 QNP 내 적합한 탐방 구역을 결정하기 위한 평가 지표 체계를 제안했습니다. 국립공원의 탐방 적합성을 나타내기 위해 선정된 속성에는 자연 탐방 자원, 경관 미관, 인문 탐방 자원, 탐방 이용 적합성, 생태환경 수용력, 사회적 여건이 포함되었습니다. 획득한 모든 데이터는 지리정보시스템(GIS) 기반에서 평가되고 종합적으로 중첩되었습니다. 이를 통해 '전혀 적합하지 않음'을 뜻하는 1등급부터 4등급(I~IV)까지의 탐방 적합성 지도를 수동으로 작성했습니다. 결과에 따르면 QNP의 탐방 적합성 수준은 올리브 형태의 분포를 보이는 경향이 있었습니다. 탐방 이용 적합성 평가 결과와 국립공원 구역의 관리 요구사항을 바탕으로, 본 연구는 6가지 유형의 탐방 이용을 식별하고 해당 탐방 구역을 위한 주된 서비스 기능과 관리 방안을 제안했습니다. 본 연구의 결과는 국립공원의 계획 및 관리와 관련된 지침을 제공할 것입니다.",
+      "summary_3lines": [
+        "국립공원 구역 지정의 제약 사항을 고려하여 탐방 적합성을 평가하고 관리 방안을 수립하는 체계를 마련하고자 함.",
+        "델파이법, AHP, GIS를 결합하여 자연 및 사회적 요소를 반영한 탐방 적합성 평가 지표 체계를 개발하고 등급별 지도를 작성함.",
+        "평가 결과를 바탕으로 6가지 탐방 이용 유형을 도출하여 구역별 맞춤형 관리 방안과 서비스 기능을 제안함."
+      ],
+      "research_purpose": "본 연구는 국립공원의 엄격한 구역 지정 제약 속에서 생태계 보호와 탐방 이용의 조화를 도모하기 위한 탐방 적합성 평가 체계를 구축하는 것을 목적으로 합니다. 자연적·인문적 자원과 생태환경 수용력을 종합적으로 고려하여 과학적인 탐방 구역 설정 및 관리 방안을 도출하고자 합니다.",
+      "key_findings": [
+        "델파이법과 AHP를 활용해 자연 자원, 경관, 수용력 등을 포함한 탐방 적합성 평가 지표 체계를 정립함.",
+        "GIS 기반의 공간 중첩 분석을 통해 국립공원 내 탐방 적합성을 4개 등급(I~IV)으로 분류한 탐방 적합성 지도를 제작함.",
+        "탐방 적합성 평가 결과와 공원 구역 관리 요구를 결합하여 6가지 유형의 탐방 이용 구역 및 맞춤형 관리 방안을 도출함."
+      ],
+      "practical_applications": [
+        "공원 구역 조정 및 탐방로 노선 선정 시 GIS 기반의 탐방 적합성 등급 지도를 활용하여 생태 훼손을 최소화할 것.",
+        "생태환경 수용력과 사회적 여건을 반영한 탐방객 총량제 및 구역별 이용 강도 통제 방안을 현장에 적용할 것.",
+        "탐방 적합성 평가 결과를 바탕으로 구역별 특성에 맞는 맞춤형 탐방 서비스 기능과 관리 지침을 수립할 것."
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "한국 국립공원 역시 용도지구(공원자연보존지구, 공원자연환경지구 등) 제도를 운영하고 있으며, 탐방 수용력 관리와 탐방로 적합성 평가가 현안 과제이므로 본 연구의 GIS 기반 평가 체계와 구역별 관리 방안을 즉시 벤치마킹할 수 있음.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "탐방로·탐방객 관리",
+        "공원계획·구역관리"
+      ],
+      "related_laws": [
+        "자연공원법 제18조",
+        "자연공원법 제23조"
+      ],
+      "field_checklist": [
+        "대상 구역의 자연·인문 탐방 자원 분포 현황을 조사했는가",
+        "생태환경 수용력 및 환경부하 한계를 파악했는가",
+        "GIS 기반의 공간 분석을 통해 탐방 적합성 등급 지도를 작성했는가",
+        "공원 용도지구별 관리 목표와 탐방 이용 유형이 부합하는지 검토했는가",
+        "구역별 탐방객 수용 한계에 따른 맞춤형 관리 및 통제 대책을 마련했는가"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "국내 국립공원의 세부 용도지구 체계 및 관련 법령 기준에 맞게 평가지표와 가중치를 조정해야 함.",
+        "현장 적용 시 지역주민의 생계 활동 및 이해관계자 의견을 충분히 수렴하여 갈등을 예방해야 함."
+      ],
+      "tags": [
+        "국립공원구역",
+        "탐방적합성",
+        "계층화분석법(AHP)",
+        "지리정보시스템(GIS)",
+        "수용력관리"
+      ],
+      "recommended_followup_research": [
+        "기후변화와 탐방객 행태 변화를 반영한 동적 탐방 수용력 산정 모델 연구",
+        "탐방 적합성 평가 결과가 지역 경제 및 생태계 보호에 미치는 장기 모니터링 연구"
+      ],
+      "ai_recommended_topics": [
+        "National Park Zoning",
+        "Recreation Suitability Assessment",
+        "GIS-based AHP Evaluation",
+        "Visitor Carrying Capacity"
+      ],
+      "analyzed_at": "2026-11-26T11:58:55Z",
+      "model": "gemini-flash-lite-latest"
+    }
   },
   {
     "id": "W7236976006",
@@ -507948,7 +508009,67 @@
       "Inflow"
     ],
     "openalex_url": "https://openalex.org/W7234648919",
-    "ai_analysis": null
+    "ai_analysis": {
+      "title_ko": "레이크 음부로 국립공원 수질 및 수문 모니터링 (2024년 4월~2025년 4월)",
+      "abstract_ko": "레이크 음부로와 루위지 강 시스템의 수질을 1년간 모니터링한 결과, 높은 탁도와 부영양화의 뚜렷한 징후가 나타났습니다. 특정 호수 지점에서는 지속적인 저산소 상태와 질소 및 인의 반복적인 급증이 확인되었습니다. 호수의 수심은 1~3.5m로 얕은 편이며, 하류 하천의 유량은 건기에 거의 제로에 가깝습니다. 유입부의 습지는 레이크 음부로-루위지 강 시스템의 생태계 기능에 중요한 역할을 하므로, 복원 노력은 유입 및 유출구 주변의 습지 지역을 겨냥해야 합니다. 장기 모니터링 캠페인은 시간에 따른 추세 추적, 수질 및 수문학적 변화 감지, 그리고 관리 개입의 효과성 평가를 위해 필수적입니다. 이 모니터링은 벨기에 플랑드르의 VLIRUOS가 자금을 지원하는 UCoBS 프로그램을 통해 음바라라 대학교와 앤트워프 대학교가 공동으로 수행했습니다. 레이크 음부로 국립공원과 남부 이싱기로 지역의 11개 주요 지점에서 월별 수질 평가가 수행되었습니다. 본 문서는 첫 해 모니터링의 주요 결과를 제시하며, 레이크 음부로 공원 당국, 지역 수자원 관리자 및 기타 이해관계자에게 결과를 공유하는 것을 목적으로 합니다.",
+      "summary_3lines": [
+        "국립공원 내 호수 및 하천 시스템의 수질과 수문학적 변화를 파악하기 위해 1년간 모니터링을 실시했습니다.",
+        "조사 결과 심각한 탁도 증가, 부영양화, 저산소 상태 및 영양염류 급증 현상이 확인되었습니다.",
+        "효과적인 공원 수자원 관리를 위해 유출입부 습지 복원과 장기적인 수질 모니터링 체계 구축이 필수적입니다."
+      ],
+      "research_purpose": "본 연구는 레이크 음부로 국립공원과 인근 하천 시스템의 1년간 수질 및 수문 변동 특성을 파악하여, 부영양화 및 탁도 유발 요인을 진단하고 향후 공원 내 수자원 보전과 습지 복원 정책의 과학적 기초 자료를 제공하는 것을 목적으로 합니다.",
+      "key_findings": [
+        "조사 대상 수계 전반에 걸쳐 높은 수준의 탁도와 부영양화 현상이 관찰되었습니다.",
+        "호수 내 특정 지점에서는 지속적인 저산소 상태와 질소·인 수치의 주기적인 급증이 발생했습니다.",
+        "건기에는 하류 하천의 유량이 거의 0에 가까워지며, 상·하류 유입부 습지가 수계 생태계 유지에 핵심적인 역할을 하는 것으로 나타났습니다."
+      ],
+      "practical_applications": [
+        "공원 내 수계로 유입되는 오염물질 저감을 위해 상·하류 유입부 습지 구역을 우선적으로 복원합니다.",
+        "수질 악화 및 영양염류 급증 지점을 대상으로 정기적인 수질 및 용존산소 모니터링 체계를 상시 운영합니다.",
+        "건기 유량 감소에 대응하여 하천유지용수 확보 및 수생태계 건전성 유지 대책을 수립합니다."
+      ],
+      "korea_np_applicability_score": 3,
+      "korea_np_applicability_reason": "한국 국립공원 내 호소 및 하천 생태계(예: 주왕산 주산지, 소백산·지리산 계곡부 등)의 수질 관리 및 습지 복원 사업에 참고할 수 있으나, 지리적·기후적 환경의 차이가 있어 직접적인 적용보다는 모니터링 방법론 벤치마킹에 적합합니다.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "환경 모니터링",
+        "자원보전·복원"
+      ],
+      "related_laws": [
+        "자연공원법 제2조",
+        "야생생물 보호 및 관리에 관한 법률 제4조"
+      ],
+      "field_checklist": [
+        "공원 내 주요 호소 및 하천의 월별 수온, pH, 용존산소(DO) 측정 여부 확인",
+        "건기 시 하천 유량 감소 구간 및 고갈 위험 지역 파악",
+        "유입부 및 유출부 주변 습지의 훼손 상태 및 식생 분포 조사",
+        "질소, 인 등 영양염류 수치 급증 현상 발생원 추적",
+        "습지 복원 사업 시행 전후의 수질 정화 효과 모니터링 계획 수립"
+      ],
+      "practical_utility_score": 3,
+      "cautions": [
+        "아프리카 사바나 지역의 생태 환경을 기반으로 하므로 국내 산악형 및 도심형 국립공원 특성에 맞춰 조정이 필요합니다.",
+        "장기 예산이 수반되는 수질 모니터링의 지속 가능성을 고려해야 합니다."
+      ],
+      "tags": [
+        "수질모니터링",
+        "부영양화",
+        "습지복원",
+        "하천유량",
+        "국립공원수자원관리"
+      ],
+      "recommended_followup_research": [
+        "습지 복원 전후에 따른 수질 정화 효율성 평가 연구",
+        "기후변화에 따른 국립공원 내 소규모 호소의 수위 및 용존산소 변동 연구"
+      ],
+      "ai_recommended_topics": [
+        "Lake water quality monitoring national park",
+        "Wetland restoration eutrophication management"
+      ],
+      "analyzed_at": "2026-11-26T11:58:00Z",
+      "model": "gemini-flash-lite-latest"
+    }
   },
   {
     "id": "W7234657264",
@@ -507980,7 +508101,68 @@
       "Bathymetry"
     ],
     "openalex_url": "https://openalex.org/W7234657264",
-    "ai_analysis": null
+    "ai_analysis": {
+      "title_ko": "레이크 음부로 국립공원 수질 및 수문학적 모니터링 (2024년 4월 ~ 2025년 4월)",
+      "abstract_ko": "초록: 동아프리카의 습지 생태계는 기후 변동성, 토지 이용 변화, 영양염류 유입으로 인해 압박을 받고 있으나, 장기적인 수질 및 수문학적 데이터는 여전히 부족한 실정이다. 본 연구는 우간다 서부에 위치한 레이크 음부로 국립공원의 핵심 사바나-습지 접경 지역인 레이크 음부로와 르위지강을 대상으로 2024년 4부터 2025년 4월까지 1년간 매월 실시한 모니터링 결과를 제시한다. 수온, 용존산소, pH, 총용존무기질소, 인산염, 유속 등 물리화학적 매개변수를 측정하기 위해 11개 지점에서 시료를 채취했다. 추가적으로 수압 로거와 소나 측정을 활용하여 수심 변화를 재구성하고 호수의 수심도를 제작했다. 결과는 강수량과 연관된 명확한 계절적 패턴을 보여주었으며, 우기 이후 수온과 유속이 증가했다. 상류 지점은 높은 유속과 산소 농도를 보인 반면, 하류 지점은 지속적으로 낮은 용존산소(자주 생태적 기준치인 40% 미만)를 기록하여 저산소증에 취약함을 나타냈다. 레이크 음부로 내에서 총용존무기질소와 용존산소의 공간적 변동성은 특히 지점 4에서 국지적인 부영양화 가능성을 드러냈다. 인산염 농도는 부영양화 임계값 아래를 유지했으나, 유입부 근처에서는 일시적인 최고치가 관찰되었다. 수심 측량 프로필은 완만한 경사의 분지 내에 열적 성층화와 영양염류 체류에 영향을 미칠 수 있는 깊은 함몰부를 보여주었다. 이러한 연구 결과는 레이크 음부로-르위지강 시스템에 대한 가치 있는 생태학적 기준선을 제공하며, 지속적인 환경 변화 속에서 습지 회복력을 관리하기 위한 통합 수질 및 수문학적 모니터링의 중요성을 강조한다.",
+      "summary_3lines": [
+        "동아프리카 레이크 음부로 국립공원의 습지 생태계를 대상으로 1년간 수질과 수문학적 변화를 모니터링하여 환경 변화에 따른 관리 기준선을 마련하고자 하였다.",
+        "현장 조사를 통해 수온, 용존산소, 유속 등의 물리화학적 특성과 수심 변화를 분석한 결과, 계절적 강수와 유입부에 따른 저산소증 및 부영양화 취약성을 확인했다.",
+        "습지 생태계의 회복력을 높이기 위해 기후 변동과 영양염류 유입을 고려한 통합적인 수질 및 수문 모니터링 체계를 현장에 구축해야 한다."
+      ],
+      "research_purpose": "본 연구는 기후 변동과 토지 이용 변화로 압박을 받는 사바나 습지 생태계의 수질 및 수문학적 특성을 파악하기 위해 수행되었다. 특히 레이크 음부로 국립공원 내 주요 수계의 물리화학적 인자와 수심 변화를 장기적으로 추적하여, 국지적 부영양화와 저산소증 취약 구간을 식별하고 통합 관리의 기초 자료를 제공하는 것을 목적으로 한다.",
+      "key_findings": [
+        "강수량 변화에 따라 수온과 유속이 뚜렷한 계절적 변동 패턴을 보임",
+        "하류 지점은 용존산소가 생태적 기준치(40%) 이하로 떨어지는 저산소증 취약성을 지속적으로 나타냄",
+        "특정 유입부(지점 4 등)에서 총용존무기질소와 인산염의 일시적 상승이 관찰되어 국지적 부영양화 가능성이 확인됨"
+      ],
+      "practical_applications": [
+        "국립공원 내 수계 생태계 건강성 평가 시 용존산소 저하가 우려되는 하류 및 정체 구간에 대한 상시 모니터링 체계를 구축한다.",
+        "농경지나 상류 유입부 주변으로 영양염류 유입을 차단하기 위한 저어류 완충지대나 비점오염 저감 시설을 설치한다.",
+        "수심 측량 데이터를 활용하여 호소 및 습지 내 성층 현상과 오염물질 체류 구간을 파악하고 맞춤형 복원 계획을 수립한다."
+      ],
+      "korea_np_applicability_score": 3,
+      "korea_np_applicability_reason": "한국 국립공원 내 주요 호소, 습지, 저수지(예: 우포늪, 주왕산 주산지 등)의 수질 관리 및 생태계 건강성 평가에 직접 적용할 수 있으나, 대상지가 사바나 습지라는 점에서 국내 하천·호소 환경과 일부 차이가 있음.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "환경 모니터링"
+      ],
+      "related_laws": [
+        "자연공원법 제23조",
+        "야생생물 보호 및 관리에 관한 법률 제4조"
+      ],
+      "field_checklist": [
+        "공원 내 주요 하천 및 호소의 월별 용존산소(DO) 농도가 40% 이상 유지되는지 확인한다.",
+        "상류 유입부 및 하류 정체 구역의 수온 및 유속 변화를 정기적으로 측정한다.",
+        "총용존무기질소 및 인산염 등 영양염류 농도 급증 여부를 모니터링한다.",
+        "수심 측정을 통해 호소 내 깊은 함몰부나 성층 형성 구간을 파악했는지 점검한다.",
+        "강수기 전후로 비점오염원 유입에 따른 수질 악화 구간을 식별한다."
+      ],
+      "practical_utility_score": 4,
+      "cautions": [
+        "현장 모니터링은 계절적 강수 패턴(우기·건기)에 영향을 받으므로 지속적인 인력과 장비 투입 계획이 필요하다.",
+        "수질 측정 지점 선정 시 국지적 오염원과 지형적 특성(수심, 유속)을 충분히 고려해야 한다."
+      ],
+      "tags": [
+        "수질모니터링",
+        "습지생태계",
+        "용존산소",
+        "부영양화",
+        "수심측량"
+      ],
+      "recommended_followup_research": [
+        "국립공원 내 주요 습지 및 호소의 저산소증 발생 원인과 수생생물 영향 분석 연구",
+        "기후변화에 따른 강수 패턴 변화가 공원 내 수계 영양염류 유입에 미치는 영향 평가"
+      ],
+      "ai_recommended_topics": [
+        "Wetland water quality monitoring",
+        "Lake hypoxia and eutrophication",
+        "Savannah wetland hydrology",
+        "Bathymetric survey in National Parks"
+      ],
+      "analyzed_at": "2026-11-26T11:58:27Z",
+      "model": "gemini-flash-lite-latest"
+    }
   },
   {
     "id": "W2315352565",
@@ -508091,6 +508273,287 @@
       "Mining engineering"
     ],
     "openalex_url": "https://openalex.org/W2775707395",
+    "ai_analysis": null
+  },
+  {
+    "id": "W2979665397",
+    "source": "openalex",
+    "title": "Economic Valuation of Species Diversity: The Case of the Bukhansan National Park",
+    "abstract": "본 연구의 목적은 북한산국립공원의 종다양성 가치를 추정하는 것이다. 이를 위해 선택실험법을 이용하였으며, 종다양성에 관한 속성은 멸종위기종을 제외한 자생종(2,000종, 2,200종, 2,380종, 2,600종, 2,800종), 멸종위기종(10종, 12종, 14종, 16종, 18종), 외래종(65종, 70종, 74종, 80종, 85종), 그리고 가구당 부담금(28,000원, 30,000원, 32,000원, 34,000원, 36,000원)으로 구분하였다. 자료는 17개 광역시·도의 국민들을 대상으로 인터넷 조사를 통하여수집하였다. 조건부로짓모형을 추정한 결과, 종과 관련한 속성과 부담금은 모두 통계적으로 유의하였으며, 자생종과 멸종위기종의 경우 추정계수가 양(+)으로, 외래종과 부담금의 추정계수는 음(–)으로 나타났다. 한계지불의사금액은 자생종(멸종위기종 제외)의 경우 6.29원, 멸종위기종의 경우 1,166.57원, 외래종의 경우 -421.54원으로 나타났다. 본 연구결과는 국립공원의 종다양성 보존 및 관리 정책 수립을 위한 기초자료로 사용될 수 있을 것으로 판단된다.",
+    "authors": [
+      "정혜경",
+      "장진",
+      "Taekyun Kim",
+      "심규원"
+    ],
+    "year": 2019,
+    "journal": "The Journal of Korean institute of Forest Recreation",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.34272/forest.2019.23.3.001",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.34272/forest.2019.23.3.001",
+    "concepts": [
+      "National park",
+      "Valuation (finance)",
+      "Geography",
+      "Diversity (politics)",
+      "Ecology",
+      "Business"
+    ],
+    "openalex_url": "https://openalex.org/W2979665397",
+    "ai_analysis": {
+      "title_ko": "종다양성의 경제적 가치 추정: 북한산국립공원을 사례로",
+      "abstract_ko": "본 연구의 목적은 북한산국립공원의 종다양성 가치를 추정하는 것이다. 이를 위해 선택실험법을 이용하였으며, 종다양성에 관한 속성은 멸종위기종을 제외한 자생종, 멸종위기종, 외래종, 그리고 가구당 부담금으로 구분하였다. 자료는 17개 광역시·도의 국민들을 대상으로 인터넷 조사를 통하여 수집하였다. 조건부로짓모형을 추정한 결과, 종과 관련한 속성과 부담금은 모두 통계적으로 유의하였으며, 자생종과 멸종위기종의 경우 추정계수가 양(+)으로, 외래종과 부담금의 추정계수는 음(–)으로 나타났다. 한계지불의사금액은 자생종(멸종위기종 제외)의 경우 6.29원, 멸종위기종의 경우 1,166.57원, 외래종의 경우 -421.54원으로 나타났다. 본 연구결과는 국립공원의 종다양성 보존 및 관리 정책 수립을 위한 기초자료로 사용될 수 있을 것으로 판단된다.",
+      "summary_3lines": [
+        "본 연구는 선택실험법을 활용하여 북한산국립공원의 종다양성 보존에 대한 국민들의 경제적 가치와 지불의사금액을 추정하고자 하였다.",
+        "분석 결과, 국민들은 자생종과 멸종위기종의 증가에 대해 양(+)의 가치를 부여한 반면, 외래종의 표기나 증가에 대해서는 음(-)의 효용을 나타냈다.",
+        "도출된 종다양성 가치 추정 결과는 향후 국립공원 생태계 복원 사업 및 보존 정책 수립 시 경제적 타당성 평가 기초자료로 활용될 수 있다."
+      ],
+      "research_purpose": "본 연구는 북한산국립공원을 대상으로 선택실험법을 적용하여 자생종, 멸종위기종, 외래종 등 생물다양성 구성 요소별 경제적 가치를 정량적으로 추정하는 것을 목적으로 한다. 이를 통해 공원 관리 정책의 편익을 경제적 가치로 환산하여 생태계 보존 예산 편성 및 정책 수립의 객관적 근거를 제공하고자 한다.",
+      "key_findings": [
+        "자생종(멸종위기종 제외) 보존에 대한 한계지불의사금액은 1종당 약 6.29원으로 나타났다.",
+        "멸종위기종 1종 추가 보존에 대한 국민들의 지불의사금액은 약 1,166.57원으로 자생종 대비 매우 높게 나타났다.",
+        "외래종의 유입 및 증가에 대해서는 국민들이 뚜렷한 거부감(약 -421.54원)을 보이며 부정적 효용을 나타냈다."
+      ],
+      "practical_applications": [
+        "멸종위기종 복원 사업 및 외래생물 퇴치 사업의 예산 편성 시 경제적 타당성 및 편익 산정 근거로 활용한다.",
+        "국민을 대상으로 국립공원 생태계 보전 기금 모금 및 자발적 후원 캠페인 기획 시 종다양성 가치 인식 홍보 자료로 쓴다.",
+        "탐방객 및 일반 국민을 대상으로 생태계 건강성 회복(외래종 제거, 자생종 복원) 정책에 대한 수용성을 높이는 커뮤니케이션 전략에 반영한다."
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "실제 국내 북한산국립공원을 대상으로 수행된 연구이며, 전국의 국립공원 생태계 보전 및 복원 사업, 탐방객 관리 정책의 경제적 편익 산정에 직접 적용할 수 있기 때문이다.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "자원보전·복원",
+        "관광·경제 정책"
+      ],
+      "related_laws": [
+        "자연공원법 제18조",
+        "야생생물 보호 및 관리에 관한 법률 제8조"
+      ],
+      "field_checklist": [
+        "공원 내 자생종 및 멸종위기종 서식 현황 변화 모니터링 결과 확보 여부",
+        "공원 내 외래생물(식물·동물) 분포 현황 및 제거 실적 기록 여부",
+        "생태계 복원 및 외래종 퇴치 사업 소요 예산과 기대 효과 분석 여부",
+        "탐방객 및 지역 주민 대상 생태계 보전 정책 인식 조사 계획 수립 여부",
+        "생태계 서비스 가치 평가 결과를 활용한 정책 보고서 작성 여부"
+      ],
+      "practical_utility_score": 4,
+      "cautions": [
+        "설문 기반의 조건부가치측정법 및 선택실험법 결과는 응답자의 주관적 인식이 반영되므로 실제 예산 집행 시 타당성 검증이 추가로 필요하다.",
+        "지불의사금액은 물가 상승률이나 경제 상황 변화에 따라 변동될 수 있으므로 시의성 있는 재평가가 고려되어야 한다."
+      ],
+      "tags": [
+        "종다양성",
+        "선택실험법",
+        "경제적가치",
+        "북한산국립공원",
+        "멸종위기종"
+      ],
+      "recommended_followup_research": [
+        "타 국립공원(지리산, 설악산 등)의 특성에 따른 종다양성 경제적 가치 비교 연구",
+        "기후변화에 따른 생물다양성 손실 비용 및 보전 정책의 비용-편익 분석 연구"
+      ],
+      "ai_recommended_topics": [
+        "선택실험법 국립공원",
+        "생물다양성 경제적 가치평가",
+        "멸종위기종 복원 편익산정"
+      ],
+      "analyzed_at": "2026-11-26T11:59:05Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W2907013191",
+    "source": "openalex",
+    "title": "Gyeongju National Park Management Plan Based on Economic Valuation",
+    "abstract": "국내 유일의 사적형 국립공원인 경주국립공원은 2008년에 경주시로부터 국립공원관리공단으로 관리체계가 전환되었다. 보다 엄정한 자연자원보전과 지속가능한 이용을 추구하기 위해 새로운 관리정책을 수립하고 실행해야 하는 시점이며, 경주국립공원의 경제적 가치는 그와 관련되는 논의과정에서 반드시 참고되어야 하는 사항이다. 본 연구 에서는 환경자원의 가치평가에 널리 활용되고 있는 가상가치평가법을 활용하여 경주국립공원의 경제적 가치를 평가하였다. 2008년 7월 6일부터 2008년 10월 19일에 걸쳐 경주국립공원의 8개지구에서 탐방객 설문조사를 진행하였으며, 수집된 자료는 Turnbull 분포무관모형을 활용하여 분석하였다. 그 결과 경주국립공원의 연간이용가치는 431.48억원, 연간보존가치 2,188.16억원, 연간총가치는 2,619.64억원으로 추정되었다.",
+    "authors": [
+      "TI Tongil Kim"
+    ],
+    "year": 2009,
+    "journal": "The Journal of Korean institute of Forest Recreation",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.34272/forest.2009.13.1.002",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.34272/forest.2009.13.1.002",
+    "concepts": [
+      "National park",
+      "Valuation (finance)",
+      "Plan (archaeology)",
+      "Business",
+      "Environmental planning",
+      "Geography"
+    ],
+    "openalex_url": "https://openalex.org/W2907013191",
+    "ai_analysis": null
+  },
+  {
+    "id": "W2800707571",
+    "source": "openalex",
+    "title": "A study on Economic Value of National Park based on Contingent Valuation Methods - Case of 20 National Parks -",
+    "abstract": "본 연구는 환경자원의 경제적 가치평가방법 중 가장 널리 적용되고 있는 가상가치평가법(contingent valuation method; CVM)을 적용하여 우리나라 20개 국립공원의 경제적 가치를 추정하였다. 그 결과 보존가치는 약 92조 5천억 원, 이용가치는 약 10조 9천억 원, 그리고 총 경제적 가치는 약 103조 4천억 원으로 평가되었다. 공원별 경제적 가치는 북한산 약 9조 2천억 원으로 가장 높게 나타났으며, 지리산 약 8조 2천억 원, 설악산 약 7조 7천억 원 순으로 나타났다. 그리고 연간 이용가치는 북한산(약 1,153억 원), 설악산(약 755억 원), 한려해상(약 703억 원) 순으로 나타났으며, 연간 보존가치는 지리산(약 3,358억 원)과 북한산(약 3,244억 원)이가장 높게 평가되었다.",
+    "authors": [
+      "심규원",
+      "이숙향",
+      "권헌교"
+    ],
+    "year": 2013,
+    "journal": "The Journal of Korean institute of Forest Recreation",
+    "cited_by_count": 3,
+    "doi": "https://doi.org/10.34272/forest.2013.17.4.004",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.34272/forest.2013.17.4.004",
+    "concepts": [
+      "Contingent valuation",
+      "National park",
+      "Total economic value",
+      "Valuation (finance)",
+      "Value (mathematics)",
+      "Economics"
+    ],
+    "openalex_url": "https://openalex.org/W2800707571",
+    "ai_analysis": null
+  },
+  {
+    "id": "W7233700809",
+    "source": "openalex",
+    "title": "Forest economic valuation of ecosystem services in Katon-Karagay National Park",
+    "abstract": "Forest resource management is increasingly shifting from a timber-oriented paradigm towards the comprehensive valuation of ecosystem services. However, soft-leaved forests and shrub communities within Kazakhstan's protected areas continue to be regarded primarily as low-value fuelwood resources, and their total economic value has not yet been quantified. This study develops and applies a transparent and reproducible framework for assessing the economic value of these forest ecosystems within Katon-Karagay National Park (total area: 116 300 ha) based on the total economic value (TEV) concept, which distinguishes the capitalised value of timber growing stock from the annual flow of ecosystem services. The analysis utilised the 2024 forest inventory database together with market indicators for the first quarter of 2025. The total capital value of the timber growing stock was estimated at KZT 14.54 billion (approximately USD 30.6 million), while the annual value of non-timber forest products amounted to KZT 429.2 million (approximately USD 0.90 million). The annual ecosystem service flow was estimated at approximately KZT 3.17 billion (approximately USD 6.67 million), equivalent to about USD 57 ha−1·yr−1, with climate regulation accounting for 94.5% of the total value. A comparative cost-benefit analysis based on net present value (4% discount rate) demonstrated that forest conservation combined with sustainable non-timber resource use generates economic returns 53-101 times greater than fuelwood harvesting, while the annual ecosystem service flow offsets the capital value of the timber stock within approximately 6 years. These findings provide strong evidence for revising the classification of so-called \"low-value\" forest stands within Kazakhstan's natural capital accounting framework.",
+    "authors": [
+      "Ye. Kairatuly",
+      "Талгат Кертешев",
+      "Bulkajyr T. Mambetov",
+      "Курманкуль Абаева",
+      "Daniyar Dosmanbetov"
+    ],
+    "year": 2026,
+    "journal": "Brazilian Journal of Biology",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.1590/1519-6984.312217",
+    "is_oa": true,
+    "oa_url": "https://www.scielo.br/j/bjb/a/LSBPPPcJcjhY569ZztS59hS/?lang=en&format=pdf",
+    "concepts": [
+      "Total economic value",
+      "Ecosystem services",
+      "Natural capital",
+      "Valuation (finance)",
+      "Ecosystem valuation",
+      "National park"
+    ],
+    "openalex_url": "https://openalex.org/W7233700809",
+    "ai_analysis": {
+      "title_ko": "카톤-카라가이 국립공원의 생태계 서비스 산림 경제 가치 평가",
+      "abstract_ko": "산림 자원 관리가 기존의 목재 중심 패러다임에서 생태계 서비스의 종합적 가치 평가로 점차 전환되고 있다. 그러나 카자흐스탄 보호구역 내의 활엽수림과 관목 군락은 여전히 저가치의 땔감 자원으로만 간주되고 있으며, 그 총경제적 가치는 아직 정량화되지 않았다. 본 연구는 총경제적 가치(TEV) 개념을 바탕으로 카톤-카라가이 국립공원(총면적 116,300ha) 내 산림 생태계의 경제적 가치를 평가하기 위한 투명하고 재현 가능한 프레임워크를 개발하고 적용하였다. 분석에는 2024년 산림 자원 조사 데이터베이스와 2025년 1분기 시장 지표가 활용되었다. 목재 축적량의 총 자본 가치는 145억 4,000만 텡게(약 3,060만 달러)로 추정되었으며, 비목재 산림 산물의 연간 가치는 4억 2,920만 텡게(약 90만 달러)에 달했다. 연간 생태계 서비스 흐름은 약 31억 7,000만 텡게(약 667만 달러, 헥타르당 연간 약 57달러)로 추정되었으며, 기후 조절 기능이 전체 가치의 94.5%를 차지했다. 순현재가치(4% 할인율 적용)를 기준으로 한 비교 비용-편익 분석 결과, 산림 보전과 지속 가능한 비목재 자원 이용을 결합할 경우 땔감 채취보다 53~101배 더 높은 경제적 수익이 발생하는 것으로 나타났으며, 연간 생태계 서비스 흐름은 약 6년 만에 목재 자본 가치를 상쇄하는 것으로 확인됐다. 이러한 결과는 카자흐스탄의 자연자본 회계 체계 내에서 소위 '저가치' 산림 군락의 분류를 재검토해야 하는 강력한 근거를 제공한다.",
+      "summary_3lines": [
+        "카자흐스탄 국립공원의 활엽수림을 대상으로 총경제적 가치(TEV) 개념을 적용하여 목재와 생태계 서비스의 경제적 가치를 정량화함",
+        "산림의 기후 조절 등 생태계 서비스 가치가 단순 목재 가치를 크게 압도하며, 보전 중심 이용이 땔감 채취보다 50배 이상 경제적 이익이 큼을 입증함",
+        "국립공원 내 저가치 산림 자원의 개념을 단순 벌목 대상에서 기후변화 대응 및 생태계 서비스 중심의 자연자본으로 재정립해야 함"
+      ],
+      "research_purpose": "본 연구는 카자흐스탄 카톤-카라가이 국립공원을 대상으로 저평가된 활엽수림 및 관목 군락의 총경제적 가치(TEV)를 산정하고, 단순 목재 채취와 생태계 서비스 보전·이용 간의 경제적 효율성을 비교하여 보호구역 내 산림 자원 관리 정책의 전환 근거를 마련하고자 함.",
+      "key_findings": [
+        "목재 축적량의 총 자본 가치는 약 3,060만 달러이며, 연간 비목재 산림 산물 가치는 약 90만 달러로 나타남",
+        "연간 생태계 서비스 가치는 헥타르당 연간 약 57달러이며, 이 중 기후 조절 기능이 94.5%를 차지하여 가장 비중이 큼",
+        "산림 보전 및 지속 가능한 비목재 이용은 단순 땔감 채취 대비 53~101배 높은 경제적 수익을 창출하며, 약 6년 내에 목재 자본 가치를 상쇄함"
+      ],
+      "practical_applications": [
+        "국립공원 내 단순 산림 자원(활엽수림 등)을 목재 생산 관점이 아닌 탄소 흡수 및 기후 조절 등 생태계 서비스 자산으로 재분류하여 관리",
+        "국립공원 자원의 경제적 가치 평가(TEV) 방법론을 도입하여 공원 생태계 복원 및 보전 사업의 비용-편익 분석에 활용",
+        "지역 주민과 연계한 비목재 산림 산물의 지속 가능한 이용 방안 및 생태계 서비스 기반의 지역사회 보상 체계 수립"
+      ],
+      "korea_np_applicability_score": 4,
+      "korea_np_applicability_reason": "한국 국립공원 역시 산림 생태계가 공원 면적의 대부분을 차지하며, 탄소 흡수원 유지와 기후변화 대응, 생태계 서비스 평가의 필요성이 커지고 있어 본 연구의 경제적 가치 평가 프레임워크를 벤치마킹하기에 적합함.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "자원보전·복원",
+        "관광·경제 정책"
+      ],
+      "related_laws": [
+        "자연공원법 제18조(공원구역의 지정)",
+        "산림자원의 조성 및 관리에 관한 법률 제19조(산림자원의 조사)"
+      ],
+      "field_checklist": [
+        "공원 내 산림 생태계(수종별 면적 및 축적량) 최신 인벤토리 현황 확인",
+        "기후 조절 및 탄소 흡수 등 주요 생태계 서비스 항목별 정량화 지표 검토",
+        "비목재 산림 산물의 지역사회 활용 실태 및 경제적 가치 조사",
+        "산림 훼손(벌채·채취)에 따른 기회비용과 보전 시 편익 비교 분석",
+        "공원 관리 계획 내 자연자본 가치 반영 여부 점검"
+      ],
+      "practical_utility_score": 4,
+      "cautions": [
+        "국가별 시장 지표와 화폐 단위(텡게, 달러 등)가 다르므로 국내 적용 시 한국형 경제성 평가 지표로 보정 필요",
+        "기후 조절 등 생태계 서비스 가치 산정 시 학술적 가정과 할인율(4%) 적용에 따른 변동성 고려"
+      ],
+      "tags": [
+        "총경제적가치",
+        "생태계서비스",
+        "산림경제",
+        "기후조절",
+        "자연자본회계"
+      ],
+      "recommended_followup_research": [
+        "한국 국립공원 산림 생태계의 탄소 흡수 가치 및 총경제적 가치(TEV) 산정 연구",
+        "보호구역 내 산림 보전과 지역사회 이용 간의 최적 비용-편익 모델 개발"
+      ],
+      "ai_recommended_topics": [
+        "Total Economic Value forest ecosystem services National Park",
+        "Forest carbon sequestration economic valuation protected areas"
+      ],
+      "analyzed_at": "2026-11-26T11:58:13Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W3208073787",
+    "source": "openalex",
+    "title": "MONITORING NOVEL TOXIGENIC CYANOBACTERIA IN ZION NATIONAL PARK",
+    "abstract": "Toxigenic cyanobacteria were first identified in Zion National Park in July 2020. These cyanobacteria form benthic mats in the Virgin River and release cyanotoxins including anatoxin-a, cylindrospermopsin, and nodularin. These toxins may be hazardous to human and animal health and have proven a major management concern for popular in-water park activities. Benthic cyanobacteria have received limited attention in the literature however, with the Virgin River only the second water body in the United States to have identified toxigenic benthic species. Working under the Scientists in the Parks Fellows program, I created an expanded monitoring program that collected water quality data, cyanobacteria coverage percent, and two different toxin concentration measurements on a weekly or bi-weekly basis. Citizen science outreach was also developed to better understand the historic presence of benthic mats. Resulting data was used to examine seasonal and temporal trends in cyanobacteria distribution and toxin production. Cyanobacteria mats were found to be most prolific in warm, sunny conditions with low river turbidity. Mat coverage and cyanotoxin production spiked in summer months and decreased significantly in winter. A high flow event temporarily reduced coverage percent, but it is predicted that successive events are required to maintain cyanobacteria reduction. These findings were used to update park monitoring strategy and recreational advisories. Ongoing research on benthic cyanobacteria is needed, particularly as their population increases in tandem with warming climate and reduced monsoonal floods.",
+    "authors": [
+      "Hannah M. Bonner"
+    ],
+    "year": 2021,
+    "journal": "Abstracts with programs - Geological Society of America",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.1130/abs/2021am-365453",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Cyanobacteria",
+      "National park",
+      "Geography",
+      "Archaeology",
+      "Geology",
+      "Paleontology"
+    ],
+    "openalex_url": "https://openalex.org/W3208073787",
+    "ai_analysis": null
+  },
+  {
+    "id": "W2963818579",
+    "source": "openalex",
+    "title": "SCIENCE-CITIZENSHIP, TRAINING AND ENCOURAGEMENT OF VOLUNTEERING IN BRAZILIAN NATIONAL PARKS",
+    "abstract": "The society around conservation units (UC) has difficulty accessing education. This condition hinders the critical capacity of these populations and contributes to alienation with respect to the patrimonial value of the cultural and environmental base. These communities are, in general, settlements that have a lower degree of degradation and human occupation and are social groups that can contribute with government agents and civil society for the protection and management of nature. Community-based surveys and monitoring are notable for the importance of results related to natural resource management and conservation, as well as representing desired and effective interactions between environmental managers, researchers, and the lay public. The term \"Science-citizen\", which describes partnerships between scientists and lay volunteers, has the potential to participate effectively in collecting and/or analyzing scientific data when applied to public interest topics. Based on this perspective, the Citizen Conscience program, a partnership between the university, NGO and ICMBIO, with the support of CNPq and Fapesp, was developed with the objective of contributing to the training of people, especially residents of the national parks (PN), to work as a citizen-scientist and stimulating volunteerism. Three courses were carried out, from the point of view of the science-citizen, aiming to stimulate the scientific formation, the engagement in socioenvironmental activities and the improvement of the PN's natural spaces. Each course has 40 hours of theoretical-practical activities, taught by researchers-specialists in the respective areas and a further 40 hours of intervention activities in the PN or surroundings. The first course focused on scientific training provides tools for bird monitoring, based on fixed point, path and scanning methods. The second course is based on the recovery of natural areas belonging to the PN. It offers studies and practices of ecological restoration of abandoned trails of the park, aiming the restoration of the native vegetation. The third course focuses on the theoretical-methodological training for the construction of socio-educational projects necessary for the development of ecotourism in the PNs. The three courses were conducted between July/2018 and March/2019. Among the obtained results are: a) participation of 88 subjects distributed in the 3 courses, being the majority of residents of the PN; b) scientific training of 22 subjects involved who have appropriated the methods of observation and characterization of the birds, encouraging the recognition of some species of the place and characteristics of conservation of the species; c) rehabilitation and construction of track areas, restored through the nucleation technique totaling 40.51 m2 and construction of a new trail of 409.5 m2 by the 33 students of the second course; and d) elaboration of five socio-environmental intervention projects by the 33 students of the third year, involving topics such as: inclusion of visitors with hearing impairment, Environmental Education in the surrounding schools by means of the rescue of the history of the PN, improvement of the signs of environmental awareness of the visitors, elaboration of products of educommunication to divulge educational activities in the PN, socio-political articulation making possible the visitation of the church and historical center of one of the headquarters of the PN.",
+    "authors": [
+      "Nijima Novello Rumenos",
+      "María de Lourdes Spazziani"
+    ],
+    "year": 2019,
+    "journal": "EDULEARN proceedings",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.21125/edulearn.2019.1082",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Citizenship",
+      "Training (meteorology)",
+      "Library science",
+      "Political science",
+      "Citizenship education",
+      "Sociology"
+    ],
+    "openalex_url": "https://openalex.org/W2963818579",
     "ai_analysis": null
   }
 ]

@@ -112,13 +112,13 @@
     "national park air quality monitoring": 5,
     "national park water quality monitoring": 5,
     "national park soil erosion control": 5,
-    "national park economic valuation": 4,
-    "national park community engagement": 4,
-    "national park drone remote sensing": 4,
-    "national park citizen science monitoring": 4,
-    "national park wetland management": 4,
-    "national park landscape connectivity corridor": 4,
+    "national park economic valuation": 5,
+    "national park community engagement": 5,
+    "national park drone remote sensing": 5,
+    "national park citizen science monitoring": 5,
+    "national park wetland management": 5,
+    "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 4
   },
-  "updated_at": "2026-11-25T12:09:36.304153"
+  "updated_at": "2026-11-26T11:57:42.434654"
 }
