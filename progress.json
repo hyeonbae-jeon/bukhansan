@@ -68,11 +68,11 @@
     "national park visitor management": 5,
     "national park ecosystem monitoring": 5,
     "national park carrying capacity": 5,
-    "national park accessibility disability": 4,
-    "national park volunteer program": 4,
-    "national park noise light pollution": 4,
-    "Gayasan": 4,
-    "Gyeongju": 4,
+    "national park accessibility disability": 5,
+    "national park volunteer program": 5,
+    "national park noise light pollution": 5,
+    "Gayasan": 5,
+    "Gyeongju": 5,
     "Gyeryongsan": 4,
     "Naejangsan": 4,
     "Deogyusan": 4,
@@ -118,7 +118,7 @@
     "national park citizen science monitoring": 5,
     "national park wetland management": 5,
     "national park landscape connectivity corridor": 5,
-    "national park disaster risk management": 4
+    "national park disaster risk management": 5
   },
-  "updated_at": "2026-11-26T11:57:42.434654"
+  "updated_at": "2026-11-27T11:50:52.945830"
 }
