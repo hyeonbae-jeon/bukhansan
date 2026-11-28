@@ -73,11 +73,11 @@
     "national park noise light pollution": 5,
     "Gayasan": 5,
     "Gyeongju": 5,
-    "Gyeryongsan": 4,
-    "Naejangsan": 4,
-    "Deogyusan": 4,
-    "Mudeungsan": 4,
-    "Bukhansan": 4,
+    "Gyeryongsan": 5,
+    "Naejangsan": 5,
+    "Deogyusan": 5,
+    "Mudeungsan": 5,
+    "Bukhansan": 5,
     "Seoraksan": 4,
     "Sobaeksan": 4,
     "Songnisan": 4,
@@ -120,5 +120,5 @@
     "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 5
   },
-  "updated_at": "2026-11-27T11:50:52.945830"
+  "updated_at": "2026-11-28T11:25:41.605810"
 }

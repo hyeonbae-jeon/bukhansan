@@ -1,16 +1,16 @@
 {
   "meta": {
-    "total": 5795,
-    "analyzed": 5746,
+    "total": 5823,
+    "analyzed": 5775,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3564,
+    "high_applicability_count": 3592,
     "score_distribution": {
       "1": 91,
       "2": 398,
-      "3": 1692,
-      "4": 2374,
-      "5": 1190
+      "3": 1693,
+      "4": 2377,
+      "5": 1215
     },
     "year_distribution": {
       "1895": 1,
@@ -62,42 +62,42 @@
       "2005": 106,
       "2006": 112,
       "2007": 119,
-      "2008": 154,
-      "2009": 152,
-      "2010": 165,
+      "2008": 155,
+      "2009": 154,
+      "2010": 166,
       "2011": 189,
-      "2012": 206,
-      "2013": 248,
-      "2014": 244,
-      "2015": 229,
-      "2016": 249,
-      "2017": 225,
-      "2018": 223,
-      "2019": 272,
-      "2020": 320,
+      "2012": 207,
+      "2013": 250,
+      "2014": 247,
+      "2015": 231,
+      "2016": 250,
+      "2017": 228,
+      "2018": 225,
+      "2019": 275,
+      "2020": 322,
       "2021": 294,
-      "2022": 236,
-      "2023": 252,
+      "2022": 237,
+      "2023": 254,
       "2024": 284,
-      "2025": 346,
+      "2025": 348,
       "2026": 348
     },
-    "updated_at": "2026-11-27T11:56:17.483309"
+    "updated_at": "2026-11-28T11:30:36.998917"
   },
   "tag_index": {
     "국립공원관리": 314,
-    "탐방객관리": 233,
+    "탐방객관리": 234,
     "생태관광": 219,
-    "생물다양성": 200,
+    "생물다양성": 201,
     "기후변화": 195,
     "지역사회참여": 166,
     "생태계모니터링": 158,
     "거버넌스": 154,
-    "국립공원": 152,
+    "국립공원": 153,
     "보호지역관리": 140,
     "주민참여": 136,
+    "생태모니터링": 129,
     "시민과학": 128,
-    "생태모니터링": 127,
     "탐방로관리": 116,
     "기후변화적응": 107,
     "수질모니터링": 107,
@@ -106,22 +106,22 @@
     "외래식물": 92,
     "생태계서비스": 84,
     "국립공원 관리": 80,
+    "역사문화자원": 80,
+    "탐방객만족도": 79,
     "지리산국립공원": 79,
     "보호구역관리": 79,
+    "탐방객 관리": 77,
     "조건부가치측정법": 77,
-    "역사문화자원": 77,
-    "탐방객 관리": 76,
     "인간-야생동물 갈등": 76,
-    "탐방객만족도": 76,
-    "기후변화대응": 73,
+    "기후변화대응": 75,
     "서식지관리": 73,
     "용도지구": 70,
     "공원계획": 70,
     "생태계복원": 68,
+    "북한산국립공원": 67,
     "생태복원": 67,
     "지역사회상생": 64,
-    "지역사회거버넌스": 63,
-    "북한산국립공원": 62,
+    "지역사회거버넌스": 64,
     "적응적관리": 60,
     "탐방객안전": 60,
     "경제적가치평가": 59,
@@ -131,6 +131,7 @@
     "탐방로 관리": 53,
     "보호지역": 53,
     "산불관리": 52,
+    "식생구조": 51,
     "오대산국립공원": 50,
     "설악산국립공원": 50,
     "토양침식": 49,
@@ -138,31 +139,30 @@
     "환경모니터링": 48,
     "야생동물관리": 48,
     "생태계관리": 48,
-    "식생구조": 48,
     "지질유산": 48,
+    "공원관리": 47,
     "모니터링": 46,
     "장기모니터링": 46,
-    "공원관리": 46,
     "공동관리": 46,
     "태백산분지": 45
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2840,
-    "탐방로·탐방객 관리": 2636,
-    "자원보전·복원": 1925,
-    "지역사회·거버넌스": 1586,
-    "공원계획·구역관리": 1322,
-    "야생생물·서식지 관리": 1265,
-    "탐방객 서비스·안전": 688,
-    "환경 모니터링": 626,
-    "기후변화 대응": 612,
+    "생태계 모니터링·조사": 2852,
+    "탐방로·탐방객 관리": 2651,
+    "자원보전·복원": 1941,
+    "지역사회·거버넌스": 1591,
+    "공원계획·구역관리": 1330,
+    "야생생물·서식지 관리": 1268,
+    "탐방객 서비스·안전": 692,
+    "환경 모니터링": 629,
+    "기후변화 대응": 616,
     "재난·안전 관리": 557,
-    "시설·인프라 관리": 551,
-    "관광·경제 정책": 538
+    "시설·인프라 관리": 555,
+    "관광·경제 정책": 540
   },
   "location_index": {
     "해외": 4567,
-    "국내": 1179
+    "국내": 1208
   },
   "papers": [
     {
@@ -20112,6 +20112,185 @@
       }
     },
     {
+      "id": "W3027283924",
+      "source": "openalex",
+      "title": "Analysis of the User Behavior and Recognition in Mudeungsan National Park",
+      "abstract": "This study surveyed the visitors to the Seoseokdae Peak of the Mudeungsan National Park, to analyze the factors that affected user behavior, perception of the National Park, and satisfaction with the visit and establish the strategy for the management of the Mudeungsan National Park. The analysis result showed that Gwangju residents (78.1%) accounted for the majority of the visitors to the Seoseokdae Peak and that the Mudeungsan National Park showed the attributes of both mountain type and suburb type. Most visitors (91.2%) perceived that columnar joints, including the Seoseokdae Peak, possessed the largest resource value in the Mudeungsan National Park, and the visitors showed concern over the potential damage to vegetation in the Seoseokdae Peak as the result of the overcrowded visitors. Over half of the visitors showed a positive response to the measures like partially restricted access or detour of mountain path to preserve and restore the Seoseokdae Peak. The total visitors and the regional visitors (residents of Gwangju, Damyang, and Hwasun), indicated that the facility management aimed at facilitating visitor experience affected the most on the satisfaction with park management. Moreover, the regional visitors answered that the visit management to control disorder and overcrowding would increase satisfaction. The result of the importance-satisfaction analysis showed a difference between the total visitors and the regional visitors in needed improvements as the total visitors believed that “amenities and information facilities” should be improved while the regional visitors believed that the focus should be on the “prevention of illegal and disorderly behaviors” and the “amenities and information facilities.”",
+      "authors": [
+        "Sarang Kim",
+        "Seok–Gon Park"
+      ],
+      "year": 2019,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 6,
+      "doi": "https://doi.org/10.13047/kjee.2019.33.6.734",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Computer science",
+        "Psychology",
+        "Geography",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W3027283924",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원 탐방객의 이용 행태 및 인식 분석",
+        "abstract_ko": "본 연구는 무등산국립공원 서석대 일대 탐방객을 대상으로 설문조사를 실시하여 이용자 행태, 국립공원에 대한 인식, 방문 만족도에 미치는 요인을 분석하고 무등산국립공원 관리 전략을 수립하고자 하였다. 분석 결과, 서석대 방문객의 대다수는 광주 시민(78.1%)이었으며, 무등산국립공원은 산악형과 도심 근교형의 특성을 모두 나타냈다. 대다수의 방문객(91.2%)은 서석대를 포함한 주상절리가 무등산국립공원에서 가장 큰 자원 가치를 지니고 있다고 인식하였고, 과도한 탐방객으로 인해 서석대 일대의 식생이 훼손될 가능성에 대해 우려를 나타냈다. 방문객의 절반 이상이 서석대의 보전과 복원을 위한 부분적 탐방로 통제나 우회로 개설 등의 조치에 긍정적인 반응을 보였다. 전체 방문객과 지역 방문객(광주, 담양, 화순 주민) 모두 탐방객 경험 촉진을 목표로 한 시설 관리가 공원 관리 만족도에 가장 큰 영향을 미치는 것으로 나타났다. 또한 지역 방문객은 무질서와 혼잡을 통제하는 방문 관리가 만족도를 높일 것이라고 응답했다. 중요도-만족도 분석 결과, 전체 방문객은 '편의 및 안내 시설'의 개선이 필요하다고 본 반면, 지역 방문객은 '불법 및 무질서 행위 예방'과 '편의 및 안내 시설'에 초점을 맞춰야 한다고 생각하는 등 개선 필요 사항에서 차이를 보였다.",
+        "summary_3lines": [
+          "무등산국립공원 서석대 탐방객의 이용 행태와 인식을 조사하여 효과적인 공원 관리 전략을 수립하고자 하였다.",
+          "방문객 대부분이 도심 근교형 특성을 인지하며 자원 가치가 높은 주상절리 보호를 위한 탐방로 제한 등의 조치에 긍정적이었다.",
+          "탐방객 만족도 제고를 위해 편의·안내 시설 개선과 함께 혼잡 및 무질서 행위에 대한 적극적 관리가 필요하다."
+        ],
+        "research_purpose": "본 연구는 무등산국립공원 서석대 탐방객의 이용 행태, 자원 인식, 방문 만족도에 영향을 미치는 요인을 분석하여, 도심 근교 산악형 국립공원의 특성에 맞는 효과적인 보전 및 탐방 관리 전략을 도출하기 위해 수행되었습니다.",
+        "key_findings": [
+          "방문객의 78.1%가 광주 지역 주민으로 도심 근교형 국립공원의 특성이 두드러짐",
+          "탐방객의 91.2%가 주상절리(서석대)를 가장 중요한 자원 가치로 인식하며, 과밀화로 인한 식생 훼손을 우려함",
+          "방문객의 과반수가 자원 보전과 복원을 위한 부분적 탐방로 통제나 우회 조치에 긍정적 태도를 보임"
+        ],
+        "practical_applications": [
+          "주상절리 등 핵심 보호 자원 주변의 탐방객 밀집을 막기 위해 부분적 탐방로 통제 및 우회로 운영 방안을 적극 검토합니다.",
+          "지역 주민과 일반 방문객의 요구 차이를 반영하여, 편의·안내 시설 확충과 함께 불법·무질서 행위 단속을 병행합니다.",
+          "도심 근교형 국립공원의 특성을 고려한 탐방객 분산 프로그램 및 맞춤형 수용력 관리 대책을 수립합니다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 실제 국립공원(무등산)을 대상으로 수행된 연구이며, 국내 국립공원 현장에서 직면하는 탐방객 집중, 자원 훼손, 시설 개선 요구 등의 문제를 직접 다루고 있어 현장 적용성이 매우 높습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "자원보전·복원",
+          "시설·인프라 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "자연공원법 제29조"
+        ],
+        "field_checklist": [
+          "핵심 경관 자원(주상절리 등) 주변의 식생 훼손 및 토양 침식 여부 확인",
+          "성수기 및 주말 탐방객 밀집 구역의 혼잡도 모니터링",
+          "탐방로 부분 통제 및 우회로 안내 표지판의 시인성 점검",
+          "편의시설 및 안내판의 노후화 상태 및 개선 요구 사항 수렴",
+          "탐방로 내 무질서 행위(샛길 출입, 취사 등) 단속 실태 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "탐방로 통제 및 우회 조치 시행 시 지역 주민 및 탐방객의 반발을 최소화하기 위한 사전 소통이 필요합니다.",
+          "지역별 방문객 특성(지역 주민 대 외지인)의 차이를 고려하여 맞춤형 관리 예산을 배분해야 합니다."
+        ],
+        "tags": [
+          "무등산국립공원",
+          "탐방객 행태",
+          "중요도-만족도 분석",
+          "수용력 관리",
+          "탐방로 통제"
+        ],
+        "recommended_followup_research": [
+          "도심 근교형 국립공원의 적정 탐방객 수용력(Carrying Capacity) 산정 연구",
+          "탐방로 부분 통제 및 우회 정책 시행에 따른 생태계 회복 효과 모니터링"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방객 수용력 관리",
+          "중요도-만족도 분석(IPA) 국립공원",
+          "도심 근교형 국립공원 탐방 패턴"
+        ],
+        "analyzed_at": "2026-11-28T11:27:09Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2837983284",
+      "source": "openalex",
+      "title": "Characterization of Aerosol Composition, Concentration, and Sources in Bukhansan National Park, Korea",
+      "abstract": "To improve understanding of the physico-chemical characteristics of aerosols in the national park and comparing the air pollution between national park and the urban area nearby national park, the aerosol characterization study was conducted in Bukhansan National Park, Seoul, from July through September 2017. Semi-continuous measurements of PM 2.5 using PILS (Particle Into Liquid System) coupled with IC (Ion Chromatography) and TOC (Total Organic Carbon) analyzer allowed quantification of concentrations of major ionic species (Cl - , SO 4 2- , NO 3 - , Na + , NH 4 + , K + , Mg 2+ and Ca 2+ ) and water soluble organic carbon (WSOC) with 30-minute time resolution. The total mass concentration of PM 2.5 was measured by T640 (Teledyne) with 5-minute time resolution. The black carbon (BC) and ozone were measured with a minute time resolution. The timeline of aerosol chemical compositions reveals a strong influence from urban area (Seoul) at the site in Bukhansan National Park. Inorganic aerosol composition was observed to be dominated by ammoniated sulfate at most times with ranging from 0.1~32.6 μg/m 3 (6.5~76.1% of total mass of PM 2.5 ). The concentration of ammonium nitrate, a potential indicator of the presence of local source, ranged from below detection limits to 20 μg/m 3 and was observed to be highest during times of maximum local urban (Seoul) impact. The total mass of PM 2.5 in Bukhansan National Park was observed to be 10~23% lower than the total mass of PM 2.5 in urban area (Gireum-dong and Bulgwang-dong, Seoul). In general, ozone concentration in Bukhansan National Park was observed to be similar or higher than urban sites in Seoul, suggesting additional biogenic VOCs with NO x from vehicle emission were to be precursors for ozone formation in Bukhansan National Park.",
+      "authors": [
+        "Seokwon Kang",
+        "Taewon Kang",
+        "Taehyun Park",
+        "Gyutae Park",
+        "Junhong Lee",
+        "Je‐Woo Hong",
+        "Jinkyu Hong",
+        "Jaehong Lee",
+        "Taehyoung Lee"
+      ],
+      "year": 2018,
+      "journal": "Journal of Korean Society for Atmospheric Environment",
+      "cited_by_count": 6,
+      "doi": "https://doi.org/10.5572/kosae.2018.34.3.457",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Aerosol",
+        "National park",
+        "Characterization (materials science)",
+        "Composition (language)",
+        "Geography",
+        "Environmental science"
+      ],
+      "openalex_url": "https://openalex.org/W2837983284",
+      "ai_analysis": {
+        "title_ko": "한국 북한산국립공원 내 에어로졸 조성, 농도 및 오염원 특성 분석",
+        "abstract_ko": "국립공원 내 에어로졸의 물리화학적 특성에 대한 이해를 높이고 공원과 인근 도시 지역 간의 대기오염을 비교하기 위해, 2017년 7월부터 9월까지 서울 북한산국립공원에서 에어로졸 특성 연구를 수행하였다. PILS(액체 입자 시스템)와 IC(이온 크로마토그래피), TOC(총유기탄소) 분석기를 결합한 PM2.5 반연속 측정 장비를 통해 30분 시간 해상도로 주요 이온 성분(Cl-, SO4 2-, NO3-, Na+, NH4+, K+, Mg2+, Ca2+)과 수용성 유기탄소(WSOC)의 농도를 정량화하였다. PM2.5 총 질량 농도는 5분 시간 해상도의 T640(Teledyne)으로 측정하였으며, 블랙 카본(BC)과 오존은 분 단위 해상도로 측정했다. 에어로졸 화학 성분의 시계열 분석 결과는 북한산국립공원 관측소가 도시 지역(서울)의 강한 영향을 받고 있음을 보여주었다. 무기 에어로졸 조성은 대부분의 시간 동안 황산암모늄이 지배적이었으며, PM2.5 총 질량의 6.5~76.1% 범위인 0.1~32.6 ㎍/㎥의 농도를 보였다. 지역적 오염원의 존재를 나타내는 잠재적 지표인 질산암모늄의 농도는 검출 한계 미만에서 20 ㎍/㎥까지였으며, 지역 도시(서울)의 영향이 최대가 되는 시기에 가장 높게 관측되었다. 북한산국립공원의 PM2.5 총 질량은 도시 지역(서울 길음동 및 불광동)보다 10~23% 낮게 관측되었다. 일반적으로 북한산국립공원의 오존 농도는 서울의 도시 지역과 유사하거나 더 높게 나타났는데, 이는 차량 배출가스에서 유래한 질소산화물(NOx)과 추가적인 생물성 휘발성유기화합물(BVOCs)이 북한산국립공원 내 오존 생성의 전구체로 작용했음을 시사한다.",
+        "summary_3lines": [
+          "북한산국립공원 내 대기오염물질(PM2.5, 오존 등)의 물리화학적 특성을 파악하고 인근 도시 지역과의 영향을 비교하고자 했다.",
+          "정밀 장비를 활용해 측정·분석한 결과, 공원 내 대기는 인근 서울 도시 지역의 강한 영향을 받으며 황산암모늄과 오존 농도가 높게 나타났다.",
+          "국립공원 대기질 개선과 탐방 환경 관리를 위해 인근 도시 지역과의 연계한 오염원 저감 대책 마련이 필요하다."
+        ],
+        "research_purpose": "본 연구는 도시 인접형 국립공원인 북한산국립공원을 대상으로 대기 에어로졸(PM2.5, 이온 성분, 블랙 카본, 오존 등)의 물리화학적 특성을 파악하고, 인근 도시 지역과의 오염 수준 및 상호 연관성을 규명하는 것을 목적으로 한다. 이를 통해 국립공원 대기 환경에 미치는 도시의 영향 정도를 정량적으로 평가하고자 한다.",
+        "key_findings": [
+          "북한산국립공원의 PM2.5 총 질량 농도는 인근 서울 도시 지역보다 10~23% 낮았으나, 도시 지역의 대기오염 영향(인프라 및 차량 배출 등)을 강하게 받았다.",
+          "무기 에어로졸 성분 중 황산암모늄이 지배적이었으며, 지역적 오염원 지표인 질산암모늄은 서울의 영향이 클 때 가장 높았다.",
+          "공원 내 오존 농도는 서울 도심과 유사하거나 오히려 더 높게 나타나, 식물 유래 휘발성유기화합물(BVOCs)과 차량 배출 질소산화물의 광화학 반응 시사."
+        ],
+        "practical_applications": [
+          "도심 인접 국립공원의 대기오염 및 오존 주의보 발령 시 탐방객에게 실시간 대기 정보를 제공하고 야외 활동 자제를 권고하는 안내 체계를 구축한다.",
+          "공원 경계부의 차량 배출가스 저감을 위해 인근 지방자치단체와 협력하여 노후 경유차 통제 및 친환경 교통수단 이용 유도 정책을 수립한다.",
+          "도심 유입 대기오염물질과 공원 내 자연적 요인(식생 배출 VOCs 등)이 결합된 오존 생성 특성을 고려하여 장기적인 대기질 모니터링 네트워크를 강화한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "북한산국립공원은 대도시 인접형 국립공원의 전형적인 사례로, 본 연구 결과는 북한산뿐만 아니라 서울·수도권 및 대도시 인근에 위치한 다른 국립공원들의 대기오염 관리 및 탐방객 건강 보호 정책 수립에 직접적으로 활용될 수 있다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "환경 모니터링",
+          "탐방로·탐방객 관리",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "대기환경보전법 제7조"
+        ],
+        "field_checklist": [
+          "공원 주요 거점 및 탐방로 입구의 실시간 대기오염(PM2.5, 오존 등) 측정치 확인 여부",
+          "고농도 미세먼지 및 오존 주의보 발령 시 탐방객 대피 및 행동요령 전광판 송출 상태 점검",
+          "공원 내 주차장 및 진입도로에서의 차량 공회전 및 배출가스 저감 단속 실시 여부",
+          "인근 지자체 대기측정소 데이터와 연계한 공원 내 대기질 악화 요인 분석 체계 구축 여부",
+          "탐방객 대상 대기오염 취약시간대(오후 시간대 오존 주의 등) 야외 활동 자제 홍보 여부"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "대기오염물질 측정 및 분석에는 고가의 전문 장비(PILS, IC, TOC 등)와 전문 인력이 필요하므로 단독 구축 시 예산 제약이 따를 수 있다.",
+          "지자체 대기측정망 데이터를 적극 활용하는 협력 체계가 선행되어야 하며, 계절별 기상 조건에 따라 오염원 영향이 크게 달라지므로 단순 일반화에 주의해야 한다."
+        ],
+        "tags": [
+          "북한산국립공원",
+          "미세먼지",
+          "PM2.5",
+          "오존",
+          "도시 대기오염"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 식생에서 배출되는 BVOCs와 도시 유입 오염물질 간의 광화학적 오존 생성 기작 세부 분석 연구",
+          "계절별·기상 조건별 국립공원 내부 오염원과 외부 도심 유입 오염원의 기여율 정량화 연구"
+        ],
+        "ai_recommended_topics": [
+          "도심 인접 국립공원 오존 농도 특성",
+          "국립공원 미세먼지(PM2.5) 외부 유입 영향 분석"
+        ],
+        "analyzed_at": "2026-11-28T11:27:51Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W3120693414",
       "source": "openalex",
       "title": "THE IMPACT OF RECREATION LOADING ON PHYSICAL AND WATER-PHYSICAL PROPERTIES OF BROWN FOREST SOILS",
@@ -22684,6 +22863,95 @@
           "자연공원 탐방프레임워크"
         ],
         "analyzed_at": "2026-11-20T11:03:00Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W3010549695",
+      "source": "openalex",
+      "title": "Analysis of the Status of Light Pollution and its Potential Effect on Ecosystem of the Deogyusan National Park",
+      "abstract": "This study characterized the spatial and seasonal patterns of light pollution in the Deogyusan National Park and examined the potential effects of light pollution on ecosystems in the park using light intensities derived from VIIRS (Visible Infrared Imaging Radiometer Suite) DNB (Day and Night Band) nightlight images collected in January and August 2018. Results showed that the Muju Deogyusan resort had the greatest light intensity than other sources of light pollution in the park, and light intensity of the resort was much higher in January than in August, suggesting that artificial lights in ski slopes and facilities were the major source of light pollution in the park. An analysis of an urban-natural light pollution gradient along a neighboring urban area through the inside of the park indicated that light radiated from a light pollution source permeated for up to 1km into the adjacent area and contaminated the edge area of the park. Of the legally protected species whose distributions were reported in literature, four mammals (Martes flavigula, Mustela nivalis, Prionailurus bengalensis, Pteromys volans aluco), two birds (Falco subbuteo, Falco tinnunculus), and nine amphibians and reptiles (Onychodactylus koreanus, Hynobius leechii, Karsenia koreana, Rana dybowskii, Rana huanrenensis, Elaphe dione, Rhabdophis tigrinus, Gloydius ussuriensis, Gloydius saxatilis) inhabited light-polluted areas. Of those species inhabiting light-polluted areas, nocturnal species, such as Prionailurus bengalensis and Pteromys volans aluco, in particular, were vulnerable to light pollution. These results implied that protecting ecosystems from light pollution in national parks requires managing nighttime light in the parks and surrounding areas and making a plan to manage nighttime light pollution by taking into account ecological characteristics of wild animals in the parks.",
+      "authors": [
+        "Chan Yong Sung",
+        "Young-Jae Kim"
+      ],
+      "year": 2020,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 5,
+      "doi": "https://doi.org/10.13047/kjee.2020.34.1.63",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Light pollution",
+        "Pollution",
+        "Environmental science",
+        "Ecosystem",
+        "National park",
+        "Environmental protection"
+      ],
+      "openalex_url": "https://openalex.org/W3010549695",
+      "ai_analysis": {
+        "title_ko": "덕유산국립공원의 빛오염 현황 분석 및 생태계에 미치는 잠재적 영향 연구",
+        "abstract_ko": "본 연구는 2018년 1월과 8월에 수집된 VIIRS DNB 야간광 이미지를 활용하여 덕유산국립공원의 빛오염 공간 및 계절적 패턴을 파악하고, 빛오염이 공원 생태계에 미치는 잠재적 영향을 조사했습니다. 분석 결과, 무주덕유산리조트가 공원 내 다른 광원에 비해 가장 높은 광도를 보였으며, 특히 8월보다 1월에 광도가 훨씬 높게 나타나 스키장 슬로프와 관련 시설의 인공조명이 주요 광원임을 시사했습니다. 인접 도시 지역에서 공원 내부로 이어진 도시-자연 빛오염 경도 분석에 따르면, 광원에서 복사된 빛이 인접 지역으로 최대 1km까지 침투하여 공원 경계부를 오염시키는 것으로 나타났습니다. 문헌에 보고된 법적 보호종 중 4종의 포유류(담비, 족제비, 삵, 하늘다람쥐), 2종의 조류(새홀리기, 황조롱이), 9종의 양서·파충류(한국도롱뇽, 북방산개구리 등)가 빛오염 지역에 서식하고 있는 것으로 확인되었습니다. 이들 서식 종 중 삵과 하늘다람쥐 같은 야행성 동물은 특히 빛오염에 취약했습니다. 이러한 결과는 국립공원 내 빛오염으로부터 생태계를 보호하기 위해 공원 및 주변 지역의 야간 조명을 관리하고, 야생동물의 생태적 특성을 고려한 야간 빛오염 관리 계획을 수립해야 함을 시사합니다.",
+        "summary_3lines": [
+          "위성 야간광 이미지를 활용해 덕유산국립공원의 빛오염 실태와 생태계 영향을 공간적·계절적으로 분석하고자 함",
+          "스키장 등의 인공조명과 도시 지역의 빛이 공원 경계부로 최대 1km까지 침투하며, 삵과 하늘다람쥐 등 야행성 법적 보호종의 서식지에 영향을 미치는 것으로 나타남",
+          "국립공원 생태계 보호를 위해 공원 내부 및 주변 완충지역의 야간 조명 관리와 야생동물 생태를 고려한 빛오염 관리 대책 수립이 필요함"
+        ],
+        "research_purpose": "본 연구는 인공위성 야간광 데이터를 활용하여 덕유산국립공원의 빛오염 공간적 분포와 계절적 변동 특성을 파악하고, 빛오염이 공원 생태계 및 야생동물 서식지에 미치는 잠재적 영향을 규명하는 것을 목적으로 합니다. 특히 대규모 리조트 시설과 인접 도시로부터 유입되는 빛이 공원 경계부와 보호종 서식지에 미치는 구체적인 영향 범위를 진단하고자 했습니다.",
+        "key_findings": [
+          "무주덕유산리조트(스키장 슬로프 및 시설)가 공원 내 최대 빛오염 광원이며, 하절기(8월)보다 동절기(1월)에 광도가 훨씬 높음",
+          "인접 도시 및 광원에서 발생한 빛이 공원 내부로 최대 1km까지 침투하여 공원 경계부 생태계를 오염시킴",
+          "빛오염 지역 내에 삵, 하늘다람쥐 등 야행성 법적 보호종을 포함한 포유류 4종, 조류 2종, 양서·파충류 9종이 서식하여 빛오염에 노출되어 있음"
+        ],
+        "practical_applications": [
+          "국립공원 경계부 1km 이내에 위치한 대규모 리조트 및 상업시설의 야간 조명에 대해 점등 시간 제한 및 차광막 설치 등의 저감 대책 마련",
+          "야행성 보호종(삵, 하늘다람쥐 등)의 주요 서식지 인근 탐방로 및 시설물 주변에 빛오염 차단을 위한 에코라이팅(Eco-lighting) 가이드라인 적용",
+          "동절기 스키장 운영 성수기에 대비한 집중적인 야간 조명 모니터링 및 지자체와 협력한 주변 지역 광원 정비 계획 수립"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "한국의 국립공원은 대부분 도심 인근이나 대규모 리조트, 스키장 등 인공 광원과 인접해 있어 본 연구의 분석 방법과 결과가 국내 모든 국립공원의 빛오염 관리 및 탐방환경 개선 업무에 직접적으로 적용될 수 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "야생생물·서식지 관리",
+          "환경 모니터링",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조(행위허가 등)",
+          "야생생물 보호 및 관리에 관한 법률 제8조(야생생물의 보호)",
+          "인공빛에 의한 빛공해 방지법 제11조(조명기구의 기준 등)"
+        ],
+        "field_checklist": [
+          "국립공원 경계부 1km 이내의 대규모 숙박시설, 리조트, 스키장 등의 야간 조명 현황 파악",
+          "동절기 및 하절기 등 계절별 야간 광도 변화 및 점등 시간대 현장 조사",
+          "빛오염 영향권 내에 서식하는 야행성 법적 보호종(삵, 하늘다람쥐 등)의 분포 현황 대조",
+          "공원 내 탐방로 및 가구식 시설물의 조도 기준 준수 여부 및 상향등(Up-light) 사용 실태 점검",
+          "지자체 및 인접 시설 관리자와 협력하여 야간 조명 저감(차광막, 하향식 조명 등) 개선 조치 이행 여부 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "위성 데이터(VIIRS DNB)는 해상도의 한계가 있으므로, 소규모 탐방로 가이드등이나 개별 시설의 세밀한 빛오염 평가는 현장 조사를 병행해야 함",
+          "사유지나 공원 경계 외곽의 시설물에 대한 조명 규제 시 지자체와의 긴밀한 협의 및 민원 대응 방안 사전 마련 필요"
+        ],
+        "tags": [
+          "빛오염",
+          "야간광",
+          "VIIRS DNB",
+          "야행성 동물",
+          "서식지 fragmentation",
+          "덕유산국립공원"
+        ],
+        "recommended_followup_research": [
+          "국내 타 국립공원의 지형적 특성을 반영한 빛오염 침투 거리 및 생태계 영향 비교 연구",
+          "인공조명이 야행성 포유류 및 양서류의 행동 패턴과 번식 성공률에 미치는 구체적인 생태계 영향 평가 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 빛오염 생태계 영향",
+          "야간조명이 야생동물 서식지에 미치는 영향",
+          "위성 야간광 데이터 활용 환경 모니터링"
+        ],
+        "analyzed_at": "2026-11-28T11:26:39Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -25463,6 +25731,263 @@
           "Universal design in national parks"
         ],
         "analyzed_at": "2026-11-27T11:52:35Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2886642682",
+      "source": "openalex",
+      "title": "Fish Distribution Characteristics of Mudeungsan National Park",
+      "abstract": "We investigated the ichthyofauna and fish community structure of the Mudeungsan National Park, Korea from 2014 to 2016 to prepare a conservation plan. We collected 21 species of 6 families collected from 8 survey stations through skimming nets and cast nets during the period. The dominant and subdominant species were Zacco temminckii (43.0%) and Rhynchocypris oxycephalus (15.1%), respectively. The other abundant species were Z. platypus (11.2%), Pungtungia herzi (10.1%), Squalidus gracilis majimae (8.9%), and Z. koreanus (4.5%). Among the fish collection, 13 species (61.9%) were Korean endemic species, but, endangered species and exotic species were not found. Similarity indices based on species composition and abundance showed the clear division of the fish community into two river systems (Yongsan River drainage system (St. 1-7) and Seomjin River drainage system (St. 8)). The Youngsan River system was further divided into the uppermost (St. 1, 2, 4, 6, and 7) and the upper-middle (St. 3 and 5) regions. The number of species appearing in a year was similar at 19 to 20 throughout the survey period. However, the individual number of fish in 2015 (2,670) was 20% less than that of 2014 (3,366) and 2016 (3,429), respectively. The probable reason for this decline is the rapid decline of stream level in 2015 compared to the other years. During the survey period, river works were undergoing at 3 out of 8 stations, having created disturbance in fish habitat and especially impacted on benthic fishes.",
+      "authors": [
+        "Myeong‐Hun Ko",
+        "Su-Lim Jang",
+        "Yong‐Jin Won"
+      ],
+      "year": 2018,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 4,
+      "doi": "https://doi.org/10.13047/kjee.2018.32.2.154",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Fish <Actinopterygii>",
+        "National park",
+        "Distribution (mathematics)",
+        "Fishery",
+        "Geography",
+        "Environmental science"
+      ],
+      "openalex_url": "https://openalex.org/W2886642682",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원의 어류 분포 특성",
+        "abstract_ko": "우리는 보전 계획을 수립하기 위하여 2014년부터 2016년까지 한국 무등산국립공원의 어류상과 어류 군집 구조를 조사하였다. 이 기간 동안 8개의 조사 정점에서 족대와 투망을 이용하여 6과 21종의 어류를 채집하였다. 우점종과 아우점종은 각각 피라미(43.0%)와 갈겨니(15.1%)였다. 기타 풍부한 종으로는 참갈겨니(11.2%), 돌마자(10.1%), 몰개(8.9%), 줄납자루(4.5%) 등이 있었다. 채집된 어류 중 13종(61.9%)이 한국 고유종이었으나, 멸종위기 야생생물과 외래종은 발견되지 않았다. 종 구성과 풍부도에 기반한 유사도 지수는 어류 군집이 영산강 수계(정점 1~7)와 섬진강 수계(정점 8)의 두 개 하천계로 명확히 구분됨을 보여주었다. 영산강 수계는 다시 최상류부(정점 1, 2, 4, 6, 7)와 상중류부(정점 3, 5)로 나누어졌다. 조사 기간 동안 연간 출현 종 수는 19~20종으로 유사했다. 그러나 2015년의 개체수(2,670마리)는 2014년(3,366마리)과 2016년(3,429마리)에 비해 각각 20% 감소하였다. 이러한 감소의 추정 원인은 다른 해에 비해 2015년의 급격한 수위 하락이다. 조사 기간 동안 8개 정점 중 3개 정점에서 하천 공사가 진행 중이었으며, 이는 어류 서식지를 교란하고 특히 저서성 어류에 영향을 미쳤다.",
+        "summary_3lines": [
+          "무등산국립공원의 체계적인 어류 보전 계획 수립을 위해 2014년부터 2016년까지 어류상과 군집 구조를 조사했다.",
+          "총 21종의 어류가 확인되었고 높은 고유종 비율을 보였으나, 2015년에는 가뭄으로 인한 수위 하락과 하천 공사로 인해 개체수가 급감했다.",
+          "공원 내 수계별 특성을 반영한 서식지 모니터링을 강화하고, 하천 공사 시 저서어류 보호를 위한 저감 대책을 마련해야 한다."
+        ],
+        "research_purpose": "본 연구는 무등산국립공원의 어류상과 군집 구조를 파악하여 향후 수생태계 보전 및 관리 계획을 수립하기 위한 기초 자료를 제공하는 것을 목적으로 한다. 이를 위해 3개년에 걸쳐 주요 수계별 어류의 종 구성, 우점종, 고유종 비율 및 환경 요인에 따른 변동을 분석하였다.",
+        "key_findings": [
+          "총 6과 21종의 어류가 확인되었으며, 피라미와 갈겨니가 우점하고 한국 고유종 비율이 61.9%로 높게 나타남",
+          "어류 군집은 영산강 수계와 섬진강 수계로 명확히 구분되며, 수계별 환경 특성에 따라 세부 그룹으로 나뉨",
+          "2015년에는 급격한 수위 하락(가뭄)과 3개 정점에서의 하천 공사로 인해 어류 개체수가 전년 및 익년 대비 20% 감소함"
+        ],
+        "practical_applications": [
+          "수계별(영산강 및 섬진강 수계) 특성을 고려한 맞춤형 수생태계 모니터링 주기 및 지점 설정",
+          "가뭄 등 이상 기후로 인한 하천 수위 저하 시기 어류 서식지 보호를 위한 모니터링 강화",
+          "공원 내 또는 인근 하천 공사 시행 시 저서성 어류의 서식지 교란을 최소화하기 위한 사전 환경 관리 지침 적용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "국내 국립공원 전반에 걸쳐 하천 생태계 조사, 고유종 보호, 기후변화에 따른 수량 변동 모니터링, 그리고 공원 내 하천 공사 관리 업무에 직접적으로 활용할 수 있는 실무적 시사점을 제공함.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제19조"
+        ],
+        "field_checklist": [
+          "공원 내 하천 공사 시행 시 저서어류 서식 영향 저감 대책이 수립되었는가?",
+          "가뭄이나 갈수기 발생 시 주요 수계별 어류 서식처의 수량 및 고립 여부를 모니터링하고 있는가?",
+          "조사 정점별로 고유종의 서식 비율과 우점종 변동 추이가 정기적으로 기록되고 있는가?",
+          "영산강 및 섬진강 등 수계별 특성에 따른 어류 군집 변화를 반영하여 관리 계획을 수립하고 있는가?",
+          "외래종 유입 여부 및 수생태계 교란 요인을 지속적으로 확인하고 있는가?"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "어류 조사는 계절적 요인과 당해 연도 강수량(수위) 변화에 크게 영향을 받으므로 데이터 해석 시 기상 상황을 반드시 고려해야 함",
+          "하천 공사 등 인위적 교란 요인이 생태계에 미치는 영향은 단기 조사뿐만 아니라 장기 모니터링을 통해 검증해야 함"
+        ],
+        "tags": [
+          "어류상",
+          "군집구조",
+          "무등산국립공원",
+          "고유종",
+          "수생태계모니터링"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 국립공원 내 소하천 수위 변동과 어류 개체군 변동의 장기 추세 분석",
+          "하천 공사가 저서성 어류의 서식지와 이동에 미치는 영향 저감 기법 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 어류 군집 구조",
+          "하천 수위 저하가 수생태계에 미치는 영향",
+          "한국 고유종 어류 서식지 관리"
+        ],
+        "analyzed_at": "2026-11-28T11:27:39Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2741413942",
+      "source": "openalex",
+      "title": "The Analysis of Visiting Patterns for the Top of Seoseokdae in Mudeungsan National Park",
+      "abstract": "The purpose of this study was to analyze the number of visitors to the top of Seoseokdae in Mudeungsan National Park, in which visitors are concentrated, and their visiting patterns, thereby suggesting measures to manage the visitors. The number of annual visitors and the numbers of regional and seasonal visitors to Mudeungsan National Park, which affect the concentration of visits to Seoseokdae were analyzed using the data produced by an automatic digitizing device. A field study was conducted to examine the number of seasonal and periodic visitors to Seoseokdae and their visiting patterns. In 2015, the number of visitors was 2,563,651 and 83.9% of the visitors visited via the Jeungsimsa and Wonhyosa area that is near Gwangju City. This area is close to the Seoseokdae area and it is easy to hike between the areas. Therefore, there was an influx of most visitors to Seoseokdae into the Jeungsimsa and Wonhyosa area. In terms of seasonal visitors, the largest number of visitors came in the fall, followed by the summer, spring, and winter in order. However, the seasonal differences were not notable. There was no statistically significant correlation between the number of visitors and meteorological factors. This result may have been because Gwangju citizens frequently visit Mudeungsan regardless of period and weather. Visitors can get to Seoseokdae via the trails into Wonhyosa and Jangbuljae. A slightly larger number of visitors used the trail into Jangbuljae in the fall and winter, whereas a larger number of visitors used the trail into Wonhyosa in the summer. In general, there is a large influx of visitors into Jangbuljae, a strategic visiting point. However, a slightly larger number of visitors may have chosen the trail into Wonhyosa in the summer because they could hike under the shade of trees. In the summer, visitors stayed in Seoseokdae for a short time with a low level of crowdedness. On the other hand, in the fall and winter, visitors stayed in the area longer because they had lunch and rested. During the time, the number of momentary maximum visitors peaked, causing extreme crowdedness. Therefore, some visitors showed the visiting pattern of entering the grassland outside the designate zone. Because this behavior can damage the grassland on the top of Seoseokdae, which can lead to soil erosion, intensive visitor management may be necessary.",
+      "authors": [
+        "Seok-Yeong Shim",
+        "Seok–Gon Park"
+      ],
+      "year": 2017,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 4,
+      "doi": "https://doi.org/10.13047/kjee.2017.31.2.266",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2741413942",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원 서석대 정상부 탐방객의 이용 패턴 분석",
+        "abstract_ko": "본 연구의 목적은 탐방객이 집중되는 무등산국립공원 서석대 정상부의 탐방객 수와 이용 패턴을 분석하여 탐방객 관리 방안을 제안하는 것이다. 자동 계측 장비를 활용하여 서석대 방문에 영향을 미치는 무등산국립공원의 연간, 지역별, 계절별 탐방객 수를 분석하였으며, 현장 조사를 통해 서석대 방문객의 시기별 규모와 이용 패턴을 파악하였다. 2015년 총탐방객은 2,563,651명이었으며, 이 중 83.9%가 광주광역시와 인접한 증심사 및 원효사 지구를 이용했다. 이 지역은 서석대와 가깝고 이동이 편리하여 대부분의 탐방객이 이 경로로 유입되었다. 계절별로는 가을에 가장 많았고 여름, 봄, 겨울 순이었으나 계절적 편차는 크지 않았다. 기상 요인과 탐방객 수 간의 통계적 유의성은 없었는데, 이는 광주시민들이 시기와 기상과 관계없이 무등산을 빈번히 찾기 때문으로 분석된다. 탐방객들은 원효사와 장불재를 잇는 탐방로를 통해 서석대에 오르며, 가을과 겨울에는 장불재 경로를, 여름에는 나무 그늘이 있는 원효사 경로를 더 많이 이용했다. 여름철에는 서석대 체류 시간이 짧고 혼잡도가 낮았으나, 가을과 겨울에는 점심 식사와 휴식으로 체류 시간이 길어지며 순간 최대 탐방객이 급증해 극심한 혼잡을 빚었다. 이로 인해 일부 탐방객이 지정 탐방로를 벗어나 초원 구역으로 진입하는 패턴을 보였으며, 이는 정상부 초원 훼손과 토양 침식으로 이어질 수 있어 집중적인 탐방객 관리가 필요하다.",
+        "summary_3lines": [
+          "무등산국립공원 서석대 정상부의 탐방객 집중 현상과 이용 패턴을 분석하여 실효성 있는 탐방객 관리 방안을 도출하고자 하였다.",
+          "자동 계측기와 현장 조사를 실시한 결과, 가을과 겨울철 장기 체류 및 휴식으로 인한 순간 최대 탐방객 집중과 샛길 출입 행태가 확인되었다.",
+          "정상부 초원 훼손과 토양 침식을 방지하기 위해 성수기 집중 관리 및 특별보호구역 내 샛길 차단 등 강화된 탐방객 관리 대책이 필요하다."
+        ],
+        "research_purpose": "본 연구는 무등산국립공원 서석대 정상부에 탐방객이 집중되는 현상을 파악하기 위해 연간·계절별 탐방객 유입 경로와 체류 특성을 분석하고, 이를 바탕으로 민감한 고지대 생태계 보호를 위한 탐방 관리 대책을 수립하는 것을 목적으로 한다.",
+        "key_findings": [
+          "전체 탐방객의 83.9%가 광주광역시와 인접한 증심사 및 원효사 지구를 통해 유입됨",
+          "가을과 겨울철에는 탐방객의 체류 시간이 길어져 순간 최대 방문객이 집중되고 극심한 혼잡이 발생함",
+          "혼잡 지역에서 일부 탐방객이 지정 탐방로를 벗어나 초원 구역으로 진입하여 식생 훼손과 토양 침식 유발"
+        ],
+        "practical_applications": [
+          "가을 및 겨울철 성수기 주말에 서석대 정상부 일대 안전요원을 집중 배치하여 샛길 출입 및 초원 진입 계도",
+          "여름철에는 그늘진 원효사 경로, 가을·겨울철에는 장불재 경로 등 계절별 선호 탐방로에 맞춘 안내판 및 유도 시설 정비",
+          "정상부 체류 시간 단축을 위한 홍보 캠페인 전개 및 쉼터 위치 조정으로 특정 지점 과밀화 해소"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "한국 국립공원 중 도시 근교에 위치하여 주말 탐방객 집중도가 높고, 주상절리 등 민감한 지형과 고산 초원을 보유한 무등산을 직접 조사한 연구이므로 전국의 유사 고지대 국립공원 현장 관리 지침으로 즉시 활용할 수 있음",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "생태계 모니터링·조사",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "자연공원법 제29조"
+        ],
+        "field_checklist": [
+          "서석대 등 주요 고지대 정상부의 순간 최대 체류 인원 파악 여부",
+          "가을·겨울철 성수기 탐방로별(장불재·원효사) 일일 이용객 분산 현황 확인",
+          "지정 탐방로 이탈 및 샛길 진입으로 인한 초원 식생 훼손 및 토양 침식 모니터링",
+          "자동 계측 장비의 정상 작동 여부 및 수집 데이터의 신뢰성 검증",
+          "탐방객 밀집 구역 내 휴식 및 취식 행위로 인한 체류 시간 증가 상황 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "탐방객 통제 시 지역 주민 및 탐방객의 민원이 발생할 수 있으므로 사전 홍보와 계도 위주의 접근이 필요함",
+          "기상 악화나 계절 변화에 따른 돌발적인 탐방객 이동 경로 변경에 유연하게 대응해야 함"
+        ],
+        "tags": [
+          "무등산국립공원",
+          "서석대",
+          "탐방객 이용 패턴",
+          "초원 훼손",
+          "탐방객 관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 고지대 정상부 탐방객 총량제 도입을 위한 적정 수용력(Carrying Capacity) 산정 연구",
+          "계절별·시간대별 탐방객 밀집에 따른 미기후 및 토양 침식 정밀 영향 평가"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방객 수용력",
+          "고지대 탐방로 훼손",
+          "자동계측장비 탐방객 분석"
+        ],
+        "analyzed_at": "2026-11-28T11:28:11Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2962963257",
+      "source": "openalex",
+      "title": "Evaluation of Vegetation Recovery after Restoration Works at the Jungbong and Nuebong Area, Mudeungsan National Park",
+      "abstract": "The purpose of this study is to assess the degree of vegetation recovery such as the vegetation change and the effect of artificial restoration measures according to the number of years since the restoration works at the damaged Jungbong and Nuebong area in Mudeungsan National Park. We set up a total of 21 survey areas including 11 monitoring areas to analyze the flora, relative dominance, species diversity, and similarity in the restored site after relocation of Zungbong army base in 1996 and the restored site after the demolition of Neeebong telecommunication facility in 1999 and 10 control areas in the adjacent natural forest to assess the vegetation recovery in the restored sites and the nearby natural forest. The Mean Similarity Index of seed composition was relatively low at 3.5% in the Jungbong restoration site 17 years after the restoration, and the height of shrub layer, in which azaleas and furred azaleas appeared, recovered to the level of 82.6%. We concluded that it is necessary to continue monitoring the restored sites to develop the recovery assessment method and recovery work technology for sub-alpine areas in Mudeungsan National Park and other national park areas.",
+      "authors": [
+        "Young‐Sun Kim",
+        "Seok-Young Shim"
+      ],
+      "year": 2019,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 4,
+      "doi": "https://doi.org/10.13047/kjee.2019.33.1.64",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Vegetation (pathology)",
+        "Forestry",
+        "Geography",
+        "Archaeology",
+        "Medicine"
+      ],
+      "openalex_url": "https://openalex.org/W2962963257",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원 중봉 및 누봉 일대의 복원 사업 이후 식생 회복 평가",
+        "abstract_ko": "본 연구의 목적은 무등산국립공원의 훼손된 중봉 및 누봉 지역에서 복원 공사 경과 연수에 따른 식생 변화 및 인공 복원 조치의 효과 등 식생 회복 정도를 평가하는 것이다. 1996년 중봉 군부대 이전 후 복원된 부지와 1999년 누봉 통신시설 철거 후 복원된 부지에서 식생 회복을 평가하기 위해 인접한 자연림의 10개 대조구를 포함하여 식물상, 상대우점치, 종다양성, 유사도 등을 분석하기 위해 총 21개의 조사구를 설정하였다. 복원 17년이 지난 중봉 복원지의 종 조성 평균 유사도 지수는 3.5%로 비교적 낮았으며, 진달래와 털진달래가 출현한 관목층의 높이는 82.6% 수준으로 회복되었다. 결론적으로 무등산국립공원 및 기타 국립공원 아고산대의 복원 평가 방법과 복원 공법 기술을 개발하기 위해 복원지에 대한 지속적인 모니터링이 필요하다고 판단된다.",
+        "summary_3lines": [
+          "무등산국립공원 중봉 및 누봉의 과거 군사시설 철거 후 복원지에 대한 장기 식생 회복 과정을 평가하였다.",
+          "복원 후 오랜 경과 시간이 지났음에도 종 조성 유사도는 낮았으나, 관목층의 수고 등 일부 구조적 지표는 상당한 회복을 보였다.",
+          "아고산대 훼손지 복원 효과의 정확한 진단을 위해서는 장기적인 식생 모니터링과 맞춤형 복원 기술 개발이 지속되어야 한다."
+        ],
+        "research_purpose": "본 연구는 과거 군사·통신 시설이 입지했다가 철거 및 복원된 무등산 중봉과 누봉 일대를 대상으로, 복원 공사 후 경과 연수에 따른 식생의 회복 상태와 인공 복원 조치의 실효성을 과학적으로 평가하고자 수행되었다. 복원지와 인접 자연림의 식생을 비교 분석함으로써 향후 아고산대 훼손지 복원 사업의 타당성 검증 및 개선 방안을 도출하는 데 목적이 있다.",
+        "key_findings": [
+          "복원 17년이 경과한 중봉 복원지의 종 조성 평균 유사도 지수는 3.5%로 인접 자연림에 비해 매우 낮았다.",
+          "진달래와 털진달래 등이 출현한 관목층의 높이는 인접 자연림의 82.6% 수준까지 회복되었다.",
+          "인공 복원 후 시간이 경과함에 따라 식생의 구조적 측면(층위 발달)은 진전되나, 원시림 수준의 종 구성 회복에는 장기간이 소요되는 것으로 나타났다."
+        ],
+        "practical_applications": [
+          "국립공원 내 군사·시설 철거지의 식생 복원 후 단기적 평가에 그치지 않고, 10년 이상의 장기 모니터링 체계를 구축하여 활용한다.",
+          "식생 복원 시 주변 자연림과의 종 조성 유사도뿐만 아니라 관목층 등 식생 구조의 회복 지표를 복합적으로 고려하여 복원 성공 여부를 판단한다.",
+          "아고산대 특성을 반영한 자생종 중심의 식재 기법과 토양 안정화 공법을 현장 복원 매뉴얼에 반영한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원 내 대표적인 군시설 철거지 및 훼손지 복원 사례를 직접 분석하였으므로 국내 국립공원 생태계 복원 현장에 100% 직접 적용할 수 있다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "야생생물 보호 및 관리에 관한 법률 제25조"
+        ],
+        "field_checklist": [
+          "복원 대상지의 토양 유실 방지 및 기반 조성 상태를 확인했는가?",
+          "주변 자연림의 식생 조사를 통해 목표 군락 모델을 설정했는가?",
+          "식재된 수종의 활착률과 관목층·초본층의 생장 상태를 주기적으로 측정하는가?",
+          "외래식물 및 귀화식물의 침입 여부를 모니터링하고 있는가?",
+          "복원지 내 탐방객 무단 출입으로 인한 2차 훼손 요소를 차단했는가?"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "아고산대 지역은 기후환경이 가혹하여 일반 지역보다 식생 회복 속도가 현저히 느리므로 장기적인 예산과 인력 확보가 필요하다.",
+          "초기 복원 시 외래 식물 유입 및 토양 세굴 현상에 대한 세심한 주의가 요구된다."
+        ],
+        "tags": [
+          "식생복원",
+          "무등산국립공원",
+          "아고산대",
+          "생태모니터링",
+          "훼손지복원"
+        ],
+        "recommended_followup_research": [
+          "국립공원 아고산대 복원지의 토양 성숙도와 식생 회복 간의 상관관계 연구",
+          "군시설 철거지 복원 공법별 장기 생태계 복원 효과 비교 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 훼손지 식생복원 평가",
+          "아고산대 생태계 복원 모니터링"
+        ],
+        "analyzed_at": "2026-11-28T11:27:19Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -29428,6 +29953,363 @@
           "식물구계학적 특정식물 보전"
         ],
         "analyzed_at": "2026-11-27T11:55:08Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2940614621",
+      "source": "openalex",
+      "title": "The Importance-Performance Analysis(IPA) for Decided Selection by Visitors at Gyeryongsan National Park",
+      "abstract": "본 연구는 계룡산국립공원을 방문한 방문객들을 대상으로 방문시 선택결정요인의 특성을 파악함으로써 국립공원이 가지고 있는 긍정적 이미지를 부각시킴으로써 국립공원의 관광자원개발 및 방문객의 지속적인방문을 통한 국립공원의 활성화에 도움이 되고자 하였다. 본 연구의 목적을 달성하기 위하여 대응표본 t-검증과 IPA(Importance-Performance Analysis)분석을 활용한 결과, 첫째, 계룡산 국립공원의 방문선택결정 요인은 방문시 중요도와 방문경험 후 성취도에는 차이가 있는 것으로 분석되어 귀무가설이 기각됨으로써 국립공원방문객들의 방문선택결정요인에는 차이를 보이고 있었다. 둘째, 계룡산 국립공원 방문결정 선택요인의 중요도에서 성취도를 뺀 값은 성취도를 가늠할 수 있는 지표이다. 본 연구 결과 모든 항목에서 양(+)의 값이 도출됨으로써 중요도에 비해 성취도가 매우 낮은 것으로 분석되었다. 마지막으로 IPA분석결과, 유지측면은 편의시설 및접근성의 변수가 포함되었다. 집중측면은 국립공원 운영 및 관리성, 구매성의 변수가 포함되었다. 저순위측면에는 프로그램성이 포함된 것으로 분석되었다.",
+      "authors": [
+        "민일식",
+        "이용철"
+      ],
+      "year": 2015,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.34272/forest.2015.19.4.007",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2015.19.4.007",
+      "concepts": [
+        "National park",
+        "Selection (genetic algorithm)",
+        "Operations research",
+        "Engineering",
+        "Computer science",
+        "Geography"
+      ],
+      "openalex_url": "https://openalex.org/W2940614621",
+      "ai_analysis": {
+        "title_ko": "계룡산국립공원 방문객의 선택 결정 요인에 관한 중요도-성취도 분석(IPA)",
+        "abstract_ko": "본 연구는 계룡산국립공원 방문객을 대상으로 방문 선택 결정 요인의 특성을 분석하여 긍정적 이미지를 부각하고, 관광자원 개발과 지속적인 방문을 유도하여 공원을 활성화하고자 하였다. 대응표본 t-검증과 중요도-성취도 분석(IPA)을 실시한 결과, 첫째, 중요도와 방문 경험 후 성취도 간에 유의미한 차이가 있어 방문객의 선택 결정 요인에서 기대와 실제 경험 사이에 간극이 있는 것으로 나타났다. 둘째, 모든 항목에서 중요도가 성취도보다 높아 성취도 지표의 값이 양(+)으로 도출되었으며, 이는 전반적으로 중요도에 비해 성취도가 미흡함을 의미한다. 마지막으로 IPA 분석 결과, 편의시설 및 접근성은 유지 영역, 공원 운영·관리 및 구매성은 집중 관리 영역, 프로그램성은 저순위 영역으로 분류되었다.",
+        "summary_3lines": [
+          "계룡산국립공원 방문객의 선택 결정 요인에 대한 중요도와 성취도의 차이를 분석하여 공원 활성화 방안을 도모하고자 했다.",
+          "대응표본 t-검증과 IPA 분석 결과, 모든 항목에서 중요도에 비해 성취도가 낮았으며 운영·관리 및 구매성의 개선이 시급한 것으로 나타났다.",
+          "현장 관리 시 편의시설은 현 수준을 유지하되, 운영·관리 및 기념품 구매 등 미흡한 부분에 자원을 집중 투입해야 한다."
+        ],
+        "research_purpose": "본 연구는 계룡산국립공원을 찾은 탐방객의 선택 결정 요인을 파악하여 공원의 긍정적 이미지를 제고하고, 효율적인 관광자원 개발과 지속적인 탐방객 유치를 위한 관리 전략을 수립하는 것을 목적으로 한다. 이를 위해 탐방객이 느끼는 요인별 중요도와 실제 방문 후 체감하는 성취도의 격차를 분석하였다.",
+        "key_findings": [
+          "방문객이 인식하는 선택 결정 요인의 중요도와 실제 성취도 사이에 통계적으로 유의미한 차이가 존재함",
+          "모든 분석 항목에서 중요도가 성취도보다 높아 탐방객의 기대 수준에 비해 현장 서비스와 시설 만족도가 전반적으로 미흡함",
+          "IPA 분석 결과 편의시설 및 접근성은 '유지(Keep up the good work)', 운영·관리 및 구매성은 '집중 관리(Concentrate here)', 프로그램성은 '저순위(Low priority)' 영역으로 도출됨"
+        ],
+        "practical_applications": [
+          "탐방객 편의시설 및 접근성 관련 현장 시설물은 현재의 양호한 상태를 지속 점검하고 유지 관리할 것",
+          "공원 운영·관리 체계의 효율성을 높이고 기념품 구매 등 소비 관련 인프라와 서비스를 시급히 개선할 것",
+          "탐방 프로그램의 질적 수준을 높이거나 타깃 맞춤형 콘텐츠로 개편하여 저순위 영역의 효율성을 제고할 것"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원 현장에서 탐방객 만족도를 측정하고 자원 배분의 우선순위를 결정하는 표준적인 IPA 방법론을 다루어 전국 국립공원 탐방 관리 실무에 즉시 적용 가능함",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "시설·인프라 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "자연공원법 제24조"
+        ],
+        "field_checklist": [
+          "탐방객 대상 중요도-만족도 설문조사 항목에 편의시설과 접근성이 포함되어 있는가",
+          "공원 운영 및 관리 상태에 대한 탐방객 체감 만족도가 정기적으로 모니터링되는가",
+          "기념품 판매 및 구매 관련 서비스가 탐방객 기대 수준에 부합하는가",
+          "현재 제공 중인 탐방 프로그램의 참여율과 만족도가 저순위 영역에 머물러 있지 않은지 검토했는가",
+          "한정된 예산과 인력을 '집중 관리' 영역에 우선 배분하고 있는가"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "시기별, 탐방객 특성별(연령, 동반 형태 등)로 중요도와 성취도 인식이 다를 수 있으므로 획일적용 지양",
+          "시설 개선 및 프로그램 개편 시 국립공원 내 자연환경 훼손이나 과도한 상업화가 발생하지 않도록 자연공원법 기준 준수"
+        ],
+        "tags": [
+          "중요도성취도분석",
+          "IPA",
+          "탐방객만족도",
+          "선택결정요인",
+          "공원관리"
+        ],
+        "recommended_followup_research": [
+          "계룡산국립공원 외 타 국립공원과의 비교를 통한 일반화 연구",
+          "방문객 특성(계절별, 탐방 목적별)에 따른 IPA 세부 요인 변화 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방객 만족도 IPA 분석",
+          "탐방 선택 결정 요인 성과 평가"
+        ],
+        "analyzed_at": "2026-11-28T11:28:42Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2997191098",
+      "source": "openalex",
+      "title": "Temple Forest Vegetation Structure of Cultural Heritage Site in Mt. Gyeryongsan National Park - Focused on Donghaksa, Gapsa and Sinwonsa -",
+      "abstract": "This study was carried out to provide basic information for the ecological preservation management of temple forest (Donghaksa, Gapsa, Sinwonsa) by investigating the ecological characteristics of vegetation structure of the Cultural Heritage Site in Mt. Gyeryongsan National Park based on the Braun-Blanquet vegetation survey method from September 2018 to May 2019. As a result of hierarchical cluster analysis, the forest vegetation was classified into 3 vegetation units ( Zelkova serrata - Akebia quinata - Kerria japonica community, VU1; Quercus serrata - Callicarpa japonica - Carpinus cordata community, VU2; and Pinus densiflora - Prunus sargentii - Fraxinus sieboldiana community, VU3). The indicator species of each vegetation unit were 12 taxa, 8 taxa, and 6 taxa, respectively. The result of the importance value analysis showed that Z. serrata had the highest importance value in all vegetation units, and the result of the species diversity analysis showed that the species diversity of VU3 was 0.939, which was relatively higher than other vegetation units. The result of the CCA of correlation between vegetation units and abiotic environmental factors showed that VU2 had a negative correlation with altitude, and biotic environmental factors had no significant correlation with vegetation units.",
+      "authors": [
+        "Ju-Hyeon Song",
+        "Soon-Sun Kwon",
+        "Ho-Jin Kim",
+        "Jeong Eun Lee",
+        "I-Seul Yun",
+        "Sis wo",
+        "Hyun‐Seop Kim",
+        "Chung-Weon Yun"
+      ],
+      "year": 2019,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.13047/kjee.2019.33.6.722",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Vegetation (pathology)",
+        "Geography",
+        "Archaeology",
+        "Cultural heritage",
+        "Forestry"
+      ],
+      "openalex_url": "https://openalex.org/W2997191098",
+      "ai_analysis": {
+        "title_ko": "계룡산국립공원 문화재지구 사찰림의 식생 구조 - 동학사, 갑사, 신원사를 중심으로 -",
+        "abstract_ko": "본 연구는 2018년 9부터 2019년 5월까지 브라운 블랑케(Braun-Blanquet) 식생조사법을 바탕으로 계룡산국립공원 문화재지구 내 사찰림(동학사, 갑사, 신원사)의 식생 구조 생태적 특성을 조사하여 생태적 보전 관리의 기초 자료를 제공하고자 수행되었다. 층위 군집 분석 결과, 산림 식생은 3개의 식생 단위(느티나무-새래기-개나리 군락 VU1, 졸참나무-작물나무-까치박달 군락 VU2, 소나무-산벚나무-시닥나무 군락 VU3)로 분류되었다. 각 식생 단위의 지표종은 각각 12분류군, 8분류군, 6분류군이었다. 중요도 분석 결과, 모든 식생 단위에서 느티나무의 중요도가 가장 높았으며, 종 다양성 분석 결과 VU3의 종 다양성이 0.939로 다른 식생 단위에 비해 상대적으로 높았다. 식생 단위와 비생물적 환경 요인 간의 상관관계를 분석한 결과, VU2는 고도와 음의 상관관계를 보였으며, 생물적 환경 요인은 식생 단위와 유의미한 상관관계가 없었다.",
+        "summary_3lines": [
+          "계룡산국립공원 주요 사찰림의 식생 구조와 생태적 특성을 분석하여 보전 관리의 기초 자료를 마련하고자 했다.",
+          "식생 조사 결과 총 3개의 식생 단위로 분류되었으며 느티나무가 모든 단위에서 가장 높은 중요도를 나타냈다.",
+          "사찰림 내 고도 등 환경 요인에 따른 식생 분포 특성을 파악하여 향후 맞춤형 식생 복원 및 관리 지침으로 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 계룡산국립공원의 주요 사찰림(동학사, 갑사, 신원사)을 대상으로 식생 구조와 군락 분류를 파악하여 문화재지구 및 사찰림의 체계적인 생태 보전 관리 방안을 수립하는 데 목적이 있다.",
+        "key_findings": [
+          "사찰림 식생은 3개의 주요 군락(느티나무 중심, 졸참나무 중심, 소나무 중심)으로 분류됨",
+          "모든 식생 단위에서 느티나무(Zelkova serrata)의 중요도가 가장 높게 나타남",
+          "소나무 중심 군락(VU3)의 종 다양성 지수가 다른 군락에 비해 상대적으로 높음"
+        ],
+        "practical_applications": [
+          "사찰림 내 식생 복원 시 느티나무 및 자생 수종 중심의 식재 계획 수립",
+          "고도 등 환경 요인을 고려한 구역별 맞춤형 식생 관리 지침 마련",
+          "문화재지구 생태계 모니터링을 통한 종 다양성 변화 추적 관리"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원 내 사찰림 및 문화재지구의 실제 조사 데이터를 기반으로 하므로, 국내 국립공원의 식생 관리 및 사찰림 보전 업무에 즉시 적용 가능함",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "문화재보호법 제34조"
+        ],
+        "field_checklist": [
+          "사찰림 내 주요 수종(느티나무, 졸참나무, 소나무 등)의 분포 현황 확인",
+          "식생 단위별 우점종 및 중요도 변화 여부 모니터링",
+          "고도 및 지형적 특성에 따른 식생 생육 상태 점검",
+          "탐방로 주변 사찰림 식생 훼손 및 교란 여부 확인",
+          "종 다양성 감소 지역에 대한 식생 복원 필요성 검토"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "사찰 소유지 및 문화재구역 내 간섭 행위 시 관계 법령 및 사찰 측과 사전 협의 필요",
+          "계절적 요인(생장기 전후)에 따른 식생 조사 시기 엄수"
+        ],
+        "tags": [
+          "사찰림",
+          "식생구조",
+          "계룡산국립공원",
+          "문화재지구",
+          "식생분류"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 사찰림 식생 군락의 장기 생태 변화 연구",
+          "탐방객 이용 압력이 사찰림 식생 구조에 미치는 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "사찰림 식생구조",
+          "국립공원 문화재지구 식생관리",
+          "브라운블랑케 식생조사"
+        ],
+        "analyzed_at": "2026-11-28T11:26:59Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W3044775737",
+      "source": "openalex",
+      "title": "Analysis of Vegetation Structure on the 2nd Old Trail in Mudeungsan National Park",
+      "abstract": "This study was conducted to investigate the vegetation structure of Zone 2 of Mudeungsan National Park Old Trail. A total of 60 survey plots were installed to survey the forest structure, and TWINSPAN and DCA analysis classified them into 5 communities. The community I was classified into Deciduous broad-leaf tree, Ⅱ into Pinus densiflora-Quercus serrata , Ⅲ into Quercus serrata , Ⅳ into Lindera erythrocarpa , and Ⅴ into Quercus mongolica . The grouped communities showed some differences in species compositions according to elevation. In the four communities except for community IV, Styrax japonicus and Sasa borealis formed a dominant population in understory layers and in shrub layers, respectively, and the current community forms are expected to be maintained. Monitoring of vegetation succession of lower vegetation after temporary flowering and withering in the ridges developed in the shrub layers in communities II through IV is required. In the long-term aspect, the competition between the pine tree and oak tree communities requires observation of a decrease in the power of the pine tree community. Mudeungsan National Park’s Old Trail ecologically valuable as it has a vegetation structure that is distinctively classified according to altitude and is a habitat of Lindera sericea , the flagship species of Mudeungsan National Park. It means that the excellent forest ecosystem of Old Trail must be conserved through sustainable utilization.",
+      "authors": [
+        "Seung-Bong Yu",
+        "Sang Cheol Lee",
+        "Hyun-Mi Kang",
+        "Young-Seon Kim",
+        "Hae-Seon Shin",
+        "Jung-Eun Jang",
+        "Song-Hyun Choi"
+      ],
+      "year": 2020,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.13047/kjee.2020.34.3.224",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Vegetation (pathology)",
+        "Forestry",
+        "Environmental science",
+        "Geography",
+        "Medicine",
+        "Pathology"
+      ],
+      "openalex_url": "https://openalex.org/W3044775737",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원 제2옛길 식생구조 분석",
+        "abstract_ko": "본 연구는 무등산국립공원 제2옛길의 식생 구조를 파악하기 위하여 수행되었다. 삼림 구조를 조사하기 위해 총 60개의 조사구를 설치하였으며, TWINSPAN 및 DCA 분석을 통해 5개의 군락으로 분류하였다. 군락 I은 낙엽활엽수림, II는 소나무-졸참나무림, III은 졸참나무림, IV는 생강나무군락, V는 신갈나무림으로 분류되었다. 분류된 군락들은 고도에 따라 종 구성에 일부 차이를 보였다. 군락 IV를 제외한 4개 군락에서는 하층식생에 때죽나무가, 관목층에 조릿대가 우점 개체군을 형성하고 있어 현재의 군락 형태가 유지될 것으로 예상된다. 군락 II부터 IV의 관목층에서 발달한 능선부의 일시적 개화 및 고사 이후 하층 식생의 식생 천이 모니터링이 필요하다. 장기적인 측면에서 소나무림과 참나무림 간의 경쟁으로 인해 소나무림의 세력 약화에 대한 관찰이 요구된다. 무등산국립공원 옛길은 고도에 따라 뚜렷이 구분되는 식생 구조를 가지고 있으며 무등산국립공원의 깃대종인 털조사초의 서식지로서 생태적 가치가 높다. 이는 옛길의 우수한 삼림 생태계를 지속가능한 이용을 통해 보전해야 함을 의미한다.",
+        "summary_3lines": [
+          "무등산국립공원 제2옛길의 고도별 식생 구조와 군락 특성을 파악하여 효율적인 보전 관리 방안을 마련하고자 연구를 수행했습니다.",
+          "식생 조사구 60개를 분석한 결과 고도에 따라 5개 군락으로 구분되었으며, 하층 및 관목층에서는 때죽나무와 조릿대가 각각 우점하는 것으로 나타났습니다.",
+          "우수한 숲 생태계 보전을 위해 고도별 식생 천이 과정과 소나무-참나무림 간의 경쟁 양상에 대한 장기 모니터링을 실시해야 합니다."
+        ],
+        "research_purpose": "본 연구는 무등산국립공원 제2옛길의 식생 구조를 고도별로 파악하고, 주요 식물군락의 분포 특성과 우점종의 생태적 지위를 분석하여 탐방로 주변 삼림 생태계의 장기적 보전 및 관리 방안을 도출하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "총 60개 조사구를 분석한 결과 낙엽활엽수림, 소나무-졸참나무림, 졸참나무림, 생강나무군락, 신갈나무림 등 5개 군락으로 분류됨",
+          "대부분의 군락에서 하층과 관목층에 각각 때죽나무와 조릿대가 우점하여 현재의 군락 형태가 안정적으로 유지될 것으로 예상됨",
+          "고도에 따른 뚜렷한 식생 구조 차이가 확인되었으며, 깃대종인 털조사초의 자생지로서 높은 생태적 가치를 지님"
+        ],
+        "practical_applications": [
+          "탐방로 주변 숲의 고도별 식생 분포 특성을 고려한 구간별 맞춤형 보전 및 관리 계획 수립",
+          "소나무림 세력 약화 및 참나무림과의 경쟁 지역에 대한 장기 생태계 모니터링 체계 구축",
+          "깃대종(털조사초) 서식지 보호를 위한 탐방객 출입 관리 및 자생지 훼손 방지 대책 마련"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "국내 대표적 도심형 국립공원인 무등산국립공원의 실제 탐방로(옛길)를 대상으로 한 연구로, 국내 국립공원 탐방로 주변 식생 관리 및 깃대종 서식지 보호 실무에 직접적으로 적용 가능합니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조(공원자원의 조사)",
+          "야생생물 보호 및 관리에 관한 법률 제16조(멸종위기 야생생물의 보호)"
+        ],
+        "field_checklist": [
+          "탐방로 주변 식생 군락(소나무림, 참나무림 등)의 우점도 및 세력 변화 여부 확인",
+          "하층식생(때죽나무 등) 및 관목층(조릿대 등)의 생장 및 피도 상태 점검",
+          "깃대종(털조사초 등) 자생지 내 탐방객 무단 벋어남 및 훼손 여부 확인",
+          "고도별 식생 변화 구간에 대한 정기적인 모니터링 구역(Plot) 관리 상태 점검",
+          "소나무림과 참나무림 간의 경쟁으로 인한 고사목 발생 현황 파악"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "조릿대의 확산 및 관목층의 생장 변화는 단기간에 이루어지지 않으므로 장기적인 관점에서 데이터를 축적해야 함",
+          "식생 조사 및 모니터링 시 훼손지 내 자생종 보호를 위한 답압 최소화 조치 필요"
+        ],
+        "tags": [
+          "식생구조",
+          "무등산국립공원",
+          "탐방로",
+          "군락분류",
+          "생태모니터링"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 소나무림 쇠퇴 및 참나무림 확장 속도에 관한 장기 추적 연구",
+          "조릿대 확산이 하층식생의 종 다양성에 미치는 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방로 식생구조",
+          "TWINSPAN 식생분석",
+          "소나무 참나무 경쟁 천이"
+        ],
+        "analyzed_at": "2026-11-28T11:26:49Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2319747394",
+      "source": "openalex",
+      "title": "Mapping of the Damaged Forest by Oak Wilt Disease in Bukhansan National Park1a",
+      "abstract": "This study aims to provide basic data for management and prevention of infection damage by Oak wilt disease through mapping method of status with infected level in damaged area of Bukhansan National Park. Survey was carried out in the distributed area of oak trees with mapping unit of polygon of actual vegetation and mapped of infection ratio and infection index applying weight according to infected level. Infection ratio of oak trees in Bukhansan National Park was 58.5%, and lightly damaged ratio was 29.6%, half of the damaged ratio was 16.1%, seriously damaged ratio was 8.8% and withered ratio was 4.1%. It was serious to be infected from Beomgol ridge in Wondobong district to Hyeongjaebong in Jeongrung district. Although the infected ratio of the western part of Songchu district, Sanseong district and Gugi district centering main ridge of Bukhansan National Park was low, it of ridge and main valley was high. Infection index of hardly damaged area was 39.1% of whole area, and slightly damaged area was 41.0%, half of the damaged area was 16.1%, seriously damaged area was 3.3% and alarmed withering area was 0.4%. Infection index was high around Musugol valley in Dobong district and Jaunbong, and it of Bohyunbong of Jeongrung district and the part of Hyojari valley of Sanseong district was serious. Predictednumbers of the trees affected Oak wilt disease compared to the distributed area of oak trees was 1,585,937 trees among 2,709,147 trees of Quercus spp. 352,931 trees among the 306,161 trees of oak were infected in Woi district, the most seriously infected area and 53,141 trees among the 145,747 trees of oak was infected in Gugi district, the most slightly infected area.",
+      "authors": [
+        "Jin-Woo Choi",
+        "Jung-Hun Yeum",
+        "Bong-Ho Han",
+        "Hee-un Jeong"
+      ],
+      "year": 2013,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.13047/kjee.2013.27.6.704",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Wilt disease",
+        "Java",
+        "National forest",
+        "Forestry",
+        "Geography",
+        "Agroforestry"
+      ],
+      "openalex_url": "https://openalex.org/W2319747394",
+      "ai_analysis": {
+        "title_ko": "북한산국립공원 참나무시들음병 피해 숲의 지도화",
+        "abstract_ko": "본 연구는 북한산국립공원의 참나무시들음병 피해 지역 내 감염 수준별 현황을 지도화하여 감염 피해 관리와 예방을 위한 기초 자료를 제공하는 것을 목적으로 한다. 현장 조사는 실제 식생의 폴리곤 지도화 단위를 활용하여 참나무 분포 지역에서 수행되었으며, 감염 수준에 따라 가중치를 적용하여 감염률과 감염 지수를 지도화했다. 북한산국립공원 내 참나무의 감염률은 58.5%였으며, 경미한 피해 29.6%, 절반 피해 16.1%, 심각한 피해 8.8%, 고사 4.1%로 나타났다. 원도봉지구 범골 능선부터 정릉지구 형제봉까지의 감염이 심각했다. 북한산국립공원 주능선을 중심으로 송추지구 서부, 산성지구, 구기지구의 감염률은 낮았지만 능선과 주계곡에서는 높았다. 피해 심각 지역의 감염 지수는 전체 면적의 39.1%, 경미 지역은 41.0%, 절반 피해 지역은 16.1%, 심각 지역은 3.3%, 경고 고사 지역은 0.4%였다. 도봉지구 무수골 계곡과 자운봉 주변에서 감염 지수가 높았고, 정릉지구 보현봉과 산성지구 효자리 계곡 일부에서 심각한 수준을 보였다. 참나무 전체 분포 면적 2,709,147그루 중 참나무시들음병 피해 예상 본체는 1,585,937그루였다. 가장 심각하게 감염된 외곽 지구에서는 참나무 306,161그루 중 352,931그루가 감염되었고, 가장 감염이 경미한 구기 지구에서는 참나무 145,747그루 중 53,141그루가 감염된 것으로 나타났다.",
+        "summary_3lines": [
+          "북한산국립공원 내 참나무시들음병의 피해 현황을 정밀하게 지도화하고 감염 수준별 공간 분포를 분석했다.",
+          "식생 폴리곤 단위를 활용하여 조사한 결과, 전체 참나무의 과반 이상이 감염되었으며 능선과 주요 계곡부에서 피해가 심각했다.",
+          "도출된 감염 지도와 지수 데이터는 현장 관리자들이 방제 우선순위를 설정하고 효율적인 예방 대책을 수립하는 데 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 북한산국립공원 내 참나무시들음병의 감염 실태를 정밀하게 파악하고 이를 공간적으로 지도화하여, 향후 효율적인 병해 방제 및 산림 보호를 위한 기초 자료를 제공하는 것을 목적으로 한다. 특히 감염 수준별 가중치를 부여한 감염 지수를 산출함으로써 국립공원 내 중점 방제 구역을 객관적으로 도출하고자 했다.",
+        "key_findings": [
+          "북한산국립공원 전체 참나무 감염률은 58.5%로 나타났으며, 경미 29.6%, 절반 피해 16.1%, 심각 8.8%, 고사 4.1%의 분포를 보였다.",
+          "원도봉지구 범골 능선에서 정릉지구 형제봉까지와 도봉지구 무수골 및 자운봉 주변, 보현봉, 효자리 계곡 등에서 감염 지수가 매우 높았다.",
+          "공원 외곽 지역과 주요 능선 및 계곡부가 내부 지역보다 참나무시들음병 감염에 취약한 것으로 확인되었다."
+        ],
+        "practical_applications": [
+          "국립공원 현장 사무소에서는 공간 GIS 지도를 활용하여 감염률과 감염 지수가 높은 능선 및 계곡부에 방제 인력과 예산을 우선 배치한다.",
+          "참나무시들음병 예방 및 방제 대상목 선정 시, 본 연구의 감염 수준별 기준(경미, 절반, 심각, 고사)을 현장 모니터링에 도입한다.",
+          "탐방로 주변 가시권 내에 위치한 심각·고사목을 우선적으로 벌채 및 훈증 처리하여 2차 감염 확산을 방지한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "본 연구의 대상지가 국내 대표 국립공원인 북한산국립공원이며, 전국의 국립공원이 공통으로 겪고 있는 참나무시들음병 피해 실태와 공간 분석 방법을 다루고 있어 전국의 다른 산악형 국립공원 현장 업무에 즉시 적용할 수 있다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "산림자원의 조성 및 관리에 관한 법률 제41조"
+        ],
+        "field_checklist": [
+          "조사 구역 내 참나무 군락의 분포 현황 및 실제 식생 폴리곤 확인",
+          "참나무시들음병 매개충(매미충류 등)의 활동 흔적 및 구멍 발생 여부 조사",
+          "감염 개체별 피해 수준(경미, 절반, 심각, 고사) 판정 및 비율 산출",
+          "주요 능선 및 계곡부 등 취약 지역 중심의 감염 지수 가중치 적용 평가",
+          "방제 우선순위 지역(외곽 지구, 계곡부 등)에 대한 집중 모니터링 계획 수립"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "참나무시들음병은 매개충의 활동 시기와 기온 변화에 따라 확산 속도가 달라지므로 계절별 모니터링 주기를 조정해야 한다.",
+          "방제 작업(벌채, 훈증, 약제 주입 등) 시 탐방객의 안전 확보와 공원 생태계에 미치는 2차 영향을 최소화해야 한다."
+        ],
+        "tags": [
+          "참나무시들음병",
+          "북한산국립공원",
+          "공간 지도화",
+          "감염 지수",
+          "산림 병해충 방제"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 참나무시들음병 매개충의 서식지 확산 예측 연구",
+          "공간 감염 지수를 활용한 국립공원 맞춤형 방제 효율성 평가 모델 개발"
+        ],
+        "ai_recommended_topics": [
+          "참나무시들음병 공간 분포",
+          "국립공원 산림 병해충 GIS 분석"
+        ],
+        "analyzed_at": "2026-11-28T11:29:41Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -34744,6 +35626,271 @@
           "어류 전장체중관계 모델"
         ],
         "analyzed_at": "2026-11-27T11:55:18Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2326457680",
+      "source": "openalex",
+      "title": "A Study of Estimation of Forest Ecosystem Carbon Storage in Gyeryongsan National Park, Korea.",
+      "abstract": "Understanding and quantifying of carbon storage in ecosystem is very important factor for predicting change of global carbon cycle under the global climate change. We estimated total ecosystem carbon in Gyeryongsan National Park with naturally well preserved ecosystem in Korea. Vegetation of Gyeryongsan National Park was classified with mainly four communities with Quercus mongolica (1,743.5 ha, 38.0%), Quercus variabilis (1,174.0 ha, 25.6%), Quercus serrata (971.9 ha, 21.2%), Pinus densiflora (695.2 ha, 15.2%). Biomass and soil carbons were calculated from biomass allometric equations based on the DBH and carbon contents of soil and litter collected in quadrat in each community. The tree biomass carbon was in Quercus variabilis (130.1 tCha-1), Pinus densiflora (111.1 tCha-1), Quercus mongolica (76.2 tCha-1), Quercus serrata (39.0 tCha-1). Soil carbon storage was in Quercus mongolica (159.7 tCha-1), Quercus serrata (121.0 tCha-1), Pinus densiflora (110.5 tCha-1), Quercus variabilis (90.8 tCha-1). Ecosystem carbon storage was Pinus densiflora (239.9 tCha-1), Quercus mongolica (235.9 tCha-1), Quercus variabilis (226.0 tCha-1), Quercus serrata (165.9 tCha-1), total amount was 867.7 tCha-1. The area of each vegetation carbon storage was Quercus mongolica (411,200 tCha-1), Quercus variabilis (265,300 tCha-1), Pinus densiflora (166,800 tCha-1), Quercus serrata (161,200 tCha-1) and the total ecosystem carbon amount estimated 1,045,400 tCha-1 at Gyeryongsan National Park. Theses results indicate that different in naturally well preserved ecosystem.",
+      "authors": [
+        "Ji-hye Jang",
+        "Joon-seok Yi",
+        "Ji-sun Jeong",
+        "Tae-young Song",
+        "Kyengjae Lee",
+        "Sang-Uk Suh",
+        "Jaeseok Lee"
+      ],
+      "year": 2014,
+      "journal": "Korean Journal of Ecology and Environment",
+      "cited_by_count": 2,
+      "doi": "https://doi.org/10.11614/ksl.2014.47.4.319",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Estimation",
+        "Forest ecology",
+        "Environmental science",
+        "Ecosystem",
+        "Forestry"
+      ],
+      "openalex_url": "https://openalex.org/W2326457680",
+      "ai_analysis": {
+        "title_ko": "계룡산국립공원의 삼림생태계 탄소저장량 추정에 관한 연구",
+        "abstract_ko": "생태계 내 탄소 저장량의 이해와 정량화는 전지구적 기후변화에 따른 탄소 순환의 변화를 예측하는 데 매우 중요한 요소이다. 본 연구는 국내에서 자연생태계가 잘 보전된 계룡산국립공원을 대상으로 총 생태계 탄소를 추정하였다. 계룡산국립공원의 식생은 주로 신갈나무(1,743.5 ha, 38.0%), 굴참나무(1,174.0 ha, 25.6%), 졸참나무(971.9 ha, 21.2%), 소나무(695.2 ha, 15.2%)의 4개 군락으로 분류되었다. 생물량 및 토양 탄소는 각 군락의 방형구에서 수집된 DBH 및 토양과 낙엽의 탄소 함량을 바탕으로 생물량 상대생장식을 이용하여 계산하였다. 수목 생물량 탄소는 굴참나무(130.1 tCha-1), 소나무(111.1 tCha-1), 신갈나무(76.2 tCha-1), 졸참나무(39.0 tCha-1) 순이었다. 토양 탄소 저장량은 신갈나무(159.7 tCha-1), 졸참나무(121.0 tCha-1), 소나무(110.5 tCha-1), 굴참나무(90.8 tCha-1) 순이었다. 생태계 탄소 저장량은 소나무(239.9 tCha-1), 신갈나무(235.9 tCha-1), 굴참나무(226.0 tCha-1), 졸참나무(165.9 tCha-1) 순이었으며, 총량은 867.7 tCha-1이었다. 각 식생 면적별 탄소 저장량은 신갈나무(411,200 tCha-1), 굴참나무(265,300 tCha-1), 소나무(166,800 tCha-1), 졸참나무(161,200 tCha-1)였으며, 계룡산국립공원의 총 생태계 탄소량은 1,045,400 tCha-1로 추정되었다. 이러한 결과는 자연적으로 잘 보전된 생태계에서의 차이를 보여준다.",
+        "summary_3lines": [
+          "국내 자연생태계가 우수하게 보전된 계룡산국립공원의 주요 식생 군락별 탄소 저장량을 정량적으로 평가하였다.",
+          "흉고직경과 토양 성분을 바탕으로 수목 생물량과 토양 탄소를 산정한 결과 소나무와 신갈나무 군락의 생태계 탄소 저장량이 높게 나타났다.",
+          "공원 내 수종별·면적별 탄소 저장량 데이터를 활용하여 기후변화 대응 및 탄소 흡수원 유지 관리의 기초 자료로 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 기후변화 대응을 위한 전지구적 탄소 순환 예측의 기초 자료로 활용하고자, 자연적으로 잘 보전된 계룡산국립공원을 대상으로 주요 식생 군락별 수목 생물량 및 토양의 탄소 저장량을 정량적으로 추정하는 것을 목적으로 한다.",
+        "key_findings": [
+          "계룡산국립공원의 주요 식생은 신갈나무, 굴참나무, 졸참나무, 소나무 군락으로 구성되어 있다.",
+          "단위 면적당 생태계 탄소 저장량은 소나무(239.9 tCha-1)와 신갈나무(235.9 tCha-1) 군락에서 높게 나타났다.",
+          "계룡산국립공원 전체의 총 생태계 탄소량은 약 1,045,400 tCha-1로 추정되었다."
+        ],
+        "practical_applications": [
+          "국립공원 내 수종별 탄소 흡수 및 저장 능력 데이터를 공원 기본계획 및 탄소중립 정책 수립에 활용한다.",
+          "신갈나무 및 소나무 등 탄소 저장 기여도가 높은 주요 식생 군락의 보전 및 복원 우선순위 설정에 적용한다.",
+          "장기 생태계 변화 모니터링 과정에서 탄소 동태 조사 항목의 표준 지침으로 활용한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "실제 국내 국립공원(계룡산)을 대상으로 주요 수종별 탄소 저장량을 직접 조사·분석한 연구이므로, 국내 타 국립공원의 탄소 흡수원 유지 및 관리 업무에 직접적으로 적용할 수 있다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "기후변화 대응",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "산림자원의 조성 및 관리에 관한 법률 제48조"
+        ],
+        "field_checklist": [
+          "공원 내 주요 수종별(신갈나무, 소나무 등) 분포 면적 현황 파악",
+          "조사 구내 수목의 흉고직경(DBH) 및 수고 측정",
+          "표층 토양 및 유기물층(낙엽층) 샘플 채취 및 탄소 함량 분석",
+          "수종별 상대생장식을 활용한 생물량 탄소량 산정",
+          "탄소 저장량 변화 모니터링을 위한 장기 조사구 유지 관리"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "지역별, 지형별 환경 요인에 따라 수종별 탄소 저장량에 차이가 있을 수 있으므로 타 공원 적용 시 지역 특성을 고려해야 한다.",
+          "토양 탄소 측정 시 채취 깊이와 분석 방법에 따라 결과가 달라질 수 있으므로 표준화된 조사 지침을 준수해야 한다."
+        ],
+        "tags": [
+          "탄소저장량",
+          "계룡산국립공원",
+          "식생군락",
+          "생물량",
+          "기후변화대응"
+        ],
+        "recommended_followup_research": [
+          "국내 타 국립공원의 주요 식생 군락별 탄소 흡수 및 배출량 장기 모니터링 연구",
+          "기후변화 시나리오에 따른 국립공원 내 수종 분포 변화와 탄소 저장량 변동 예측 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 산림 탄소저장량",
+          "수종별 생물량 상대생장식",
+          "토양 탄소 동태 국립공원"
+        ],
+        "analyzed_at": "2026-11-28T11:29:02Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2942413751",
+      "source": "openalex",
+      "title": "A Study on Trouble-shooting of Issue of Private Land within Mudeungsan National Park in Korea",
+      "abstract": "국립공원은 자연생태계와 자연·문화경관의 보전을 전제로 지속가능한 이용을 도모하고자 환경부장관이 지정하고 국가가 직접 관리하는 보호지역이다. 따라서 국립공원 내 사유지로 인하여 발생되는 문제점이 해결되지 않고서는 국립공원의 효율적인 자원보호와 관리가 어려운 실정이다. 본 연구에서는 이러한 문제를 해결하기 위한 방안의 일환으로서 무등산국립공원 내 사유 목장부지 문제의 갈등해소 방안을 제시하고자 하였다. 무등산국립공원 내 목장부지는 경관과 어울리지 않는 지역으로서 반드시 복원 및 관리가 이루어져야 할 곳이다. 목장부지 중 사유지가 전체 면적의 60.4%를 차지하며, 국·공유지는 39.6%에 달하지만 공원자연보존지구에 포함되어 있기 때문에 산림청과 지자체와의 협조체계를 구축하여 국·공유지 환수가 이루어져야만 목장부지에 대한 복원 및 사유지 매수가 시작될 수 있다. 목장부지의 국·공유지 환수와 원칙적인 관리를 위해서 가장 중요한것은 국립공원관리공단이 사유지 매입을 적극적으로 추진하고 있음을 소유주에게 알려주어야 한다. 즉, 국·공유지 환수와 관리는 목장 소유주 및 운영자에게 심각한 부담감을 줄 수 있는 정책으로 갈등을 극대화 할 소지가높다. 따라서 사유지 매입을 위해 적극 노력하고 있음을 주지시켜 주고 실행에 옮김으로써 사유지의 매매를 유도할 수 있다. 특히 사유지 소유주와의 지속적이고 정기적인 협의를 시행함으로써 사유지 매입을 추진 할 필요가 있으며, 지가보상액의 기대차이에 따른 문제점을 완화하기 위한 방안으로 환경부와의 지속적인 협의를 통해예산을 확보할 필요가 있다. 또한, 국·공유지 환수 및 사유지 매입과 더불어 공원보호협약제도를 적극 활용할 필요가 있다. 국립공원과 목장소유주가 공원보호협약을 통해 목장소유주에게 세제혜택 등을 시행함과 동시에 목장소유주가 공원보호활동을 하고 이에 상응하는 지원을 받는 형태로 멸종위기야생생물 서식·생육지 보호 및 복원, 외래생물 관리, 공원시설 운영 관리 등이 이루어진다면 효율적인 국립공원 관리가 수행 될 수 있을 것으로판단된다.",
+      "authors": [
+        "김현",
+        "최수임"
+      ],
+      "year": 2017,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 2,
+      "doi": "https://doi.org/10.34272/forest.2017.21.1.002",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2017.21.1.002",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2942413751",
+      "ai_analysis": {
+        "title_ko": "한국 무등산국립공원 내 사유지 문제의 해결 방안 연구",
+        "abstract_ko": "국립공원은 자연생태계와 자연·문화경관의 보전을 전제로 지속가능한 이용을 도모하고자 환경부장관이 지정하고 국가가 직접 관리하는 보호지역이다. 따라서 국립공원 내 사유지로 인하여 발생되는 문제점이 해결되지 않고서는 국립공원의 효율적인 자원보호와 관리가 어려운 실정이다. 본 연구에서는 이러한 문제를 해결하기 위한 방안의 일환으로서 무등산국립공원 내 사유 목장부지 문제의 갈등해소 방안을 제시하고자 하였다. 무등산국립공원 내 목장부지는 경관과 어울리지 않는 지역으로서 반드시 복원 및 관리가 이루어져야 할 곳이다. 목장부지 중 사유지가 전체 면적의 60.4%를 차지하며, 국·공유지는 39.6%에 달하지만 공원자연보존지구에 포함되어 있기 때문에 산림청과 지자체와의 협조체계를 구축하여 국·공유지 환수가 이루어져야만 목장부지에 대한 복원 및 사유지 매수가 시작될 수 있다. 목장부지의 국·공유지 환수와 원칙적인 관리를 위해서 가장 중요한 것은 국립공원관리공단이 사유지 매입을 적극적으로 추진하고 있음을 소유주에게 알려주어야 한다. 즉, 국·공유지 환수와 관리는 목장 소유주 및 운영자에게 심각한 부담감을 줄 수 있는 정책으로 갈등을 극대화 할 소지가 높다. 따라서 사유지 매입을 위해 적극 노력하고 있음을 주지시켜 주고 실행에 옮김으로써 사유지의 매매를 유도할 수 있다. 특히 사유지 소유주와의 지속적이고 정기적인 협의를 시행함으로써 사유지 매입을 추진 할 필요가 있으며, 지가보상액의 기대차이에 따른 문제점을 완화하기 위한 방안으로 환경부와의 지속적인 협의를 예산을 확보할 필요가 있다. 또한, 국·공유지 환수 및 사유지 매입과 더불어 공원보호협약제도를 적극 활용할 필요가 있다. 국립공원과 목장소유주가 공원보호협약을 통해 목장소유주에게 세제혜택 등을 시행함과 동시에 목장소유주가 공원보호활동을 하고 이에 상응하는 지원을 받는 형태로 멸종위기야생생물 서식·생육지 보호 및 복원, 외래생물 관리, 공원시설 운영 관리 등이 이루어진다면 효율적인 국립공원 관리가 수행될 수 있을 것으로 판단된다.",
+        "summary_3lines": [
+          "국립공원 내 미복원 사유 목장부지로 인한 관리 및 경관 훼손 문제를 해결하기 위한 갈등 관리 및 부지 매입 방안을 도출하고자 하였다.",
+          "산림청 및 지자체와의 협조를 통한 국·공유지 환수와 함께 공단이 사유지 매입을 적극 추진하고 있음을 소유주에게 알려 자발적 매매를 유도하는 방안을 제시하였다.",
+          "예산 확보를 통한 적정 지가 보상과 더불어 공원보호협약제도를 연계하여 세제 혜택 및 주민 참여형 복원 활동을 추진해야 한다."
+        ],
+        "research_purpose": "본 연구는 국립공원 내 효율적인 자원보호와 관리를 저해하는 주요 요인인 사유지 문제, 특히 무등산국립공원 내 경관을 해치고 보전 가치를 훼손하는 사유 목장부지의 갈등 해소 및 복원 방안을 마련하는 것을 목적으로 한다. 국·공유지 환수와 사유지 매입을 연계하고 소유주와의 소통 및 제도적 지원을 통해 실효성 있는 관리 대안을 제시하고자 했다.",
+        "key_findings": [
+          "목장부지 전체 면적 중 사유지가 60.4%, 국·공유지가 39.6%를 차지하며 공원자연보존지구에 포함되어 있어 체계적인 환수와 복원이 필수적이다.",
+          "국·공유지 환수 정책은 소유주에게 부담을 주어 갈등을 유발할 수 있으므로, 공단의 적극적인 사유지 매입 의사를 지속적으로 고지해야 한다.",
+          "지가보상액의 기대 차이를 해소하기 위한 예산 확보와 함께 '공원보호협약제도'를 활용한 세제 혜택 및 자발적 보호활동 참여 유도가 효과적이다."
+        ],
+        "practical_applications": [
+          "사유 목장부지 소유주와 정기적인 협의체를 구성하고 공단의 적극적인 매입 추진 의사를 사전에 충분히 안내하여 갈등을 최소화한다.",
+          "환경부 및 관계기관과 협조하여 적정 지가 보상을 위한 국비 예산을 선제적으로 확보하고 사유지 협의 매수를 추진한다.",
+          "공원보호협약을 체결하여 소유주에게 세제 혜택을 부여하고, 멸종위기종 서식지 보호 및 외래생물 관리 등 실질적인 공원 보호활동에 동참하도록 유도한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "연구 대상지가 국내 무등산국립공원이며, 전국의 국립공원 내 산재한 사유지 및 목장부지 매입, 주민 갈등 관리, 공원보호협약제도 활용 등 현장 실무에 직접적으로 적용할 수 있는 정책적 시사점을 제공한다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "공원계획·구역관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제20조",
+          "자연공원법 제71조",
+          "야생생물 보호 및 관리에 관한 법률 제8조"
+        ],
+        "field_checklist": [
+          "관할 구역 내 사유지(특히 목장, 농경지 등 경관 훼손지)의 면적 및 지목별 현황 파악 여부",
+          "국·공유지 환수 대상지의 관련 부처(산림청, 지자체 등) 협조 체계 구축 여부",
+          "사유지 소유주 대상 공단의 토지 매입 계획 및 추진 의사 사전 안내 여부",
+          "지가 보상 예산 확보를 위한 본부 및 환경부 협의 진행 여부",
+          "공원보호협약 체결을 통한 세제 혜택 안내 및 주민 참여 프로그램 연계 여부"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "토지 소유주의 기대 보상금과 감정평가액 간의 격차로 인한 민원 및 갈등 발생 가능성에 대비해야 한다.",
+          "국·공유지 환수와 사유지 매입에는 장기적인 예산 수립이 동반되어야 하므로 중기 재정 계획과 연계해야 한다."
+        ],
+        "tags": [
+          "사유지매입",
+          "목장부지복원",
+          "무등산국립공원",
+          "공원보호협약",
+          "토지보상갈등"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 사유지 매입 우선순위 결정 모델 개발 연구",
+          "공원보호협약 참여 소유주에 대한 인센티브 만족도 및 제도 실효성 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 사유지 매수 제도",
+          "공원보호협약 활성화 방안"
+        ],
+        "analyzed_at": "2026-11-28T11:28:22Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2896245683",
+      "source": "openalex",
+      "title": "Visitors’ Characteristics of Bukhansan National Park as a Urban Forest",
+      "abstract": "본 연구는 도시숲의 관점에서 북한산 국립공원을 대상으로 방문객들의 이용행태와 숲 이용에 관한 특성을 조사 분석한 것으로 그 결과를 정리하면 다음과 같다. 도시민들은 맑은 공기와 물이 있고 자연 경관이 아름다워서, 주로 건강/운동, 자연 체험을 목적으로 가족, 친구와 함께 혹은 혼자 숲을 찾고 있다. 숲에서는 주로 등산과 산책을 즐기며 2시간 이상 체류한다. 이들은 잘 정비된 등산로와 운동, 휴게시설의 확충을 필요로 하며 숲 체험 프로그램의 서비스를 받기를 원한다. 또한 숲이 도시민들의 휴양 및 쉼터의 역할을 하기를 기대하고, 사유 숲을 공유화하기 위한 기금 모금마련 운동에 참여할 의사가 있으며 공유화된 숲을 산림욕장/휴양림으로 이용하고 싶어 한다. 이상의 결과를 바탕으로, 도시민들에게 건강과 휴양의 기능이 충분히 발휘되도록 숲을 관리하고, 프로그램을 개발하는 것이 필요할 것으로 본다. 보다 다양해지는 방문객들의 이용 욕구와 높은 기대 수준의 질적 만족도를 충족시키기 위해 본 연구 결과가 향후 효율적인 관리 및 운영 방안을 제시해줄 수 있을 것으로 기대한다.",
+      "authors": [
+        "이연희",
+        "변우혁",
+        "Kim Ki Weon"
+      ],
+      "year": 2009,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 2,
+      "doi": "https://doi.org/10.34272/forest.2009.13.1.006",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2009.13.1.006",
+      "concepts": [
+        "National park",
+        "Geography",
+        "National forest",
+        "Urban forest",
+        "Forestry",
+        "Urban park"
+      ],
+      "openalex_url": "https://openalex.org/W2896245683",
+      "ai_analysis": {
+        "title_ko": "도시숲으로서의 북한산국립공원 방문객 특성",
+        "abstract_ko": "본 연구는 도시숲 관점에서 북한산국립공원을 찾는 탐방객의 이용 행태와 숲 이용 특성을 조사 및 분석하였다. 도시민들은 맑은 공기와 물, 아름다운 자연경관을 이유로 주로 건강 증진 및 운동, 자연 체험을 목적으로 가족, 친구 또는 혼자 방문하고 있다. 탐방객들은 주로 등산과 산책을 즐기며 2시간 이상 체류하는 것으로 나타났다. 이들은 잘 정비된 등산로, 운동 및 휴게 시설의 확충을 요구하며 전문적인 숲 체험 프로그램 서비스를 원하고 있다. 또한, 도시민들은 숲이 휴양 및 쉼터 역할을 하기를 기대하며, 사유림 공유화 기금 모금에 참여할 의사가 있고 공유화된 숲을 산림욕장이나 휴양림으로 이용하기를 희망한다. 이러한 결과를 바탕으로 도시민의 건강과 휴양 기능을 충분히 발휘할 수 있도록 숲을 관리하고 맞춤형 프로그램을 개발해야 하며, 방문객의 다양해진 욕구와 높은 기대 수준에 부응하는 효율적인 공원 관리 및 운영 방안을 마련해야 한다.",
+        "summary_3lines": [
+          "도시숲 관점에서 북한산국립공원 방문객의 이용 행태와 특성을 파악하여 효율적인 관리 및 운영 방안을 도출하고자 하였다.",
+          "방문객들은 주로 건강·운동과 자연 체험을 목적으로 등산과 산책을 즐기며 2시간 이상 체류하고 편의시설 확충과 숲 체험 프로그램을 원한다.",
+          "증가하는 도시민의 휴양 및 건강 증진 수요에 맞춰 탐방 인프라를 정비하고 맞춤형 프로그램을 적극 개발해야 한다."
+        ],
+        "research_purpose": "본 연구는 도시민의 주요 휴식처인 북한산국립공원을 대상으로 방문객의 이용 동기, 선호 활동, 체류 시간 및 시설 이용 요구를 분석하여, 도시숲으로서 공원의 가치를 제고하고 탐방객 만족도를 높이기 위한 효율적인 관리 및 운영 방안을 제시하는 것을 목적으로 한다.",
+        "key_findings": [
+          "탐방객의 주된 방문 목적은 건강 및 운동, 자연 체험이며, 가족이나 친구 동반 또는 혼자 방문하는 경향이 높다.",
+          "주요 활동은 등산과 산책이며, 평균 2시간 이상 공원에 체류한다.",
+          "정비된 등산로, 운동 및 휴게시설의 확충과 함께 체계적인 숲 체험 프로그램 서비스를 강력히 요구하고 있다."
+        ],
+        "practical_applications": [
+          "탐방객의 평균 체류 시간을 고려한 휴게 시설 및 체육·편의 시설의 전략적 배치",
+          "도시민의 건강 증진과 자연 체험 욕구를 충족할 수 있는 전문 해설 및 숲 체험 프로그램 개발",
+          "사유림 매입 및 공유화 사업 등 국민 참여형 공원 자원 관리 기금 모금 프로그램 검토"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "북한산국립공원은 대표적인 도심형 국립공원으로, 전국의 대도시 인근 국립공원(도봉산, 북한산 등)이 직면한 높은 탐방 압력과 시설 수요를 직접적으로 반영하고 있어 현장 적용성이 매우 높다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "자연공원법 제23조",
+          "국립공원공단법 제7조"
+        ],
+        "field_checklist": [
+          "주요 탐방로 입구 및 거점 지역의 휴게·운동 시설 파손 여부 점검",
+          "방문객 체류 시간대별 탐방객 밀집도 모니터링",
+          "도심 인근 탐방객 대상 숲 체험 프로그램 만족도 및 수요 조사 실시",
+          "사유지 내 탐방로 정비 상태 및 안내판 가시성 확인",
+          "탐방객 안전사고 예방을 위한 노후 시설물 일제 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "도시형 국립공원의 특성상 주말 탐방객 집중 현상에 따른 시설 과부하 및 민원 발생에 대비해야 함",
+          "사유림 공유화 및 기금 모금 등은 관련 법령 및 예산 확보 방안을 면밀히 검토한 후 추진해야 함"
+        ],
+        "tags": [
+          "도시숲",
+          "북한산국립공원",
+          "이용행태",
+          "탐방객만족도",
+          "휴양시설"
+        ],
+        "recommended_followup_research": [
+          "도심형 국립공원 방문객의 동기별 세분화된 군집 분석 연구",
+          "탐방객 체류 시간과 시설 이용 만족도 간의 상관관계 분석"
+        ],
+        "ai_recommended_topics": [
+          "도심 국립공원 탐방객 특성",
+          "도시숲 이용행태 분석",
+          "국립공원 탐방 서비스 수요"
+        ],
+        "analyzed_at": "2026-11-28T11:30:19Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -43317,6 +44464,366 @@
           "식물구계학적 특정식물 보전"
         ],
         "analyzed_at": "2026-11-27T11:53:33Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2941522967",
+      "source": "openalex",
+      "title": "Research on Visitor Perception of National Park Facilities- With a focus on Naejangsan National Park -",
+      "abstract": "본 연구는 내장산국립공원 시설물의 속성별 인식 차이와 탐방객들이 느끼는 서비스만족도를 측정하여국립공원 시설물 관리 정책 수립을 위한 기초자료를 제공하기 위하여 수행되었다. 이를 위해 내장산국립공원 탐방객들을 대상으로 설문조사를 실시하여 통계분석을 하였으며 주차장, 화장실, 탐방로, 안내판, 안전시설, 탐방지원센터, 야영장을 대상으로 중요도-성취도 분석(IPA)을 통해 탐방객들의 시설물에 대한 인식 정도를 조사하였다. 내장산국립공원 탐방객들은 주차장의 위치, 주차장의 수용능력, 주차장의 관리 상태와 화장실의 위치, 화장실 청결도, 화장실 관리상태, 탐방로의 안전성, 탐방로 노면상태, 탐방로 편의/훼손방지시설, 탐방로 관리상태, 안내판의 내용/효과, 안전시설의 관리 상태에 대해 중요하게 생각하고 있으며 성취도도 높았다. 내장사 지구와 남창계곡(백양사)지구 모두 공통적으로 시설물에 투자가 필요하며, 위험지역 주의 안내판 및 훼손지역의점검과 관리를 철저히 할 필요가 있는 것으로 나타났다. 또한 화장실의 개수, 안전시설의 위험지역 난간 설치 및안전시설 주의안내판 설치 등의 3가지 속성에 대해 중요하게 인식하고 있으나 적절한 대응책을 제공하지 못하고 있는 것으로 나타나 다른 속성들에 비해 우선적으로 관리대책이 필요한 것으로 나타났다.",
+      "authors": [
+        "이창헌",
+        "Kyoung‐Min Lee",
+        "문지연",
+        "김현",
+        "김미자"
+      ],
+      "year": 2017,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.34272/forest.2017.21.1.009",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2017.21.1.009",
+      "concepts": [
+        "National park",
+        "Visitor pattern",
+        "Focus (optics)",
+        "Perception",
+        "Geography",
+        "Environmental planning"
+      ],
+      "openalex_url": "https://openalex.org/W2941522967",
+      "ai_analysis": {
+        "title_ko": "국립공원 시설물에 대한 탐방객 인식 연구 - 내장산국립공원을 중심으로 -",
+        "abstract_ko": "본 연구는 내장산국립공원 시설물의 속성별 인식 차이와 탐방객이 체감하는 서비스 만족도를 측정하여 공원 시설 관리 정책 수립의 기초자료를 마련하기 위해 수행되었습니다. 이를 위해 내장산국립공원 방문객을 대상으로 설문조사를 실시하고, 주차장, 화장실, 탐방로, 안내판, 안전시설, 탐방지원센터, 야영장 등 7대 주요 시설을 대상으로 중요도-성취도 분석(IPA)을 진행하여 탐방객의 인식과 만족도를 평가했습니다. 조사 결과, 탐방객들은 주차장(위치·용량·관리), 화장실(위치·청결·관리), 탐방로(안전성·노면·편의시설·관리), 안내판 내용, 안전시설 관리 상태에 대해 높은 중요도와 함께 높은 성취도를 느끼고 있었습니다. 내장사 지구와 남창계곡(백양사) 지구 모두 전반적인 시설 투자가 필요하며, 위험지역 주의 안내판과 훼손지 점검·관리를 철저히 해야 하는 것으로 나타났습니다. 특히 화장실 개수 부족, 안전시설의 위험지역 난간 미설치, 주의 안내판 부족 등 3가지 속성은 탐방객의 높은 중요도 인식에도 불구하고 적절한 대응이 이루어지지 않아 가장 우선적으로 개선해야 할 관리 과제로 도출되었습니다.",
+        "summary_3lines": [
+          "내장산국립공원 탐방객을 대상으로 주요 시설물의 중요도와 성취도를 분석하여 실효성 있는 시설 관리 정책 수립의 기초자료를 제공하고자 하였다.",
+          "주차장, 화장실, 탐방로 등 전반적인 시설에 대한 만족도는 높았으나, 화장실 개수, 위험구역 난간 및 주의 안내판 등은 중요도에 비해 관리가 미흡한 것으로 나타났다.",
+          "탐방객이 중요하게 여기지만 대응이 부족한 3대 취약 속성을 중심으로 우선적인 예산 배정과 현장 개선 대책을 마련해야 한다."
+        ],
+        "research_purpose": "본 연구는 내장산국립공원 탐방객을 대상으로 주요 시설물(주차장, 화장실, 탐방로 등)의 속성별 중요도와 성취도를 분석하여 탐방객의 실제 수요를 파악하고, 이를 바탕으로 국립공원 현장 실무에 적용할 수 있는 우선순위 기반의 시설 관리 개선 방안을 도출하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "주차장, 화장실, 탐방로의 기본 관리 상태와 안전성 등에 대해 탐방객은 높은 중요도와 성취도를 체감하고 있음.",
+          "내장사 지구와 남창계곡 지구 모두 공통적으로 훼손지 관리 강화와 위험지역 주의 안내판 정비가 필요함.",
+          "화장실 확충, 위험지역 안전난간 설치, 위험지역 주의 안내판 설치 등 3개 항목은 중요도가 높으나 관리가 미흡하여 최우선 개선이 필요함."
+        ],
+        "practical_applications": [
+          "탐방객 수요가 집중되는 지구 내 이동식 또는 고정식 화장실의 추가 설치 검토",
+          "추락·낙석 등 위험구역에 대한 현장 전수조사를 실시하고 안전난간 및 주의 안내판 긴급 보강",
+          "탐방로 주변 훼손지에 대한 정기적인 모니터링 및 신속한 복원·정비 작업 시행"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원인 내장산국립공원을 직접 조사 대상으로 삼았으며, 전국 국립공원에서 공통으로 직면하는 탐방 시설물 관리 및 안전 대책 수립에 즉시 적용할 수 있는 실무적 방법론을 제시하고 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "시설·인프라 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "자연공원법 제18조",
+          "자연공원법 제23조"
+        ],
+        "field_checklist": [
+          "화장실 수용 인원 대비 변기 개수가 충분한지, 청결 상태가 상시 유지되는지 확인",
+          "급경사지 및 추락 위험 구간에 안전난간이 견고하게 설치되어 있는지 점검",
+          "위험지역 및 훼손 지역에 안내판과 경고판이 시인성 있게 설치되었는지 확인",
+          "탐방로 노면의 파손이나 침식 여부를 주기적으로 점검",
+          "주차장 수용 능력이 성수기 탐방객 수요를 감당할 수 있는지 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "시설물 설치 및 확충 시 자연공원법에 따른 공원계획 변경 및 환경영향 검토가 선행되어야 함",
+          "예산 확보 상황에 따라 우선순위가 높은 화장실 및 위험구역 안전시설부터 단계적으로 정비 필요"
+        ],
+        "tags": [
+          "내장산국립공원",
+          "IPA분석",
+          "탐방객만족도",
+          "시설물관리",
+          "안전시설"
+        ],
+        "recommended_followup_research": [
+          "계절별 탐방객 특성에 따른 시설물 이용 수요 변화 분석 연구",
+          "국립공원 노후 시설물 정비 우선순위 결정을 위한 전국 단위 통합 평가 모델 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 시설물 IPA 분석",
+          "탐방객 만족도 기반 공원 관리",
+          "자연공원 안전시설 실태조사"
+        ],
+        "analyzed_at": "2026-11-28T11:28:01Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2800970996",
+      "source": "openalex",
+      "title": "A Study on Visitors’ Perception for Operation of Cable Car within Naejangsan National Park",
+      "abstract": "본 연구는 내장산국립공원 내 케이블카 운영의 적정성 여부에 따른 탐방객의 인식차이를 분석하기 위해 2013년 4월부터 9월까지 내장산국립공원 탐방객 359명을 대상으로 설문조사를 실시하였다. 그 결과 탐방객의 71.3%가 케이블카 운영이 적절하다고 응답하였으며, 케이블카 운영이 적절하지 않다고 응답한 탐방객은28.7%로 나타났다. 또한 케이블카를 운영하는 것이 적정하다고 생각하는 탐방객 집단의 경우 지역경제 활성화,관광매력 요소 제공, 안전한 산행, 탐방기회 확대 측면에서 긍정적으로 인식하는 것으로 나타났다. 반면 케이블카 운영이 적정하지 않다고 생각하는 탐방객 집단의 경우 자연훼손, 환경오염과 같은 관리문제 증가 측면에서부정적인 것으로 나타났다. 이러한 인식 차이는 국립공원 내의 케이블카 조성이 단순한 시설설치의 적정성 여부가 아닌 국립공원 관리목표나 방향 설정에 영향을 미치는 철학이나 원칙에 직결되어 있는 문제이기 때문일 것으로 판단된다.",
+      "authors": [
+        "심규원"
+      ],
+      "year": 2013,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.34272/forest.2013.17.4.009",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2013.17.4.009",
+      "concepts": [
+        "Perception",
+        "National park",
+        "Advertising",
+        "Telecommunications",
+        "Transport engineering",
+        "Business"
+      ],
+      "openalex_url": "https://openalex.org/W2800970996",
+      "ai_analysis": {
+        "title_ko": "내장산국립공원 케이블카 운영에 대한 탐방객 인식 연구",
+        "abstract_ko": "본 연구는 내장산국립공원 내 케이블카 운영의 적정성 여부에 따른 탐방객의 인식 차이를 분석하기 위해 2013년 4월부터 9월까지 내장산국립공원 탐방객 359명을 대상으로 설문조사를 실시하였다. 그 결과 탐방객의 71.3%가 케이블카 운영이 적절하다고 응답하였으며, 케이블카 운영이 적절하지 않다고 응답한 탐방객은 28.7%로 나타났다. 또한 케이블카를 운영하는 것이 적정하다고 생각하는 탐방객 집단의 경우 지역경제 활성화, 관광매력 요소 제공, 안전한 산행, 탐방기회 확대 측면에서 긍정적으로 인식하는 것으로 나타났다. 반면 케이블카 운영이 적정하지 않다고 생각하는 탐방객 집단의 경우 자연훼손, 환경오염과 같은 관리문제 증가 측면에서 부정적인 것으로 나타났다. 이러한 인식 차이는 국립공원 내의 케이블카 조성이 단순한 시설설치의 적정성 여부가 아닌 국립공원 관리목표나 방향 설정에 영향을 미치는 철학이나 원칙에 직결되어 있는 문제이기 때문일 것으로 판단된다.",
+        "summary_3lines": [
+          "내장산국립공원 탐방객을 대상으로 케이블카 운영에 대한 찬반 인식을 조사하여 공원 관리 방향을 모색하고자 함.",
+          "설문조사 결과 응답자의 71.3%가 케이블카 운영에 찬성하며 지역경제 활성화와 탐방 편의를 이유로 든 반면, 28.7%는 자연훼손과 환경오염을 우려하여 반대함.",
+          "케이블카 설치 및 운영은 단순한 편의시설 도입을 넘어 국립공원 보전과 이용에 관한 철학적 원칙이 반영되어야 함을 시사함."
+        ],
+        "research_purpose": "본 연구는 내장산국립공원을 방문한 탐방객을 대상으로 케이블카 운영에 대한 찬반 인식을 조사하고, 각 집단의 인식 차이를 유발하는 요인을 분석하여 향후 국립공원 내 대형 인프라 시설 도입과 관련된 정책 수립의 기초 자료를 제공하는 것을 목적으로 한다.",
+        "key_findings": [
+          "탐방객의 71.3%가 케이블카 운영이 적절하다고 응답함",
+          "찬성 집단은 지역경제 활성화, 관광매력 제공, 안전한 산행, 탐방기회 확대를 주요 이유로 꼽음",
+          "반대 집단은 자연훼손 및 환경오염 등 공원 관리 문제의 증가를 우려함"
+        ],
+        "practical_applications": [
+          "공원 내 케이블카 등 대규모 시설 도입 검토 시 탐방객 및 지역주민의 찬반 인식 구조를 사전 조사하여 갈등 관리 전략 수립",
+          "찬성 측이 요구하는 탐방 기회 확대와 안전성 확보 방안을 수립하는 동시에, 반대 측이 우려하는 환경 훼손 방지 대책을 투명하게 공개",
+          "시설 설치가 국립공원의 생태 가치 보전과 지속 가능한 이용 원칙에 부합하는지 철저한 사전 타당성 검토 체계 마련"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원 내 케이블카 설치 및 증설 이슈는 지속적인 사회적 갈등 사안이므로, 탐방객의 인식 구조를 분석한 본 연구의 결과는 현장 공원 관리청의 정책 소통 및 갈등 관리 업무에 직접적으로 활용될 수 있음.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "시설·인프라 관리",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "환경영향평가법 제9조"
+        ],
+        "field_checklist": [
+          "케이블카 등 공원 내 대규모 시설 설치 구상 시 탐방객 대상 사전 설문 및 의견 수렴 실시 여부",
+          "찬성 측의 지역경제 활성화 및 탐방 편의 요구와 반대 측의 환경 보전 우려 사항에 대한 대책 수립 여부",
+          "시설 예정지의 자연환경 및 생태계 영향에 대한 과학적 조사 자료 확보 여부",
+          "탐방객 수용력 분석을 통한 과도한 이용객 집중 방지 대책 마련 여부",
+          "갈등 조정 및 이해관계자 소통을 위한 협의체 운영 계획 수립 여부"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "탐방객의 찬반 의견은 시기에 따라 변동될 수 있으므로 단발성 조사에만 의존하지 않도록 주의",
+          "시설 설치 지역의 법적 규제(공원자연보존지구 등)와 환경부 허가 기준을 엄격히 준수해야 함"
+        ],
+        "tags": [
+          "내장산국립공원",
+          "케이블카",
+          "탐방객 인식",
+          "자연보전",
+          "갈등관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 케이블카 설치에 따른 지역경제 파급효과 실증 분석",
+          "케이블카 상하부 정류장 주변 생태계 변화 모니터링 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 케이블카 탐방객 인식",
+          "공원 내 대형 인프라 설치 갈등",
+          "자연공원 시설 타당성 평가"
+        ],
+        "analyzed_at": "2026-11-28T11:29:30Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7124687622",
+      "source": "openalex",
+      "title": "Fish community structure and species diversity in stream ecosystems at four Korean national parks (Seoraksan, Woraksan, Deogyusan, and Hallyeohaesang) revealed by eDNA metabarcoding",
+      "abstract": "National parks serve as protected areas that ensure the sustainable use of representative natural ecosystems. In South Korea, approximately 46% of the nation’s total species and 65% of its endangered species inhabit national parks. Comprehensive resource surveys have been conducted every 5 years in accordance with the Natural Parks Act to safeguard these invaluable biological resources. However, species identification in these surveys still largely relies on traditional methods, which are time-consuming and labor-intensive, and often subject to investigator bias. This study investigated freshwater fish communities in stream ecosystems at four national parks-Seoraksan, Woraksan, Deogyusan, and Hallyeohaesang-using environmental DNA (eDNA) metabarcoding to evaluate the consistency of its results with those of conventional surveys. A total of 33 fish species (five orders, 11 families) were recorded in both methods. eDNA detected 31 species (detection rate: 93.9%), whereas conventional methods identified 22 species (66.7%). However, species richness values were significantly correlated between the two methods. eDNA exhibited higher detection efficiency (88.7-100.0%) across all parks than conventional methods (64.3-72.2%). Six endangered species were identified in total, four of which (66.7%) were detected by eDNA. The results indicate that eDNA metabarcoding provides a more sensitive, efficient, and reliable tool for assessing freshwater fish diversity in national parks than conventional methods. Overall, eDNA offers a valuable complement or potential alternative to conventional survey methods for the long-term monitoring of freshwater fish biodiversity.",
+      "authors": [
+        "Hee‐kyu Choi",
+        "Soon Young Hwang",
+        "Young Rae Kim",
+        "Yu Rim Kim",
+        "Jin Kyu Seo",
+        "Ju Hyoun Wang",
+        "Min Seop Ko",
+        "Jeong Hwan Kim",
+        "Ji Eun Jang",
+        "Heesoo Kim",
+        "Hyuk Je Lee"
+      ],
+      "year": 2025,
+      "journal": "Environmental Biology Research",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.11626/kjeb.2025.43.4.391",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Ecology",
+        "Community structure",
+        "Species diversity",
+        "Fish <Actinopterygii>",
+        "Biodiversity",
+        "Ecosystem"
+      ],
+      "openalex_url": "https://openalex.org/W7124687622",
+      "ai_analysis": {
+        "title_ko": "환경 DNA 메타바코딩을 통해 밝혀진 4개 국립공원(설악산, 월악산, 덕유산, 한려해상) 하천 생태계의 어류 군집 구조 및 종 다양성",
+        "abstract_ko": "국립공원은 대표적인 자연생태계의 지속가능한 이용을 보장하는 보호지역의 역할을 합니다. 대한민국에서는 전국의 총 야생생물 종의 약 46%와 멸종위기종의 65%가 국립공원에 서식하고 있습니다. 이러한 귀중한 생물자원을 보호하기 위해 자연공원법에 따라 5년마다 종합적인 자원조사가 실시되고 있습니다. 그러나 이러한 조사에서의 종 식별은 여전히 전통적인 방법에 크게 의존하고 있으며, 이는 시간이 오래 걸리고 노동집약적이며 조사자의 편향에 영향을 받기 쉽습니다. 본 연구는 환경 DNA(eDNA) 메타바코딩을 사용하여 설악산, 월악산, 덕유산, 한려해상 등 4개 국립공원의 하천 생태계 내 담수어류 군집을 조사하여 기존 조사 결과와의 일치성을 평가했습니다. 두 가지 방법 모두에서 총 33종(5목 11과)의 어류가 기록되었습니다. eDNA는 31종을 검출한 반면(검출률: 93.9%), 전통적인 방법은 22종을 식별했습니다(66.7%). 그러나 종 풍부도 값은 두 방법 간에 유의미한 상관관계를 보였습니다. eDNA는 모든 공원에서 기존 방법(64.3-72.2%)보다 더 높은 검출 효율(88.7-100.0%)을 나타냈습니다. 총 6종의 멸종위기종이 확인되었으며, 그 중 4종(66.7%)이 eDNA에 의해 검출되었습니다. 결과는 eDNA 메타바코딩이 전통적인 방법에 비해 국립공원의 담수어류 다양성을 평가하는 데 있어 더 민감하고 효율적이며 신뢰할 수 있는 도구를 제공함을 나타냅니다. 전반적으로 eDNA는 담수어류 생물다양성의 장기 모니터링을 위해 기존 조사 방법을 보완하거나 잠재적인 대안을 제공합니다.",
+        "summary_3lines": [
+          "국립공원 어류 자원조사의 한계를 극복하기 위해 환경 DNA(eDNA) 메타바코딩 기법의 현장 적용 가능성을 평가하고자 하였다.",
+          "설악산 등 4개 국립공원을 대상으로 eDNA 분석을 수행한 결과, 전통적 조사 방식보다 높은 종 검출률(93.9%)과 효율성을 보였다.",
+          "eDNA 분석은 담수어류 생물다양성 모니터링을 위한 신뢰할 수 있는 대안이자 보완 수단으로 적극 활용되어야 한다."
+        ],
+        "research_purpose": "기존의 전통적인 하천 어류 조사 방법이 지닌 시간적·노동적 한계와 조사자 편향 문제를 해결하기 위해, 환경 DNA(eDNA) 메타바코딩 기법을 국내 4개 국립공원 하천에 적용하여 기존 조사 방법과의 정확도 및 효율성을 비교·평가하고자 함.",
+        "key_findings": [
+          "eDNA 메타바코딩은 총 33종 중 31종을 검출하여 93.9%의 높은 검출률을 기록함(전통적 방식은 66.7%).",
+          "모든 조사 대상 국립공원에서 eDNA가 전통적 조사 방식보다 뛰어난 검출 효율(88.7~100.0%)을 보임.",
+          "확인된 6종의 멸종위기종 중 66.7%(4종)가 eDNA 분석을 통해 효과적으로 검출됨."
+        ],
+        "practical_applications": [
+          "국립공원 자연자원 조사 시 하천 어류 모니터링에 eDNA 메타바코딩 기법을 공식 도입하여 조사 효율성 극대화",
+          "멸종위기 어류의 서식지 확인 및 미기록종 발굴을 위한 비파괴적 생태계 조사 체계 구축",
+          "장기 생태계 모니터링 사업에서 조사자 숙련도에 따른 편향을 줄이고 데이터의 객관성과 신뢰성 확보"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원은 자연공원법에 따라 5년마다 정기적인 자원조사를 수행하고 있으며, 전국 하천 생태계의 어류 다양성 평가 및 멸종위기종 보호 업무에 eDNA 기법을 즉시 접목하여 행정 효율을 크게 높일 수 있음.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제19조",
+          "야생생물 보호 및 관리에 관한 법률 제19조"
+        ],
+        "field_checklist": [
+          "하천수 채수 시 교차 오염 방지를 위한 멸균 장갑 및 채수병 준비 여부 확인",
+          "현장 채수 시 수온, pH, 유속 등 환경 요인 기록",
+          "eDNA 필터링 시료의 즉시 냉장 보관 및 실험실 이송 체계 점검",
+          "전통적 포획 조사(투망, 족대 등)와 eDNA 채수 지점의 정확한 일치 여부 대조",
+          "멸종위기 야생생물 검출 시 즉각적인 서식지 보호 조치 연계 방안 검토"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "eDNA는 유전자의 존재 여부를 확인하는 것이므로 개체의 정확한 개체수나 연령 구조를 파악하기 어려움",
+          "장마철 등 홍수기에는 유기물과 토사 유입으로 인해 eDNA 필터링 효율이 저하될 수 있으므로 채수 시기 선정에 주의 필요"
+        ],
+        "tags": [
+          "환경DNA",
+          "메타바코딩",
+          "담수어류",
+          "국립공원",
+          "생물다양성"
+        ],
+        "recommended_followup_research": [
+          "계절별 eDNA 농도 변화에 따른 어류 이동 및 산란시기 추적 연구",
+          "국립공원 내 수계별(강원권, 충청권, 경상권, 도서권) 최적 eDNA 샘플링 프로토콜 표준화 연구"
+        ],
+        "ai_recommended_topics": [
+          "eDNA metabarcoding freshwater fish monitoring",
+          "environmental DNA national park bioassessment"
+        ],
+        "analyzed_at": "2026-11-28T11:25:48Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W4411161069",
+      "source": "openalex",
+      "title": "Vegetation Structure and Ecological Characteristic by Altitude of Mudeungsan National Park1a",
+      "abstract": "This study was conducted to identify differences in vegetation characteristics according to slope direction and topography at by altitude in Mudeungsan National Park. A total of 112 plots were installed, and the valley and ridge communities on the southern and northern aspects were each divided into 7 communities according to altitude. In both the valley and ridge communities on the southern and northern aspects, the average tree height, average DBH(diameter of breast height), and average growth amount decreased with increasing altitude. The similarity index was higher in communities with adjacent altitudes than in communities with large differences in altitude. In the case of species diversity, species diversity tended to decrease as the altitude increased based on the slope direction, and based on topography, valley communities showed lower species diversity than ridge communities. The average number of species appearing per community was higher in communities at lower altitudes than in communities at higher altitudes, regardless of slope direction and topography. Currently, in Mudeungsan National Park, there are differences in dominant species due to environmental influences such as slope direction and topography at different altitudes, but deciduous Quercus spp. such as Quercus serrata , Quercus variabilis and Quercus mongolica dominate most communities, so it is believed that the current state will be maintained for the time being.",
+      "authors": [
+        "Jae-Hun Choi",
+        "H. J. Kim",
+        "Jae-Hyuk Yoo",
+        "Hyun-Mi Kang"
+      ],
+      "year": 2025,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.13047/kjee.2025.39.2.151",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Vegetation (pathology)",
+        "National park",
+        "Altitude (triangle)",
+        "Forestry",
+        "Geography",
+        "Ecology"
+      ],
+      "openalex_url": "https://openalex.org/W4411161069",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원의 고도별 사면 방향 및 지형에 따른 식생 구조와 생태적 특성",
+        "abstract_ko": "본 연구는 무등산국립공원의 고도에 따른 사면 방향과 지형에 따른 식생 특성의 차이를 파악하기 위해 수행되었다. 총 112개의 방형구를 설치하였으며, 남사면과 북사면의 계곡부 및 능선부 군락을 고도에 따라 각각 7개 군락으로 구분하였다. 남·북사면의 계곡부와 능선부 군락 모두 고도가 높아질수록 평균 수고, 평균 흉고직경, 평균 생장량이 감소하는 경향을 보였다. 유사도 지수는 고도 차이가 큰 군락에 비해 인접한 고도의 군락에서 더 높게 나타났다. 종다양성의 경우 사면 방향에 따라 고도가 높아질수록 감소하는 경향을 보였고, 지형에 따라서는 계곡부 군락이 능선부 군락보다 낮은 종다양성을 나타냈다. 군락당 출현 종 수는 사면 방향과 지형에 관계없이 고도가 낮은 지역의 군락에서 고도가 높은 지역보다 높았다. 현재 무등산국립공원은 고도에 따라 사면 방향 및 지형 등 환경적 영향으로 인한 우점종의 차이가 존재하나, 졸참나무, 굴참나무, 신갈나무 등의 낙엽성 참나무류가 대부분의 군락에서 우점하고 있어 당분간 현재의 상태가 유지될 것으로 판단된다.",
+        "summary_3lines": [
+          "무등산국립공원의 고도·사면·지형에 따른 식생 구조와 생태적 특성 차이를 분석하여 현장 관리 지표를 마련하고자 하였다.",
+          "고도가 높아질수록 수고, 흉고직경, 생장량, 종다양성이 전반적으로 감소하며, 참나무류가 대부분의 군락을 우점하고 있음을 확인했다.",
+          "현재의 참나무류 우점 상태는 당분간 유지될 것으로 보이며, 고도별 맞춤형 생태계 모니터링과 식생 관리 지침으로 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 무등산국립공원을 대상으로 고도, 사면 방향, 지형적 차이에 따른 식생 구조와 종다양성의 변화 양상을 분석하여, 기후변화 및 환경 변화에 대응하는 효율적인 국립공원 식생 관리 방안을 수립하는 데 목적이 있다.",
+        "key_findings": [
+          "고도가 높아질수록 평균 수고, 흉고직경, 생장량, 종다양성, 군락당 출현 종 수가 감소함",
+          "지형적으로 계곡부 군락이 능선부 군락보다 종다양성이 낮게 나타남",
+          "졸참나무, 굴참나무, 신갈나무 등 낙엽성 참나무류가 대부분의 군락을 우점하여 당분간 현 식생 상태가 유지될 것으로 전망됨"
+        ],
+        "practical_applications": [
+          "고도별 및 지형별(계곡·능선) 식생 모니터링 주기와 조사구 배치에 본 연구의 군락 구분 기준을 반영",
+          "참나무류 우점림의 건강성 유지 및 고지대 수목 생장 저하 구역에 대한 특별 보호 대책 수립",
+          "탐방로 주변 식생 훼손 복원 시 해당 고도 및 지형에 적합한 자생 수종(참나무류 등)을 선정하여 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원인 무등산국립공원을 직접 조사한 연구로, 국내 산악형 국립공원의 식생 관리, 자원 보전, 탐방로 주변 생태계 모니터링 업무에 직접적이고 즉각적인 적용이 가능함",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제12조"
+        ],
+        "field_checklist": [
+          "조사구 내 고도별 평균 수고 및 흉고직경(DBH) 변화 측정 여부",
+          "사면 방향(남/북) 및 지형(계곡/능선)에 따른 우점종 분포 현황 파악 여부",
+          "고도 상승에 따른 종다양성 및 출현 종 수 감소 구역 식별 여부",
+          "참나무류(신갈나무, 굴참나무, 졸참나무 등) 우점림의 건강 상태 및 고사목 발생 여부 확인",
+          "인접 고도 간 식생 유사도 및 군락 특성 변화 모니터링 실시 여부"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "계절적 요인에 따라 식생 조사 시 가시적 종 다양성이나 생장량 측정 결과에 차이가 있을 수 있으므로 동일 계절(시기)에 조사를 수행할 것",
+          "기후변화로 인한 상층 식생의 천이 속도 변화를 지속적으로 관찰해야 함"
+        ],
+        "tags": [
+          "식생구조",
+          "무등산국립공원",
+          "고도별특성",
+          "참나무류",
+          "종다양성"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 고도별 참나무류 생장 쇠퇴 및 상층 식생 천이 속도에 관한 장기 모니터링 연구",
+          "지형 및 사면 방향별 토양 환경 요인이 식생 구조에 미치는 상관관계 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 고도별 식생구조",
+          "참나무류 우점림 생태적 특성",
+          "산악형 국립공원 지형별 식생 분포"
+        ],
+        "analyzed_at": "2026-11-28T11:25:58Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -76752,6 +78259,448 @@
       }
     },
     {
+      "id": "W2577437540",
+      "source": "openalex",
+      "title": "The Effect of Gyeryongsan National Park Visitors’ Tourism Motivation on Satisfaction and Behavior Intention: Moderation Effect of Tourism Purpose",
+      "abstract": "국립공원 방문객의 경험을 중심으로 방문객의 관광동기에 대해 파악하고, 관광동기가 만족 및 관광객의 행동의도 등에 대한 영향관계를 확인하는 연구는 매우 필요하다. 이에 본 연구에서는 계룡산 국립공원 방문객을 대상으로 방문 후의 설문조사를 통하여 국립공원 관광동기가 방문객의 만족 및 행동의도에 어떠한 영향을 미치는 지를 규명함에 목적이 있었다. 이에 실증분석을 통하여 관광동기가 만족도 및 행동의도에 미치는 영향 관계, 그리고 관관광동기가 만족도 및 행동의도에 미치는 영향관계에서 관광 목적의 조절효과에 대한 분석이 이루어졌다. 본 연구의 가설 검증결과, 국립공원 관광지 관광동기와 만족과의 관계에서 ‘신체적 동기’ 및 ‘대인적 동기’ 요인은 만족에 있어 영향관계가 높은 것으로 나타났다. 그리고 관광지 관광동기와 행동의도 관계에서 ‘신체적 동기’와 ‘대인적 동기’ 요인이 행동의도에 영향관계가 있는 것으로 파악되었다. 또한 방문객 만족은 ‘재방문’과 ‘구전의도’에 유의한 영향 관계가 있는 것으로 분석되었다. 마지막으로 관광동기와 만족 및 행동의도 간에는 관광 목적 조절변수에 의한 유의한 영향관계가 있는 것으로 나타났다.",
+      "authors": [
+        "Hyojung Kim",
+        "Si-Joong KIm"
+      ],
+      "year": 2012,
+      "journal": "Journal of the Economic Geographical Society of Korea",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.23841/egsk.2012.15.2.314",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.23841/egsk.2012.15.2.314",
+      "concepts": [
+        "Moderation",
+        "Tourism",
+        "Psychology",
+        "National park",
+        "Social psychology",
+        "Marketing"
+      ],
+      "openalex_url": "https://openalex.org/W2577437540",
+      "ai_analysis": {
+        "title_ko": "계룡산국립공원 방문객의 관광동기가 만족도 및 행동의도에 미치는 영향: 관광목적의 조절효과",
+        "abstract_ko": "국립공원 방문객의 경험을 중심으로 관광동기를 파악하고, 이것이 만족도와 행동의도에 미치는 영향 관계를 분석하는 것은 탐방객 관리 측면에서 매우 중요합니다. 본 연구는 계룡산국립공원을 찾은 방문객을 대상으로 설문조사를 실시하여, 관광동기가 만족도와 행동의도에 미치는 영향을 규명하고자 했습니다. 실증분석 결과, 관광동기 중 '신체적 동기'와 '대인적 동기' 요인이 만족도와 행동의도에 미치는 영향이 큰 것으로 나타났습니다. 또한 방문객의 만족도는 재방문 의도와 긍정적 구전의도에 유의한 영향을 미치는 것으로 분석되었습니다. 마지막으로, 관광동기와 만족도 및 행동의도 간의 관계에서 방문객의 관광 목적이 조절 효과를 가지는 것으로 확인되었습니다.",
+        "summary_3lines": [
+          "계룡산국립공원 방문객의 관광동기가 만족도와 행동의도에 미치는 영향과 관광목적의 조절효과를 파악하고자 했다.",
+          "설문조사 분석 결과 신체적·대인적 동기가 만족도와 행동의도에 유의한 영향을 미치며 만족은 재방문과 구전으로 이어진다는 것을 밝혔다.",
+          "탐방객의 방문 목적과 동기를 고려한 맞춤형 탐방 프로그램 및 편의시설 제공이 공원 관리의 만족도를 높이는 데 필수적이다."
+        ],
+        "research_purpose": "국립공원 방문객의 관광동기를 세분화하여 파악하고, 이러한 동기가 방문객의 만족도와 재방문 및 구전 등의 행동의도에 미치는 영향 관계를 검증하는 데 목적이 있다. 특히 관광동기와 만족도·행동의도 사이에서 방문객의 구체적인 '관광 목적'이 어떠한 조절 역할을 하는지 실증적으로 분석하고자 했다.",
+        "key_findings": [
+          "신체적 동기와 대인적 동기 요인은 탐방객의 만족도에 큰 영향을 미친다.",
+          "신체적 동기와 대인적 동기는 재방문 의도와 구전의도 등의 행동의도에도 유의한 영향을 미친다.",
+          "관광동기와 만족도 및 행동의도 간의 관계에서 탐방객의 관광 목적이 조절 효과를 발휘한다."
+        ],
+        "practical_applications": [
+          "탐방로 정비 및 걷기 좋은 길 조성 등을 통해 방문객의 신체적 동기(건강 증진, 휴식)를 충족할 수 있는 인프라를 확충한다.",
+          "가족, 동호회, 친구 등 동반 탐방객이 함께 참여할 수 있는 대인적 교류 중심의 해설 프로그램 및 단체 탐방 콘텐츠를 기획·운영한다.",
+          "방문객의 방문 목적(예: 등산, 휴식, 자연 학습 등)에 따른 맞춤형 안내 체계와 홍보 전략을 수립하여 공원 서비스 만족도를 제고한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "계룡산국립공원을 직접 조사 대상으로 삼은 국내 연구이며, 전국의 모든 국립공원이 직면한 탐방객 만족도 관리 및 프로그램 기획에 직접적으로 적용할 수 있는 보편적인 시사점을 제공한다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제20조(탐방의 안전 및 편의 제공)",
+          "자연공원법 제28조(자연공원의 이용)"
+        ],
+        "field_checklist": [
+          "탐방객 설문조사를 통해 주요 방문 동기(신체 단련, 휴식, 친목 등)를 정기적으로 파악하고 있는가?",
+          "신체적 활동을 지원하기 위한 탐방로 시설물과 휴식 공간이 적정하게 유지되고 있는가?",
+          "대인적 교류 및 단체 탐방객을 수용할 수 있는 프로그램이나 안내 공간이 마련되어 있는가?",
+          "방문객의 다양한 관광 목적에 맞춘 안내판 및 해설 서비스가 제공되고 있는가?",
+          "만족도 조사 결과를 바탕으로 재방문율 및 구전 의도를 높이기 위한 개선 대책이 수립되어 있는가?"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "방문객의 동기와 목적은 계절별, 탐방 유형별로 상이하므로 일률적인 적용보다는 공원별 특성을 고려해야 한다.",
+          "단순 탐방객 만족도 제고에만 집중하여 과도한 편의시설을 설치할 경우 생태계 훼손 우려가 있으므로 자연보전 원칙과 조화를 이루어야 한다."
+        ],
+        "tags": [
+          "관광동기",
+          "방문객 만족",
+          "행동의도",
+          "계룡산국립공원",
+          "조절효과"
+        ],
+        "recommended_followup_research": [
+          "코로나19 팬데믹 전후 국립공원 방문객의 동기 및 행동의도 변화 비교 연구",
+          "국립공원 생태관광 프로그램 참여 여부가 탐방객 만족도와 충성도에 미치는 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방객 만족도 영향 요인",
+          "자연공원 방문 동기와 행동의도",
+          "탐방 목적별 국립공원 서비스 이용 행태"
+        ],
+        "analyzed_at": "2026-11-28T11:29:50Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2942448690",
+      "source": "openalex",
+      "title": "Correlation between Purpose and Ethics Consciousness of National Park Visit through Analysis of LNT Items - Centered on Baekyangsa and Namchang District of Naejangsan National Park -",
+      "abstract": "This study was performed to identify the difference between purpose and ethics consciousness of national park visit through analysis of LNT(Leave No Trace) items. For this, case study was performed in the Baekyangsa and Namchang district in Naejang national park. Study methods were questionnaire and statistic analyses. Through these, the difference of Ethics Consciousness of national park visit according to visit purpose of one was identified. In other words, it was identified that visitors for climbing purpose had higher than those for pleasure-making in Ethics Consciousness of National Park Visit.",
+      "authors": [
+        "최형철",
+        "신상섭",
+        "Jaechul Park",
+        "Jae Hyun Rho",
+        "허준"
+      ],
+      "year": 2010,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.34272/forest.2010.14.3.006",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2010.14.3.006",
+      "concepts": [
+        "National park",
+        "Consciousness",
+        "Geography",
+        "Psychology",
+        "Forestry",
+        "Socioeconomics"
+      ],
+      "openalex_url": "https://openalex.org/W2942448690",
+      "ai_analysis": {
+        "title_ko": "LNT 항목 분석을 통한 국립공원 방문 목적과 윤리의식의 상관성 연구 - 내장산국립공원 백양사 및 남창지구를 중심으로 -",
+        "abstract_ko": "본 연구는 LNT(흔적 남기지 않기) 항목 분석을 통해 국립공원 방문 목적과 탐방객의 윤리의식 간의 차이를 파악하고자 수행되었습니다. 이를 위해 내장산국립공원 백양사 및 남창지구에서 사례 조사를 실시하였으며, 설문조사와 통계 분석을 연구 방법으로 활용했습니다. 이를 통해 방문자의 목적에 따른 국립공원 방문 윤리의식의 차이를 확인하였습니다. 즉, 단순 휴양 목적의 방문객보다 등산 목적의 방문객이 국립공원 방문 윤리의식이 더 높다는 사실이 확인되었습니다.",
+        "summary_3lines": [
+          "LNT 항목을 활용하여 국립공원 방문 목적에 따른 탐방객의 윤리의식 차이를 분석하고자 하였습니다.",
+          "설문조사 및 통계 분석 결과, 단순 휴양객에 비해 등산 목적 탐방객의 윤리의식이 더 높은 것으로 나타났습니다.",
+          "탐방객의 방문 목적별 맞춤형 LNT 교육 및 홍보 전략을 수립하여 현장 적용을 강화해야 합니다."
+        ],
+        "research_purpose": "본 연구는 국립공원 탐방객의 방문 목적(등산 vs 휴양 등)에 따라 LNT(흔적 남기지 않기) 관점의 윤리의식에 어떠한 차이가 있는지 실증적으로 분석하는 것을 목적으로 합니다. 탐방객 특성에 따른 윤리의식 수준을 파악하여, 향후 공원 관리청이 탐방객 대상 환경 교육과 홍보를 효율적으로 수행할 수 있는 기초 자료를 제공하고자 합니다.",
+        "key_findings": [
+          "등산 목적으로 방문한 탐방객이 단순 휴양 목적의 탐방객보다 LNT 관련 윤리의식이 더 높게 나타났습니다.",
+          "LNT 항목 분석을 통해 탐방객의 행동 특성과 환경 윤리 수준의 연관성을 통계적으로 확인했습니다.",
+          "방문 목적에 따라 탐방객의 환경 훼손 유발 가능성 및 준법 의식이 다름을 증명했습니다."
+        ],
+        "practical_applications": [
+          "단순 휴양 목적의 탐방객이 집중되는 구역(저지대 수변, 피크닉장 등)에 맞춤형 LNT 안내판과 집중 홍보를 실시합니다.",
+          "탐방 안내소 및 탐방로 입구에서 방문 목적별로 차별화된 LNT 실천 수칙 리플렛을 배포합니다.",
+          "자원봉사자 및 공원 지킴이를 활용해 휴양 위주 탐방객을 대상으로 한 현장 계도 활동을 강화합니다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "연구 대상지가 한국의 내장산국립공원이며, 국내 국립공원의 탐방객 유형(등산객 대 휴양객)에 따른 맞춤형 탐방 관리 및 LNT 정책 수립에 직접적으로 적용할 수 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "자연공원법 제86조"
+        ],
+        "field_checklist": [
+          "탐방로 입구 휴양객 대상 LNT 안내 현수막 설치 여부 확인",
+          "저지대 피크닉 및 야외 활동 지역 쓰레기 무단 투기 실태 점검",
+          "탐방객 대상 목적별(등산 vs 휴양) 설문 및 인식 조사 실시 여부",
+          "탐방객 밀집 지역 내 환경 훼손 행위 단속 및 계도 인력 배치 확인",
+          "방문객 안내소 내 LNT 실천 교육 자료 비치 상태 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "탐방객의 방문 목적은 복합적일 수 있으므로 단순 이분법적 접근보다는 세분화된 분석이 필요합니다.",
+          "현장 계도 시 탐방객의 거부감을 줄일 수 있는 부드러운 커뮤니케이션 기법이 동반되어야 합니다."
+        ],
+        "tags": [
+          "LNT",
+          "방문목적",
+          "윤리의식",
+          "탐방객관리",
+          "내장산국립공원"
+        ],
+        "recommended_followup_research": [
+          "코로나19 전후 탐방객의 LNT 인식 변화 비교 연구",
+          "LNT 교육 프로그램 참여 여부에 따른 탐방객의 실제 행동 변화 추적 조사"
+        ],
+        "ai_recommended_topics": [
+          "탐방객 유형별 LNT 실천",
+          "국립공원 환경윤리 의식",
+          "저지대 탐방객 관리 방안"
+        ],
+        "analyzed_at": "2026-11-28T11:30:00Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2323954599",
+      "source": "openalex",
+      "title": "A Study of Accumulated Ecosystem Carbon in Mt. Deogyusan, Korea",
+      "abstract": "Understanding of a carbon storage in a regional scale ecosystem is a very important data for predicting change of global carbon cycle. Therefore, the real data collected in the various ecosystems are a very useful for enhancing accuracy of model prediction. We tried to estimate total accumulated ecosystem carbon in Deogyusan National Park (DNP) with naturally well preserved ecosystem. In DNP, vegetations were classified to four main communities with Quercus mongolica community (12,636.9 ha, 54.8%), Quercus variabilis community (2,987.0 ha, 13.0%), Pinus densiflora community (5,758.0 ha, 25.0%), and Quercus serrata community (402.9 ha,1.7%). Biomass and soil carbons were estimated by the biomass allometric equations based on the DBH and carbon contents of litter and soil (0~30 cm) layers collected in 3 plots (30 cm×30 cm) in each community. The biomass and soil carbons were shown as high value as 1,759,000 tC and 7,776,000 tC, respectively, in Quercus mongolia community in DNP area. In Quercus mongolica, Quercus variabilis, Quercus serrata, Pinus densiflora communities, the accumulated ecosystem carbon were shown 9,536,000 tC, 1,405,000 tC, 147,000 tC, 346,000 tC, respectively. Also, the total ecosystem carbon was estimated with 11,434,000 tC in DNP.",
+      "authors": [
+        "Seok-Hee Jeong",
+        "Ji-Young Eom",
+        "Ji-hye Jang",
+        "Jae‐Ho Lee",
+        "Koo-Hyun Cho",
+        "Jae‐Seok Lee"
+      ],
+      "year": 2015,
+      "journal": "Environmental Biology Research",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.11626/kjeb.2015.33.4.459",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Ecosystem",
+        "Environmental science",
+        "Carbon fibers",
+        "Ecology",
+        "Environmental resource management",
+        "Biology"
+      ],
+      "openalex_url": "https://openalex.org/W2323954599",
+      "ai_analysis": {
+        "title_ko": "덕유산국립공원 지역 내 축적된 생태계 탄소량 연구",
+        "abstract_ko": "지역 단위 생태계의 탄소 저장을 이해하는 것은 전 지구적 탄소 순환의 변화를 예측하는 데 매우 중요한 데이터입니다. 따라서 다양한 생태계에서 수집된 실제 데이터는 모델 예측의 정확도를 높이는 데 매우 유용합니다. 본 연구는 자연 생태계가 잘 보전된 덕유산국립공원(DNP)의 총 축적 생태계 탄소량을 추정하고자 하였습니다. 덕유산국립공원의 식생은 신갈나무 군락(12,636.9 ha, 54.8%), 굴참나무 군락(2,987.0 ha, 13.0%), 소나무 군락(5,758.0 ha, 25.0%), 졸참나무 군락(402.9 ha, 1.7%)의 4개 주요 군락으로 분류되었습니다. 생물량과 토양 탄소는 흉고직경(DBH)에 기반한 생물량 상대생장식과 각 군락별 3개 조사구(30 cm×30 cm)에서 수집된 낙엽 및 토양(0~30 cm) 층의 탄소 함량을 통해 추정되었습니다. 덕유산국립공원 내 신갈나무 군락의 생물량 및 토양 탄소는 각각 1,759,000 tC와 7,776,000 tC로 높은 값을 보였습니다. 신갈나무, 굴참나무, 졸참나무, 소나무 군락에서 축적된 생태계 탄소량은 각각 9,536,000 tC, 1,405,000 tC, 147,000 tC, 346,000 tC로 나타났습니다. 또한 덕유산국립공원의 총 생태계 탄소량은 11,434,000 tC로 추정되었습니다.",
+        "summary_3lines": [
+          "자연 생태계가 잘 보전된 덕유산국립공원의 주요 식생 군락별 생물량과 토양의 탄소 축적량을 산정하고자 연구를 수행함",
+          "흉고직경과 토양 샘플 분석을 통해 주요 수종별 탄소 저장을 측정하였으며 신갈나무 군락이 전체 탄소량의 대부분을 차지함을 확인함",
+          "본 연구 결과는 국립공원의 기후변화 대응과 탄소 흡수원 유지·관리를 위한 기초 자료로 활용할 수 있음"
+        ],
+        "research_purpose": "본 연구는 덕유산국립공원을 대상으로 주요 식생 군락(신갈나무, 굴참나무, 소나무, 졸참나무)별 생물량 및 토양 내 축적된 탄소량을 정량적으로 추정하여, 지역 단위 생태계의 탄소 저장고 역할을 파악하고 기후변화 예측 모델의 정확도를 높이는 데 기여하고자 합니다.",
+        "key_findings": [
+          "덕유산국립공원의 총 생태계 탄소량은 약 11,434,000 tC로 추정됨",
+          "신갈나무 군락이 공원 내 면적의 54.8%를 차지하며 약 9,536,000 tC의 가장 많은 탄소를 축적하고 있음",
+          "전체 탄소 저장량 중 토양층이 차지하는 비중이 매우 높으며, 수종별 식생 구조에 따라 탄소 축적량에 차이가 남"
+        ],
+        "practical_applications": [
+          "국립공원 내 주요 수종별(신갈나무 등) 탄소 흡수원 가치를 고려한 생태계 보전 및 복원 계획 수립",
+          "탄소 흡수원 유지·증진을 위한 숲가꾸기 및 식생 관리 사업의 우선순위 설정",
+          "기후변화 대응을 위한 국립공원 생태계 자산 경제적 가치 평가 및 보고서 작성에 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원인 덕유산을 직접 조사 대상으로 삼았으며, 국내 산림 생태계의 주요 수종(신갈나무, 소나무 등) 분포 비율과 토양 특성을 반영하여 전국의 국립공원 탄소 흡수원 관리 정책에 즉시 적용할 수 있음",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "기후변화 대응",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "산림자원의 조성 및 관리에 관한 법률 제23조",
+          "저탄소 녹색성장 기본법 제42조"
+        ],
+        "field_checklist": [
+          "공원 내 주요 식생 군락(신갈나무, 소나무 등)의 면적과 분포 현황 파악",
+          "주요 수종의 흉고직경(DBH) 및 생물량 측정 조사구 운영",
+          "임내 유기물(낙엽층) 및 표토(0~30cm) 채취를 통한 탄소 함량 분석",
+          "탄소 흡수원 훼손 우려 지역(탐방로 주변 샛길 등)에 대한 식생 복원 시행",
+          "기후변화 모니터링 대상지의 토양 및 식생 탄소 변동 주기적 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "토양 탄소 측정 시 채취 깊이와 분석 방법에 따라 결과가 달라질 수 있으므로 표준 지침 준수 필요",
+          "수종별 상대생장식 적용 시 지역적 특성과 수령을 고려해야 함"
+        ],
+        "tags": [
+          "탄소저장고",
+          "생물량",
+          "덕유산국립공원",
+          "식생군락",
+          "기후변화대응"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 국립공원 주요 수종의 탄소 흡수량 변화 예측 연구",
+          "탐방객 이용 압력이 토양 및 식생 탄소 저장량에 미치는 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 식생 탄소 저장량",
+          "산림 생태계 토양 탄소"
+        ],
+        "analyzed_at": "2026-11-28T11:28:52Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2942129102",
+      "source": "openalex",
+      "title": "The Impact of Designation of National Park on Housing Prices - Case of Mudeungsan National Park -",
+      "abstract": "본 연구의 목적은 국립공원 지정이 주변지역의 주택가격에 미치는 영향을 2012년 12월 27일 지정된무등산국립공원을 중심으로 분석하는 것이다. 분석을 위해 2011년부터 2014년까지 광주광역시, 담양군, 화순군의 아파트와 단독주택의 실거래가격을 사용하여 계량모형을 추정하였다. 분석결과 무등산국립공원 지정이 주변지역의 주택(아파트, 단독주택) 거래가격에 미치는 효과는 국립공원과의 거리가 멀수록 주택 가격의 상승폭은감소하는 것으로 나타났다. 또한 무등산국립공원의 근거리지역(15km까지)이 원거리지역(15km초과)보다 주택거래가격의 상승폭이 더 높았다. 이는 주택가격에 대한 국립공원 지정의 효과가 무등산국립공원에 인접할수록더 크다는 것을 실증적으로 보여주고 있다. 따라서 본 연구결과는 향후 국립공원 지정이 사유재산의 가치에 정(+)의 영향을 준다는 측면에서 이와 관련된 갈등 해소 및 정책적 함의 도출에 기여할 수 있을 것으로 판단된다.",
+      "authors": [
+        "홍나경",
+        "Taekyun Kim",
+        "심규원",
+        "SangYoel Han"
+      ],
+      "year": 2016,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.34272/forest.2016.20.4.003",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2016.20.4.003",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Environmental planning",
+        "Environmental protection",
+        "Environmental resource management",
+        "Business"
+      ],
+      "openalex_url": "https://openalex.org/W2942129102",
+      "ai_analysis": {
+        "title_ko": "국립공원 지정이 주택가격에 미치는 영향 - 무등산국립공원 사례를 중심으로 -",
+        "abstract_ko": "본 연구의 목적은 국립공원 지정이 주변 지역의 주택 가격에 미치는 영향을 2012년 12월 27일 지정된 무등산국립공원을 중심으로 분석하는 것이다. 분석을 위해 2011년부터 2014년까지 광주광역시, 담양군, 화순군의 아파트와 단독주택의 실거래 가격을 활용하여 계량모형을 추정하였다. 분석 결과, 무등산국립공원 지정이 주변 지역의 주택 거래 가격에 미치는 효과는 공원과의 거리가 멀수록 주택 가격의 상승폭이 감소하는 것으로 나타났다. 또한, 무등산국립공원 근거리 지역(15km 이내)이 원거리 지역(15km 초과)보다 주택 거래 가격의 상승폭이 더 높았다. 이는 주택 가격에 대한 국립공원 지정의 효과가 무등산국립공원에 인접할수록 더 크다는 것을 실증적으로 보여준다. 따라서 본 연구 결과는 향후 국립공원 지정이 사유재산의 가치에 긍정적인 영향을 미친다는 측면에서 이와 관련된 갈등 해소 및 정책적 함의 도출에 기여할 수 있을 것으로 판단된다.",
+        "summary_3lines": [
+          "무등산국립공원 지정이 주변 지역의 주택 실거래가격에 미치는 영향을 분석하여 사유재산 가치 변화를 파악하고자 했다.",
+          "2011년부터 2014년까지의 실거래가 데이터를 활용한 계량분석 결과, 공원과의 거리가 가까울수록 주택가격 상승폭이 더 큰 것으로 나타났다.",
+          "국립공원 지정이 인접 지역 사유재산 가치에 긍정적 영향을 미친다는 점을 밝혀 향후 지역 사회와의 갈등 관리 및 정책 수립에 기여할 수 있다."
+        ],
+        "research_purpose": "본 연구는 국립공원 지정이 주변 지역의 주택 가격에 미치는 영향을 실증적으로 분석하는 것을 목적으로 한다. 특히 무등산국립공원 지정 사례를 바탕으로 공원 경계로부터의 거리가 주택 실거래가격 변동에 미치는 차별적 영향을 파악하고자 했다. 이를 통해 국립공원 지정에 따른 사유재산권 침해 우려와 관련된 지역 사회의 갈등을 해소하고 정책적 시사점을 도출하고자 했다.",
+        "key_findings": [
+          "국립공원 지정은 주변 지역의 주택 가격에 긍정적인 영향을 미치며, 공원과의 거리가 가까울수록 주택 가격 상승폭이 컸다.",
+          "무등산국립공원으로부터 15km 이내의 근거리 지역이 15km를 초과하는 원거리 지역보다 주택거래가격 상승폭이 더 높았다.",
+          "국립공원 지정이 사유재산의 가치를 하락시키기보다 오히려 긍정적 가치 상승 요인으로 작용할 수 있음을 실증하였다."
+        ],
+        "practical_applications": [
+          "신규 국립공원 지정 또는 공원구역 확장 시 인근 주민들을 대상으로 사유재산 가치 상승 효과를 안내하여 민원 및 갈등을 선제적으로 예방한다.",
+          "공원 경계부 인접 지역의 부동산 시장 변화 추이를 지속적으로 모니터링하여 지역 경제 파급효과 분석 자료로 활용한다.",
+          "국립공원 인접 지역 주민을 위한 지원 사업 및 지역 상생 정책을 수립할 때 공간적 범위(예: 15km 이내 근거리 지역)를 고려한 차등적 접근을 검토한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 무등산국립공원을 직접적인 연구 대상지로 삼아 수행된 연구이며, 국내 국립공원 지정에 따른 지역 사회 및 경제적 파급효과를 다루고 있어 현업 정책 수립에 즉시 적용 가능함.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "지역사회·거버넌스",
+          "관광·경제 정책",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제12조",
+          "자연공원법 제14조"
+        ],
+        "field_checklist": [
+          "신규 공원구역 설정 시 인근 주택 및 토지 실거래가 변동 추이 사전 조사",
+          "공원 경계로부터의 거리별(예: 5km, 10km, 15km) 부동산 시장 영향권 설정",
+          "주민 공청회 및 설명회 시 사유재산 가치 변화에 대한 객관적 연구 데이터 활용",
+          "공원 인접 지역 주민 지원 사업 대상지 선정 시 공간적 거리 요인 반영",
+          "지역 경제 및 부동산 시장 변화 모니터링 체계 구축"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "부동산 가격은 공원 지정 외에도 다양한 거시경제 요인과 지역 개발 호재의 영향을 받으므로 해석에 주의가 필요하다.",
+          "지역별 주택 유형(아파트 vs 단독주택) 및 도시화 수준에 따라 가격 반응 양상이 다를 수 있음을 감안해야 한다."
+        ],
+        "tags": [
+          "국립공원지정",
+          "주택가격",
+          "무등산국립공원",
+          "실거래가",
+          "사유재산가치"
+        ],
+        "recommended_followup_research": [
+          "국립공원 지정 전후의 토지 가격 변동에 대한 장기 시계열 분석",
+          "국립공원 탐방객 증가가 인근 상업용 부동산 임대료 및 상권에 미치는 영향 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 지정 경제적 효과",
+          "보호구역 인근 부동산 가격",
+          "무등산국립공원 파급효과"
+        ],
+        "analyzed_at": "2026-11-28T11:28:32Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W4391181311",
+      "source": "openalex",
+      "title": "Analyzing Factors Affecting the Use of Landowner’s Purchase Requisition Policy in Bukhansan National Park1",
+      "abstract": "This study conducted an empirical analysis on a land purchase requisition policy in Bukhansan National Park to draw the efficacy, limitations and implications of this policy. A logistic regression analysis was conducted to identify factors that affected the landowners’ decision on applying for land purchase requisition using the government’s records on acquisition of private lands in the park since 2006 when this policy began to be implemented. Results illustrate that the probability that a landowner applied for purchase requisition increased if the land was classified as forest, if a large proportion of the land was designated as the nature conservation district, if it was located farther from park boundary, and if it had higher appraised value per square meter. These results indicate that as the landowners had less chance to utilize their lands, they more likely apply for purchase requisition. These results also imply that the government can achieve a high conservation performance level if private lands are acquire by the land acquisition requisition policy. The logistic regression model also predict that 401㎡ of the private lands in Bukhansan National Park will likely be purchase-requested in future. Despites its usefulness in mitigating landowners’ complaints in national parks, the land purchase requisition policy has not been widely utilized. Based on these empirical results, this study provides policy implications to facilitate the ulitization of this policy.",
+      "authors": [
+        "Chan Yong Sung",
+        "Young Jae Yi"
+      ],
+      "year": 2023,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.13047/kjee.2023.37.6.499",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Requisition",
+        "Land tenure",
+        "Business",
+        "National park",
+        "Agricultural economics",
+        "Geography"
+      ],
+      "openalex_url": "https://openalex.org/W4391181311",
+      "ai_analysis": {
+        "title_ko": "북한산국립공원 토지소유자 매수청구제도 이용 요인 분석",
+        "abstract_ko": "본 연구는 북한산국립공원의 토지 매수청구제도에 대한 실증 분석을 수행하여 본 제도의 효과성, 한계 및 시사점을 도출하였다. 제도 시행 시점인 2006년 이후 공원 내 사유지 매수 관련 정부 기록을 바탕으로, 토지소유자의 매수청구 신청 결정에 영향을 미치는 요인을 파악하기 위해 로지스틱 회귀분석을 실시했다. 분석 결과, 토지가 임야로 분류된 경우, 자연보전지구로 지정된 면적 비율이 높을 경우, 공원 경계에서 멀리 위치할 경우, 그리고 제곱미터당 공시지가가 높을 경우 토지소유자가 매수청구를 신청할 확률이 증가하는 것으로 나타났다. 이는 토지소유자가 토지를 활용할 기회가 적을수록 매수청구를 신청할 가능성이 더 높음을 시사한다. 또한, 이러한 결과는 토지 매수청구제도를 통해 사유지를 매입함으로써 정부가 높은 수준의 보전 성과를 달성할 수 있음을 의미한다. 로지스틱 회귀모형은 또한 북한산국립공원 내 사유지 중 401㎡가 향후 매수 청구될 것으로 예측했다. 국립공원 내 토지소유자의 불만을 완화하는 데 유용함에도 불구하고, 토지 매수청구제도는 널리 활용되지 못하고 있다. 본 연구는 이러한 실증적 결과를 바탕으로 본 제도의 활용을 촉진하기 위한 정책적 시사점을 제공한다.",
+        "summary_3lines": [
+          "북한산국립공원 사유지 매수청구제도의 실효성을 분석하고 제도의 활용 촉진 방안을 도출하였다.",
+          "로지스틱 회귀분석 결과, 임야이고 자연보전지구 면적 비율이 높으며 공시지가가 높을수록 매수청구 신청 확률이 높아졌다.",
+          "토지 활용 제약이 큰 지역의 사유지 매수를 우선 추진함으로써 공원 보전 성과와 민원 해소를 동시에 달성할 수 있다."
+        ],
+        "research_purpose": "본 연구는 국립공원 내 사유지 매수청구제도의 실효성과 한계를 파악하고, 토지소유자가 매수청구를 결정하는 데 영향을 미치는 주요 요인을 실증적으로 분석하는 것을 목적으로 한다. 이를 통해 정부의 사유지 매수 정책의 효율성을 높이고 제도의 활용을 촉진하기 위한 정책적 시사점을 제공하고자 한다.",
+        "key_findings": [
+          "토지가 임야로 분류되어 있거나 자연보전지구 지정 비율이 높을수록 매수청구 신청 확률이 증가함",
+          "공원 경계로부터 멀리 떨어진 위치에 있거나 제곱미터당 공시지가가 높을수록 매수청구 신청 가능성이 높음",
+          "토지 이용에 대한 규제와 제약이 클수록 토지소유자의 매수청구 요구가 높아지는 것으로 나타남"
+        ],
+        "practical_applications": [
+          "토지 이용 규제로 인해 재산권 행사가 어려운 자연보전지구 내 임야를 사유지 매수 우선순위 대상지로 선정",
+          "공시지가가 높고 개발 잠재력이 차단된 사유지를 집중 매입하여 국립공원 생태계 보전 가치 제고",
+          "사유지 매수청구제도에 대한 적극적인 안내와 홍보를 통해 제도 미활용 문제를 개선하고 토지소유자 민원 완화"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "북한산국립공원을 직접 대상으로 한 연구이며, 국내 국립공원 전반에서 공통으로 직면한 사유지 매수, 규제지역 토지 보상, 민원 관리 업무에 직접 적용할 수 있는 실무적 시사점을 제공함",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "공원계획·구역관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제75조",
+          "자연공원법 제76조",
+          "국립공원공단법 제7조"
+        ],
+        "field_checklist": [
+          "대상 토지가 위치한 공원용도지구(자연보전지구, 자연환경지구 등) 확인",
+          "토지의 지목(임야, 대지 등) 및 실제 이용 현황 조사",
+          "공원 경계로부터의 거리 및 접근성 분석",
+          "해당 토지의 개별공시지가 및 보상 예상가 산정",
+          "토지소유자의 매수청구 요건 충족 여부 및 민원 이력 검토"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "한정된 국립공원 토지 매수 예산 범위 내에서 우선순위 대상지를 선별해야 함",
+          "공시지가 및 감정평가액에 따른 예산 변동성을 고려하여 중기 토지 매수 계획 수립 필요"
+        ],
+        "tags": [
+          "사유지 매수",
+          "매수청구제도",
+          "북한산국립공원",
+          "로지스틱 회귀분석",
+          "토지 규제"
+        ],
+        "recommended_followup_research": [
+          "타 국립공원과의 비교를 통한 사유지 매수청구 요인 분석",
+          "사유지 매입 이후 생태계 복원 효과 및 비용 대비 편익 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 사유지 매수 우선순위",
+          "자연공원 토지보상 제도 개선"
+        ],
+        "analyzed_at": "2026-11-28T11:26:19Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2080685132",
       "source": "openalex",
       "title": "Place attachment and pro-environmental behaviour in national parks: the development of a conceptual framework",
@@ -88393,6 +90342,93 @@
       }
     },
     {
+      "id": "W4324336841",
+      "source": "openalex",
+      "title": "Changes in Distribution of Debris Slopes and Vegetation Characteristics in Mudeungsan National Park1a",
+      "abstract": "We analyzed the distribution area of debris slopes in Mudeungsan (Mt. Mudeung) National Park by comparing aerial photos of the past (1966) and the present (2017) and identified the vegetation characteristics that affect the change in the area of the debris slopes by investigating the vegetation status of the debris slopes and the surrounding areas. The area of debris slopes in Mt. Mudeung appears to have been reduced to a quarter of what it used to be. Debris slopes here have decreased at an average rate of 2.3 ha/yr over 51 years by vegetation covers. Notably, most of the small-area debris slopes in the low-inclination slopes disappeared due to active vegetation coverage. However, there are still west-facing, south-west-facing, south-facing, and large-area debris slopes remaining because the sun’s radiant heat rapidly raises the surface temperature of rock blocks and dries moisture, making tree growth unfavorable. Because of these locational characteristics, the small-scale vegetation in the middle of Deoksan Stony Slope, which is the broadest area, showed distinct characteristics from the adjacent forest areas. Sunny places and tree species with excellent drying resistance were observed frequently in Deoksan Stony Slope. However, tree species with high hygropreference that grow well in valleys with good soil conditions also prevailed. In some of these places, the soil layer has been well developed due to the accumulation of fine materials and organic matter between the crevices of the rock blocks, which is likely to have provided favorable conditions for such tree species to settle and grow. At the top of Mt. Mudeung, on the other hand, the forest covered the debris slopes, where Mongolian oaks ( Quercus mongolica ) and royal azaleas ( Rhododendron schlippenbachii ), which typically grow in the highlands, prevailed. This area was considered favorable for the development of vegetation for the highlands because the density of rock blocks was lower than in Deoksan Stony Slope, and the soil was exposed. Moreover, ash trees ( Fraxinus rhynchophylla ) and Korean maple trees ( Acer pseudosieboldianum ) that commonly appear in the valley areas were dominant here. It is probably due to the increased moisture content in the soil, which resulted from creating a depressive landform with a concave shape that is easy to collect rainwater as rock blocks in some areas fell and piled up in the lower region. In conclusion, the area, density of the rock blocks, and distribution pattern of rock block slopes would have affected the vegetation development and species composition in the debris slope landform.",
+      "authors": [
+        "Seok–Gon Park",
+        "Dong-Hyo Kim"
+      ],
+      "year": 2023,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.13047/kjee.2023.37.1.1",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Debris",
+        "Vegetation (pathology)",
+        "Environmental science",
+        "Forestry",
+        "Distribution (mathematics)"
+      ],
+      "openalex_url": "https://openalex.org/W4324336841",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원 너덜경 분포 변화 및 식생 특성 연구",
+        "abstract_ko": "우리는 과거(1966년)와 현재(2017년)의 항공사진을 비교하여 무등산국립공원 내 너덜경의 분포 면적을 분석하고, 너덜경 및 주변 지역의 식생 현황을 조사하여 너덜경 면적 변화에 영향을 미치는 식생 특성을 파악했습니다. 무등산의 너덜경 면적은 과거의 4분의 1 수준으로 감소한 것으로 나타났습니다. 이곳의 너덜경은 식생 피복으로 인해 51년 동안 연평균 2.3 ha/yr의 속도로 감소했습니다. 특히, 경사가 완만한 지역의 소규모 너덜경은 활발한 식생 피복으로 인해 대부분 사라졌습니다. 그러나 서향, 남서향, 남향 및 대규모 너덜경은 태양 복사열이 암석 블록의 표면 온도를 빠르게 상승시키고 수분을 건조시켜 나무 성장에 불리하기 때문에 여전히 남아 있습니다. 이러한 입지적 특성으로 인해 가장 넓은 지역인 덕산너덜 중앙부의 소규모 식생은 인접한 삼림 지역과 뚜렷한 차이를 보였습니다. 덕산너덜에서는 양지바른 곳과 건조 저항성이 뛰어난 수종이 자주 관찰되었습니다. 그러나 토양 조건이 좋은 계곡에서 잘 자라는 호습성 수종도 우세했습니다. 이들 지역 중 일부는 암석 블록 틈새 사이에 미세 물질과 유기물이 축적되어 토양층이 잘 발달했으며, 이는 이러한 수종이 정착하고 성장하는 데 유리한 조건을 제공했을 가능성이 높습니다. 반면 무등산 정상부에서는 고지대에 주로 자라는 신갈나무와 철쭉이 우세한 너덜경을 숲이 덮었습니다. 이 지역은 덕산너덜보다 암석 블록의 밀도가 낮고 토양이 노출되어 있어 고지대 식생 발달에 유리한 것으로 간주되었습니다. 게다가 계곡부에서 흔히 나타나는 들메나무와 단풍나무가 이곳에서 우세했습니다. 이는 일부 지역에서 암석 블록이 무너져 하부에 쌓이면서 빗물을 모으기 쉬운 오목한 형태의 침강 지형이 조성되어 토양 내 수분 함량이 증가했기 때문인 것으로 보입니다. 결론적으로, 암석 블록의 면적, 밀도 및 분포 패턴은 너덜경 지형의 식생 발달과 종 구성에 영향을 미칠 것으로 판단됩니다.",
+        "summary_3lines": [
+          "과거와 현재의 항공사진 비교 및 현장 조사를 통해 무등산국립공원 너덜경의 면적 감소 추세와 식생 분포 특성을 분석했습니다.",
+          "식생 피복의 진행으로 51년간 너덜경 면적이 4분의 1로 줄었으나, 대규모이거나 일조량이 많은 사면에서는 건조 저항성 수종과 호습성 수종이 혼재되어 나타났습니다.",
+          "너덜경의 지형적 특성과 식생 천이 과정의 상관성을 고려한 맞춤형 국립공원 지형 및 식생 자원 보전 관리 전략을 수립해야 합니다."
+        ],
+        "research_purpose": "본 연구는 과거와 현재의 공간 자료 비교를 통해 무등산국립공원 내 대표적 지형 경관인 너덜경의 면적 변화 양상을 파악하고, 너덜경 및 주변부의 식생 특성과 천이 진행 상태를 분석하여 지형-식생 상호작용을 규명하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "무등산 너덜경 면적은 식생 피복으로 인해 51년 동안 연평균 2.3 ha씩 감소하여 과거의 4분의 1 수준으로 줄어들었습니다.",
+          "완경사지의 소규모 너덜경은 식생 피복으로 대부분 소실되었으나, 향후 복사열이 높고 건조한 남향·서향의 대규모 너덜경은 유지되고 있습니다.",
+          "대규모 너덜경 내부에서도 미세 지형(함몰지)과 토양 퇴적 여부에 따라 호습성 수종과 건조 저항성 수종이 국지적으로 다르게 분포합니다."
+        ],
+        "practical_applications": [
+          "국립공원 내 독특한 지형 경관인 너덜경(암괴원) 보호를 위해 식생 천이 및 숲 확대 구간에 대한 모니터링을 정기적으로 실시합니다.",
+          "너덜경 주변의 탐방로 이용 및 인공 시설물 설치 시 지표면 수문 환경과 미기후 변화가 식생 천이에 미치는 영향을 검토합니다.",
+          "학술적 가치가 높은 지형 자원 주변의 식생 과도 피복을 억제하고 지형 경관을 유지하기 위한 보전 가이드라인을 마련합니다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "무등산국립공원을 직접 조사 대상으로 삼아 수행된 연구로, 국내 국립공원에 산재한 암괴원(너덜경) 및 지형-생태 복합 자원의 보전과 관리 실무에 즉시 적용할 수 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "야생생물 보호 및 관리에 관한 법률 제2조"
+        ],
+        "field_checklist": [
+          "너덜경 내 식생 침입 및 수목 생장 현황 확인",
+          "암괴 사이 토양 퇴적 및 유기물 축적 상태 조사",
+          "너덜경 사면의 방향 및 일조량에 따른 식생 분포 차이 기록",
+          "미기후 변화 및 수분 조건에 따른 우점 수종(호습성·건조저항성) 파악",
+          "과거 항공사진 및 지형도 대비 너덜경 경계 변화 여부 모니터링"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "너덜경 내부는 지형이 험하고 안전사고 위험이 크므로 현장 조사 시 안전 장비 착용 및 탐방객 통제에 유의해야 합니다.",
+          "식생 제거 등 인위적인 관리 조치는 지형 경관 훼손 및 생태계 교란 우려가 있으므로 신중한 접근이 필요합니다."
+        ],
+        "tags": [
+          "무등산국립공원",
+          "너덜경",
+          "암괴원",
+          "식생 천이",
+          "지형 보전"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 국립공원 내 암괴원 식생 피복 속도 예측 모델 연구",
+          "너덜경 내부 미기후(토양 수분 및 온도)가 수목 생장에 미치는 장기 모니터링"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 너덜경 식생 천이",
+          "암괴원 지형변화 모니터링",
+          "산악 지역 지형과 식생 상호작용"
+        ],
+        "analyzed_at": "2026-11-28T11:26:09Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2895578237",
       "source": "openalex",
       "title": "Pedological aspects as environmental quality indicators of a touristic trail in the Serra do Cipó National Park/MG",
@@ -94906,6 +96942,93 @@
           "자연공원 주민 지원 사업 모델"
         ],
         "analyzed_at": "2026-11-27T11:52:03Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W4221038482",
+      "source": "openalex",
+      "title": "Observation of Moisture Fluctuations in the Upper Canopy and the Ground Surface of Deogyusan-Flux",
+      "abstract": "In this paper, lysimeter was installed to analyze the moisture fluctuations on the surface of a forest. The weight of the soil was measured, and the moisture fluctuations were calculated through the difference in weight over time. The amount of dew condensation on the surface of the ground was about 2-7 mm. January experienced the most dew condensation (7.2 mm). It was found that about 43 mm of dew condensation was generated over one year. To analyze the characteristics of evapotranspiration in the forest, the evapotranspiration on the surface was measured by the lysimeter method and the evapotranspiration on the upper part of the canopy was measured by the eddy covariance method. These results were compared and analyzed. Until mid-October, the evapotranspiration of the forest was active, and the amount of evapotranspiration on the top of the canopy was higher than the amount on the surface. Thereafter, the amount of evapotranspiration on the top of the canopy decreased due to the lowering of temperature and net-radiation. The amount of evapotranspiration on the surface and above the canopy showed the same tendency.",
+      "authors": [
+        "Yong-kuk Kim",
+        "Bu-yong Lee"
+      ],
+      "year": 2022,
+      "journal": "Journal of Environmental Science International",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.5322/jesi.2022.31.1.43",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Canopy",
+        "Flux (metallurgy)",
+        "Environmental science",
+        "Moisture",
+        "Surface (topology)",
+        "Atmospheric sciences"
+      ],
+      "openalex_url": "https://openalex.org/W4221038482",
+      "ai_analysis": {
+        "title_ko": "덕유산 플럭스(Deogyusan-Flux) 상층 관루 및 지표면의 수분 변동 관측",
+        "abstract_ko": "본 논문에서는 숲 표면의 수분 변동을 분석하기 위해 라이시미터를 설치하였다. 토양의 무게를 측정하였고, 시간에 따른 무게 차이를 통해 수분 변동량을 계산하였다. 지표면에 발생한 이슬 응결량은 약 2~7 mm였으며, 1월에 가장 많은 이슬 응결(7.2 mm)이 발생했다. 1년 동안 약 43 mm의 이슬 응결이 생성되는 것으로 나타났다. 숲의 증발산 특성을 분석하기 위해 라이시미터법으로 지표면 증발산을 측정하고 에디 공분산법으로 상층 관루의 증발산을 측정하였다. 이 결과들을 비교·분석하였다. 10월 중순까지는 숲의 증발산이 활발하였고, 상층 관루의 증발산량이 지표면보다 높았다. 그 이후에는 기온과 순복사량의 저하로 인해 상층 관루의 증발산량이 감소하였다. 지표면과 관루 상부의 증발산량은 동일한 경향을 나타내었다.",
+        "summary_3lines": [
+          "라이시미터와 에디 공분산법을 활용하여 덕유산 일대의 지표면과 상층 관루의 수분 변동 및 증발산 특성을 분석하고자 함",
+          "지표면 이슬 응결량은 연간 약 43 mm로 1월에 가장 많았으며, 증발산량은 10월 중순까지 활발하다가 기온 저하로 감소함",
+          "산림 생태계의 수문 기상학적 변화 양상을 파악하여 기후변화 대응 및 수자원 관리 실무에 활용 가능함"
+        ],
+        "research_purpose": "본 연구는 덕유산 지역의 산림 생태계 내에서 지표면과 상층 관루의 수분 변동 특성을 파악하기 위해 수행되었습니다. 라이시미터와 에디 공분산법을 결합하여 이슬 응결량과 증발산의 계절적 변화를 정량적으로 분석함으로써, 산림 내 수문 순환 메커니즘을 규명하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "지표면의 연간 이슬 응결량은 약 43 mm이며, 1월에 7.2 mm로 가장 많은 응결이 발생함",
+          "10월 중순까지는 산림의 증발산이 매우 활발하며 상층 관루의 증발산량이 지표면보다 높게 나타남",
+          "기온과 순복사량의 감소에 따라 10월 중순 이후 상층 관루와 지표면의 증발산량이 모두 감소하는 동일한 경향을 보임"
+        ],
+        "practical_applications": [
+          "국립공원 내 산림 생태계의 수문 순환 및 기후변화 영향 평가를 위한 모니터링 장비(라이시미터, 에디 공분산 시스템) 설치 및 운영에 활용",
+          "겨울철 및 환절기 산림 지표면의 수분 변동 특성을 고려한 탐방로 결빙 예측 및 안전 관리 대책 수립",
+          "산림 식생의 증발산 패턴 변화 분석을 통한 가뭄 및 기상 재해 취약 지역 관리"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "연구 대상지가 국내 덕유산(Deogyusan-Flux)으로, 한국 국립공원의 실제 지형과 산림 생태계 특성을 그대로 반영하고 있어 현장 적용성이 매우 높음",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "기후변화 대응",
+          "환경 모니터링"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "야생생물 보호 및 관리에 관한 법률 제4조",
+          "산림자원의 조성 및 관리에 관한 법률 제19조"
+        ],
+        "field_checklist": [
+          "산림 내 라이시미터 및 플럭스탑(상층 관루) 측정 장비의 정상 작동 여부 확인",
+          "월별 지표면 이슬 응결량 및 토양 수분 변동 데이터 수집 상태 점검",
+          "기온 및 순복사량 변화에 따른 증발산량 감소 추세 기록",
+          "겨울철 결빙 우려 지역의 지표 수분 상태 및 탐방객 미끄러움 사고 위험성 확인",
+          "기후변화 모니터링 구역 내 식생 생육 환경 및 수분 스트레스 여부 모니터링"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "정밀한 측정을 위해 고가의 기상 및 수문 장비(라이시미터, 에디 공분산 시스템)의 지속적인 유지관리 예산 확보 필요",
+          "동절기 결빙 등으로 인한 장비 센서 오작동 가능성에 대한 정기적인 현장 점검 필수"
+        ],
+        "tags": [
+          "수분변동",
+          "이슬응결",
+          "증발산",
+          "라이시미터",
+          "덕유산플럭스"
+        ],
+        "recommended_followup_research": [
+          "이상기후 발생 시 국립공원 산림 생태계의 수문학적 반응에 관한 연구",
+          "수종별 상층 관루와 지표면 간의 증발산 차이 분석 연구"
+        ],
+        "ai_recommended_topics": [
+          "산림 생태계 증발산 에디공분산",
+          "라이시미터 지표면 수분 관측"
+        ],
+        "analyzed_at": "2026-11-28T11:26:28Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -105942,6 +108065,93 @@
           "국립공원 역사 탐방로 스토리텔링"
         ],
         "analyzed_at": "2026-11-27T11:52:45Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2971760077",
+      "source": "openalex",
+      "title": "A Research on the Buddhist Literature Published at Temples around Bukhansan Mountain",
+      "abstract": "이 논문은 북한산 지역의 사찰에서 18세기 이후에 간행된 佛書에 관한 연구이다. 연구의 방법은 「누판고」를 비롯한 각종 책판목록과 「조선왕조실록」을 위시한 각종 기록(史料)들을 검색하여 정리함으로써, 북한산 지역에서의 불서 간행의 추이를 분석하였다. 연구의 결과는 다음과 같다. 1) 북한산 지역의 전체 판본은 모두 25종으로 조사되었다. 그 중 금속활자본은 4종, 목활자본은 2종, 목판본은 19종으로 조사되었다. 특히 금속활자본 4종은 모두 全史字로 인출된 것이며, 모두 佛典類에 해당하였다. 2) 간행 시기별 사항은 ‘18세기 5종(20%), 19세기 15종(60%), 20세기 5종(20%)’으로 조사되었다. 특히 1851년과 1882년경에 두 차례의 대규모 開板 佛事가 있었음을 주목하였다. 3) 불전류 간행의 특징은 ① 王室이나 그 외척(外戚: 外家)의 후원을 받아서, 이른바 ‘왕실의 안녕을 위한 발원(發願)의 간행’이 많았음을 주목하였다. ② 1872년에 결성된 妙蓮社(북한산 甘露庵에서 발족된 관음신앙 기반의 結社)에서 간행된 一連의 불서들은 결사의 실천과 관련한 측면에서 주목되었다. 4) 18세기 이후 북한산 지역의 사찰에서 간행되었던 서적 및 판본들은 일단 간행된 이후 해당 사찰의 승려들과 신도에 의하여 여타 지역의 다른 사찰이나 소장처로 分給되었던 경향을 파악하였다. 5) 북한산 行宮은 ‘왕실의 옥책과 옥보, 왕실의 중요 서적을 보존하는 일종의 서고’의 기능을 갖추고 있었음을 확인하였다.",
+      "authors": [
+        "Sung-Soo Kim",
+        "Kwon-Hee Nam",
+        "최정이"
+      ],
+      "year": 2014,
+      "journal": "서지학연구",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.17258/jib.2014..58.353",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.17258/jib.2014..58.353",
+      "concepts": [
+        "Buddhism",
+        "History",
+        "Geography",
+        "Ancient history",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2971760077",
+      "ai_analysis": {
+        "title_ko": "북한산 주변 사찰에서 간행된 불교 문헌에 관한 연구",
+        "abstract_ko": "이 논문은 18세기 이후 북한산 지역 사찰에서 간행된 불서의 현황과 특성을 분석한 연구이다. 「누판고」 등 책판 목록과 조선왕조실록 등의 사료를 조사한 결과, 총 25종의 판본이 확인되었으며 목판본이 19종으로 가장 많았고 19세기에 간행이 집중되었다. 불서 간행은 왕실과 외척의 후원으로 왕실의 안녕을 발원하는 성격이 강했으며, 묘연사 등 결사 활동과도 밀접한 관련이 있었다. 또한 간행된 서적은 인근 사찰로 분급되었고, 북한산 행궁은 왕실의 중요 서적을 보존하는 서고 기능을 수행했음을 확인하였다.",
+        "summary_3lines": [
+          "북한산 지역 사찰에서 18세기 이후 간행된 불교 문헌의 판본 현황과 역사적 전개 과정을 분석하기 위해 연구를 수행하였다.",
+          "사료 조사를 통해 총 25종의 불서 판본을 확인하였으며, 19세기에 간행이 집중되었고 왕실 후원 및 결사 활동과 깊은 연관이 있음을 밝혔다.",
+          "북한산 사찰 문화재의 역사적 가치를 규명하고, 국립공원 내 문화자원 보존 및 스토리텔링 자료로 활용할 수 있는 시사점을 제공한다."
+        ],
+        "research_purpose": "본 연구는 18세기 이후 북한산 지역 사찰에서 발행된 불서의 종류와 간행 시기, 역사적 배경을 파악하여 북한산 사찰 문화의 특수성을 규명하고자 하였다. 또한 왕실과의 관계 및 사찰 간의 도서 유통 양상을 분석하여 조선 후기 불교 문화사에서 북한산 지역이 지닌 위상을 밝히는 것을 목적으로 한다.",
+        "key_findings": [
+          "북한산 지역 사찰에서 간행된 판본은 총 25종으로 목판본 19종, 금속활자본 4종, 목활자본 2종으로 조사됨",
+          "간행 시기는 19세기에 전체의 60%인 15종이 집중되었으며, 특히 1851년과 1882년 대규모 개판 불사가 있었음",
+          "왕실 및 외척의 후원을 통한 발원 간행이 많았으며, 묘연사 등 신앙 결사의 실천 활동과도 밀접하게 연관됨"
+        ],
+        "practical_applications": [
+          "국립공원 내 사찰 문화재 및 전통 기록유산의 역사적 가치 평가 자료로 활용",
+          "북한산 국립공원 탐방객을 위한 역사·문화 해설 프로그램 및 스토리텔링 콘텐츠 개발",
+          "공원 내 문화재 소장 사찰과 협력하여 전통 문화자원 보존 및 관리 체계 강화"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "북한산국립공원은 다수의 전통 사찰과 문화재를 보유하고 있으며, 본 연구는 공원 내 역사·문화 자원의 인문학적 가치를 규명하여 탐방 프로그램과 자원 관리에 직접 적용할 수 있기 때문입니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "문화재보호법 제3조",
+          "자연공원법 제2조"
+        ],
+        "field_checklist": [
+          "공원 내 사찰 보유 전통 기록유산 및 판본 현황 파악 여부",
+          "역사문화 자원과 연계된 탐방 해설 프로그램 운영 여부",
+          "문화재 소장 사찰과의 협력 거버넌스 구축 상태",
+          "탐방객 대상 공원 내 역사·문화 가치 홍보 실태",
+          "문화재 주변 환경 훼손 및 안전 관리 상태 점검"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "문화재 관련 사항은 소장 사찰 및 문화재청과의 협의가 선행되어야 함",
+          "현장 적용 시 과도한 탐방객 집중으로 인한 문화재 및 사찰 경내 훼손 방지 대책 필요"
+        ],
+        "tags": [
+          "북한산",
+          "불교문헌",
+          "전통사찰",
+          "문화자원",
+          "역사문화탐방"
+        ],
+        "recommended_followup_research": [
+          "북한산 외 타 국립공원 사찰 소장 전적 및 판본에 대한 전수조사 연구",
+          "전통 사찰 기록유산을 활용한 국립공원 역사문화 탐방 프로그램 효과성 분석"
+        ],
+        "ai_recommended_topics": [
+          "북한산 사찰 문화재",
+          "조선후기 불서 간행",
+          "국립공원 역사문화 자원 관리",
+          "전통사찰 기록유산"
+        ],
+        "analyzed_at": "2026-11-28T11:29:11Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -252923,6 +255133,91 @@
       }
     },
     {
+      "id": "W2950730450",
+      "source": "openalex",
+      "title": "The practice of Songgye in the Villages around Guksa-bong, Gyeryongsan －Focus on the Songgye of Hyanghan-ri, Gyeryong-shi－",
+      "abstract": "國師峰(574m)은 충남의 진산을 이루는 계룡산의 미맥이 남쪽으로 분기하여 논산시와 계룡시의 경계가 되는 산이다. 이곳은 조선 초기 이성계가 도읍을 옮기기 위해 무학대사, 정도전과 더불어 친히 이 산에 올라 신도의 지세를 살핀 곳으로 알려져 있으며, 조선후기 민간신앙의 상징물인 鐵馬와 국사당이 자리하여 지역민들에게 신성한 공간으로 각인된 영산이다. 그런가 하면 국사봉은 예부터 이 산에 의지하여 살아가는 촌락민들에게 火木産地의 역할을 했을 뿐 아니라, 山田 개간 및 산지의 활용을 통해 경제생활의 중요한 터전이 되어주었다. 그리하여 국사봉을 끼고 있는 마을에서는 조선후기 이래 공동으로 산림을 禁養守護하여 왔으며, 이러한 入會慣行은 19세기에 이르러 松契가 조직되는 단초가 되었다. 송계는 조선후기 권세가들의 산림 私占으로 인해 야기된 公利地의 면적이 크게 축소되는 과정에서 파생된 산물이다. 19세기에 이르러 계룡산 국사봉 주변의 여러 마을에서 기존의 산림관행을 계승하여 송계가 조직된 것은 이러한 사회경제적 배경과 밀접한 관련을 지닌 것이었다. 본고는 지난 100여 년 동안 기록된 향한리 『송계장부』와 관련 고문서의 분석을 토대로 국사봉 일대의 산림관행에 주목, 송계의 조직과 운영 실태, 송계산의 소유권을 둘러싼 산송, 그리고 19세기 후반에서 오늘에 이르는 송계의 지속과 변화상을 계기적으로 추적하였다. 그 결과 설립 초기 향한리 송계의 역원은 상유사·공사원·조유사·전유사·각리 금송유사로 구성되었음을 확인할 수 있었다. 이들 역원은 상유사와 공사원을 중심으로 그 역할을 분담하여 송계의 운영과 국사봉의 금양수호를 도맡았다. 그런가 하면 송계산의 산림을 적극 활용하여 창출된 기금의 식리를 통해 매년 산신제와 거리제를 주재하고, 아울러 마을의 긴급사에 재정을 지원하는 등 사실상 대동계에 필적하는 중추적인 기능을 수행하여 왔다. 19세기의 산물인 향한리 송계가 그 존립기반을 상실했음에도 불구하고 오늘날까지 지속되면서 21세기 지속가능한 산림문화의 모델로 부각되고 있는 이면에는 이러한 역동적인 모습이 전제되었기에 가능한 것이었다.",
+      "authors": [
+        "강성복"
+      ],
+      "year": 2009,
+      "journal": "민속학연구",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.35638/kjfs..24.200906.005",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.35638/kjfs..24.200906.005",
+      "concepts": [
+        "Focus (optics)",
+        "Geography",
+        "Ancient history",
+        "History",
+        "Physics",
+        "Optics"
+      ],
+      "openalex_url": "https://openalex.org/W2950730450",
+      "ai_analysis": {
+        "title_ko": "계룡산 국사봉 주변 마을의 송계 실천 －계룡시 향한리 송계를 중심으로－",
+        "abstract_ko": "국사봉은 계룡산 남쪽에 위치하여 조선시대부터 지역민들에게 신성한 영산이자 화목 산지 및 경제생활의 중요한 터전이었다. 국사봉 인근 마을 주민들은 조선 후기부터 공동으로 산림을 금양수호해 왔으며, 이는 19세기 송계 조직의 기반이 되었다. 본 연구는 향한리 『송계장부』 등 고문서를 분석하여 송계의 조직과 운영 실태, 산림 소유권을 둘러싼 산송, 그리고 19세기 후반부터 현대까지의 송계 지속과 변화 과정을 추적했다. 분석 결과, 향한리 송계는 상유사, 공사원 등 체계적인 역원을 두어 산림을 보호하고 기금을 조성해 마을 제례와 긴급 재정을 지원하는 대동계의 역할을 수행했다. 향한리는 시대 변화에도 불구하고 송계를 유지하며 오늘날까지 지속가능한 산림문화의 모델을 보여주고 있다.",
+        "summary_3lines": [
+          "조선 후기부터 현대까지 계룡산 국사봉 인근 마을에서 운영된 송계의 역사와 산림 관리 실태를 분석하였다.",
+          "고문서 분석을 통해 송계의 체계적인 조직 운영, 산림 보호 활동, 그리고 마을 공동체 유지 기능을 밝혔다.",
+          "전통적인 마을 단위의 산림 보호 관행과 거버넌스 모델을 현대 국립공원 지역사회 협력에 시사점으로 제공한다."
+        ],
+        "research_purpose": "본 연구는 계룡산 국사봉 주변 향한리의 100여 년간 송계 장부와 고문서를 분석하여 전통적인 주민 주도 산림 보호 관행의 조직 및 운영 실태를 파악하고, 현대적 관점에서 지속가능한 산림문화 모델로서의 가치를 조명하는 것을 목적으로 한다.",
+        "key_findings": [
+          "향한리 송계는 상유사, 공사원 등 명확한 역할 분담을 통해 체계적으로 조직되어 국사봉 산림을 금양수호해왔다.",
+          "송계는 산림 자원 활용으로 기금을 조성하여 산신제 등 마을 제례를 주관하고 주민 긴급 생활자금을 지원하는 대동계 역할을 했다.",
+          "사회경제적 변화 속에서도 전통적 산림 관리 관행이 현대까지 이어져 지속가능한 지역사회 산림문화의 모범 사례를 형성했다."
+        ],
+        "practical_applications": [
+          "국립공원 인근 마을의 전통적 자원 관리 및 거버넌스 사례를 공원-지역사회 상생 협력 프로그램에 반영한다.",
+          "주민 주도의 자발적 숲 보호 관행을 벤치마킹하여 국립공원 보호협약 및 명품마을 운영에 활용한다.",
+          "지역 고문서 및 구술 자료 발굴을 통해 공원 내 전통문화 자원을 보전하고 해석 프로그램 콘텐츠로 활용한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "계룡산국립공원 구역 내외의 역사적 산림 관리 관행을 다루고 있으며, 향후 공원 관리청과 지역 주민 간의 협력 거버넌스 구축에 직접적인 시사점을 제공하기 때문이다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "지역사회·거버넌스",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "산림자원의 조성 및 관리에 관한 법률 제36조"
+        ],
+        "field_checklist": [
+          "공원 구역 내 주민 공동체의 역사적 자원 관리 전통 및 관행 존재 여부 확인",
+          "마을 단위 자치 규약(계약, 문서 등)의 실무적 보전 상태 점검",
+          "지역 주민과의 협력적 자원 보호 프로그램(보호협약 등) 운영 현황 파악",
+          "전통 제례 및 문화 행사가 공원 생태계에 미치는 영향 모니터링",
+          "지역 주민의 공원 관리 참여도 및 만족도 조사 실시"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "역사적 관행을 현대에 적용할 때는 현행 자연공원법 및 관련 규정과의 저촉 여부를 면밀히 검토해야 한다.",
+          "주민 공동체 조직의 변화와 고령화로 인해 전통적 자치 규약의 지속 가능성이 저하될 수 있음을 고려해야 한다."
+        ],
+        "tags": [
+          "송계",
+          "계룡산",
+          "국사봉",
+          "금양수호",
+          "지역사회거버넌스"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 타 지역 전통 마을계(契) 및 산림 보호 관행 비교 연구",
+          "전통적 주민 자치 산림 관리 관행을 활용한 국립공원 협력 거버넌스 모델 구축 방안 연구"
+        ],
+        "ai_recommended_topics": [
+          "전통 산림보호 관행",
+          "국립공원 지역사회 거버넌스",
+          "마을계와 산림 관리"
+        ],
+        "analyzed_at": "2026-11-28T11:30:09Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W7135510866",
       "source": "openalex",
       "title": "Hiking trails in the Krkonoše Mountains National Park",
@@ -313811,6 +316106,91 @@
       }
     },
     {
+      "id": "W2951672095",
+      "source": "openalex",
+      "title": "The Characteristics of Choi Chi-won Cultural Landscape in Gayasan Pleasure book",
+      "abstract": "The study revealed the nature of the tours and the process of changing the Choi Chi-won cultural landscape in Gayasan pleasure book during the Joseon Dynasty. Gayasan was a place where people recalled memories of a fine Choi Chi-won and thought about the meaning of his life. The discourse about Choi is mainly about his seclusion and political choices. The contents of the discourse sometimes express critical opinions about Choi. However, most of them interpret his seclusion as a result of abandoning the world and choosing the cleanliness of the fresh world. The minutes of the excursion record the journey, food, and travel schedule. Also, the aspects of Joseon's tourism culture are well expressed, including the labor of the accompanying kilns and monks, and the existence of a stone-piercing horned monk. The places that tourists are most interested in are Hongryudong and Haeinsa. Hongryudong, incised stone with Choi Chi-won, and Choi Chi-won's calligraphy, are the main interests. Cruise has become the motive for the revival of new prestige. The traveler shows the will to assimilate Choi with him by engraving his name on the stone. The next thing interested were the Jinsangjeon and Hacsadae of Haeinsa. You can see that there was a portrait of Choi Chi-won in Jinsangjeon, and that the relocation and decay of the building, and the destruction of the building. The Gayasan pleasure book show the creation, transformation and extinction of the Choi Chi-won Cultural Landscape.",
+      "authors": [
+        "Seong Mi Rho"
+      ],
+      "year": 2018,
+      "journal": "Baedalmal",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.52636/kl.63.10",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Pleasure",
+        "Aesthetics",
+        "Art",
+        "Cultural landscape",
+        "Psychology",
+        "Art history"
+      ],
+      "openalex_url": "https://openalex.org/W2951672095",
+      "ai_analysis": {
+        "title_ko": "가야산 유람록에 나타난 최치원 문화경관의 특성",
+        "abstract_ko": "본 연구는 조선시대 가야산 유람록을 통해 유람의 성격과 최치원 문화경관의 변화 과정을 밝혔다. 가야산은 사람들이 최치원의 고결한 기억을 떠올리며 그의 삶의 의미를 되새기는 장소였다. 최치원에 대한 담론은 주로 그의 은둔과 정치적 선택에 관한 것이었으며, 비판적인 의견도 존재했으나 대다수는 그의 은둔을 세상을 버리고 신선 세계의 청정함을 택한 결과로 해석했다. 유람 일기에는 여정, 음식, 여행 일정뿐만 아니라 동행한 가마꾼과 승려들의 노동, 돌을 뚫는 뿔 달린 승려의 존재 등 조선의 관광 문화 양상이 잘 표현되어 있다. 관광객들이 가장 큰 관심을 보인 곳은 홍류동과 해인사였다. 최치원의 각석과 친필이 있는 홍류동이 주요 관심사였으며, 유람은 새로운 명성 부활의 동기가 되었다. 여행자는 바위에 자신의 이름을 새겨 최치원과 자신을 동일시하려는 의지를 보였다. 다음으로 관심을 끈 곳은 해인사의 진상전과 학사대였다. 진상전에는 최치원의 초상화가 모셔져 있었으나 건물의 이전과 부식, 파괴 등을 확인할 수 있었다. 가야산 유람록은 최치원 문화경관의 생성, 변화, 소멸을 보여준다.",
+        "summary_3lines": [
+          "조선시대 가야산 유람록을 분석하여 최치원 관련 문화경관의 생성, 변화, 소멸 과정을 고찰함.",
+          "유람록 속 기록을 통해 당시 탐방객들의 관심 장소, 인물 담론, 동행 인력의 노동 등 조선시대 탐방 문화의 실상을 밝혀냄.",
+          "국립공원 내 역사·문화 자원의 변화 양상을 파악하고 인문경관 보전 및 스토리텔링 자료로 활용할 수 있는 시사점을 제공함."
+        ],
+        "research_purpose": "본 연구의 목적은 조선시대 가야산 유람록의 문헌 분석을 통해 가야산 일대에서 최치원과 관련된 문화경관이 어떻게 형성되고 변화하며 소멸해 갔는지를 규명하는 것이다. 아울러 당시 탐방객들이 남긴 기록을 토대로 역사적 인물에 대한 인식 변화와 조선시대 유람 문화의 구체적 양상을 파악하고자 했다.",
+        "key_findings": [
+          "가야산은 탐방객들이 최치원의 은둔과 삶의 의미를 회상하고 기리는 대표적인 인문경관 지역이었음.",
+          "홍류동(각석, 친필)과 해인사(진상전, 학사대)가 탐방객들의 핵심 관심 대상이었으며, 탐방객들이 바위에 이름을 새기는 등의 행위로 인물과의 일체감을 표현함.",
+          "유람록에는 단순한 감상을 넘어 동행한 가마꾼과 승려들의 노동, 건축물의 소실과 이전 등 역사적·물리적 경관의 변화 과정이 상세히 기록됨."
+        ],
+        "practical_applications": [
+          "국립공원 내 역사·문화 탐방로(예: 가야산 홍류동 계곡 등) 주변의 각석, 유적지 등에 대한 체계적인 현장 조사 및 모니터링을 실시한다.",
+          "역사 속 인물과 연계된 스토리텔링 자원을 발굴하여 탐방객 안내판, 해설 프로그램, 탐방 안내 리플릿에 반영한다.",
+          "탐방객이 자연·문화 자원에 훼손(낙서 등)을 가하는 행위를 방지하고 문화재적 가치를 보존하기 위한 계도 및 순찰 활동을 강화한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "가야산국립공원을 직접적인 사례로 다룬 문헌 연구이며, 국립공원 내 역사문화자원 보전과 탐방로 스토리텔링 운영 등 현장 실무에 직접 적용할 수 있는 시사점이 큼.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "문화재보호법 제2조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 각석, 정자, 사찰 등 역사문화자원의 훼손 여부 확인",
+          "문화재 및 인문경관 안내판의 내용 정확성 및 노후화 상태 점검",
+          "탐방객에 의한 자연석 낙서 및 무단 행위(바위 각석 등) 발생 지역 집중 순찰",
+          "역사문화 탐방 프로그램 운영 시 스토리텔링 콘텐츠의 고증 상태 확인",
+          "탐방객 밀집 구역(계곡, 사찰 주변)의 환경 오염 및 시설물 관리 상태 점검"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "역사문화자원 정비 및 안내판 설치 시 관련 문화재 관련 법령 및 공원계획 변경 절차를 준수해야 함.",
+          "탐방객의 인문경관 체험 유도 시 자연환경 훼손이나 무분별한 훼손 행위가 발생하지 않도록 사전 예방 조치가 필요함."
+        ],
+        "tags": [
+          "최치원",
+          "문화경관",
+          "가야산",
+          "유람록",
+          "역사문화자원"
+        ],
+        "recommended_followup_research": [
+          "가야산 외 타 국립공원의 조선시대 유람록 속 역사문화경관 비교 분석",
+          "국립공원 내 역사문화 탐방로의 훼손 실태 조사 및 보존 대책 수립 연구"
+        ],
+        "ai_recommended_topics": [
+          "조선시대 유람록 문화경관",
+          "가야산 최치원 유적",
+          "국립공원 역사문화자원 보전"
+        ],
+        "analyzed_at": "2026-11-28T11:27:29Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2513697526",
       "source": "openalex",
       "title": "A study of stone pagodas dating from the Silla Period in the Gayasan Mountain area",
@@ -313894,6 +316274,87 @@
           "국립공원 내 문화재 훼손 모니터링"
         ],
         "analyzed_at": "2026-11-27T11:54:28Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2341620128",
+      "source": "openalex",
+      "title": "Gyeryongsan and Seungji Belief",
+      "abstract": "In religion, a specific space accompanies a special meaning. The space believed to be god's dwelling place or saint's birth place and religious practicing field are usually hold sacred by believers. A certain natural condition or region prophesied by special people can be also considered as objects of faith. This thesis on Gyeryongsan-Belief focuses on the latter. The Gyeryongsan Belief was originally derived from the Bigyul Belief. Especially, the Sindoan region in Mt. Gyeryong is evaluated as the perfect place where every aspects in traditional geology(Pungsu) meets its high standard, including the current of the rivers and the range of the mountains. In our history this Dochamsul, which is a study of choosing a good site, originates from the early years of Goryu Dynasty. This study became a national policy of Goryu since practically used by Dosunguksa. At he end of the dynasty the rumor that the capital Songdo was out of its spirit was spreaded among people, eventually contributed to the foundation of Chosun dynasty. Dochamsul being still intact in the beginning, new capital was to set in Sindoan and continued the constriction for a year and withdrew the plan. Although Bigyul Belief in our country was practiced in many different ways, the part related to Gyeryongsan appears in Junggamrok. It appears to be that this book was written sometime in the middle of Chosun Dynasty. This book indicates that Gyeryongsan is one of the ten safe places in troubled times. Much of the content is related to the story of the destruction Chosun and Jungdoryung appears as a messiah to establish new dynasty and turn it into an earthly paradise. It is an utopianism created after the repeated troubled times and the denial of the reality by distressed people. Gyeryongsan became a sacred place among people through the ideas of Punsu, Docham and Seungji Belief, and historical background as a planned capital or alternative capital for a new dynasty by Bigyul. On the other hand, many new religions(Minjung Jonggyo) were introduced since Donghak. The new religions adapted the essence of Bigyul Belief directly or indirectly. The most of them gathered in Gyeryongsan area. A few of them settled there in 1910's. Since Chundogyo moved to Sindoan in 1924, this place had been populated and peaked in 1974 with 104 groups. The common religious claims among them was that the place was the center of the Unfolding of Latter Heaven and the heads of them were the masters of the newly created world. However, these religious sectors were perceived to be superstitious beliefs from the society and became subject to be purified. 40 of them were moved out due to the protection of the national park in 1975. All residents in 6 villages were also moved out under the name of 'Chungnam 620' over a year in 1983. Most of the 60 remained sectors were moved out along with the project. They were all highly compensated. In fact, this was secretly executed project to build Korean military headquarters. The writer participated in the research of Korean new religions requested by Department of Public Affairs in 1985 and found a surprising factor. The 80 percent of the 60 sectors moved out of the place in 1983 didn't move far away but still remained in the neighboring cities where Gyeryongsan is observable. The sectors moved remotely still maintained offices around the place as well. The 70 of the residents also still remained around the place. They in fact refused good offers of new apartments in the big cities and reclamation site in Dangjin. It seems that religious sectors were created after repeated troubled times such as destruction of Daehan Dynasty and colonial times, the Korean War. And the people in denial of harsh reality and wanting to be living in a better world should have gathered in the region. It is the reason why they still remained around the region and wanting to achieve their wishes. Or the beliefs that a lot of prophecies in Junggamrok were became true and another prophecy, when the rock in Gyeryongsan turns white then the paradise nears, should have kept them near the region. Because a stone statue of the Buddha in the center of Sindoan was turning white slowly.",
+      "authors": [
+        "김홍철"
+      ],
+      "year": 2008,
+      "journal": "종교연구",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.21457/kars..52.200809.29",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.21457/kars..52.200809.29",
+      "concepts": [
+        "Psychology",
+        "Epistemology",
+        "Computer science",
+        "Philosophy"
+      ],
+      "openalex_url": "https://openalex.org/W2341620128",
+      "ai_analysis": {
+        "title_ko": "계룡산과 승지 신앙",
+        "abstract_ko": "종교에서 특정 공간은 특별한 의미를 지니며, 신의 거처나 성인의 탄생지, 수도처 등은 신도들에게 신성시된다. 또한 특정인에 의해 예언된 자연환경이나 지역도 신앙의 대상이 될 수 있다. 이 논문은 계룡산 신앙 중 후자에 초점을 맞추고 있다. 계룡산 신앙은 본래 비기신앙에서 유래하였으며, 특히 계룡산 신도안 지역은 물길과 산세 등 전통 풍수의 모든 기준을 충족하는 명당으로 평가받아 왔다. 조선시대 중기 이후 작성된 것으로 보이는 '정감록'에는 계룡산이 난리를 피할 수 있는 10곳의 피난처(십승지) 중 하나로 기록되어 있으며, 새로운 왕조를 열고 지상낙원을 이룰 메시아로서의 '정도령' 이야기가 전해진다. 반복되는 난리와 현실에 지친 민중들의 유토피아적 열망 속에서 계룡산은 풍수와 도참, 승지 신앙, 그리고 비기신앙에 따른 새로운 왕조의 천도 계획이라는 역사적 배경을 바탕으로 성지가 되었다. 동학 이후 많은 민중종교가 비기신앙의 정수를 수용하여 계룡산 일대로 모여들었으며, 1974년에는 104개 종파가 밀집하기도 했다. 그러나 이들은 사회적으로 미신으로 인식되어 정화 대상이 되었고, 1975년 국립공원 지정에 따른 보호 조치와 1983년 '충남 620' 사업을 통해 주민과 종교단체들이 대거 이주 및 보상 조치되었으며, 이는 실질적으로 한국군 본부를 건설하기 위한 은밀한 군사 프로젝트였다.",
+        "summary_3lines": [
+          "계룡산 일대가 풍수지리와 비기신앙(정감록)을 바탕으로 한국의 대표적인 십승지이자 신앙촌으로 형성된 역사적 배경을 분석함",
+          "조선시대부터 민중종교의 밀집지로 변모하였으나 국립공원 지정 및 군사시설 입지 등 국가 정책에 의해 정비되고 이주된 과정을 고찰함",
+          "국립공원 구역 내 역사문화 자원 관리 및 과거 종교·민속적 흔적에 대한 체계적인 조사와 보전 정책 수립의 필요성을 시사함"
+        ],
+        "research_purpose": "계룡산 지역이 한국 전통 사상인 풍수, 도참, 승지 신앙 속에서 어떻게 성지로 인식되었으며, 역사적 변천 과정과 민중종교의 집단 거주지에서 국립공원으로 지정되기까지의 사회·공간적 변화 과정을 규명하는 것을 목적으로 한다.",
+        "key_findings": [
+          "계룡산 신도안 지역은 전통 풍수지리설과 '정감록'의 십승지 사상이 결합하여 난세를 피할 수 있는 이상향이자 신앙의 중심지로 부각됨",
+          "동학 이후 다양한 신흥종교 및 민중종교 단체들이 계룡산 일대에 유입되어 1970년대 초반까지 대규모 종교촌을 형성함",
+          "1975년 국립공원 지정과 1983년 군사본부 이전 등 국가 주도의 개발 및 정비 사업으로 인해 종교시설과 주민들이 대거 이주함"
+        ],
+        "practical_applications": [
+          "국립공원 내 산재한 역사문화 자원(종교 유적, 풍수 지리적 명소 등)의 실태 조사를 통해 문화재 및 공원 자원 관리 계획에 반영",
+          "국립공원 역사 탐방로 조성 시 과거 신도안 일대의 종교적·역사적 배경을 담은 스토리텔링 콘텐츠 개발",
+          "공원 구역 내 과거 인문·사회적 변천사(종교단체의 이주 및 군사시설 입지 등)를 반영한 아카이빙 사업 추진"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "계룡산국립공원은 실제 논문에서 다룬 현장이며, 공원 내 역사문화 자원 관리와 과거 민속·종교적 흔적의 보전 및 탐방 프로그램 운영에 직접적인 시사점을 제공함",
+        "study_location": "국내",
+        "related_work_areas": [
+          "공원계획·구역관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "문화재보호법 제13조"
+        ],
+        "field_checklist": [
+          "공원 구역 내 미등록 역사문화 유적(과거 종교 시설 터 등)의 현황 파악 여부",
+          "탐방로 주변 인문·역사 자원에 대한 안내판 및 스토리텔링 정비 상태",
+          "국립공원 역사 자원 보전을 위한 지자체 및 관련 기관과의 협력 체계 구축 여부",
+          "과거 거주민 및 종교단체 관련 구술 역사 및 기록물 아카이빙 진행 여부"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "역사문화 자원 조사 시 사유지 출입 및 종교 관련 민감한 이해관계에 주의 필요",
+          "과거 종교 시설의 철거 및 이주 과정 등 민감한 역사적 사안에 대한 객관적인 해석 유지"
+        ],
+        "tags": [
+          "계룡산국립공원",
+          "십승지",
+          "풍수지리",
+          "민중종교",
+          "역사문화자원"
+        ],
+        "recommended_followup_research": [
+          "계룡산국립공원 내 과거 종교시설의 공간적 분포와 흔적에 대한 지리학적 현장 조사",
+          "국립공원 지정 과정에서 발생한 지역 주민 이주 및 토지 이용 변화에 대한 구술사 연구"
+        ],
+        "ai_recommended_topics": [
+          "계룡산 십승지 역사문화 자원",
+          "국립공원 내 종교 유적 보전 관리"
+        ],
+        "analyzed_at": "2026-11-28T11:30:30Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -465316,6 +467777,91 @@
       }
     },
     {
+      "id": "W2623657108",
+      "source": "openalex",
+      "title": "A Study of Woodblocks and Relevent Record of the Woodblocks at Taego Temple in Bukhansan",
+      "abstract": "이 연구는 太古寺 수장 책판에 대해 사료와 여러 문헌기록을 참고하여 18세기에서 19세기까지 태고사에서 수장하고 있던 책판의 대략적인 종수와 그 수량을 확인해 보았는데, 다음과 같은 사실을 확인할 수가 있었다. 첫째, 사료와 여러 문헌기록을 살펴본 결과 태고사에서 수장하고 있던 책판의 종수와 수량은 약 40여종 5,700여판으로 추정된다. 둘째, 『內閣日曆』과 『日省錄』 그리고 책판목록과 『摠戎廳事例』의 「北漢太古寺所在冊板數爻」 및 『北漢太古寺所在冊板區別成冊』 등을 통하여 태고사에 수장되어 있던 구체적인 책판명과 수량, 책판의 상태를 파악할 수 있었다. 셋째, 태고사 수장 책판으로 인출한 목판본들이 현재 국내와 해외의 각 기관에 6종이 소장되어 전하고 있다. 넷째, 기록상으로 태고사 수장 책판의 종수가 40여종으로 확인된 바, 이를 바탕으로 하여 이후 태고사 수장 책판의 인출본에 대한 조사가 이루어진다면 북한산 지역의 출판문화와 관련하여 좀 더 심도 있는 연구가 이루어질 것이다.",
+      "authors": [
+        "Kwon-Hee Nam",
+        "권오덕"
+      ],
+      "year": 2014,
+      "journal": "서지학연구",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.17258/jib.2014..58.317",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.17258/jib.2014..58.317",
+      "concepts": [
+        "Temple",
+        "Psychoanalysis",
+        "Psychology",
+        "History",
+        "Ancient history"
+      ],
+      "openalex_url": "https://openalex.org/W2623657108",
+      "ai_analysis": {
+        "title_ko": "북한산 태고사 소장 책판과 관련 기록에 관한 연구",
+        "abstract_ko": "이 연구는 태고사 수장 책판에 대해 사료와 여러 문헌기록을 참고하여 18세기에서 19세기까지 태고사에서 수장하고 있던 책판의 대략적인 종수와 그 수량을 확인해 보았는데, 다음과 같은 사실을 확인할 수가 있었다. 첫째, 사료와 여러 문헌기록을 살펴본 결과 태고사에서 수장하고 있던 책판의 종수와 수량은 약 40여종 5,700여판으로 추정된다. 둘째, 『내각일력』과 『일성록』 그리고 책판목록과 『총융청사례』의 「북한태고사소재책판수효」 및 『북한태고사소재책판구별성책』 등을 통하여 태고사에 수장되어 있던 구체적인 책판명과 수량, 책판의 상태를 파악할 수 있었다. 셋째, 태고사 수장 책판으로 인출한 목판본들이 현재 국내와 해외의 각 기관에 6종이 소장되어 전하고 있다. 넷째, 기록상으로 태고사 수장 책판의 종수가 40여종으로 확인된 바, 이를 바탕으로 하여 이후 태고사 수장 책판의 인출본에 대한 조사가 이루어진다면 북한산 지역의 출판문화와 관련하여 좀 더 심도 있는 연구가 이루어질 것이다.",
+        "summary_3lines": [
+          "문헌 사료를 바탕으로 18~19세기 북한산 태고사가 소장했던 책판의 규모와 현황을 파악하고자 함",
+          "조선왕조실록 및 각종 고문헌 기록을 분석하여 태고사 책판이 약 40여 종, 5,700여 판에 달했음을 규명함",
+          "국립공원 내 사찰 소장 문화재 및 역사 기록물의 보존과 학술적 가치 재조명을 위한 기초자료로 활용 가능함"
+        ],
+        "research_purpose": "본 연구는 18~19세기 북한산 태고사에 소장되었던 책판의 규모와 종류를 문헌 기록을 통해 고증하고, 이를 통해 북한산 지역의 역사·문화적 위상을 밝히는 것을 목적으로 합니다.",
+        "key_findings": [
+          "태고사 수장 책판은 약 40여 종, 5,700여 판 규모로 추정됨",
+          "『내각일력』, 『일성록』, 『총융청사례』 등의 문헌을 통해 구체적인 책판 명칭, 수량, 보존 상태를 확인",
+          "태고사 책판으로 인출된 목판본 6종이 국내외 기관에 현존하고 있음을 파악"
+        ],
+        "practical_applications": [
+          "북한산국립공원 내 사찰(태고사 등)에 소장된 문화재 및 역사 기록물의 보존 현황 점검에 활용",
+          "공원 내 역사·문화 자원 발굴 및 해설 프로그램 기획 시 기초 자료로 활용",
+          "유사한 역사적 보호지역 내 문화유산 조사 프로세스 수립 시 참고"
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "북한산국립공원 내 실제 사찰의 역사적 기록을 다룬 연구로 공원 내 문화자원 관리 및 역사 탐방 프로그램 운영에 직접적으로 활용할 수 있으나, 현장 생태계 관리보다는 인문·문화 자원 관리에 국한됨",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "문화재보호법 제2조"
+        ],
+        "field_checklist": [
+          "북한산국립공원 내 사찰 소장 문화재 및 기록물 현황 파악 여부",
+          "역사·문화 자원 관련 문헌 기록(조선왕조실록, 승정원일기 등) 대조 확인 여부",
+          "공원 내 사찰 소유 문화유산의 훼손 여부 및 보존 상태 점검 여부",
+          "탐방객 대상 역사·문화 자원 해설 프로그램 연계 가능성 검토 여부",
+          "유관 기관(지자체, 문화재청)과의 문화재 보존 협력 체계 구축 여부"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "문화재 및 사찰 기록물 조사는 관련 문화재 보호법 및 사찰과의 사전 협의가 필수적임",
+          "문헌 기록에만 의존하지 않고 현장 실물을 통한 교차 검증이 필요함"
+        ],
+        "tags": [
+          "북한산국립공원",
+          "태고사",
+          "책판",
+          "문화재보존",
+          "역사문화자원"
+        ],
+        "recommended_followup_research": [
+          "현존하는 태고사 인출본 목판본의 실물 정밀 조사",
+          "북한산 내 타 사찰의 역사 기록물 및 문화재 현황 전수 조사"
+        ],
+        "ai_recommended_topics": [
+          "북한산국립공원 사찰 문화재",
+          "조선시대 사찰 책판 보존",
+          "국립공원 역사문화자원 조사"
+        ],
+        "analyzed_at": "2026-11-28T11:29:21Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2262405326",
       "source": "openalex",
       "title": "Cretaceous Stratigraphy of Southeast Korea",
@@ -510935,31 +513481,6 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
-      "ai_analysis": null
-    },
-    {
-      "id": "W2951672095",
-      "source": "openalex",
-      "title": "The Characteristics of Choi Chi-won Cultural Landscape in Gayasan Pleasure book",
-      "abstract": "The study revealed the nature of the tours and the process of changing the Choi Chi-won cultural landscape in Gayasan pleasure book during the Joseon Dynasty. Gayasan was a place where people recalled memories of a fine Choi Chi-won and thought about the meaning of his life. The discourse about Choi is mainly about his seclusion and political choices. The contents of the discourse sometimes express critical opinions about Choi. However, most of them interpret his seclusion as a result of abandoning the world and choosing the cleanliness of the fresh world. The minutes of the excursion record the journey, food, and travel schedule. Also, the aspects of Joseon's tourism culture are well expressed, including the labor of the accompanying kilns and monks, and the existence of a stone-piercing horned monk. The places that tourists are most interested in are Hongryudong and Haeinsa. Hongryudong, incised stone with Choi Chi-won, and Choi Chi-won's calligraphy, are the main interests. Cruise has become the motive for the revival of new prestige. The traveler shows the will to assimilate Choi with him by engraving his name on the stone. The next thing interested were the Jinsangjeon and Hacsadae of Haeinsa. You can see that there was a portrait of Choi Chi-won in Jinsangjeon, and that the relocation and decay of the building, and the destruction of the building. The Gayasan pleasure book show the creation, transformation and extinction of the Choi Chi-won Cultural Landscape.",
-      "authors": [
-        "Seong Mi Rho"
-      ],
-      "year": 2018,
-      "journal": "Baedalmal",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.52636/kl.63.10",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Pleasure",
-        "Aesthetics",
-        "Art",
-        "Cultural landscape",
-        "Psychology",
-        "Art history"
-      ],
-      "openalex_url": "https://openalex.org/W2951672095",
       "ai_analysis": null
     }
   ]
