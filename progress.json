@@ -1,12 +1,12 @@
 {
   "completed_keywords": {
     "Bukhansan": "2026-10-01",
-    "Byeonsanbando": "2026-11-15",
+    "Byeonsanbando": "2026-11-29",
     "Chiaksan": "2026-11-20",
     "Dadohaehaesang": "2026-11-15",
     "Deogyusan": "2026-10-01",
     "Gayasan": "2026-10-01",
-    "Geumjeongsan": "2026-11-15",
+    "Geumjeongsan": "2026-11-29",
     "Gyeongju": "2026-10-01",
     "Gyeryongsan": "2026-10-01",
     "Hallasan": "2026-10-01",
@@ -20,9 +20,9 @@
     "Seoraksan": "2026-10-01",
     "Sobaeksan": "2026-10-01",
     "Songnisan": "2026-10-01",
-    "Taeanhaean": "2026-11-15",
+    "Taeanhaean": "2026-11-29",
     "Taebaeksan": "2026-10-01",
-    "Wolchulsan": "2026-11-15",
+    "Wolchulsan": "2026-11-29",
     "Woraksan": "2026-10-01",
     "bukhansan": "2026-08-03",
     "national park accessibility disability": "2026-10-01",
@@ -78,11 +78,11 @@
     "Deogyusan": 5,
     "Mudeungsan": 5,
     "Bukhansan": 5,
-    "Seoraksan": 4,
-    "Sobaeksan": 4,
-    "Songnisan": 4,
-    "Odaesan": 4,
-    "Woraksan": 4,
+    "Seoraksan": 5,
+    "Sobaeksan": 5,
+    "Songnisan": 5,
+    "Odaesan": 5,
+    "Woraksan": 5,
     "Juwangsan": 4,
     "Jirisan": 4,
     "Taebaeksan": 4,
@@ -118,7 +118,8 @@
     "national park citizen science monitoring": 5,
     "national park wetland management": 5,
     "national park landscape connectivity corridor": 5,
-    "national park disaster risk management": 5
+    "national park disaster risk management": 5,
+    "Dadohaehaesang": 1
   },
-  "updated_at": "2026-11-28T11:25:41.605810"
+  "updated_at": "2026-11-29T11:30:54.245252"
 }
