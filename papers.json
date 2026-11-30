@@ -1,16 +1,16 @@
 {
   "meta": {
-    "total": 5869,
-    "analyzed": 5821,
+    "total": 5891,
+    "analyzed": 5840,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3629,
+    "high_applicability_count": 3646,
     "score_distribution": {
       "1": 91,
       "2": 401,
-      "3": 1699,
-      "4": 2379,
-      "5": 1250
+      "3": 1701,
+      "4": 2380,
+      "5": 1266
     },
     "year_distribution": {
       "1895": 1,
@@ -61,34 +61,34 @@
       "2004": 89,
       "2005": 106,
       "2006": 112,
-      "2007": 119,
+      "2007": 120,
       "2008": 157,
-      "2009": 154,
-      "2010": 166,
-      "2011": 189,
-      "2012": 208,
-      "2013": 252,
-      "2014": 250,
-      "2015": 232,
-      "2016": 252,
-      "2017": 234,
-      "2018": 227,
-      "2019": 277,
+      "2009": 155,
+      "2010": 168,
+      "2011": 193,
+      "2012": 210,
+      "2013": 254,
+      "2014": 253,
+      "2015": 233,
+      "2016": 254,
+      "2017": 235,
+      "2018": 228,
+      "2019": 278,
       "2020": 325,
-      "2021": 298,
+      "2021": 299,
       "2022": 242,
       "2023": 258,
       "2024": 287,
       "2025": 349,
       "2026": 353
     },
-    "updated_at": "2026-11-29T11:38:47.188619"
+    "updated_at": "2026-11-30T13:02:03.663211"
   },
   "tag_index": {
     "국립공원관리": 315,
-    "탐방객관리": 235,
+    "탐방객관리": 236,
     "생태관광": 219,
-    "생물다양성": 201,
+    "생물다양성": 202,
     "기후변화": 195,
     "지역사회참여": 166,
     "생태계모니터링": 160,
@@ -96,9 +96,9 @@
     "거버넌스": 154,
     "보호지역관리": 140,
     "주민참여": 136,
-    "생태모니터링": 132,
+    "생태모니터링": 133,
     "시민과학": 129,
-    "탐방로관리": 116,
+    "탐방로관리": 117,
     "기후변화적응": 107,
     "수질모니터링": 107,
     "생물다양성보전": 101,
@@ -106,9 +106,9 @@
     "외래식물": 92,
     "생태계서비스": 84,
     "역사문화자원": 83,
+    "탐방객만족도": 82,
+    "지리산국립공원": 81,
     "국립공원 관리": 80,
-    "탐방객만족도": 80,
-    "지리산국립공원": 79,
     "보호구역관리": 79,
     "탐방객 관리": 77,
     "조건부가치측정법": 77,
@@ -130,39 +130,39 @@
     "생태계 모니터링": 57,
     "지속가능발전": 55,
     "오대산국립공원": 54,
+    "식생구조": 54,
     "탐방로 관리": 53,
     "보호지역": 53,
-    "식생구조": 52,
     "산불관리": 52,
+    "지질유산": 51,
     "토양침식": 49,
     "재난관리": 49,
-    "지질유산": 49,
     "환경모니터링": 48,
     "야생동물관리": 48,
     "생태계관리": 48,
     "공원관리": 48,
     "장기모니터링": 47,
+    "태백산분지": 47,
     "모니터링": 46,
-    "공동관리": 46,
-    "멸종위기종": 45
+    "공동관리": 46
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2880,
-    "탐방로·탐방객 관리": 2666,
-    "자원보전·복원": 1959,
-    "지역사회·거버넌스": 1599,
+    "생태계 모니터링·조사": 2890,
+    "탐방로·탐방객 관리": 2678,
+    "자원보전·복원": 1967,
+    "지역사회·거버넌스": 1606,
     "공원계획·구역관리": 1335,
-    "야생생물·서식지 관리": 1286,
-    "탐방객 서비스·안전": 700,
+    "야생생물·서식지 관리": 1291,
+    "탐방객 서비스·안전": 701,
     "환경 모니터링": 634,
-    "기후변화 대응": 621,
+    "기후변화 대응": 623,
+    "재난·안전 관리": 560,
     "시설·인프라 관리": 560,
-    "재난·안전 관리": 559,
-    "관광·경제 정책": 540
+    "관광·경제 정책": 545
   },
   "location_index": {
     "해외": 4572,
-    "국내": 1249
+    "국내": 1268
   },
   "papers": [
     {
@@ -18772,6 +18772,94 @@
       }
     },
     {
+      "id": "W2894441846",
+      "source": "openalex",
+      "title": "Vascular Plants in Mt. Taebaeksan(Taebaek-si), Korea",
+      "abstract": "To investigate the distribution of vascular plants growing in Mt. Taebaeksan, a survey was conducted from April, 2014 to October, 2014. The flora of Mt. Taebaeksan was classified as a total of 406 taxa comprising of 79 families, 238 genus, 352 species, 4 subspecies, 43 varieties and 7 forma. Among them, 8 taxa were identified as endemic plants in Korea including Salix koriyanagi Kimura, Aconitum pseudolaeve Nakai, Anemone koraiensis Nakai, etc. 16 taxa of Korean rare plants species were identified including 4 taxa in the degree of VU (Asplenium spinulosum (Maxim.) Milde, etc.) and 12 taxa in the degree of LC (Clematis koreana Kom., Eranthis stellata Maxim., Aristolochia manshuriensis Kom., etc.) The floristic special plants were a total of 107 taxa which consist of 3 taxa in degree Ⅴ(Polypodium virginianum L., etc.), 14 taxa in degree Ⅳ(Asplenium otophorum (Miq.) Koidz., etc.), 31 taxa in degree III (Abies nephrolepis (Trautv.) Maxim., etc.), 32 taxa in degree Ⅱ(Lycopodium chinense H.Christ, etc.) and 27 taxa in degree Ⅰ(Dryopteris crassirhizoma Nakai, etc.). For the naturalized plants, 16 taxa were identified (Fallopia dumetorum (L.) Holub, Rumex crispus L., Cerastium glomeratum Thuill). Also, the percentage of urbanization index was 5 %, and the naturalized plant index was 3.9 % respectively.",
+      "authors": [
+        "Plant Conservation Division, Korea National Arboretum, Pocheon, Gyeonggi(487-821)",
+        "Hyun‐Tak Shin",
+        "Jung-Won Yoon",
+        "Sang-Jun Kim",
+        "Tae‐Im Heo",
+        "Yeong‐Han Kwon",
+        "Dong-Ok Lim",
+        "Jong-Bin An"
+      ],
+      "year": 2015,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 7,
+      "doi": "https://doi.org/10.13047/kjee.2015.29.3.309",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Biology"
+      ],
+      "openalex_url": "https://openalex.org/W2894441846",
+      "ai_analysis": {
+        "title_ko": "한국 태백산의 관속식물상",
+        "abstract_ko": "태백산의 관속식물 분포를 조사하기 위하여 2014년 4월부터 2014년 10월까지 현장 조사를 실시하였다. 태백산의 식물상은 79과, 238속, 352종, 4아종, 43변종, 7품종을 포함하여 총 406분류군으로 분류되었다. 이 중 개버들, 세잎승마, 홀아비바람꽃 등 한국 특산식물 8분류군이 확인되었다. 꼬리고사리 등 취약종(VU) 4분류군과 홀아비바람꽃, 노루귀, 쥐방울덩굴 등 관심대상종(LC) 12분류군을 포함하여 총 16분류군의 한국 희귀식물종이 확인되었다. 식물구계학적 특정식물은 V등급 3분류군(고사리삼 등), IV등급 14분류군, III등급 31분류군, II등급 32분류군, I등급 27분류군을 포함하여 총 107분류군이었다. 귀화식물은 16분류군이 확인되었으며(덩굴개미자리, 소루쟁이, 큰별꽃 등), 도시화지수는 5 %, 귀화식물인은 3.9 %로 각각 나타났다.",
+        "summary_3lines": [
+          "태백산 일대의 관속식물 분포 현황과 식물상 특성을 파악하여 자원 보전 기초자료를 마련하기 위해 조사를 실시하였다.",
+          "현장 조사를 통해 총 406분류군의 관속식물을 확인하였으며, 특산식물, 희귀식물, 식물구계학적 특정식물 및 귀화식물 분포를 도출하였다.",
+          "확인된 식물상 및 귀화식물 현황 자료는 향후 태백산국립공원의 생물다양성 보전 및 외래식물 관리 정책 수립의 기초자료로 활용된다."
+        ],
+        "research_purpose": "본 연구는 태백산 일대에 자생하는 관속식물의 종 구성과 분포 현황을 정확히 파악하고, 특산식물 및 희귀식물, 식물구계학적 특정식물, 귀화식물의 현황을 분석하여 효과적인 공원 자원 보전 및 관리 방안을 수립하는 데 목적이 있다.",
+        "key_findings": [
+          "총 406분류군(79과 238속 352종 4아종 43변종 7품종)의 관속식물 확인",
+          "한국 특산식물 8분류군 및 희귀식물 16분류군(취약종 4분류군 포함) 서식 확인",
+          "귀화식물 16분류군 확인(도시화지수 5 %, 귀화식물지수 3.9 %)"
+        ],
+        "practical_applications": [
+          "태백산국립공원 내 특산·희귀식물 자생지에 대한 정기적인 식생 모니터링 및 보호울타리 설치",
+          "탐방로변 및 훼손지에 유입된 귀화식물(16분류군)에 대한 주기적인 제거 및 확산 방지 대책 수립",
+          "식물구계학적 특정식물 등 주요 식물자원 분포 데이터를 활용한 공원 특별보호구역 지정 및 관리 강화"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "실제 국내 국립공원(태백산)을 대상으로 수행된 식물상 조사 연구로, 공원 내 자원 보전 및 생태계 관리 실무에 직접 적용할 수 있기 때문입니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "야생생물 보호 및 관리에 관한 법률 제2조"
+        ],
+        "field_checklist": [
+          "조사 구역 내 희귀·특산식물 자생지 훼손 여부 확인",
+          "탐방로 주변 귀화식물(소루쟁이, 큰별꽃 등) 출현 및 확산 모니터링",
+          "식물구계학적 특정식물 V, IV등급 종의 생육 환경 변화 관찰",
+          "탐방객에 의한 식물 채취 및 서식지 훼손 행위 단속",
+          "외래식물 유입 경로(탐방로 입구, 주차장 등) 집중 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "식물상은 계절적 변화가 크므로 조사 시기(봄~가을)를 준수해야 함",
+          "멸종위기종 및 희귀식물 자생지 위치 노출로 인한 불법 채취 방지에 유의"
+        ],
+        "tags": [
+          "태백산국립공원",
+          "관속식물",
+          "특산식물",
+          "희귀식물",
+          "귀화식물"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 고산지대 식물상 및 식생 변화 장기 모니터링",
+          "귀화식물 유입이 자생 식물군락에 미치는 영향 분석 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 식물상 조사",
+          "고산지대 식물 다양성",
+          "외래식물 침입 평가"
+        ],
+        "analyzed_at": "2026-11-30T12:58:23Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W3000509570",
       "source": "openalex",
       "title": "The problem of solid waste on the tourist trails of Tatra National Park, Poland",
@@ -23769,6 +23857,186 @@
       }
     },
     {
+      "id": "W2323146203",
+      "source": "openalex",
+      "title": "The Pteridophytes Flora of Jirisan National Park, Korea1",
+      "abstract": "In this study, Pteridophytes flora of Jirisan National Park were recorded 135 taxa, and they belong to 21families, 39 genera, 123 species, 11 varieties and 1 forma. In the field, 38 taxa were not found on literature existsand 22 taxa were newly confirmed. The results obtained from this study were as follows: Deciduous (d),Evergreen (e) and Summer-deciduous (sd) were calculated as 50.0%, 46.3%, 2.2%, respectively and theDeciduous (d) has the highest value compared to the other leaf phenologies. It observed from the life-formspectra that Hemicryptophytes (H) was the most common dormancy form at 44.8%. Geophytes (G), Epiphytes(E), Hydatophytes (HH), Therophytes (Th) and Chamaephytes (Ch) were calculated at 26.1%, 10.5%, 4.5%,0.8% and 13.4%, respectively.",
+      "authors": [
+        "Korea National Park Service, Namhae 668-821, Korea",
+        "Jae-Hwan Gwon",
+        "Min-Kyung Sin",
+        "Kang-Hyup Lee",
+        "Ho-Kyung Song"
+      ],
+      "year": 2013,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 5,
+      "doi": "https://doi.org/10.13047/kjee.2013.27.5.529",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Flora (microbiology)",
+        "National park",
+        "Geography",
+        "Ecology",
+        "Biology",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2323146203",
+      "ai_analysis": {
+        "title_ko": "한국 지리산국립공원의 양치식물상",
+        "abstract_ko": "본 연구에서는 지리산국립공원의 양치식물상을 조사한 결과 총 21과 39속 123종 11변종 1품종을 포함하여 총 135분류군이 기록되었습니다. 현장 조사 과정에서 기존 문헌에 보고되지 않았던 38분류군이 확인되었으며, 22분류군은 새롭게 그 존재가 확정되었습니다. 조사 결과, 잎의 생태형은 낙엽성(d)이 50.0%, 상록성(e)이 46.3%, 하계낙엽성(sd)이 2.2%로 낙엽성이 가장 높은 비율을 차지했습니다. 생활형 스펙트럼을 분석한 결과, 반휴면식물(H)이 44.8%로 가장 흔한 월동 형태였으며, 지중식물(G), 부생 및 착생식물(E), 수생식물(HH), 일년생식물(Th), 지표식물(Ch)은 각각 26.1%, 10.5%, 4.5%, 0.8%, 13.4%로 나타났습니다.",
+        "summary_3lines": [
+          "지리산국립공원의 양치식물상 현황과 식생 특성을 파악하여 생물다양성 보전의 기초 자료를 제공하고자 했다.",
+          "현장 조사를 통해 기존 문헌에 없던 38분류군을 포함하여 총 135분류군의 양치식물을 확인하고 생활형과 생태형을 분석했다.",
+          "확인된 양치식물 분포 및 생태 특성 데이터를 바탕으로 국립공원 내 서식지 보호 및 식생 모니터링 체계를 강화해야 한다."
+        ],
+        "research_purpose": "본 연구는 지리산국립공원에 서식하는 양치식물상의 종 구성과 분포 현황을 정확히 파악하는 것을 목적으로 합니다. 특히 기존 문헌 조사와 현장 정밀 조사를 병행하여 누락되었거나 새로 유입·확인된 종을 밝혀내고자 했습니다. 이를 통해 공원 내 식물 자원 보전과 기후변화에 따른 식생 변화 예측을 위한 기초 자료를 구축하고자 했습니다.",
+        "key_findings": [
+          "지리산국립공원에서 총 21과 39속 135분류군의 양치식물 서식을 확인했습니다.",
+          "기존 문헌에 보고되지 않은 38분류군이 현장에서 새롭게 발견되었습니다.",
+          "잎의 생태형은 낙엽성(50.0%)과 상록성(46.3%)이 주를 이뤘으며, 생활형은 반휴면식물(44.8%)이 가장 높은 비율을 보였습니다."
+        ],
+        "practical_applications": [
+          "국립공원 특별보호구역 지정 및 관리 시 양치식물 자생지가 누락되지 않도록 본 조사 결과를 세부 서식지 지도에 반영합니다.",
+          "상록성 양치식물 및 착생식물의 분포 비율을 고려하여 기후변화 지표종 모니터링 대상 선정에 활용합니다.",
+          "탐방로 정비 및 훼손지 복원 공사 시 현지 자생 양치식물의 이식 및 식생 복원 매뉴얼을 개선합니다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 대표 국립공원인 지리산을 직접 대상으로 수행된 식물상 조사 연구이며, 현장 관리 사무소에서 종 다양성 보전 및 식생 관리 업무에 즉시 활용할 수 있는 실질적 데이터를 제공합니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제14조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 양치식물 훼손 및 남획 여부 확인",
+          "기후변화에 민감한 상록성 및 착생 양치식물의 생육 상태 모니터링",
+          "신규 발견종 및 미기록종 자생지 주변 출입통제 필요성 검토",
+          "식생 복원 사업 시 자생 양치식물 종 구성 반영 여부 확인",
+          "등산로 확장 공사로 인한 음지 식물 서식처 파괴 여부 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "양치식물은 미기후 변화에 민감하므로 계절별 현장 조사 시 시기적 특성을 고려해야 합니다.",
+          "희귀 양치식물 자생지 위치가 노출될 경우 도채 및 훼손 우려가 있으므로 정보 관리에 주의해야 합니다."
+        ],
+        "tags": [
+          "양치식물",
+          "식물상",
+          "지리산국립공원",
+          "생활형",
+          "생물다양성"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 상록성 양치식물의 분포 북상 및 고도별 생육 변화 연구",
+          "탐방객 이용 압력이 양치식물 군락의 종 다면성에 미치는 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 양치식물 분포 특성",
+          "식생 잎 생태형 및 생활형 분석",
+          "지리산 식물상 모니터링"
+        ],
+        "analyzed_at": "2026-11-30T12:59:03Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2515853325",
+      "source": "openalex",
+      "title": "The Change of Vegetation Structure by Slope and Altitude in Taebaeksan Provincial Park1a",
+      "abstract": "Through the vegetation survey of Geumcheon Valley on the south-facing slope and the other side of the valley, Jedanggol on the north-facing slope in Taebaeksan Provincial Park, the characteristics of vegetation structure and change by slope and altitude were examined. From Geumcheon Valley(850m) via the ridge(1,380m) to Jedanggol(950m), thirty plots at intervals of 50m altitude were selected for investigation. According to the results of the analysis, Acer pictum subsp. mono, Fraxinus rhynchophylla, Betula davurica and Lindera obtusiloba were observed only in the south-facing slope, while Sorbus commixta, Prunus padus, Prunus maackii and Acer komarovii were observed only in the north-facing slope. However, Quercus mongolica, Betula costata, Cornus controversa, Tilia amurensis , Acer pseudosieboldianum and Magnolia sieboldii were found to be distributed over both the slopes. The analysis of ordination found that the vegetation was distributed discontinuously by slope. Especially, the vegetation of the north-facing slope appeared to be affected by the direction that the slope faces. Quercus mongolica community, which is the dominant species at an altitude of over 1,200m, was determined to be affected by elevation factor. The maximum age of the major trees was as follows: Betula costata and Quercus mongolica were estimated to be 53-year-old and 113-year-old respectively.",
+      "authors": [
+        "Sang Cheol Lee",
+        "Hyun-Mi Kang",
+        "Song-Hyun Choi",
+        "Seok–Gon Park",
+        "Chan-Yeol Yu"
+      ],
+      "year": 2016,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 5,
+      "doi": "https://doi.org/10.13047/kjee.2016.30.3.376",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Vegetation (pathology)",
+        "Altitude (triangle)",
+        "Physical geography",
+        "Geography",
+        "Environmental science",
+        "Forestry"
+      ],
+      "openalex_url": "https://openalex.org/W2515853325",
+      "ai_analysis": {
+        "title_ko": "태백산도립공원 사면 및 고도에 따른 식생 구조 변화",
+        "abstract_ko": "태백산도립공원의 남사면 금천계곡과 북사면 제당골을 대상으로 식생 조사를 실시하여 사면 방향과 고도에 따른 식생 구조와 변화 특성을 분석하였다. 금천계곡(850m)에서 능선(1,380m)을 거쳐 제당골(950m)까지 50m 고도 간격으로 30개의 조사구를 선정하였다. 분석 결과, 단풍나무, 들메나무, 박달나무, 생강나무는 남사면에서만 관찰된 반면, 마가목, 귀인나무, 시닥나무는 북사면에서만 관찰되었다. 그러나 신갈나무, 거제수나무, 층층나무, 피나무, 당단풍나무, 함박꽃나무는 양쪽 사면 모두에서 분포하는 것으로 나타났다. 오디네이션 분석 결과, 식생은 사면 방향에 따라 불연속적으로 분포하는 것으로 나타났다. 특히 북사면의 식생은 사면이 향하고 있는 방향의 영향을 받는 것으로 보였다. 1,200m 이상의 고도에서 우점종인 신갈나무 군락은 고도 요인의 영향을 받는 것으로 확인되었다. 주요 수종의 최대 수령은 거제수나무가 약 53년, 신갈나무가 약 113년으로 추정되었다.",
+        "summary_3lines": [
+          "태백산도립공원의 남사면과 북사면 및 고도 변화에 따른 식생 구조의 차이와 수종별 분포 특성을 파악하고자 연구를 수행했다.",
+          "식생 조사 결과 사면 방향에 따라 출현하는 수종이 뚜렷하게 구분되었으며, 1,200m 이상 고도에서는 신갈나무 군락이 우점하는 것으로 나타났다.",
+          "본 연구 결과는 국립공원 내 사면 및 고도별 식생 모니터링과 맞춤형 식생 보전·복원 계획 수립의 기초 자료로 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 태백산도립공원을 대상으로 남사면과 북사면, 그리고 고도 차이에 따른 식생 구조와 수종 분포의 변화 양상을 분석하는 것을 목적으로 한다. 사면 향(방향)과 해발고도가 산림 식생의 군락 분포 및 종 조성에 미치는 영향을 파악하여, 지형 특성에 따른 식생 관리 방안을 마련하고자 하였다.",
+        "key_findings": [
+          "단풍나무, 들메나무 등 일부 수종은 남사면에서만, 마가목, 귀인나무 등은 북사면에서만 출현하여 사면 방향에 따른 식생 분포의 차이가 뚜렷함",
+          "신갈나무, 거제수나무, 당단풍나무 등은 사면 방향과 무관하게 양쪽 모두에 분포함",
+          "해발고도 1,200m 이상 고지대에서는 신갈나무 군락이 우점하며, 이는 고도 요인의 직접적인 영향을 받는 것으로 나타남"
+        ],
+        "practical_applications": [
+          "국립공원 내 탐방로 주변 및 생태 경관 지구 관리 시, 사면 방향(향)에 따른 미기후와 식생 특성을 고려한 맞춤형 식생 복원 기준 마련",
+          "고도별(특히 1,200m 이상 고지대) 기후변화 취약 식생 구역을 대상으로 한 신갈나무 군락 중심의 정밀 생태 모니터링 주기 설정",
+          "훼손지 식생 복원 공사 시 현지 지형의 사면 향과 고도에 적합한 자생 수종(남·북사면 특이 수종 분리) 선정 지침 마련"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "한국의 산악형 국립공원들은 대부분 복잡한 산림 지형과 고도 구배, 사면 향의 차이를 가지고 있어, 본 연구에서 밝혀낸 사면·고도별 식생 분포 특성을 공원 내 자원 보전 및 훼손지 복원 실무에 즉시 적용할 수 있음.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제18조(공원자원의 조사)",
+          "야생생물 보호 및 관리에 관한 법률 제3조(국가 및 지방자치단체의 책무)"
+        ],
+        "field_checklist": [
+          "복원 대상지의 해발고도가 1,200m 이상 고지대인지 확인",
+          "대상지의 사면 방향(남사면/북사면) 및 미기후 특성 조사",
+          "사면 향별 고유 출현 수종(남사면: 단풍나무류 등 / 북사면: 마가목류 등) 현황 파악",
+          "우점종인 신갈나무 군락의 생육 상태 및 수령 분포 확인",
+          "기후변화에 취약한 고산·아고산대 식생의 훼손 여부 모니터링"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "지역별, 위도별로 사면 향에 따른 식생 반응이 다를 수 있으므로 타 공원 적용 시 지역적 특수성 감안 필요",
+          "식생 복원 시 단순 수종 식재가 아닌 해발고도 및 사면 방향의 생태적 특성을 반드시 반영해야 함"
+        ],
+        "tags": [
+          "식생구조",
+          "사면방향",
+          "해발고도",
+          "신갈나무군락",
+          "태백산"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 아고산대 침엽수 및 활엽수 군락의 고도별 이동 경로 추적 연구",
+          "사면 방향에 따른 토양 및 미기후 인자가 식생 천차에 미치는 영향 분석 연구"
+        ],
+        "ai_recommended_topics": [
+          "산악형 국립공원 고도별 식생구조",
+          "사면 향에 따른 산림 식생 분포",
+          "신갈나무 군락 생태 특성"
+        ],
+        "analyzed_at": "2026-11-30T12:58:02Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W4308914436",
       "source": "openalex",
       "title": "Efficacy of Combining Education and Site Management in Reducing Off-Trail Travel in a Fragile Biotic Community, Acadia National Park",
@@ -26801,6 +27069,169 @@
           "아고산대 생태계 복원 모니터링"
         ],
         "analyzed_at": "2026-11-28T11:27:19Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2322103895",
+      "source": "openalex",
+      "title": "A Study on Users' Attitude Toward the Forest Trails1a - Focused on the Jirisan Dulegil -",
+      "abstract": "This study was conducted to provide information which will be useful for managing the forest trails effectively. To investigate users' attitudes toward the forest trail construction and use, a questionnaire survey was employed in the Jirisan Dulegil. As the results, most of the respondents perceived that the Jirisan Dulegil have positive impact economically and socio-culturally on community growth. Contrastively, a negative perception existed in the environmental aspect. The users' satisfaction level regarding the Jirisan Dulegil appear to be positive. Users’ satisfaction level regarding use services provided in community boundary was evaluated relatively lower. In this point of view, trail use service system provided in the community should be reconsidered for effective forest trail management.",
+      "authors": [
+        "Kijoon Yoo"
+      ],
+      "year": 2014,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 4,
+      "doi": "https://doi.org/10.13047/kjee.2014.28.2.247",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Psychology"
+      ],
+      "openalex_url": "https://openalex.org/W2322103895",
+      "ai_analysis": {
+        "title_ko": "숲길 이용객의 태도에 관한 연구 - 지리산 둘레길을 중심으로 -",
+        "abstract_ko": "본 연구는 숲길을 효과적으로 관리하는 데 유용한 정보를 제공하기 위해 수행되었습니다. 숲길 조성 및 이용에 대한 이용객의 태도를 조사하기 위해 지리산 둘레길에서 설문조사를 실시하였습니다. 그 결과, 대부분의 응답자는 지리산 둘레길이 지역사회 성장에 경제적, 사회문화적 측면에서 긍정적인 영향을 미친다고 인식하고 있었습니다. 대조적으로, 환경적 측면에서는 부정적인 인식이 존재하였습니다. 지리산 둘레길에 대한 이용객의 전반적인 만족도는 긍정적으로 나타났습니다. 다만, 지역사회 경계 내에서 제공되는 이용 서비스에 대한 만족도는 상대적으로 낮게 평가되었습니다. 이러한 관점에서 효과적인 숲길 관리를 위해 지역사회에서 제공하는 탐방 서비스 체계를 재검토해야 합니다.",
+        "summary_3lines": [
+          "효과적인 숲길 관리를 위한 기초 정보를 제공하기 위해 지리산 둘레길 이용객의 태도와 만족도를 조사했습니다.",
+          "설문조사 결과, 지역사회 경제·문화적 성장에는 긍정적이나 환경적 측면에서는 부정적 인식이 존재하며 서비스 만족도가 낮게 나타났습니다.",
+          "성공적인 숲길 운영을 위해 지역사회 연계 탐방 서비스 체계의 전면적인 개선이 필요합니다."
+        ],
+        "research_purpose": "본 연구는 지리산 둘레길을 방문하는 탐방객들의 숲길 조성 및 이용에 대한 인식을 파악하여 향후 효과적인 숲길 관리 방안을 도출하고자 하였습니다. 특히 지역사회에 미치는 경제적, 사회문화적, 환경적 영향에 대한 이용객의 평가와 탐방 서비스 만족도를 분석하여 실효성 있는 개선책을 제시하는 데 목적이 있습니다.",
+        "key_findings": [
+          "탐방객의 대다수가 지리산 둘레길이 지역사회 경제 및 사회문화적 발전에 긍정적인 기여를 한다고 평가함",
+          "환경적 측면에서는 훼손 등 부정적인 영향에 대한 우려와 인식이 존재함",
+          "전반적인 숲길 만족도는 높으나 지역사회 경계 내에서 제공되는 편의 및 이용 서비스 만족도는 상대적으로 낮음"
+        ],
+        "practical_applications": [
+          "국립공원 인근 마을주민 및 지역사회와 협력하여 탐방객 대상 편의 서비스 및 안내 체계를 개선",
+          "숲길 조성 및 이용 과정에서 발생할 수 있는 환경 훼손 요인을 모니터링하고 보전 대책 수립",
+          "지역사회 연계 프로그램 운영 시 탐방객의 서비스 불만족 요소를 피드백 받아 지속적으로 개선"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "실제 한국의 대표적인 숲길인 지리산 둘레길을 대상으로 수행된 연구로서, 국립공원 내외측을 잇는 탐방로 관리 및 지역사회 협력 업무에 직접적으로 적용할 수 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제20조",
+          "자연공원법 제28조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 환경 훼손 및 쓰레기 투기 등 환경적 영향 모니터링 여부 확인",
+          "지역사회 연계 구간 내 안내판, 매점, 편의시설 등 탐방 서비스 만족도 점검",
+          "탐방객 대상 지역경제 기여도 및 지역사회 상생 프로그램 체감도 조사",
+          "숲길 이용객의 주차 및 휴식 공간 등 기초 편의시설 현황 파악",
+          "지역주민과 공원 관리청 간의 협력 체계 및 갈등 요소 존재 여부 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "지역사회 주민과의 협력 과정에서 발생할 수 있는 이해관계 조율에 유의해야 함",
+          "지리산 둘레길의 특수한 지리적·사회적 맥락이 다른 국립공원과 다를 수 있으므로 현장 적용 시 맞춤형 접근 필요"
+        ],
+        "tags": [
+          "지리산둘레길",
+          "숲길관리",
+          "탐방객만족도",
+          "지역사회연계",
+          "탐방서비스"
+        ],
+        "recommended_followup_research": [
+          "숲길 이용이 지역사회 소득 증대에 미치는 경제적 파급효과 실증 분석",
+          "탐방로 환경 영향 저감을 위한 구체적 관리 기법 연구"
+        ],
+        "ai_recommended_topics": [
+          "지리산둘레길 탐방객 만족도",
+          "숲길 이용 영향 평가",
+          "국립공원 지역사회 상생 협력",
+          "탐방로 서비스 품질 평가"
+        ],
+        "analyzed_at": "2026-11-30T12:58:42Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2324319798",
+      "source": "openalex",
+      "title": "Characterizing visitors’ awareness of trekking safety programs and regulations in the Jirisan",
+      "abstract": "This study investigated the efficacy and drawbacks of a trekking accident prevention programs of the Jirisan National Park using visitor survey data. In total, 394 visitors were surveyed at the entrances to Seongsamjae, Jungsanri, Baekmudong, and Ssanggyesa trails on both weekdays and weekends. The trekking accident prevention training course has not been widely publicized. Only 23.4 % of the survey respondents have participated the training course. The training course itself appears to be useful in that 51.1 % of the course participants positively responded the contents of the course, suggesting that, if well publicized, the program can help prevent trekking accident. The trekking time regulation was relatively well publicized. Of the survey respondents, 72.4 % were aware of this regulation, and 72.2 % of them agreed on applying this regulation to other national parks. Accident vulnerability analysis shows that respondents who were aware of the regulation tend to be more experienced and skilled in trekking and more prepared for accident than those who were not. Also, respondents who were satisfied more on park safety facilities tend to be more experienced and skilled in trekking and more prepared for accident.",
+      "authors": [
+        "Woo Cho",
+        "Chan Yong Sung"
+      ],
+      "year": 2014,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 4,
+      "doi": "https://doi.org/10.13047/kjee.2014.28.5.588",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Business"
+      ],
+      "openalex_url": "https://openalex.org/W2324319798",
+      "ai_analysis": {
+        "title_ko": "지리산국립공원 탐방객의 트레킹 안전 프로그램 및 규정 인지도 특성",
+        "abstract_ko": "본 연구는 탐방객 설문조사를 통해 지리산국립공원의 트레킹 사고 예방 프로그램의 효과와 문제점을 조사했습니다. 성삼재, 중산리, 백무동, 쌍계사 탐방로 입구에서 평일과 주말에 걸쳐 총 394명의 탐방객을 대상으로 설문조사를 실시했습니다. 트레킹 안전 교육 과정은 널리 홍보되지 않아 응답자의 23.4%만 교육에 참여한 것으로 나타났습니다. 그러나 교육 참가자의 51.1%가 교육 내용에 대해 긍정적으로 응답하여, 프로그램이 유용하며 홍보가 잘 될 경우 트레킹 사고 예방에 도움이 될 수 있음을 시사했습니다. 트레킹 시간 규제는 비교적 잘 홍보되어 있어 응답자의 72.4%가 이 규제를 인지하고 있었으며, 이들 중 72.2%가 다른 국립공원에도 이 규제를 적용하는 것에 동의했습니다. 사고 취약성 분석 결과, 규제를 인지하고 있는 탐방객은 그렇지 않은 탐방객에 비해 트레킹 경험과 기술이 더 많고 사고에 대한 대비가 잘 되어 있는 경향이 있었습니다. 또한, 공원 안전 시설에 더 많이 만족할수록 트레킹 경험과 기술이 풍부하고 사고 대비가 잘 되어 있는 경향을 보였습니다.",
+        "summary_3lines": [
+          "탐방객 설문조사를 통해 지리산국립공원의 트레킹 안전 사고 예방 프로그램과 시간 규제의 인지도 및 효과를 분석했습니다.",
+          "안전 교육은 참여율은 낮았으나 만족도가 높아 홍보 강화 시 사고 예방 효과가 클 것으로 나타났고, 시간 규제는 인지도와 타 공원 확대 적용 동의율이 높았습니다.",
+          "규제 인지자와 안전시설 만족도가 높을수록 탐방객의 숙련도와 사고 대비 태세가 우수하므로, 맞춤형 안전 홍보와 시설 개선을 연계 추진해야 합니다."
+        ],
+        "research_purpose": "지리산국립공원의 트레킹 사고 예방 프로그램과 시간 규제가 탐방객에게 미치는 영향과 인지도 수준을 파악하여, 현행 안전 관리 제도의 문제점을 진단하고 개선 방안을 도출하고자 했습니다.",
+        "key_findings": [
+          "트레킹 안전 교육 과정의 인지도 및 참여율은 23.4%로 낮았으나, 참여자의 51.1%가 내용에 긍정적으로 응답하여 홍보 확대 시 실효성이 높을 것으로 나타났음",
+          "트레킹 시간 규제는 응답자의 72.4%가 인지하고 있었으며, 인지자의 72.2%가 타 국립공원 확대 적용에 찬성함",
+          "안전 규제 인지자 및 공원 안전 시설 만족도가 높은 탐방객일수록 트레킹 경험이 풍부하고 사고 대비가 철저한 경향을 보임"
+        ],
+        "practical_applications": [
+          "탐방로 입구 및 온라인 플랫폼을 활용한 트레킹 안전 교육 프로그램의 집중 홍보 방안 마련",
+          "탐방객의 숙련도와 사고 취약성을 고려한 맞춤형 안전 정보 및 가이드라인 제공",
+          "탐방객 안전 시설 만족도를 높이기 위한 노후 안전 시설물 정비 및 확충"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 대표 국립공원인 지리산을 대상으로 한 연구이며, 현재 전국 국립공원에서 시행 중인 탐방로 지정제 및 시간제한 규정, 안전 관리 정책에 직접적으로 적용할 수 있는 실증적 결과를 제공합니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "재난·안전 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "자연공원법 제37조"
+        ],
+        "field_checklist": [
+          "탐방로 입구 안전 교육 프로그램 안내 현수막 및 QR코드 설치 상태 확인",
+          "주요 탐방로 입구에서의 트레킹 시간제(입산통제시간) 안내판 시인성 점검",
+          "초보 탐방객을 위한 별도의 안전 수칙 및 비상 행동요령 리플릿 비치 여부",
+          "안전 시설물(난간, 로프, 이정표 등)의 파손 여부 및 유지관리 상태 점검",
+          "주말 및 평일 탐방객 대상 안전 수칙 준수 여부 계도 활동 실시"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "교육 프로그램 운영에 따른 추가 예산 및 전담 인력 소요 고려 필요",
+          "시간 규제 강화 시 미숙련 탐방객의 반발이나 민원 발생 가능성에 대한 대책 마련 필요"
+        ],
+        "tags": [
+          "지리산국립공원",
+          "트레킹 안전",
+          "안전 규제",
+          "탐방객 인지도",
+          "입산시간제한"
+        ],
+        "recommended_followup_research": [
+          "국립공원 안전 교육 참여 여부가 실제 사고 발생률 감소에 미치는 인과관계 분석",
+          "탐방객 숙련도별 맞춤형 안전 정보 제공 방식에 따른 만족도 및 사고 예방 효과 비교"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방객 안전 행동 의도",
+          "탐방로 시간제한 규제 효과성 평가",
+          "국립공원 안전시설 만족도와 위험 인식"
+        ],
+        "analyzed_at": "2026-11-30T12:58:52Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -31475,6 +31906,95 @@
           "멸종위기종 출산기 서식지 보호"
         ],
         "analyzed_at": "2026-11-29T11:37:01Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2980986225",
+      "source": "openalex",
+      "title": "Syntaxonomical and Synecological Description on the Forest Vegetation of Juwangsan National Park, South Korea",
+      "abstract": "The forest vegetation of Juwangsan National Park, which is famous for its towering scenic valleys, was syntaxonomically described. The study adopted the Zürich-Montpellier School’s method emphasizing a matching between species composition and habitat conditions. A combined cover degree and the r-NCD (relative net contribution degree) were used to determine a performance of 265 plant species listed-up in a total of 52 phytosociological relevés. Nine plant communities were classified through a series of table manipulations, and their distribution and actual homotoneity(Hact) were analyzed. Syntaxa described were Carex gifuensis-Quercus mongolica community, Athyrium yokoscense-Quercus mongolica communiy, Arisaema amurense-Quercus serrata community, Lespedeza maximowiczii var. tomentella-Quercus variabilis community, Tilia rufa-Quercus dentata community, Carex ciliatomarginata-Carpinus laxiflora community, Aristolochia manshuriensis-Zelkova serrata community, Onoclea orientalis-Fraxinus mandshurica community, and Carex humilis var. nana-Pinus densiflora community. A zonal distribution was reviewed and the altitude of about 700 m was the transition zone between the cool-temperate centralꞏmontane zone (Lindero-Quercenion mongolicae region) and southernꞏsubmontane zone (Callicarpo-Quercenion serratae region). Only 19 taxa were associated with r-NCD 10% or more, most of which were tree species occurring in the Lindero-Quercenion and some of which was a member of open forests. Species composition of forest vegetation was much less homogeneous, showing the lowest Hact. Nearly natural forests and/or secondary forests in the Juwangsan National Park were defined as a regional vegetation type, which reflects much stronger continental climate in the Daegu regional bioclimatic subdistrict, rhyolitic tuff predominant, and wildfire interference.",
+      "authors": [
+        "Hae Sung Oh",
+        "Gyeong-Yeon Lee",
+        "Jong-Won Kim"
+      ],
+      "year": 2018,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.13047/kjee.2018.32.1.118",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Vegetation (pathology)",
+        "Forestry",
+        "Ecology",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2980986225",
+      "ai_analysis": {
+        "title_ko": "주왕산국립공원의 삼림 식생에 대한 구문론적 및 공태학적 기술",
+        "abstract_ko": "우수한 경관의 계곡으로 유명한 주왕산국립공원의 삼림 식생을 구문론적으로 분석하였다. 본 연구는 종 조성과 서식지 환경 조건의 대응을 강조하는 취리히-몽펠리에 학파의 방식을 채택하였다. 총 52개의 식생사회학적 조사구에 기재된 265종의 식물 성능을 파악하기 위해 종합피도와 상대순수공헌도를 사용하였다. 일련의 표 조작을 통해 9개의 식물 군락을 분류하였으며, 이들의 분포와 실제 균질도를 분석하였다. 분류된 구문은 기린거머리-신갈나무군락, 개고사리-신갈나무군락, 천남성-졸참나무군락, 좀싸리-굴피나무군락, 피나무-떡갈나무군락, 세잎고사리-서어나무군락, 등나무(지방명)-느티나무군락, 포태고사리-들메나무군락, 병아리풀-소나무군락이다. 지대별 분포를 검토한 결과 해발 약 700m가 냉온대 중·산지대(털조팝나무-신갈나무군단)와 난온대·아산지대(개옻나무-졸참나무군단) 사이의 전이대로 나타났다. 상대순수공헌도 10% 이상인 분류군은 19개에 불과했으며, 이들 대부분은 냉온대 군단의 교목종이거나 일부 개방숲의 구성원이었다. 삼림 식생의 종 조성은 균질성이 매우 낮고 최저 균질도를 보였다. 주왕산국립공원의 자연림 및/또는 2차림은 대구 지역 생기후아구의 강한 대륙성 기후, 우세한 유문암질 응회암, 산불 간섭을 강하게 반영하는 지역적 식생 유형으로 정의되었다.",
+        "summary_3lines": [
+          "주왕산국립공원의 삼림 식생을 취리히-몽펠리에 학파의 방식을 적용해 구문론적으로 분류하고 환경 특성을 파악하고자 했다.",
+          "식생사회학적 조사구 분석을 통해 9개 식물 군락을 도출하고 해발 약 700m를 기후대 전이대로 확인했다.",
+          "지역의 지질, 기후, 교란 요인을 반영한 식생 특성을 밝혀내어 공원 내 삼림 자원 보전 및 모니터링의 기초자료로 활용할 수 있다."
+        ],
+        "research_purpose": "주왕산국립공원의 삼림 식생에 대한 구문론적 및 공태학적 분석을 수행하여 식물 군락의 종류와 공간적 분포를 밝히고, 지형 및 기후 환경이 식생에 미치는 영향을 규명하고자 했다. 특히 대구 생기후아구의 대륙성 기후와 유문암질 응회암이라는 지질학적 특성이 식생 군락 형성에 미치는 연관성을 파악하는 것을 목적으로 했다.",
+        "key_findings": [
+          "총 52개 조사구에서 265종을 분석하여 9개의 식물 군락(신갈나무, 졸참나무, 굴피나무, 떡갈나무, 서어나무, 느티나무, 들메나무, 소나무 군락 등)을 분류함",
+          "해발 약 700m 부근이 냉온대 중·산지대와 남부·아산지대를 구분하는 식생 전이대임을 확인",
+          "대구 지역의 대륙성 기후 특성, 유문암질 응회암 지질, 그리고 과거 산불 등의 교란이 현재의 지역적 식생 유형을 형성한 주요 원인임"
+        ],
+        "practical_applications": [
+          "공원 내 식생 도면 작성 및 군락별 분포 현황을 반영한 정밀 식생도 고도화에 활용",
+          "해발 700m 전이대 등 기후변화에 민감한 식생 경계 지역에 대한 장기 생태 모니터링 노선 설정",
+          "산불 등 자연 재난 발생 지역의 식생 회복 과정 추적 및 2차림 복원 계획 수립 시 자생 수종 선정의 기준 자료로 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원 중 대표적인 산악형 공원인 주왕산을 대상으로 한 연구이며, 전국의 국립공원 공원계획 수립, 자원 보전, 식생 조사 및 모니터링 업무에 직접 적용할 수 있는 구체적인 식생구문 정보를 제공함.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제18조(공원자원의 조사)",
+          "야생생물 보호 및 관리에 관한 법률 제2조(정의)"
+        ],
+        "field_checklist": [
+          "조사 대상지의 식생사회학적 조사구(Relevé) 설정 및 출현 식물종의 피도·개체수 기록 여부",
+          "해발고도별 식생 전이대(약 700m 등)의 군락 변화 양상 확인",
+          "우점종 및 상대순수공헌도(r-NCD) 분석을 통한 주요 교목종 파악",
+          "토양 조건, 지질(예: 유문암질 응회암) 및 지형적 특성과 식생 군락 간의 연관성 조사",
+          "산불이나 인위적 교란에 따른 2차림 및 천이 단계의 특성 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "식생사회학적 조사는 현장 조사자의 식물 분류 전문성과 숙련도에 따라 결과에 차이가 날 수 있음",
+          "지역별 지질 및 미기후 차이가 크므로 주왕산의 결과를 다른 국립공원에 일괄 적용할 때는 지역적 특수성을 고려해야 함"
+        ],
+        "tags": [
+          "주왕산국립공원",
+          "식생구문",
+          "식물군락",
+          "취리히-몽펠리에",
+          "삼림생태계"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 국립공원 내 수직적 식생 전이대의 이동 양상 추적 연구",
+          "지질 특성(토양 물리·화학성)에 따른 국립공원 삼림 군락별 천이 경향 분석 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 식생구문",
+          "식물사회학적 식생 조사",
+          "산림 식생 군락 분류",
+          "기후대 전이대 식생 변화"
+        ],
+        "analyzed_at": "2026-11-30T12:57:42Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -37414,6 +37934,92 @@
           "최소유효개체군 국립공원 관리"
         ],
         "analyzed_at": "2026-11-29T11:34:59Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2941241187",
+      "source": "openalex",
+      "title": "Distribution of Higher Fungi in JuWangSan National Park",
+      "abstract": "2008년 4월부터 2009년 11월까지 주왕산 국립공원 고등균류를 조사한 결과는 다음과 같다. 대부분의 고등균류는 주름버섯목과 민주름버섯목에 속하는 균류인 것으로 조사되었고 종 다양성이 가장 높은 균류는 송이버섯과인것으로 조사되었다. 또한 서식환경별에 있어서는 외생균근균이, 발생형태별에 있어서는 산생 또는 군생을 하는 형태가가장 많은 것으로 나타났다. 균류는 고도가 300m-499m 사이에서 많이 발생되고 있었으며, 500m 이상 지역에서는점차 고등균류 발생의 감소가 나타났는데 이는 고도 상승에 따른 온도의 변화, 토양 수분의 증발산 및 강우로 인한 토양유실 등의 영향이 있는 것으로 사료된다. 특히 7월부터 10월까지 예년에 비해 매우 적은 강우로 인해 조사하지 못한균류가 많을 것으로 판단된다. 고등균류 조사 결과, 총 2문 2아문 5강 4아강 18목 50과 113속 203종이 조사 되었으며,대부분의 고등균류는 담자균문 중 모균아강에 속하는 것으로 나타났다. 이를 분류군별로 구분하면 주름버섯목이 16과52속 130종, 민주름버섯목은 13과 29속 37종으로 2목의 종수는 167종으로 전체 발생 종수의 82. 3%로 대부분을 차지한 것으로 조사되었다. 가장 많이 발생된 균류는 송이버섯과로 32종으로 가장 많았으며, 무당버섯과(23종), 그물버섯과(16종), 구멍장이버섯과(15종), 광대버섯과(14종) 순으로 조사되었다.",
+      "authors": [
+        "허태철",
+        "장석기"
+      ],
+      "year": 2011,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 2,
+      "doi": "https://doi.org/10.34272/forest.2011.15.2.002",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2011.15.2.002",
+      "concepts": [
+        "Distribution (mathematics)",
+        "National park",
+        "Geography",
+        "Environmental science",
+        "Ecology",
+        "Biology"
+      ],
+      "openalex_url": "https://openalex.org/W2941241187",
+      "ai_analysis": {
+        "title_ko": "주왕산국립공원의 고등균류 분포 특성",
+        "abstract_ko": "2008년 4월부터 2009년 11월까지 주왕산 국립공원의 고등균류를 조사한 결과, 총 2문 2아문 5강 4아강 18목 50과 113속 203종이 확인되었습니다. 대부분의 고등균류는 주름버섯목과 민주름버섯목에 속하며, 전체 발생 종의 82.3%를 차지했습니다. 종 다양성이 가장 높은 과는 송이버섯과(32종)였으며, 무당버섯과, 그물버섯과, 구멍장이버섯과, 광대버섯과 순으로 나타났습니다. 서식환경별로는 외생균근균이, 발생형태별로는 산생 또는 군생이 가장 많았습니다. 고도는 300m~499m 구간에서 가장 많은 균류가 발생했으며, 500m 이상 고지대에서는 기온 변화, 토양 수분 증발산, 강우에 따른 토양 유실 등의 이유로 발생이 감소하는 경향을 보였습니다. 특히 7~10월의 강수 부족이 균류 생장에 영향을 미친 것으로 판단됩니다.",
+        "summary_3lines": [
+          "주왕산국립공원의 고등균류 종 다양성과 서식 환경별 분포 특성을 파악하기 위해 현장 조사를 실시함",
+          "총 203종의 고등균류가 확인되었으며 주름버섯목과 송이버섯과가 우점하고 고도 300~499m 구간에서 가장 많은 발생을 보임",
+          "국립공원 내 균류 생태계 모니터링 및 기후변화에 따른 서식지 관리의 기초 자료로 활용 가능함"
+        ],
+        "research_purpose": "본 연구는 주왕산국립공원 내 고등균류의 종 구성과 분포 현황을 파악하고, 고도 및 환경 요인에 따른 발생 특성을 분석하여 공원 자원 보전 및 생태계 관리의 기초 자료를 제공하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "총 2문 5강 18목 50과 113속 203종의 고등균류가 서식하는 것으로 확인됨",
+          "주름버섯목(130종)과 민주름버섯목(37종)이 전체의 82.3%를 차지하며 우점함",
+          "고도 300m~499m 구간에서 가장 많은 종이 발생하였으며, 500m 이상에서는 점차 감소함"
+        ],
+        "practical_applications": [
+          "국립공원 내 버섯 등 고등균류 생태계 변화 모니터링 시 고도별·과별 출현 빈도 기준 자료로 활용",
+          "기후변화 및 강수량 변동에 따른 숲속 균류의 생육 상태 변화 추적 조사에 적용",
+          "탐방로 주변 버섯 채취 금지 홍보 및 숲 생태계 내 균류의 생태적 역할(외생균근균 등) 교육 자료로 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원(주왕산)을 직접 대상으로 수행된 현장 조사 연구이며, 전국의 산악형 국립공원 생태계 모니터링 및 자원 관리에 즉시 적용할 수 있음",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제14조"
+        ],
+        "field_checklist": [
+          "조사 구역 내 고도별(300m 미만, 300~499m, 500m 이상) 고등균류 출현 종수 확인",
+          "주요 우점 분류군(주름버섯목, 송이버섯과 등)의 계절별 발생 현황 점검",
+          "강수량 감소 및 기온 상승에 따른 균류 발생 저하 지역 파악",
+          "탐방로 주변 불법 버섯 채취 및 서식지 훼손 여부 점검",
+          "외생균근균과 수목 생육 환경 간의 연관성 모니터링"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "균류 조사는 강수량과 온도의 계절적 변동에 크게 좌우되므로 다년간의 연속 조사가 필요함",
+          "독버섯 및 식용버섯 무단 채취 단속 시 관련 법령에 따른 엄격한 계도 및 단속 병행 필요"
+        ],
+        "tags": [
+          "주왕산국립공원",
+          "고등균류",
+          "종다양성",
+          "송이버섯과",
+          "생태모니터링"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 국립공원 내 균류 페놀로지(계절생태) 변화 연구",
+          "고도 및 토양 환경 인자가 균류 군집 구조에 미치는 장기 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 고등균류 분포",
+          "산림 생태계 균근균 모니터링",
+          "버섯 종다양성 환경요인"
+        ],
+        "analyzed_at": "2026-11-30T12:59:41Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -46864,6 +47470,605 @@
           "산간 계류 어류 서식지 선호도 분석"
         ],
         "analyzed_at": "2026-11-29T11:34:30Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2942260923",
+      "source": "openalex",
+      "title": "Analysis on the Market Segment of Juwangsan Sudalrae Festival",
+      "abstract": "본 연구는 주왕산수달래축제 방문객을 대상으로 축제 활성화를 위해 축제평가와 만족도의 관계를 분석하여방문경험, 성별, 동행인, 거주 지역별 유의한 축제평가항목을 세분화하였다. 그 결과 방문경험과 축제평가 전반적으로유의하고 성별과 동행인별로 특산품 판매시설에, 거주지별 지역주민 참여 및 지역문화의 이해 등에 유의한 것으로 나타났다. 이러한 결과는 산림자원을 기반으로 한 지역축제를 계획·운영하는데 기초자료로 제공하고자 한다.",
+      "authors": [
+        "문호성",
+        "SangYoel Han",
+        "김가혜",
+        "을찌짜르갈",
+        "이상훈"
+      ],
+      "year": 2012,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.34272/forest.2012.16.3.010",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2012.16.3.010",
+      "concepts": [
+        "Business"
+      ],
+      "openalex_url": "https://openalex.org/W2942260923",
+      "ai_analysis": {
+        "title_ko": "주왕산 수달래축제 방문객 시장 세분화 분석",
+        "abstract_ko": "본 연구는 주왕산수달래축제 방문객을 대상으로 축제 활성화를 위해 축제평가와 만족도의 관계를 분석하여 방문경험, 성별, 동행인, 거주 지역별 유의한 축제평가항목을 세분화하였다. 그 결과 방문경험과 축제평가 전반적으로 유의하고 성별과 동행인별로 특산품 판매시설에, 거주지별 지역주민 참여 및 지역문화의 이해 등에 유의한 것으로 나타났다. 이러한 결과는 산림자원을 기반으로 한 지역축제를 계획·운영하는데 기초자료로 제공하고자 한다.",
+        "summary_3lines": [
+          "주왕산수달래축제 방문객의 특성별 축제 평가와 만족도의 관계를 분석하여 축제 활성화 방안을 도출하고자 하였다.",
+          "방문경험, 성별, 동행인, 거주 지역에 따라 특산품 판매시설, 지역주민 참여 등 축제 평가 항목에서 유의한 차이가 나타났다.",
+          "본 연구 결과는 국립공원 내 산림자원 기반 탐방 프로그램 및 지역 연계 축제를 기획하고 운영할 때 유용한 기초자료로 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 주왕산수달래축제를 찾는 방문객의 특성(방문경험, 성별, 동행인, 거주 지역)에 따른 축제 평가 항목의 차이를 분석하여, 공원 내 생태 및 문화 자원을 활용한 탐방 프로그램과 축제의 효율적인 운영 방안을 마련하기 위한 기초자료를 제공하는 것을 목적으로 한다.",
+        "key_findings": [
+          "방문경험은 전반적인 축제 평가 항목에 유의한 영향을 미치는 것으로 나타났다.",
+          "성별과 동행인 유형에 따라 특산품 판매시설 이용 및 평가에 유의한 차이가 확인되었다.",
+          "거주 지역에 따라 지역주민 참여도와 지역문화 이해도에 대한 평가가 유의하게 달랐다."
+        ],
+        "practical_applications": [
+          "국립공원 탐방객 특성에 맞춘 맞춤형 탐방 프로그램 및 기념품·특산품 판매 부스를 차별화하여 운영한다.",
+          "지역 주민의 능동적인 참여를 유도하고 지역문화를 반영한 프로그램을 기획하여 탐방객의 만족도를 높인다.",
+          "재방문객과 신규 방문객의 성향 차이를 고려한 홍보 전략 및 탐방 안내 서비스를 제공한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "주왕산국립공원에서 개최된 실제 축제를 대상으로 한 연구이며, 전국의 국립공원 탐방객 관리 및 지역 연계 행사 운영에 직접 적용할 수 있는 실무적 시사점을 제공한다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "지역사회·거버넌스",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제37조",
+          "자연공원법 제2조"
+        ],
+        "field_checklist": [
+          "탐방객의 방문 경험(재방문 여부)에 따른 프로그램 선호도 조사 실시 여부",
+          "성별 및 동행인 유형별 특산품 및 편의시설 이용 현황 파악 여부",
+          "거주 지역별(지역주민 대 외지인) 탐방 프로그램 참여도 분석 여부",
+          "지역사회와 연계한 문화 체험 프로그램 운영 실태 점검 여부",
+          "탐방객 만족도 설문조사를 통한 피드백 환류 체계 구축 여부"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "국립공원 내 대규모 축제 개최 시 자연생태계 훼손 및 소음 발생 등에 대한 사전 환경 영향 검토가 필요하다.",
+          "예산 및 지역 주민 협조 체계에 따라 프로그램 운영 규모를 탄력적으로 조절해야 한다."
+        ],
+        "tags": [
+          "주왕산수달래축제",
+          "탐방객 만족도",
+          "시장 세분화",
+          "국립공원 탐방",
+          "지역사회 연계"
+        ],
+        "recommended_followup_research": [
+          "국립공원 탐방객의 축제 참여가 지역경제 활성화에 미치는 경제적 파급효과 분석",
+          "생태탐방과 지역 문화축제의 결합에 따른 탐방객 의식 변화 종단 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방객 시장세분화",
+          "공원 내 지역축제 만족도 평가",
+          "산림관광객 행동 특성 분석"
+        ],
+        "analyzed_at": "2026-11-30T12:59:22Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2941894602",
+      "source": "openalex",
+      "title": "The Characteristics of Growth and Development and the Management of Sudalrae in Juwangsan National Park",
+      "abstract": "본 연구의 목적은 주왕산국립공원에서 개최되는 수달래 축제 방문객들의 만족도를 높일 수 있도록 수달래의생육환경 특성을 파악하고 관리방안을 모색하기 위해 수행되었다. 연구결과 수달래는 계곡부 하천변의 광량이 풍부하고 노암나출도가 비교적 높은 곳에 생육하고 있었으며 주변식생은 주로 갈참나무, 층층나무, 다릅나무, 고로쇠나무 등과 같은 계곡성 수종이 식생구조를 가지는 지역에 높은 우점도로 출현하고 있었다. 방문객의 수달래 관리 및 증식방안설문조사 결과 생태적 관리와 자연적 번식을 위한 주변환경 개선을 요구하는 경향이 높은 것으로 나타났다. 따라서 수달래 생육지역의 상층목에 대한 부분적 가지치기나 하층 경쟁목 제거 등을 통하여 발아 및 생육환경 개선과 탐방객 시야 확보를 통하여 축제 방문객의 만족도를 높일 수 있을 것으로 판단된다.",
+      "authors": [
+        "김준수",
+        "SangYoel Han",
+        "김재환",
+        "이현주"
+      ],
+      "year": 2012,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.34272/forest.2012.16.3.007",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2012.16.3.007",
+      "concepts": [
+        "National park",
+        "Growth management",
+        "Environmental planning",
+        "Environmental resource management",
+        "Geography",
+        "Business"
+      ],
+      "openalex_url": "https://openalex.org/W2941894602",
+      "ai_analysis": {
+        "title_ko": "주왕산국립공원 수달래의 생육 및 발달 특성과 관리 방안",
+        "abstract_ko": "본 연구의 목적은 주왕산국립공원에서 개최되는 수달래 축제 방문객들의 만족도를 높일 수 있도록 수달래의 생육환경 특성을 파악하고 관리 방안을 모색하는 것이다. 연구 결과, 수달래는 계곡부 하천변의 광량이 풍부하고 노암나출도가 비교적 높은 곳에 생육하고 있었으며, 주변 식생은 주로 갈참나무, 층층나무, 다릅나무, 고로쇠나무 등 계곡성 수종이 높은 우점도로 출현하고 있었다. 방문객 설문조사 결과, 생태적 관리와 자연적 번식을 위한 주변 환경 개선을 요구하는 경향이 높은 것으로 나타났다. 따라서 수달래 생육 지역의 상층목 부분적 가지치기나 하층 경쟁목 제거 등을 통해 발아 및 생육 환경을 개선하고 탐방객 시야를 확보함으로써 축제 방문객의 만족도를 높일 수 있을 것으로 판단된다.",
+        "summary_3lines": [
+          "주왕산국립공원 수달래 축제 방문객의 만족도를 높이기 위해 수달래의 생육환경 특성을 파악하고 관리 방안을 도출하고자 하였다.",
+          "수달래는 계곡부 하천변의 광량이 풍부하고 노출된 바위가 많은 곳에서 잘 자라며, 주변의 갈참나무 등 계곡성 수종과 함께 분포하는 것으로 확인되었다.",
+          "상층목 가지치기와 하층 경쟁목 제거를 통해 생육 환경을 개선하고 탐방객의 조망권을 확보하는 현장 관리 방안이 제안되었다."
+        ],
+        "research_purpose": "본 연구는 주왕산국립공원의 대표 경관 자원인 수달래의 생육환경 특성을 조사하고 방문객의 요구사항을 분석하여, 탐방 만족도를 높이고 효과적으로 자원을 보전·관리하기 위한 실무적 관리 방안을 마련하고자 수행되었다.",
+        "key_findings": [
+          "수달래는 하천변 계곡부 중 광량이 풍부하고 노암나출도(바위 노출도)가 높은 지역에 주로 생육한다.",
+          "주변 식생은 갈참나무, 층층나무, 다릅나무, 고로쇠나무 등 계곡성 수종이 우점하는 구조를 보인다.",
+          "탐방객들은 수달래 증식을 위해 인위적인 시설물 설치보다는 생태적 관리와 자연적 번식을 위한 주변 환경 개선을 더 선호한다."
+        ],
+        "practical_applications": [
+          "수달래 생육 지역 상층목의 부분적 가지치기를 실시하여 하층부로 도달하는 광량을 증가시킨다.",
+          "수달래의 생장을 방해하는 하층의 경쟁목을 제거하여 발아 및 생육 환경을 개선한다.",
+          "탐방로 주변 수달래 군락지의 시야를 가리는 장애물을 정비하여 축제 기간 방문객의 조망권과 만족도를 높인다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "국내 국립공원의 계곡부에 자생하는 식물 자원의 생태적 특성을 파악하고 탐방객 경관 만족도를 동시에 높이는 실무 지침으로 직접 활용할 수 있다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제19조"
+        ],
+        "field_checklist": [
+          "수달래 생육지의 일조량 및 하천변 광환경 상태 확인",
+          "노암나출도 및 주변 토양 환경 적합성 조사",
+          "상층목 및 하층 경쟁목의 피압 정도 평가",
+          "축제 구간 탐방객 조망권 및 시야 확보 여부 점검",
+          "자연 번식 및 생태적 환경 개선 필요 구역 선정"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "가지치기 및 경쟁목 제거 시 과도한 인위적 간섭이 생태계에 미치는 영향을 최소화해야 한다.",
+          "자연공원 내 식물 정비 작업 시 관련 법령에 따른 공원 관리청의 사전 허가 및 검토가 필요하다."
+        ],
+        "tags": [
+          "수달래",
+          "생육환경",
+          "식생구조",
+          "탐방객만족도",
+          "경관관리"
+        ],
+        "recommended_followup_research": [
+          "간벌 및 가지치기 강도에 따른 수달래 생장 반응 모니터링 연구",
+          "기후변화에 따른 계곡부 수종의 생태계 변화 예측 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 경관자원 관리",
+          "계곡부 식생 구조 분석",
+          "탐방객 만족도 기반 생태축제 운영"
+        ],
+        "analyzed_at": "2026-11-30T12:59:32Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2790993055",
+      "source": "openalex",
+      "title": "Comparison of Environmental Attitude between Interest Groups in Juwangsan National Park",
+      "abstract": "This study aims to analyze and compare the environmental attitude level and characteristics of interest groups, including visitors, local residents, and local public servants (Cheongsong-gun), in Juwangsan National Park. A statistical analysis of 418 questionnaires concluded that there was no statistically significant gender difference in the level of environmental attitude between the visitors, local residents, and local public servants. In the case of visitors, no significant difference was found in the level of environmental attitude according to age and occupation, but the level of environmental attitude of local residents showed a significant difference according to age and occupation. In general visitors, local residents, and local public servants all scored above the mid point on average, but no statistically significant difference in environmental attitude was observed between these groups. Therefore, it is concluded that mutual consensus can be derived from these interest groups to strengthen the protection of Juwangsan National Park.",
+      "authors": [
+        "Hyung-Taek Woo",
+        "Jae-Gyeong Han",
+        "Eun-Jung Jeon"
+      ],
+      "year": 2017,
+      "journal": "Journal of Environmental Science International",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.5322/jesi.2017.26.11.1235",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2790993055",
+      "ai_analysis": {
+        "title_ko": "주왕산국립공원 이해관계자 간 환경 태도 비교",
+        "abstract_ko": "본 연구는 주왕산국립공원의 탐방객, 지역 주민, 청송군 지방공무원 등 주요 이해관계자를 대상으로 환경 태도의 수준과 특성을 분석하고 비교하고자 하였다. 418명의 설문조사 결과를 통계 분석한 결과, 탐방객, 지역 주민, 공무원 간 성별에 따른 환경 태도 수준에는 통계적으로 유의미한 차이가 없는 것으로 나타났다. 탐방객의 경우 연령과 직업에 따른 환경 태도 수준의 유의미한 차이가 없었으나, 지역 주민은 연령과 직업에 따라 환경 태도에 유의미한 차이를 보였다. 일반 탐방객, 지역 주민, 지방공무원 모두 평균적으로 중간 점수 이상을 기록하였으나, 집단 간 환경 태도에서 통계적으로 유의미한 차이는 관찰되지 않았다. 따라서 주왕산국립공원의 보호를 강화하기 위해 이들 이해관계자 간에 상호 공감대를 도출할 수 있다는 결론을 내렸다.",
+        "summary_3lines": [
+          "주왕산국립공원의 탐방객, 지역 주민, 공무원 등 이해관계자별 환경 태도를 분석하여 공원 보호를 위한 공감대 형성 가능성을 진단하였다.",
+          "418명을 대상으로 한 통계 분석 결과, 집단 간 전반적인 환경 태도 수준에는 유의미한 차이가 없었으나 지역 주민은 연령과 직업별 차이를 보였다.",
+          "모든 이해관계자가 중간 이상의 우수한 환경 태도를 보여 공원 관리 강화를 위한 상호 협력과 합의 도출이 긍정적임을 시사한다."
+        ],
+        "research_purpose": "본 연구는 주왕산국립공원을 이용하고 관리하는 탐방객, 지역 주민, 지방공무원 등 핵심 이해관계자들의 환경 태도를 비교 분석하여, 공원 보전 정책 수립 시 이들 간의 갈등을 예방하고 상호 협력적 합의를 도출할 수 있는 기초 자료를 제공하는 것을 목적으로 한다.",
+        "key_findings": [
+          "탐방객, 지역 주민, 지방공무원 간 성별에 따른 환경 태도 수준에는 통계적으로 유의미한 차이가 없다.",
+          "탐방객은 연령과 직업에 따른 태도 차이가 없으나, 지역 주민은 연령과 직업에 따라 환경 태도에 유의미한 차이를 보인다.",
+          "모든 이해관계자 집단이 평균 이상의 환경 태도 점수를 기록하였으며, 집단 간 전체적인 환경 태도 수준에는 유의미한 차이가 없다."
+        ],
+        "practical_applications": [
+          "지역 주민의 연령 및 직업적 특성을 고려한 맞춤형 국립공원 보전 교육 및 소통 프로그램을 기획한다.",
+          "탐방객과 지역 주민, 공무원 간 환경 보전에 대한 인식 수준이 유사하므로, 공원 관리 계획 수립 시 주민 참여형 거버넌스를 활성화한다.",
+          "공원 보호 강화 정책 추진 시 이해관계자 간의 갈등 소지가 적으므로, 상호 공감대를 바탕으로 한 공동 캠페인을 전개한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "실제 국내 국립공원인 주왕산국립공원을 대상으로 수행된 연구이며, 전국의 국립공원이 직면한 탐방객과 지역 주민 간의 갈등 관리 및 거버넌스 구축에 직접적으로 적용할 수 있기 때문이다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "자연공원법 제15조"
+        ],
+        "field_checklist": [
+          "지역 주민 대상 연령별·직업별 환경 인식 현황을 파악하였는가",
+          "탐방객 대상 공원 보전 중요도 공감대를 조사하였는가",
+          "지방공무원 및 공단 직원 간의 정책 방향 공유 체계를 구축하였는가",
+          "이해관계자 간 갈등 요인을 사전에 식별하였는가",
+          "주민 참여형 공원 관리 프로그램 참여율을 모니터링하고 있는가"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "조사 대상 지역의 사회경제적 특성에 따라 주민의 연령·직업별 태도가 다를 수 있으므로 타 공원 적용 시 지역 맞춤형 조정이 필요하다.",
+          "설문 조사 결과가 실제 행동으로 이어지기 위해서는 지속적인 관리와 후속 프로그램이 뒷받침되어야 한다."
+        ],
+        "tags": [
+          "환경태도",
+          "이해관계자",
+          "주왕산국립공원",
+          "지역주민",
+          "탐방객"
+        ],
+        "recommended_followup_research": [
+          "타 국립공원 이해관계자의 환경 태도 비교 연구",
+          "환경 태도가 실제 자원 보전 행동에 미치는 영향 분석 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 이해관계자 환경태도",
+          "탐방객과 지역주민 환경인식 비교",
+          "국립공원 거버넌스 주민참여"
+        ],
+        "analyzed_at": "2026-11-30T12:57:52Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2942201504",
+      "source": "openalex",
+      "title": "Characteristics and Vascular Plants around Trail in Juwangsan National Park",
+      "abstract": "본 연구는 주왕산국립공원 내 탐방로에 분포하는 관속식물을 조사 및 분석하여 탐방로 주변에 대한 생태적특성을 규명하기 위해 수행되었다. 연구결과를 요약하면 다음과 같다. 탐방로 주변에서 확인된 식물상 현황은 72과168속 214종 1아종 25변종 3품종 등 총 243분류군으로 요약되었다. 산림청 지정 희귀식물은 쥐방울덩굴, 등칡, 둥근잎꿩의비름, 망개나무 등 4분류군이었으며, 환경부 지정 멸종위기야생동식물 II급은 둥근잎 의비름, 망개나무 등 2분류군이었다. 한국특산식물은 서어나무, 고광나무, 노랑갈퀴, 병꽃나무 등 4분류군이 관찰되었다. 식물구계학적 특정식물은 홀아비꽃대, 굴참나무, 투구꽃, 큰꽃으아리, 돌양지꽃, 돌마타리 등 24분류군으로 조사되었다. 귀화식물은 소리쟁이, 다닥냉이, 토끼풀, 달맞이꽃, 미국가막사리, 개망초, 서양민들레 등 7분류군으로 나타났다.",
+      "authors": [
+        "Ju-Han You",
+        "Chul‐Un Chung",
+        "Sung-Cheol Jung",
+        "문성주"
+      ],
+      "year": 2011,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.34272/forest.2011.15.3.006",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2011.15.3.006",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Environmental science",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2942201504",
+      "ai_analysis": {
+        "title_ko": "주왕산국립공원 탐방로 주변의 관속식물상과 생태적 특성",
+        "abstract_ko": "본 연구는 주왕산국립공원 내 탐방로에 분포하는 관속식물을 조사 및 분석하여 탐방로 주변에 대한 생태적 특성을 규명하기 위해 수행되었다. 연구 결과, 탐방로 주변에서 확인된 식물상은 총 72과 168속 214종 1아종 25변종 3품종 등 총 243분류군으로 요약되었다. 산림청 지정 희귀식물은 쥐방울덩굴, 등칡, 둥근잎꿩의비름, 망개나무 등 4분류군이었으며, 환경부 지정 멸종위기 야생생물 II급은 둥근잎꿩의비름, 망개나무 등 2분류군이었다. 한국 특산식물은 서어나무, 고광나무, 노랑갈퀴, 병꽃나무 등 4분류군이 관찰되었다. 식물구계학적 특정식물은 홀아비꽃대, 굴참나무, 투구꽃, 큰꽃으아리, 돌양지꽃, 돌마타리 등 24분류군으로 조사되었다. 귀화식물은 소리쟁이, 다닥냉이, 토끼풀, 달맞이꽃, 미국가막사리, 개망초, 서양민들레 등 7분류군으로 나타났다.",
+        "summary_3lines": [
+          "주왕산국립공원 탐방로 주변의 식물상과 생태적 특성을 파악하여 보전 기초자료를 마련하기 위해 수행되었습니다.",
+          "현장 조사를 통해 총 243분류군의 관속식물을 확인하였고, 멸종위기종 및 희귀식물, 귀화식물 분포 현황을 분석했습니다.",
+          "탐방로 주변 식생 훼손 방지와 생태계 교란 야기하는 귀화식물에 대한 체계적인 모니터링과 관리 대책 마련이 필요합니다."
+        ],
+        "research_purpose": "본 연구는 주왕산국립공원 탐방로 주변의 관속식물 분포 현황을 정확히 파악하고 생태적 특성을 규명하여, 탐방로 이용이 식물 생태계에 미치는 영향을 진단하고 향후 효과적인 공원 자원 보전 및 관리 방안을 수립하는 데 목적이 있습니다.",
+        "key_findings": [
+          "탐방로 주변에서 관속식물은 총 72과 168속 243분류군이 확인됨",
+          "멸종위기 야생생물 II급 및 산림청 지정 희귀식물로 둥근잎꿩의비름, 망개나무 등이 서식함",
+          "소리쟁이, 개망초, 서양민들레 등 생태계 교란 및 귀화식물 7분류군이 유입되어 있음"
+        ],
+        "practical_applications": [
+          "탐방로변 희귀식물 및 특산식물 자생지에 대한 특별 보호구역 지정 및 출입 통제 조치 시행",
+          "탐방로 갓길 훼손 및 귀화식물 유입을 막기 위한 친환경 훼손지 복원 공법 적용",
+          "외래 귀화식물 확산 방지를 위한 정기적인 제거 작업 및 생태 모니터링 주기화"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "연구 대상지가 국내 국립공원이며, 전국의 모든 국립공원 탐방로 관리 및 식생 조사 업무에 직접 적용할 수 있는 표준적인 방법론과 시사점을 제공합니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제14조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 1m 이내에 자생하는 법정보호종(멸종위기종·희귀식물) 개체 현황 확인",
+          "소리쟁이, 개망초, 서양민들레 등 귀화식물의 침입 면적 및 밀도 측정",
+          "탐방객 이탈로 인한 샛길 발생 여부 및 식생 나지화 구간 점검",
+          "탐방로 법면 사면의 토양 유실 및 식물 훼손 상태 평가",
+          "식물구계학적 특정식물 분포지에 대한 훼손 요인 존재 여부 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "멸종위기식물 및 희귀식물 자생지 조사 시 인위적인 훼손이나 서식지 교란이 발생하지 않도록 주의",
+          "귀화식물 제거 시 주변 자생 토종 식물에 피해가 가지 않는 친환경적 방식 적용"
+        ],
+        "tags": [
+          "주왕산국립공원",
+          "관속식물",
+          "탐방로",
+          "희귀식물",
+          "귀화식물"
+        ],
+        "recommended_followup_research": [
+          "탐방객 이용 강도에 따른 탐방로변 식물상의 종 다양성 변화 추적 연구",
+          "국립공원 탐방로 훼손지에 따른 자생식물 복원용 식물종 선정 기준 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방로 식생 영향",
+          "탐방로 귀화식물 분포 특성",
+          "산림 보호구역 관속식물상 조사"
+        ],
+        "analyzed_at": "2026-11-30T12:59:52Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2320663782",
+      "source": "openalex",
+      "title": "A Study on Residents' Attitude Toward the Development and Management of Jirisan Dulegil 1a",
+      "abstract": "This study was conducted to provide baseline information which will be useful for managing the forest trails as the outdoor recreation facility . To investigate residents' attitudes toward the forest trail construction and use, a questionnaire survey was employed in Jirisan Dulegil. As the results, 4 impact factors that are influenced to local communities due to Jirisan Dulegil construction were resulted in. Most of the respondents perceived that the Jirisan Dulegil have positive impact economically on community growth. Contrastively, a negative perception existed in the environmental aspect. Local lodging industry was selected one of preference business models. In viewpoint of community business, a more professional and systematic approach to find appropriate business model is needed because of structural vulnerability of business.",
+      "authors": [
+        "Kijoon Yoo"
+      ],
+      "year": 2014,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.13047/kjee.2014.28.3.374",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Psychology",
+        "Medical education",
+        "Medicine"
+      ],
+      "openalex_url": "https://openalex.org/W2320663782",
+      "ai_analysis": {
+        "title_ko": "지리산 둘레길 개발 및 관리에 대한 지역주민의 태도 연구",
+        "abstract_ko": "본 연구는 숲길을 야외 휴양 시설로서 관리하는 데 유용한 기초 자료를 제공하기 위해 수행되었습니다. 숲길 조성 및 이용에 대한 주민들의 태도를 조사하기 위해 지리산 둘레길을 대상으로 설문조사를 실시했습니다. 연구 결과, 지리산 둘레길 조성으로 인해 지역사회에 영향을 미치는 4가지 영향 요인이 도출되었습니다. 대부분의 응답자는 지리산 둘레길이 지역사회 성장에 경제적 긍정적 영향을 미친다고 인식했습니다. 대조적으로, 환경적 측면에서는 부정적 인식이 존재했습니다. 지역 숙박업이 선호되는 사업 모델 중 하나로 선정되었습니다. 지역사회 비즈니스 관점에서 볼 때, 사업의 구조적 취약성으로 인해 적절한 사업 모델을 찾기 위한 보다 전문적이고 체계적인 접근이 필요합니다.",
+        "summary_3lines": [
+          "지리산 둘레길 조성과 관리가 지역사회에 미치는 영향과 주민 태도를 파악하여 기초 자료를 제공하고자 하였습니다.",
+          "설문조사 분석 결과, 주민들은 경제적 성장에 대해서는 긍정적으로 평가했으나 환경적 측면에서는 부정적인 인식을 보였습니다.",
+          "성공적인 지역사회 비즈니스 운영을 위해서는 체계적이고 전문적인 사업 모델 발굴과 환경 관리 병행이 필수적입니다."
+        ],
+        "research_purpose": "본 연구는 지리산 둘레길의 조성과 이용이 지역사회에 미치는 영향을 파악하고, 이에 대한 주민들의 인식과 태도를 조사하여 향후 효율적인 숲길 관리 및 지역사회 상생 방안을 위한 기초 자료를 제공하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "지리산 둘레길 조성은 지역사회 경제 성장에 전반적으로 긍정적인 영향을 미치는 것으로 나타났습니다.",
+          "숲길 이용 증가에 따라 환경적 측면에서는 부정적인 인식과 우려가 존재했습니다.",
+          "지역 숙박업이 주민들이 가장 선호하는 지역 비즈니스 모델로 꼽혔으나, 사업의 구조적 취약성 보완이 요구됩니다."
+        ],
+        "practical_applications": [
+          "탐방로 조성 및 운영 시 지역주민이 선호하는 숙박업 등과 연계한 주민 주도형 소득 창출 프로그램을 개발합니다.",
+          "탐방객 증가로 인한 환경 훼손 우려를 해소하기 위해 정기적인 생태 모니터링과 환경 보호 캠페인을 강화합니다.",
+          "지역사회 비즈니스의 구조적 취약성을 극복하기 위해 주민 대상 전문 교육 및 체계적인 경영 컨설팅을 지원합니다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 대표 국립공원인 지리산을 직접 사례지로 다루고 있어 국내 국립공원의 탐방로 관리 및 지역 협력 사업에 즉시 적용할 수 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "지역사회·거버넌스",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "자연공원법 제37조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 환경 훼손 구역 및 쓰레기 투기 실태 점검",
+          "인근 지역주민(숙박업·상인 등) 대상 애로사항 및 의견 청취",
+          "탐방객 증가에 따른 지역 경제 파급효과 및 소득 사업 현황 파악",
+          "주민 참여형 탐방로 유지관리 및 프로그램 운영 실태 확인",
+          "지역사회 비즈니스 운영 주체의 역량 강화 교육 필요성 검토"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "지역주민 간의 수익 배분 갈등이 발생하지 않도록 공정한 운영 규정을 마련해야 합니다.",
+          "탐방객 집중으로 인한 자연 환경 훼손에 대응하는 상시 모니터링 체계를 갖추어야 합니다."
+        ],
+        "tags": [
+          "지리산둘레길",
+          "주민태도",
+          "탐방로관리",
+          "지역경제",
+          "지역사회비즈니스"
+        ],
+        "recommended_followup_research": [
+          "장기적인 탐방객 이용이 공원 생태계에 미치는 영향 분석 연구",
+          "국립공원 지역사회 비즈니스의 경제적 자립 방안 및 성공 모델 구축 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방로 지역경제 파급효과",
+          "주민참여형 탐방로 관리",
+          "지리산 둘레길 지역주민 인식"
+        ],
+        "analyzed_at": "2026-11-30T12:58:32Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2942075983",
+      "source": "openalex",
+      "title": "Estimating the Environmental, Social and Cultural Effects of Jirisan Trail",
+      "abstract": "본 연구는 지리산둘레길이 산촌지역에 미치는 사회·문화적 효과 및 숲길의 환경적 영향을 평가하여, 숲길 조성정책의 타당성과 효과성을 제시하고자 수행되었다. 지리산둘레길의 가치와 환경 및 사회·문화적 측면에서 효과들을 규명하기 위하여 먼저 지리산둘레길에 관한 기사들을 중심으로 내용분석을 실시하였다. 지리산둘레길은 이용객들에게 지역주민과의 소통과 경제적 나눔, 친환경적 여행, 자아성찰의 기회 제공에 기여하는 것으로 나타났다. 다음으로 지리산둘레길의 환경 및 사회·문화적 가치를 평가하기 위하여 비시장재 가치평가 방법인 가상가치평가법을 적용하였다. 그 결과 지리산둘레길의 환경 및 사회·문화적 가치는 1인당(1일 기준) 5,604원으로 평가되었다. 이 가운데 사회·문화적 편익이 2,914원, 환경적 편익은 2,690원으로 나타났다. 이러한 결과를 연간이용객수(연 40만명)로 환산할 경우, 약 22억원의 환경 및 사회·문화적 가치를 가지는 것으로 분석되었다.",
+      "authors": [
+        "SangYoel Han"
+      ],
+      "year": 2013,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.34272/forest.2013.17.1.003",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2013.17.1.003",
+      "concepts": [
+        "Sociology",
+        "Psychology"
+      ],
+      "openalex_url": "https://openalex.org/W2942075983",
+      "ai_analysis": {
+        "title_ko": "지리산둘레길의 환경적, 사회적, 문화적 효과 추정",
+        "abstract_ko": "본 연구는 지리산둘레길이 산촌 지역에 미치는 사회·문화적 효과와 숲길의 환경적 영향을 평가하여 숲길 조성 정책의 타당성과 효과성을 제시하고자 수행되었습니다. 지리산둘레길의 가치와 효과를 규명하기 위해 관련 기사를 내용 분석한 결과, 둘레길은 이용객들에게 지역주민과의 소통, 경제적 나눔, 친환경적 여행, 자아성찰의 기회를 제공하는 것으로 나타났습니다. 이어 비시장재 가치평가 방법인 가상가치평가법(CVM)을 적용하여 환경 및 사회·문화적 가치를 평가한 결과, 1인당 1일 기준 5,604원(사회·문화적 편익 2,914원, 환경적 편익 2,690원)으로 산정되었습니다. 이를 연간 이용객 40만 명으로 환산하면 약 22억 원의 경제적·공익적 가치를 지닌 것으로 분석되었습니다.",
+        "summary_3lines": [
+          "지리산둘레길이 산촌 지역에 미치는 사회·문화적, 환경적 효과를 분석하여 숲길 조성 정책의 타당성을 검증하고자 했다.",
+          "기사 내용 분석과 가상가치평가법(CVM)을 활용한 결과, 탐방객 1인당 1일 가치는 5,604원이며 연간 총 22억 원의 편익이 발생하는 것으로 나타났다.",
+          "장거리 숲길 조성은 지역 주민과의 소통 및 친환경적 가치를 창출하므로 향후 탐방로 정책 수립 시 경제적 가치 평가 결과를 활용해야 한다."
+        ],
+        "research_purpose": "본 연구는 지리산둘레길 조성이 산촌 지역과 탐방객에게 미치는 사회·문화적 및 환경적 효과를 정량적으로 평가하여 숲길 조성 및 운영 정책의 타당성을 입증하고자 수행되었습니다. 특히 비시장재인 숲길의 공익적 가치를 화폐 가치로 환산하여 정책 결정에 필요한 기초 자료를 제공하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "지리산둘레길은 탐방객에게 지역주민과의 소통, 경제적 나눔, 친환경 여행, 자아성찰의 기회를 제공하는 것으로 나타났다.",
+          "가상가치평가법을 통한 지리산둘레길의 환경 및 사회·문화적 가치는 1인당 1일 기준 5,604원으로 평가되었다.",
+          "연간 이용객 40만 명을 기준으로 환산할 경우, 약 22억 원에 달하는 환경 및 사회·문화적 편익을 창출하는 것으로 분석되었다."
+        ],
+        "practical_applications": [
+          "국립공원 내 장거리 탐방로 및 둘레길 조성·확대 시 타당성 입증을 위한 경제적 가치 평가(CVM) 기법을 현업에 도입한다.",
+          "탐방로 운영 과정에서 지역 주민과의 연계 프로그램을 강화하여 지역경제 활성화 및 사회·문화적 편익을 증대한다.",
+          "탐방객을 대상으로 친환경 여행 및 생태계 보호 인식 제고 프로그램을 공동 운영한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "실제 국내 대표적 장거리 숲길인 지리산둘레길을 대상으로 수행된 연구이며, 전국의 국립공원 탐방로 및 둘레길 관리 정책에 직접적으로 적용할 수 있는 방법론과 결과(경제적 가치)를 제공하므로 직접 관련성이 매우 높다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "관광·경제 정책",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제20조(공원시설의 설치 및 관리)",
+          "자연공원법 제28조(탐방로의 지정 및 관리)"
+        ],
+        "field_checklist": [
+          "둘레길 탐방객의 연간 방문객 수 및 일일 이용객 현황을 주기적으로 집계하고 있는가?",
+          "탐방로 주변 지역사회와의 상생 프로그램(지역 특산물 판매, 숙박 연계 등)이 운영되고 있는가?",
+          "탐방로 이용으로 인한 환경 훼손 상태와 생태계 영향 모니터링이 수행되고 있는가?",
+          "탐방객을 대상으로 친환경 탐방 및 지역 문화 존중을 위한 홍보가 이루어지고 있는가?",
+          "탐방로의 경제적·공익적 가치를 측정하기 위한 설문조사나 만족도 조사가 정기적으로 시행되는가?"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "가상가치평가법(CVM) 적용 시 설문 설계와 응답자 편향에 따라 가치 산정 결과가 달라질 수 있으므로 신중한 적용이 필요하다.",
+          "지역별 생태 환경과 탐방객 특성이 다르므로 지리산둘레길의 단가(5,604원)를 타 공원에 일률적으로 적용하기보다 지역 특성을 고려해야 한다."
+        ],
+        "tags": [
+          "지리산둘레길",
+          "가상가치평가법",
+          "탐방로경제적가치",
+          "사회문화적효과",
+          "탐방객관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 다양한 유형의 탐방로(지형별, 거리별)에 따른 경제적 가치 비교 연구",
+          "숲길 이용이 지역 주민의 소득 증대 및 삶의 질에 미치는 장기적 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "가상가치평가법 숲길",
+          "국립공원 탐방로 경제적 편익"
+        ],
+        "analyzed_at": "2026-11-30T12:59:13Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2941913319",
+      "source": "openalex",
+      "title": "Estimating the Economic Impacts on the Region of Jirisan Trail",
+      "abstract": "본 연구의 목적은 산업연관모델을 이용하여 지리산길의 경제적 파급효과를 분석하는데 있다. 이를 위하여 설문조사를 통해 지리산길 이용에 대한 1인당 지출액을 추정하였다. 그 결과 지리산길 마을지역의 파급효과는 생산파급액 313억원 , 소득파급액 58억원, 부가가치파급액 152억원, 고용파급 659명으로 나타났으며, 지리산길의 연간 총 경제적 파급효과는 생산파급액 674억원, 소득파급액 109억원, 부가가치파급액 302억원, 고용파급 846명으로 나타났다.",
+      "authors": [
+        "조은경",
+        "김재준",
+        "이호승",
+        "강민지",
+        "이혜린",
+        "SangYoel Han"
+      ],
+      "year": 2011,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.34272/forest.2011.15.1.004",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2011.15.1.004",
+      "concepts": [
+        "Economic impact analysis",
+        "Geography",
+        "Economics",
+        "Natural resource economics",
+        "Microeconomics"
+      ],
+      "openalex_url": "https://openalex.org/W2941913319",
+      "ai_analysis": {
+        "title_ko": "지리산길 지역의 경제적 파급효과 추정",
+        "abstract_ko": "본 연구의 목적은 산업연관모델을 활용하여 지리산길 조성이 인근 지역에 미치는 경제적 파급효과를 분석하는 것이다. 이를 위해 탐방객 대상 설문조사를 실시하여 1인당 지출액을 산정하였다. 분석 결과, 지리산길 인접 마을지역에서는 생산파급효과 313억 원, 소득파급효과 58억 원, 부가가치파급효과 152억 원, 고용유발효과 659명으로 나타났다. 또한 지리산길 전체의 연간 총 경제적 파급효과는 생산파급효과 674억 원, 소득파급효과 109억 원, 부가가치파급효과 302억 원, 고용유발효과 846명에 달하는 것으로 분석되었다.",
+        "summary_3lines": [
+          "산업연관모델을 활용하여 지리산길 조성이 지역 경제에 미치는 파급효과를 분석하고자 하였다.",
+          "탐방객 지출액 설문조사를 바탕으로 생산, 소득, 부가가치 및 고용 유발 효과를 정량적으로 산출하였다.",
+          "장거리 탐방로 조성이 지역 경제 활성화에 기여함을 입증하여 향후 탐방로 정책 수립의 기초자료로 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 장거리 도보 탐방로인 지리산길이 인근 지역 경제에 미치는 실질적인 경제적 파급효과를 산업연관모델을 통해 추정하고자 하였다. 탐방객의 실제 지출 비용을 바탕으로 생산, 소득, 부가가치, 고용 측면의 파급효과를 산출하여 탐방로 개설의 타당성과 지역 경제 기여도를 평가하는 것을 목적으로 한다.",
+        "key_findings": [
+          "지리산길 인접 마을지역의 생산파급효과는 313억 원, 고용유발효과는 659명으로 분석됨",
+          "지리산길 전체의 연간 총 생산파급효과는 674억 원, 부가가치파급효과는 302억 원으로 나타남",
+          "지리산길의 연간 총 고용유발효과는 846명으로 지역 고용 창출에 직접적으로 기여함"
+        ],
+        "practical_applications": [
+          "신규 탐방로 조성 및 정비 사업 타당성 평가 시 지역 경제 파급효과 분석 지표로 활용",
+          "탐방객 체류 시간 연계를 위한 지역 특산물 판매장 및 숙박·음식점 연계 프로그램 개발",
+          "탐방로 주변 주민 참여형 소득 창출 사업 발굴을 위한 기초 자료로 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 대표 장거리 탐방로인 지리산을 대상으로 한 연구이며, 전국의 국립공원 탐방로 및 둘레길 정책 수립과 지역 상생 사업에 직접 적용할 수 있기 때문이다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "지역사회·거버넌스",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제22조",
+          "자연공원법 제37조",
+          "국립공원공단법 제7조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 지역 주민의 소득 증대 사업 참여 현황을 확인한다",
+          "탐방객의 1인당 평균 지출 비용 및 소비 성향 변화를 주기적으로 조사한다",
+          "탐방로 방문객이 지역 내 숙박, 음식점, 상인회 이용 비율을 모니터링한다",
+          "장거리 탐방로 개설 전후의 지역 고용 창출 인원을 파악한다",
+          "지자체 및 지역 주민 협의체와의 협력 거버넌스 운영 실태를 점검한다"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "지역 경제 파급효과 추정 시 시기별 탐방객 수 변동과 계절적 요인을 고려해야 한다",
+          "탐방객 소비 지출 데이터 수집 시 표본의 대표성과 설문 응답의 신뢰성을 확보해야 한다"
+        ],
+        "tags": [
+          "지리산길",
+          "경제적 파급효과",
+          "산업연관모델",
+          "탐방객 지출",
+          "지역경제활성화"
+        ],
+        "recommended_followup_research": [
+          "국립공원 주요 둘레길 방문객의 소비 패턴 변화에 대한 시계열 분석",
+          "탐방로 개설이 인근 주민의 삶의 질과 지역 공동체에 미치는 사회문화적 영향 연구"
+        ],
+        "ai_recommended_topics": [
+          "산업연관분석 탐방로 경제효과",
+          "국립공원 탐방로 지역경제 기여도"
+        ],
+        "analyzed_at": "2026-11-30T13:00:11Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -81085,6 +82290,183 @@
           "큰입배스 포식압력 저감"
         ],
         "analyzed_at": "2026-11-29T11:31:41Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2940796852",
+      "source": "openalex",
+      "title": "Research of Visitor's Perception about Ecological Restoration of Salix chaenomeloides of Jusanji Pond in the Juwangsan National Park",
+      "abstract": "본 연구는 주왕산국립공원의 대표적인 경관자원이자 탐방빈도가 가장 높은 주산지의 왕버들 군락지의 생태경관복원사업에 관한 탐방객의 인식조사를 근거로, 현재 심각하게 고사가 진행되고 있는 왕버들 군락지의 효율적인 복원방향에 대하여 탐색하고자 실시하였다. 현지설문조사 결과 주산지 탐방객들의 방문목적은 대부분 왕버들 사진찍기와 경관감상을 위해 탐방하는 것으로 나타났다. 주산지 재탐방 의향은 매우 높게 나타났으나, 왕버들 고사 시 재탐방 의향은 약 60%가 부정적인 것으로 나타났다. 또한, 왕버들 복원 방법으로는 약 54%가 외과수술을 통한 생육개선을 선호하고 있었으나, 약 30%의 탐방객들은 고사되더라도 인위적 조치를 취하지 않고 현재 상태로 두는 것을 원하고 있었다. 따라서 주산지 왕버들 관리목표와 수준을 정하고 문헌고찰과 체계적인 현장조사를 실시하여 과학적이고 합리적인 복원방향 설정이 필요하다. 주왕산 국립공원의 생태경관보전지역으로서의 역할을 충분히 발휘할 수 있도록 보전하여 청송군의 명소로서 유지․관리가 필요할 것으로 판단된다. 또한, 주산지 왕버들 복원사업이 청송군 지역경제 활성화에도 이바지 할 것으로 판단된다.",
+      "authors": [
+        "SangYoel Han",
+        "주성현"
+      ],
+      "year": 2010,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.34272/forest.2010.14.2.003",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2010.14.2.003",
+      "concepts": [
+        "Visitor pattern",
+        "National park",
+        "Geography",
+        "Perception",
+        "Restoration ecology",
+        "Forestry"
+      ],
+      "openalex_url": "https://openalex.org/W2940796852",
+      "ai_analysis": {
+        "title_ko": "주왕산국립공원 주산지 왕버들 군락지 생태경관복원 사업에 대한 탐방객 인식 연구",
+        "abstract_ko": "본 연구는 주왕산국립공원의 대표적인 경관자원이자 탐방 빈도가 가장 높은 주산지의 왕버들 군락지 생태경관복원사업에 대한 탐방객 인식을 조사하여, 현재 심각하게 고사가 진행 중인 왕버들 군락지의 효율적인 복원 방향을 탐색하고자 실시되었습니다. 현지 설문조사 결과, 주산지 탐방객의 대다수는 왕버들 사진 촬영과 경관 감상을 목적으로 방문하고 있었으며, 주산지 재탐방 의향은 매우 높았으나 왕버들이 고사할 경우 재탐방 의향이 약 60%까지 부정적으로 돌아서는 것으로 나타났습니다. 왕버들 복원 방법과 관련해서는 응답자의 약 54%가 외과수술을 통한 생육 개선을 선호한 반면, 약 30%는 고사하더라도 인위적 조치 없이 현재 상태를 유지하기를 원했습니다. 따라서 주산지 왕버들의 명확한 관리 목표와 수준을 설정하고, 문헌 고찰과 체계적인 현장 조사를 바탕으로 과학적이고 합리적인 복원 방향을 수립해야 합니다. 주왕산국립공원이 생태경관보전지역으로서의 역할을 다할 수 있도록 보전하여 청송군의 명소로 유지·관리해야 하며, 이는 지역경제 활성화에도 이바지할 것으로 판단됩니다.",
+        "summary_3lines": [
+          "주왕산국립공원 주산지의 대표 경관자원인 왕버들 고사에 따른 탐방객 인식을 조사하여 효율적인 생태경관복원 방향을 탐색하고자 하였습니다.",
+          "탐방객은 주로 사진 촬영과 경관 감상을 위해 방문하며, 왕버들 고사 시 재탐방 의향이 급감하는 것으로 나타났고 복원 방식에 대해서는 외과수술 선호와 자연 방치 의견이 공존했습니다.",
+          "철저한 현장 조사와 과학적 진단을 바탕으로 명확한 관리 목표를 설정하고, 탐방객의 기대와 생태적 보전 가치를 조화시키는 복원 사업 추진이 필요합니다."
+        ],
+        "research_purpose": "본 연구는 주왕산국립공원 주산지의 핵심 경관자원인 왕버들 군락지가 심각하게 고사함에 따라, 탐방객의 방문 목적과 복원 방식 선호도를 파악하여 과학적이고 합리적인 생태경관복원 방향을 제시하는 것을 목적으로 합니다. 탐방객의 인식 조사를 통해 경관 훼손이 재탐방 의향에 미치는 영향을 분석하고, 향후 공원 관리 및 지역경제에 미치는 파급효과를 고려한 맞춤형 복원 전략을 도출하고자 했습니다.",
+        "key_findings": [
+          "탐방객의 대다수는 주산지 왕버들 사진 촬영과 경관 감상을 목적으로 방문하고 있음",
+          "왕버들이 고사할 경우 탐방객의 60% 이상이 재탐방 의향이 부정적으로 변화함",
+          "복원 방법으로 응답자의 54%는 외과수술을 선호했으나, 30%는 인위적 조치 없는 자연 상태 유지를 선호함"
+        ],
+        "practical_applications": [
+          "왕버들 군락지의 생육 상태에 대한 정밀 진단을 실시하고 수목 외과수술 및 토양 개량 등 과학적 복원 공법 적용",
+          "탐방객의 경관 가치 인식과 자연 상태 유지 요구를 조화시킬 수 있는 단계별·구역별 복원 마스터플랜 수립",
+          "주산지 경관 가치 유지 및 복원 과정을 탐방객에게 안내하는 해설판 설치 및 생태 교육 프로그램 운영"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "본 연구는 국내 대표 국립공원(주왕산)의 명소이자 특정 식생 군락지(왕버들)의 고사 문제를 다루고 있어, 전국 국립공원 내 고유 경관자원 및 노거수 관리 실무에 직접적으로 적용할 수 있습니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조(공원자원의 보전)",
+          "자연공원법 제20조(공원사업의 시행)"
+        ],
+        "field_checklist": [
+          "주산지 내 왕버들 개체별 생육 상태 및 고사 진행률 조사 여부",
+          "수목 외과수술 및 영양 공급 등 생육 환경 개선 조치 필요성 검토 여부",
+          "탐방객 대상 왕버들 복원 필요성 및 선호 방식에 대한 설문·의견 수렴 실시 여부",
+          "복원 공사 시 저수지 주변 수변 생태계 및 경관 저해 요소 최소화 대책 수립 여부",
+          "복원 과정 및 생태적 가치에 대한 탐방 안내판 및 해설 프로그램 마련 여부"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "인위적인 외과수술이나 정비 작업이 주변 수변 생태계 및 수질에 미치는 부정적 영향 검토 필요",
+          "자연 상태 유지를 선호하는 탐방객과 적극적 복원을 요구하는 탐방객 간의 갈등을 완화할 수 있는 소통 전략 필요"
+        ],
+        "tags": [
+          "왕버들",
+          "생태경관복원",
+          "탐방객 인식",
+          "주산지",
+          "수목 관리"
+        ],
+        "recommended_followup_research": [
+          "왕버들 군락지 고사의 환경적 원인(수위 변동, 토양 오염 등)에 대한 이화학적 정밀 조사",
+          "복원 공법 적용 전후의 탐방객 만족도 및 지역경제 파급효과 비교 분석"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 노거수 복원",
+          "수변 식생 군락 보전",
+          "탐방객 경관 인식 조사"
+        ],
+        "analyzed_at": "2026-11-30T13:00:22Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2800073446",
+      "source": "openalex",
+      "title": "The Local Residents’Perception for Impacts of Jirisan Trail",
+      "abstract": "본 연구는 지리산 둘레길 지역주민의 둘레길 관련 수익활동 참여 여부에 따른 관광 영향 인식 차이를 파악하여 향후 수평적 산림휴양활동과 관련된 정책 조성 및 관리방안 수립의 참고 자료 제공을 위하여 수행되었다. 130명의지역주민을 대상으로 지리산 둘레길 개통이 해당 산촌지역에 미치는 영향에 대한 설문을 실시하고 분석한 결과, 총 35개의 인식측정 항목중에서 경제적 영향 4개 항목, 환경적 영향 1개 항목, 그리고 사회·문화적 영향 1개 항목에서 지역주민 집단간 인식차이가 존재하는 것으로 나타났다. 결과적으로는, 경제적 영향에 대해서는 수익활동에 참여하는 지역주민들이 그렇지 않은 지역주민들보다 긍정적인 영향을 더욱 높게 인식하는 반면, 부정적인 환경적 영향과 긍정적인사회·문화적 영향에 대해서는 지역사회의 공통된 인식이 형성된 것으로 판단되었다.",
+      "authors": [
+        "박수진",
+        "조은경",
+        "박찬우",
+        "Minji Kang",
+        "Eu ddeum Lee",
+        "SangYoel Han",
+        "TI Tongil Kim",
+        "김재준"
+      ],
+      "year": 2011,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.34272/forest.2011.15.3.008",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2011.15.3.008",
+      "concepts": [
+        "Perception",
+        "Geography",
+        "Psychology",
+        "Neuroscience"
+      ],
+      "openalex_url": "https://openalex.org/W2800073446",
+      "ai_analysis": {
+        "title_ko": "지리산 둘레길이 미치는 영향에 대한 지역주민의 인식",
+        "abstract_ko": "본 연구는 지리산 둘레길 지역주민의 둘레길 관련 수익활동 참여 여부에 따른 관광 영향 인식 차이를 파악하여 향후 수평적 산림휴양활동과 관련된 정책 조성 및 관리방안 수립의 참고 자료를 제공하기 위해 수행되었다. 130명의 지역주민을 대상으로 지리산 둘레길 개통이 해당 산촌지역에 미치는 영향에 대해 설문조사를 실시한 결과, 총 35개의 인식 측정 항목 중 경제적 영향 4개 항목, 환경적 영향 1개 항목, 사회·문화적 영향 1개 항목에서 지역주민 집단 간 인식 차이가 있는 것으로 나타났다. 경제적 영향에 대해서는 수익활동에 참여하는 주민들이 그렇지 않은 주민들보다 긍정적인 영향을 더욱 높게 인식하는 반면, 부정적인 환경적 영향과 긍정적인 사회·문화적 영향에 대해서는 지역사회의 공통된 인식이 형성된 것으로 나타났다.",
+        "summary_3lines": [
+          "지리산 둘레길 개통에 따른 지역주민의 수익활동 참여 여부가 관광 영향 인식에 미치는 차이를 파악하여 향후 산림휴양 정책 수립의 기초 자료로 활용하고자 하였다.",
+          "130명의 주민 설문 분석 결과, 경제적 영향 4개 항목, 환경적 영향 1개 항목, 사회·문화적 영향 1개 항목에서 집단 간 인식 차이가 확인되었다.",
+          "수익 참여 주민은 경제적 긍정 효과를 높게 평가한 반면, 환경적 부정 영향과 사회·문화적 긍정 영향에 대해서는 주민 간 공감대가 형성되어 있음을 확인했다."
+        ],
+        "research_purpose": "본 연구는 지리산 둘레길 개통이 산촌 지역에 미치는 영향을 파악하고, 지역주민의 수익활동 참여 여부에 따른 관광 영향 인식의 차이를 분석하는 것을 목적으로 한다. 이를 통해 향후 수평적 산림휴양 활동과 관련된 정책을 수립하고 실효성 있는 관리 방안을 마련하는 데 필요한 기초 자료를 제공하고자 한다.",
+        "key_findings": [
+          "총 35개의 인식 측정 항목 중 경제적 영향 4개, 환경적 영향 1개, 사회·문화적 영향 1개 항목에서 주민 집단 간 인식 차이가 존재함",
+          "수익활동에 참여하는 지역주민은 참여하지 않는 주민에 비해 경제적 영향에 대한 긍정적 인식이 유의하게 높음",
+          "부정적인 환경적 영향과 긍정적인 사회·문화적 영향에 대해서는 수익 참여 여부와 관계없이 지역사회 전체에 공통된 인식이 형성되어 있음"
+        ],
+        "practical_applications": [
+          "탐방로 조성 및 운영 시 지역주민의 실질적인 소득 창출 기회를 확대할 수 있는 연계 프로그램을 적극 발굴해야 함",
+          "주민 참여형 소득 사업에서 소외되는 계층이 없도록 경제적 혜택의 형평성을 제고하는 관리 방안을 마련해야 함",
+          "환경적 부정 영향에 대해서는 주민 공감대가 형성되어 있는 만큼, 지역사회와 협력하여 탐방로 환경 정화 및 보호 활동을 공동으로 추진해야 함"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "연구 대상지가 지리산 둘레길이며, 국내 국립공원 및 장거리 탐방로 주변 지역주민과의 상생 협력 및 갈등 관리 현장에 직접 적용할 수 있는 내용을 다루고 있음.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "지역사회·거버넌스",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제37조",
+          "국립공원공단법 제7조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 지역주민의 소득 창출 프로그램 참여 현황을 주기적으로 조사하고 있는가",
+          "경제적 수혜 집단과 비수혜 집단 간의 갈등 요소가 존재하는지 모니터링하고 있는가",
+          "탐방로 개통으로 인한 환경 훼손 및 쓰레기 증가 등에 대해 주민들과 공동 대책을 수립했는가",
+          "주민들이 체감하는 사회·문화적 긍정 효과(마을 공동체 활성화 등)를 유지하기 위한 지원책이 있는가",
+          "주민 간 인식 격차를 해소하기 위한 소통 채널과 설명회를 정례적으로 운영하고 있는가"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "주민 소득 사업 편중으로 인한 미참여 주민의 박탈감이나 갈등 발생 가능성에 유의해야 함",
+          "조사 대상 표본 수가 130명으로 지역 전체의 의견을 일반화하기에는 제한이 있으므로 현장 적용 시 추가 의견 수렴이 필요함"
+        ],
+        "tags": [
+          "지리산둘레길",
+          "지역주민인식",
+          "수익활동",
+          "산림휴양",
+          "관광영향"
+        ],
+        "recommended_followup_research": [
+          "장기적인 탐방로 운영에 따른 지역주민의 경제적·사회적 영향 인식 변화 추이 분석",
+          "주민 참여형 소득 사업이 실제 지역 경제 활성화에 미치는 정량적 효과 평가"
+        ],
+        "ai_recommended_topics": [
+          "탐방로 지역주민 갈등관리",
+          "주민참여형 생태관광",
+          "장거리 트레일 경제적 파급효과"
+        ],
+        "analyzed_at": "2026-11-30T13:00:02Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -319619,6 +321001,92 @@
       }
     },
     {
+      "id": "W2998623911",
+      "source": "openalex",
+      "title": "Bioacoustics and Habitat Environment Analysis of Cicadas in Taebaeksan National Park",
+      "abstract": "This study aimed to analyze the bioacoustics and habitat environment of the cicadas inhabiting Taebaeksan National Park, an sub-alpine region in Korea. The mating calls of the cicadas were recorded for approximately 3 months, between July and September of 2018. The recording devices were installed in Daedeoksan valley and Baekcheon valley, inside Taebaeksan National Park, and the sounds were recorded 24 hours a day. In order to obtain the habitat distribution data of the cicadas, the sounds were recorded from 111 spots located in the Taebaeksan National Park trail in August 2018. The daily weather data was obtained from the Taebaek city weather center. The results of the study demonstrated that 5 species of cicadas inhabit Taebaeksan National Park, namely, Leptosemia takanonis , Lyristes intermedius , Kosemia yezoensis , Hyalessa fuscata , and Meimuna opalifera . The time of appearance for L. takanonis was early July to mid-July, and that for L. intermedius , K. yezoensis , H. fuscata , and M. opalifera was mid-July to early September. Analysis of the circadian rhythm revealed that L. intermedius , K. yezoensis , and H. fuscata started producing mating calls between 6:00 and 7:00, which ended at around 19:00 for all the three species. The peak time for producing mating calls was 11:00 for L. intermedius , 12:00 for H. fuscata , and around 13:00 to 14:00 for K. yezoensis . The environmental factors influencing the mating calls of the cicadas inhabiting Taebaeksan National Park were analyzed by logistic regression. The results showed that the probability of producing mating calls increased by 1.192 and 1.279 times in L. intermedius and K. yezoensis , respectively, when the average temperature increased by one degree. When the duration of sunlight increased by one hour, the probability of producing mating calls increased by 4.366 and 2.624 times in L. intermedius and H. fuscata , respectively. Analysis of the interspecific effects revealed that when H. fuscata produced a single mating call, the probability of producing mating calls increased by 14.620 and 2.784 times in L. intermedius and K. yezoensis , respectively. When K. yezoensis and L. intermedius produced mating calls, the probability of producing mating calls in H. fuscata increased by 11.301 and 2.474 times, respectively. L. intermedius and K. yezoensis did not have any effects on each other with respect to the production of mating calls. Analysis of the habitat environment of each species revealed that their habitats were located at altitudes of 1,046 m (780~1,315 m) for L. intermedius , 1,072 m (762~1,361 m) for K. yezoensis , and 976 m (686~1,245 m) for H. fuscata . Unlike H. fuscata , which was found at a low altitude, K. yezoensis and L. intermedius were not found at altitudes lower than 700 m. Analysis of the average aspect of the habitats of each of the cicada species revealed that L. intermedius was found at 166° (125~207°), K. yezoensis was found at 100° (72~128°), and H. fuscata was found at 173° (118~228°). Examination of the distribution of each of the cicada species revealed that they were predominantly distributed in the ridges and slopes located in the southeastern region of Munsubong in Taebaeksan. In summary, L. intermedius and K. yezoensis was found to inhabit higher altitudes in Taebacksan National Park than H. fuscata , which was found throughout the Korean peninsula. Additionally, the main aspect of the cicada habitat was found to be the southeastern region (100~173°), which has good access to daylight.",
+      "authors": [
+        "Yoon-Jae Kim",
+        "Tae-Jun Jung",
+        "Kyong–Seok Ki"
+      ],
+      "year": 2019,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.13047/kjee.2019.33.6.664",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Habitat",
+        "Bioacoustics",
+        "Geography",
+        "Ecology",
+        "Biology"
+      ],
+      "openalex_url": "https://openalex.org/W2998623911",
+      "ai_analysis": {
+        "title_ko": "태백산국립공원 매미류의 생태음향학적 특성 및 서식 환경 분석",
+        "abstract_ko": "본 연구는 국내 아고산 지역인 태백산국립공원에 서식하는 매미류의 생태음향 및 서식 환경을 분석하기 위해 수행되었다. 2018년 7월부터 9월까지 약 3개월 동안 대덕산 계곡과 백천 계곡에 녹음기를 설치하여 매미의 구애 소리를 24시간 동안 녹음하였고, 2018년 8월에는 탐방로 주변 111개 지점에서 소리를 수집하여 서식 분포를 파악하였다. 일일 기상 데이터는 태백시 기상센터 자료를 활용하였다. 연구 결과, 태백산국립공원에는 참매미, 털매미, 유지매미, 쓰르라미, 소요산매미 등 총 5종의 매미가 서식하는 것으로 확인되었다. 종별 출현 시기를 보면 털매미는 7월 초부터 중순까지 나타났고, 나머지 4종은 7월 중순부터 9월 초까지 출현하였다. 일주기 리듬 분석 결과, 유지매미, 쓰르라미, 소요산매미는 오전 6시~7시 사이에 울음소리를 시작하여 오후 7시경에 종료하였다. 최대 울음 시각은 유지매미가 오전 11시, 소요산매미가 낮 12시, 쓰르라미가 오후 1시~2시였다. 로지스틱 회귀분석을 통해 환경 요인을 분석한 결과, 평균 기온이 1도 상승할 때 유지매미와 쓰르라미의 울음 확률은 각각 1.192배, 1.279배 증가하였다. 일조 시간이 1시간 증가하면 유지매미와 소요산매미의 울음 확률이 각각 4.366배, 2.624배 높아졌다. 종간 상호작용 분석에서는 소요산매미가 울음을 울 때 유지매미와 쓰르라미의 울음 확률이 각각 14.620배, 2.784배 증가하는 것으로 나타났고, 쓰르라미와 유지매미가 울 때 소요산매미의 울음 확률도 크게 증가하였다. 서식지 고도 분석에서는 쓰르라미 평균 976m, 유지매미 평균 1,046m, 소요산매미 평균 1,072m로 나타났으며, 털매미를 제외한 종들은 700m 이하 저지대에서는 관찰되지 않았다.",
+        "summary_3lines": [
+          "태백산국립공원 아고산대에 서식하는 매미 5종의 출현 시기, 일주기 리듬 및 환경 요인과의 관계를 파악하고자 했다.",
+          "24시간 녹음 및 탐방로 음향 조사를 통해 기온, 일조 시간, 종간 상호작용이 매미의 울음 활동에 미치는 영향을 분석했다.",
+          "기후변화에 따른 아고산대 곤충 모니터링 체계 구축 및 탐방객 소음 관리의 기초 자료로 활용할 수 있다."
+        ],
+        "research_purpose": "본 연구는 태백산국립공원 아고산 지역에 서식하는 매미류의 종별 출현 시기, 일주기 울음 리듬, 그리고 기온·일조 시간 등 환경 요인과 종간 상호작용이 울음 활동에 미치는 영향을 분석하여 생태계 모니터링의 기초 자료를 제공하는 것을 목적으로 한다.",
+        "key_findings": [
+          "태백산국립공원 내 참매미, 털매미, 유지매미, 쓰르라미, 소요산매미 등 총 5종의 매미 서식이 확인됨",
+          "평균 기온과 일조 시간이 증가할수록 유지매미, 쓰르라미, 소요산매미 등의 구애 울음 확률이 유의하게 증가함",
+          "유지매미, 쓰르라미, 소요산매미는 주로 해발 970m~1,070m 고지대에 주로 서식하며 700m 이하 저지대에서는 관찰되지 않음"
+        ],
+        "practical_applications": [
+          "아고산대 생태계 모니터링 시 수동 조사 외에 음향 센서(수음기)를 활용한 자동 녹음 방식을 도입하여 조사 효율성 제고",
+          "기온과 일조 시간에 따른 매미 울음 패턴 변화를 활용해 기후변화 지표종 모니터링 기법에 적용",
+          "탐방로 주변 소음 관리 및 야간 탐방 제한 구역 설정 시 곤충의 생태음향 리듬을 고려한 가이드라인 마련"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "국내 국립공원의 아고산대 생태계 모니터링 및 기후변화 영향 평가에 직접 적용할 수 있는 구체적인 종별 서식 고도 및 음향 데이터(소음 관리 연계 가능)를 제공하므로 현장 적용성이 높음.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제2조"
+        ],
+        "field_checklist": [
+          "탐방로 주변 매미류 서식 고도(700m 이상 아고산대 구간) 확인",
+          "자동 음향 녹음 장비(수음기) 설치 위치 및 전원 상태 점검",
+          "조사 구역 내 기온 및 일조 시간 등 기상 환경 데이터 수집 체계 구축",
+          "종별 울음 시작 시각(오전 6~7시)과 종료 시각(오후 7시)을 고려한 현장 모니터링 시간대 설정",
+          "탐방로 소음이 곤충의 울음 활동 및 종간 상호작용에 미치는 영향 여부 확인"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "음향 녹음 장비 장기 설치 시 도난, 파손 및 기상 악화(폭우, 낙뢰)에 대한 대책 필요",
+          "현장 녹음 분석 시 주변 탐방객의 말소리나 인공 소음과의 음원 분리 작업 필요"
+        ],
+        "tags": [
+          "매미",
+          "생태음향학",
+          "아고산대",
+          "태백산국립공원",
+          "기후변화지표종"
+        ],
+        "recommended_followup_research": [
+          "기온 상승에 따른 아고산대 매미류의 서식 고도 변화 장기 추적 연구",
+          "탐방객 밀집에 따른 인공 소음이 매미의 울음 패턴 및 번식 성공률에 미치는 영향 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 음향 생태계 모니터링",
+          "아고산대 곤충 기후변화 지표"
+        ],
+        "analyzed_at": "2026-11-30T12:57:30Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2011159906",
       "source": "openalex",
       "title": "Pretectonic and posttectonic emplacements of the granitoids in the south central Okchon belt, South Korea: Implications for the timing of strike‐slip shearing and thrusting",
@@ -387106,6 +388574,92 @@
       }
     },
     {
+      "id": "W2317048416",
+      "source": "openalex",
+      "title": "Depositional age and petrological characteristics of the Jangsan Formation in the Taebaeksan Basin, Korea-revisited",
+      "abstract": "This article reviews the depositional age of the Jangsan Formation and elucidates its petrological characteristics, with several lines of geological evidence in the literature. The Jangsan Formation mainly consists of quartzite and is biostratigraphically barren. It has been considered as the lowest stratigraphic unit of the Korean lower Paleozoic, with an early Cambrian age based on the conformable stratigraphic relationship with the overlying late early to middle Cambrian Myobong Formation. On the basis of (1) the unconformable stratigraphic contact between the Jangsan and Myobong formations, (2) the presence of gravels of the unconformably underlying Yuli Group metasediments, which underwent metamorphism between 800 and 900 Ma, in the basal conglomerates of the Jangsan Formation, and (3) a K-Ar age of 562 Ma of sericite obtained from the mylonite zone developed along the boundary between Precambrian basement and the Jangsan Formation, we interpret that the depositional age of the Jangsan Formation can be constrained between 800 and 562 Ma (Neoproterozoic). Although Jangsan sandstones are commonly regarded as quartzite, they do not show quartz-arenite composition but rich in matrix. We infer the original sandstone composition as subarkosic to sublitharenitic.",
+      "authors": [
+        "Yong Il Lee",
+        "Taejin Choi",
+        "Hyoun Soo Lim"
+      ],
+      "year": 2016,
+      "journal": "Journal of the geological society of Korea",
+      "cited_by_count": 17,
+      "doi": "https://doi.org/10.14770/jgsk.2016.52.1.67",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Geology",
+        "Sedimentary depositional environment",
+        "Geochemistry",
+        "Structural basin",
+        "Paleontology"
+      ],
+      "openalex_url": "https://openalex.org/W2317048416",
+      "ai_analysis": {
+        "title_ko": "태백산분지 장산층의 퇴적 연대 및 암석학적 특성 재검토",
+        "abstract_ko": "이 논문은 문헌에 나타난 여러 지질학적 증거를 바탕으로 장산층의 퇴적 연대를 재검토하고 그 암석학적 특성을 규명하고자 했습니다. 장산층은 주로 규암으로 구성되어 있으며 화석이 발견되지 않는 지층입니다. 상위에 있는 후기 하부 내지 중기 캄브리아기 묘봉층과 정합적인 층서적 관계로 인해, 그동안 한국 하부 고생대의 최하부 지층으로서 전기 캄브리아기로 여겨져 왔습니다. 그러나 (1) 장산층과 묘봉층 사이의 부정합적 층서 관계, (2) 장산층 기저 역암 내에서 800~900 Ma 사이에 변성작용을 겪은 부정합 하위의 율리그룹 변성퇴적암 역의 존재, (3) 선캄브리아기 기저와 장산층 사이의 경계를 따라 발달한 전단대에서 얻은 견운모의 K-Ar 연대인 562 Ma를 바탕으로, 본 연구는 장산층의 퇴적 연대가 800~562 Ma(신원생대) 사이로 한정될 수 있다고 해석합니다. 장산층 사암은 일반적으로 규암으로 간주되나, 석영-아레나이트 조성을 보이지 않고 기질이 풍부합니다. 우리는 원래 사암 조성을 준장석질 내지 준암석질 사암으로 추정합니다.",
+        "summary_3lines": [
+          "문헌의 지질학적 증거를 바탕으로 태백산분지 장산층의 퇴적 연대와 암석학적 특성을 재검토했습니다.",
+          "장산층과 묘봉층의 부정합 관계 및 기저 역암 분석을 통해 장산층의 퇴적 연대를 신원생대인 800~562 Ma로 새롭게 한정했습니다.",
+          "장산층의 정확한 지질학적 연대와 암석 특성 규명은 국립공원 내 지질 유산의 학술적 가치 평가와 보전 계획 수립에 기여합니다."
+        ],
+        "research_purpose": "본 연구는 기존에 전기 캄브리아기로 알려졌던 태백산분지 장산층의 층서학적 위치와 퇴적 연대를 최신 지질학적 증거를 바탕으로 재평가하고, 장산층 사암의 암석학적 조성을 정확히 밝히는 것을 목적으로 합니다. 이를 통해 한반도 지사 해석의 기초 자료를 제공하고자 합니다.",
+        "key_findings": [
+          "장산층과 상위 묘봉층 사이의 관계는 정합이 아니라 부정합임을 확인했습니다.",
+          "장산층 기저 역암에서 800~562 Ma 연대 범위를 지시하는 지질학적 증거를 확보하여 신원생대 퇴적층으로 재해석했습니다.",
+          "장산층 사암은 순수한 석영-아레나이트가 아니라 기질이 풍부한 준장석질 내지 준암석질 사암으로 확인되었습니다."
+        ],
+        "practical_applications": [
+          "국립공원 내 지질 명소 및 지형 자원의 학술적 설명 자료 작성 시 최신 연구 성과를 반영합니다.",
+          "공원 내 지질학적 가치가 높은 층서 경계 지역의 보전 및 관리 지침을 정비합니다.",
+          "탐방객 대상 지질 해설 프로그램 운영 시 정확한 지질 연대 정보를 제공합니다."
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "태백산국립공원 등 주요 지질공원 및 국립공원의 기반암과 지층 연대 해석에 직접적인 학술적 기초 자료를 제공하나, 현장 실무에서 즉시 적용하는 조치보다는 자원 조사 및 해설 분야에 간접적으로 연관됩니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "생태계 모니터링·조사"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "문화재보호법 제2조"
+        ],
+        "field_checklist": [
+          "공원 내 장산층 분포 지역의 노두 상태 및 침식 여부 확인",
+          "지질 명소 주변 탐방로의 암석 풍화 및 낙석 위험성 모니터링",
+          "지질 해설판 내용 중 지층 연대 및 암석 종류에 대한 오류 여부 점검",
+          "지질 자원 조사를 위한 시료 채취 시 허가 사항 준수 여부 확인",
+          "주요 지층 경계부의 인위적 훼손 여부 정기 순찰"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "학술적 연구 결과이므로 현장 시설물 설치나 공원 구역 변경에 직접 적용하기에는 신중해야 합니다.",
+          "법정보호지역 내에서 지질 시료를 무단으로 채취하지 않도록 주의해야 합니다."
+        ],
+        "tags": [
+          "장산층",
+          "태백산분지",
+          "퇴적연대",
+          "규암",
+          "지질유산"
+        ],
+        "recommended_followup_research": [
+          "태백산권 주요 지층의 절대 연령 측정 추가 연구",
+          "장산층 사암의 기원지 및 고환경 분석 연구"
+        ],
+        "ai_recommended_topics": [
+          "태백산분지 층서",
+          "신원생대 퇴적암",
+          "한국 고생대 지질"
+        ],
+        "analyzed_at": "2026-11-30T12:58:12Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W4213275256",
       "source": "openalex",
       "title": "Research, monitoring, and reflection as a guide to the management of complex ecosystems: The case of fire in the Kruger National Park, South Africa",
@@ -415909,6 +417463,94 @@
           "mammal intactness index"
         ],
         "analyzed_at": "2026-10-19T08:51:59Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W3179707417",
+      "source": "openalex",
+      "title": "New Occurrence of Haengmae Formation in Taebaeksan Basin",
+      "abstract": "Pebble-bearing clastic carbonate rock which has been found in and around the Jeongseon and Okgye through the field survey was studied in petrological and mineralogical characteristics. We define the clastic carbonate rocks as 'Dolomite-pebble bearing fine sandsized dolostone, or grainstone', which are characterized by the existence of dolomite single grains and Mg-phengite, and by the subsequent formation of secondary calcite cements. These attributes correspond well with those of the typical Haengmae Formation from Haengmae-dong, Mitan-myeon, Jeongseon-gun, thus the carbonate rocks in the Jeongseon and Okgye areas must belong to the Haengmae Formation. The result suggests that the Haengmae Formation is an independent unit among the Paleozoic lithostratigraphic units in Taebaek basin and lies in the upper part of Jeongseon and Sukbyungsan Formations under the Hongjeom Formation of Pyeongan Supergroup.",
+      "authors": [
+        "Yungoo Song",
+        "Chaewon Park",
+        "Namsoo Kim",
+        "Sung‐Ja Choi",
+        "Ueechan Chwae",
+        "Sanghoon Kwon",
+        "Yirang Jang"
+      ],
+      "year": 2021,
+      "journal": "Economic and Environmental Geology",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.9719/eeg.2021.54.3.365",
+      "is_oa": true,
+      "oa_url": "https://www.kseeg.org/journal/download_pdf.php?doi=10.9719/EEG.2021.54.3.365",
+      "concepts": [
+        "Geology",
+        "Geography"
+      ],
+      "openalex_url": "https://openalex.org/W3179707417",
+      "ai_analysis": {
+        "title_ko": "태백산분지 행매층의 새로운 출현",
+        "abstract_ko": "현장 조사를 통해 정선 및 옥계 지역에서 발견된 역을 포함하는 쇄설성 탄산염암의 암석학 및 광물학적 특성을 연구하였다. 우리는 이 쇄설성 탄산염암을 '돌로마이트 역을 포함하는 세립 사질 돌로마이트 또는 그레인스톤'으로 정의하였으며, 이는 단일 돌로마이트 알갱이와 Mg-펜자이트의 존재, 그리고 이차 방해통 시멘트의 후속 형성에 의해 특징지어진다. 이러한 특성들은 정선군 미탄면 행매동의 전형적인 행매층과 잘 일치하므로, 정선 및 옥계 지역의 탄산염암은 행매층에 속해야 한다. 이 결과는 행매층이 태백산분지의 고생대 암석층서 단위 중 독립된 단위이며, 평안누층군의 홍제동층 아래에 있는 정선층 및 석병산층의 상부에 위치함을 시사한다.",
+        "summary_3lines": [
+          "태백산분지 정선 및 옥계 지역 탄산염암의 암석학 및 광물학적 특성을 분석하여 행매층의 새로운 분포를 확인하고자 연구를 수행함.",
+          "현장 조사와 실내 분석을 통해 해당 지역의 암석이 전형적인 행매층과 일치함을 밝혀내고 층서적 위치를 재정립함.",
+          "국립공원 내 지질 유산의 정확한 분포 파악과 학술적 가치 규명을 위한 지층 조사 기법으로 활용 가능함."
+        ],
+        "research_purpose": "본 연구는 정선 및 옥계 지역에서 발견된 탄산염암의 암석·광물학적 특성을 분석하여 기존 행매층과의 동일성을 확인하고, 태백산분지 내 고생대 지층의 층서적 위치를 명확히 밝히는 것을 목적으로 한다.",
+        "key_findings": [
+          "연구 지역의 탄산염암은 돌로마이트 역을 포함하는 세립 사질 돌로마이트(그레인스톤) 특성을 보임.",
+          "단일 돌로마이트 알갱이, Mg-펜자이트 존재, 이차 방해석 시멘트 형성 등 정선군 행매동의 행매층과 동일한 암석학적 특징 확인.",
+          "행매층이 태백산분지 고생대 지층 내에서 정선층 및 석병산층 상부, 홍제동층 하부에 위치하는 독립된 층서 단위임을 규명함."
+        ],
+        "practical_applications": [
+          "국립공원 내 지질 명소 및 문화재 구역의 기반암 정밀 지질도 작성 시 암상 분석 기법 적용",
+          "지질 탐방로 운영 시 지층의 생성 과정과 학술적 의미를 설명하는 해설 자료 제작",
+          "공원 내 신규 지질 유산 발굴 및 보존 가치 평가를 위한 기초 자료로 활용"
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "태백산국립공원을 포함한 백두대간 일대의 지질학적 특성과 직접 관련이 있으나, 본문 연구 대상지가 국립공원 경계 외곽(정선, 옥계)을 포함하여 직접적인 공원 관리 현장 적용성은 다소 제한적임.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "문화재보호법 제2조"
+        ],
+        "field_checklist": [
+          "조사 지역 내 탄산염암 및 쇄설성 퇴적암의 야외 노두 분포 확인",
+          "돌로마이트 역 및 세립 사질 돌로마이트 특성 육안 및 확대경 관찰",
+          "주변 지층(홍제동층, 정선층 등)과의 경계부 및 층서적 관계 확인",
+          "시료 채취 위치의 GPS 좌표 및 지형적 특성 기록",
+          "풍화 및 침식에 따른 지질 노두의 훼손 여부 점검"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "지질학적 전문 지식이 요구되므로 현장 실무자 단독 조사보다는 전문가 자문 필요",
+          "문화재보호구역이나 자연공원 내 암석 채취 시 관련 법령에 따른 허가 절차 준수"
+        ],
+        "tags": [
+          "행매층",
+          "태백산분지",
+          "탄산염암",
+          "지층서",
+          "지질유산"
+        ],
+        "recommended_followup_research": [
+          "태백산국립공원 경내 행매층 분포 지역에 대한 정밀 지질 조사",
+          "고생대 퇴적환경 변화에 따른 지질 명소 보존 및 활용 방안 연구"
+        ],
+        "ai_recommended_topics": [
+          "태백산분지 고생대 지층",
+          "행매층 암석학적 특성",
+          "국립공원 지질유산 발굴"
+        ],
+        "analyzed_at": "2026-11-30T12:57:19Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -516473,6 +518115,33 @@
       "ai_analysis": null
     },
     {
+      "id": "W7125634585",
+      "source": "openalex",
+      "title": "Flow Lineations and Emplacement Processes of the Juwangsan Tuff, Eastern Cheongsong, Korea",
+      "abstract": "주왕산응회암은 청송 동부의 규질 화산지역에서 큰 용적의 화쇄류암으로 구성되는 하나의 단순 냉각단위이다. 이 화쇄류암은 풍부한 부석편 혹은 피아메를 함유하는 파리질 응회암에 속하고 피아메 혹은 부석편과 샤아드가 대부분 완배열상 석리를 보이는 고용결도를 나타낸다. 부석편 혹은 피아메와 샤아드는 대부분 심하게 편평화되고 치밀 용결되어 있지만 평행 배열되고 신장되어 있다. 이들은 배열과/혹은 신장에 의한 유상선구조, 와상배열 등을 보여주고 평균최대 암편과 부석편들은 측방으로 입도변화를 나타낸다. 주왕산응회암에서 유상선구조에 의한 유향 패턴, 암편과 부석의 와상배열, 평균최대 암편과 부석의 등입경도 등에 따르면, 이 응회암을 집적시킨 화쇄류는 남동동 외곽부에서 공급되었다. 피아메는 흐름의 마지막 단계에 화쇄류의 전단력에 의해 배열되고 신장된 것이며 이들에 의한 유상선구조는 화쇄류의 정치과정 동안에 일차성 흐름에 의해 형성된 것으로 판단된다.",
+      "authors": [
+        "Sang-Koo Hwang",
+        "Byung-Joo Lee",
+        "A.J. Reedman"
+      ],
+      "year": 2007,
+      "journal": "Journal of the geological society of Korea",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.14770/jgsk.2007.43.4.463",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Lineation",
+        "Geology",
+        "Flow (mathematics)",
+        "Seismology",
+        "Geomorphology",
+        "Geochemistry"
+      ],
+      "openalex_url": "https://openalex.org/W7125634585",
+      "ai_analysis": null
+    },
+    {
       "id": "W4248812053",
       "source": "openalex",
       "title": "Supplemental Material: U-Pb detrital zircon ages of Cambrian–Ordovician sandstones from the Taebaeksan Basin, Korea: Provenance variability in platform shelf sequences and paleogeographic implications",
@@ -516577,6 +518246,28 @@
         "Physical geography"
       ],
       "openalex_url": "https://openalex.org/W2415741337",
+      "ai_analysis": null
+    },
+    {
+      "id": "W2333625469",
+      "source": "openalex",
+      "title": "Cheonghak-dong in Jirisan as a Korean Utopia",
+      "abstract": "Cheonghak-dong in Jirisan has been known as a prototype and model of a utopia that Koreans have yearned for. This paper aims to facilitate the understanding about a utopia by examining the Cheonghak-dong folk tale, its background, and its changes. In Goryeo utopian folk tales, Cheonghak-dong was located in Jirisan and was described as a utopia where hermits who abandoned secular world resided. When military officers took power in Goryeo, intelligent scholars believed that a utopia had existed in Cheonghak-dong in Jirisan. During the politically tumultuous period, historical collective memory on hermit in Jiri Mountain induced Cheonghak-dong folk tales. Since the mid-Joseon, folk tales began to describe that Taoist hermits strolled in Cheonghak-dong and Taoist disciples practiced martial arts in the place. Image of imaginary bird, Cheonghak(Blue Crane) combined with Taoist hermit folk tales made Cheonghak-dong known as Taoist hermit’s world. According the prophecies recorded in late Joseon, Cheonghak-dong was a propitious site under the theory of geomancy. It could protect people from three major disaster; diseases, famine and war. In addition, Cheonghak-dong was an ideal residential area where several different families would prosper and produce talented descendants. Even today it is not uncommon that people are questing for the route to Cheonghak-dong by exploring the prophecies and maps. This movement reflects an effort to continue to search a utopia under geomancy recorded in prophecies since late Joseon.",
+      "authors": [
+        "김아네스"
+      ],
+      "year": 2009,
+      "journal": "Journal of North-east Asian Cultures",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.17949/jneac.1.20.200909.010",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.17949/jneac.1.20.200909.010",
+      "concepts": [
+        "Utopia",
+        "History",
+        "Art history"
+      ],
+      "openalex_url": "https://openalex.org/W2333625469",
       "ai_analysis": null
     },
     {
@@ -517508,6 +519199,35 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
+      "ai_analysis": null
+    },
+    {
+      "id": "W2940800107",
+      "source": "openalex",
+      "title": "An Analysis of Jirisan Trail Visitor's Spending-expenses",
+      "abstract": "본 연구는 지리산길에서의 지출과 관련된 이용객조사를 통해 이용객의 지출을 유형별로 분석․설명하였다. 분석결과 일인당 평균 지출액을 살펴보면, 총지출액(50,618원) 중 자가용 교통비(14,099원)와 숙박비(11,027원), 식비(10,877원) 순으로 높은 비중을 차지하였다. 이러한 결과는 지리산길이 지역경제에 미치는 파급효과 분석의 기초자료로 이용될 것이며, 산촌지역주민의 경제 활성화를 위한 방안을 마련할 수 있다.",
+      "authors": [
+        "조은경",
+        "SangYoel Han",
+        "Minji Kang",
+        "김재준",
+        "이혜린"
+      ],
+      "year": 2010,
+      "journal": "The Journal of Korean institute of Forest Recreation",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.34272/forest.2010.14.3.010",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34272/forest.2010.14.3.010",
+      "concepts": [
+        "Visitor pattern",
+        "Business",
+        "Advertising",
+        "Economics",
+        "Computer science",
+        "Programming language"
+      ],
+      "openalex_url": "https://openalex.org/W2940800107",
       "ai_analysis": null
     }
   ]

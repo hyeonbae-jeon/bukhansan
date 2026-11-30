@@ -83,9 +83,9 @@
     "Songnisan": 5,
     "Odaesan": 5,
     "Woraksan": 5,
-    "Juwangsan": 4,
-    "Jirisan": 4,
-    "Taebaeksan": 4,
+    "Juwangsan": 5,
+    "Jirisan": 5,
+    "Taebaeksan": 5,
     "Palgongsan": 4,
     "Hallyeohaesang": 4,
     "Hallasan": 4,
@@ -119,7 +119,7 @@
     "national park wetland management": 5,
     "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 5,
-    "Dadohaehaesang": 1
+    "Dadohaehaesang": 2
   },
-  "updated_at": "2026-11-29T11:30:54.245252"
+  "updated_at": "2026-11-30T12:57:13.259761"
 }
