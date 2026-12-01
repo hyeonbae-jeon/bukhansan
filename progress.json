@@ -64,8 +64,8 @@
     "national park zoning planning": "2026-10-14"
   },
   "fail_counts": {
-    "national park trail management": 5,
-    "national park visitor management": 5,
+    "national park trail management": 6,
+    "national park visitor management": 6,
     "national park ecosystem monitoring": 5,
     "national park carrying capacity": 5,
     "national park accessibility disability": 5,
@@ -86,9 +86,9 @@
     "Juwangsan": 5,
     "Jirisan": 5,
     "Taebaeksan": 5,
-    "Palgongsan": 4,
-    "Hallyeohaesang": 4,
-    "Hallasan": 4,
+    "Palgongsan": 5,
+    "Hallyeohaesang": 5,
+    "Hallasan": 5,
     "national park biodiversity conservation": 5,
     "national park trail erosion": 5,
     "national park wildlife management": 5,
@@ -119,7 +119,7 @@
     "national park wetland management": 5,
     "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 5,
-    "Dadohaehaesang": 2
+    "Dadohaehaesang": 3
   },
-  "updated_at": "2026-11-30T12:57:13.259761"
+  "updated_at": "2026-12-01T20:25:49.825698"
 }
