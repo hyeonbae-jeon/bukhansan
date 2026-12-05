@@ -96,11 +96,11 @@
     "national park management effectiveness": 6,
     "national park invasive species management": 6,
     "national park fire management": 6,
-    "national park recreation ecology": 5,
-    "national park governance": 5,
-    "national park restoration ecology": 5,
-    "national park human wildlife conflict": 5,
-    "national park visitor experience": 5,
+    "national park recreation ecology": 6,
+    "national park governance": 6,
+    "national park restoration ecology": 6,
+    "national park human wildlife conflict": 6,
+    "national park visitor experience": 6,
     "national park ranger management": 5,
     "national park tourism impact": 5,
     "national park boundary encroachment": 5,
@@ -120,7 +120,7 @@
     "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 5,
     "Dadohaehaesang": 5,
-    "Chiaksan": 1
+    "Chiaksan": 2
   },
-  "updated_at": "2026-12-04T03:59:12.097074"
+  "updated_at": "2026-12-05T11:35:46.744733"
 }

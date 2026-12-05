@@ -1,15 +1,15 @@
 {
   "meta": {
-    "total": 5913,
-    "analyzed": 5863,
+    "total": 5914,
+    "analyzed": 5865,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3666,
+    "high_applicability_count": 3668,
     "score_distribution": {
       "1": 91,
       "2": 401,
       "3": 1704,
-      "4": 2382,
+      "4": 2384,
       "5": 1284
     },
     "year_distribution": {
@@ -68,7 +68,7 @@
       "2011": 194,
       "2012": 210,
       "2013": 255,
-      "2014": 254,
+      "2014": 255,
       "2015": 233,
       "2016": 258,
       "2017": 237,
@@ -82,7 +82,7 @@
       "2025": 350,
       "2026": 355
     },
-    "updated_at": "2026-12-04T04:00:40.787148"
+    "updated_at": "2026-12-05T11:36:21.876692"
   },
   "tag_index": {
     "국립공원관리": 316,
@@ -92,14 +92,14 @@
     "기후변화": 196,
     "지역사회참여": 166,
     "생태계모니터링": 160,
-    "국립공원": 157,
+    "국립공원": 158,
     "거버넌스": 154,
     "보호지역관리": 140,
     "주민참여": 136,
     "생태모니터링": 134,
     "시민과학": 129,
     "탐방로관리": 117,
-    "기후변화적응": 107,
+    "기후변화적응": 108,
     "수질모니터링": 107,
     "생물다양성보전": 101,
     "원격탐사": 101,
@@ -147,22 +147,22 @@
     "공동관리": 46
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2903,
+    "생태계 모니터링·조사": 2904,
     "탐방로·탐방객 관리": 2688,
     "자원보전·복원": 1978,
     "지역사회·거버넌스": 1609,
     "공원계획·구역관리": 1343,
-    "야생생물·서식지 관리": 1293,
+    "야생생물·서식지 관리": 1294,
     "탐방객 서비스·안전": 702,
     "환경 모니터링": 638,
-    "기후변화 대응": 627,
-    "시설·인프라 관리": 561,
-    "재난·안전 관리": 560,
+    "기후변화 대응": 628,
+    "시설·인프라 관리": 562,
+    "재난·안전 관리": 561,
     "관광·경제 정책": 548
   },
   "location_index": {
-    "해외": 4579,
-    "국내": 1284
+    "해외": 4580,
+    "국내": 1285
   },
   "papers": [
     {
@@ -182859,6 +182859,95 @@
       }
     },
     {
+      "id": "W2555731067",
+      "source": "openalex",
+      "title": "Effects of Tropical Night and Light Pollution on Cicadas Calls in Urban Areas",
+      "abstract": "Environmental factors that affect the singing of cicadas have not been studied extensively, especially those affecting the cicadas’ singing during the nighttime. Therefore, the objective of this study is to identify the effects of tropical night and light pollution on the cicadas’ singing in a downtown area. The study sites were an apartment complex in Seocho-gu, Seoul, and the Chiaksan National Park in Wonju-si. The study subjects were Hyalessa fuscata and Cryptotympana atrata, which are the dominant species in Korea during summer. Cicada songs were recorded 24 hours a day, every day. The recording period was between July and August, lasting 25 days at the Seoul site and 14 days at the Chiaksan National Park. Temperature, precipitation, humidity, and amount of sunshine were selected as the environmental factors that potentially affect the cicadas’ singing. Statistical analyses included correlations of meteorological factors with the cicadas’ singing per hour, per 24 hours, and at nighttime (21:00~04:00). The results showed that: 1) H. fuscata began singing during the dawn hours, and the singing increased in intensity early in the morning. C. atrata’s singing reached its peak in the morning and afternoon, ceased during sunset hours, thereby exhibiting a difference in the singing pattern of the two species. 2) The frequency of singing by H. fuscata decreased when C. atrata began to sing intensively in numbers, thereby exhibiting interspecific influence. 3) The results of the correlation analysis between meteorological factors and the singing of H. fuscata and C. atrata showed that both species tended to sing more when the temperature was higher and sang less on rainy days. 4) When limited to nighttime only, C. atrata showed a tendency of singing when the nighttime temperature was high (24–30°C, average 27°C), whereas H. fuscata did not show a correlation with meteorological factors. However, since H. fuscata sang during the night in areas with artificial lighting, it was concluded that its singing was due to light pollution.",
+      "authors": [
+        "Kyong–Seok Ki",
+        "Ji-Youn Gim",
+        "Ki-sang Yoon",
+        "Jaeyoon Lee"
+      ],
+      "year": 2016,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 14,
+      "doi": "https://doi.org/10.13047/kjee.2016.30.4.724",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Light pollution",
+        "Environmental science",
+        "Geography",
+        "Meteorology",
+        "Physics",
+        "Astronomy"
+      ],
+      "openalex_url": "https://openalex.org/W2555731067",
+      "ai_analysis": {
+        "title_ko": "도시 지역에서 열대야와 빛공해가 매미 울음소리에 미치는 영향",
+        "abstract_ko": "매미의 울음소리에 영향을 미치는 환경 요인, 특히 야간 울음소리에 미치는 요인에 대해서는 광범위하게 연구되지 않았다. 따라서 본 연구의 목적은 도심 지역에서 열대야와 빛공해가 매미 울음소리에 미치는 영향을 파악하는 것이다. 연구 대상지는 서울시 서초구의 아파트 단지와 원주시의 치악산국립공원이었으며, 연구 대상 종은 여름철 한국의 우점종인 유지매미와 말매미였다. 매미 울음소리는 24시간 내내 매일 녹음되었으며, 녹음 기간은 서울 지역 25일, 치악산국립공원 14일 동안 7월부터 8월 사이에 이루어졌다. 기온, 강수량, 습도, 일조량을 매미 울음소리에 잠재적으로 영향을 미치는 환경 요인으로 선정하였다. 통계 분석에는 기상 요인과 매미 울음소리의 시간당, 24시간당, 야간(21:00~04:00) 상관관계가 포함되었다. 결과는 다음과 같다. 1) 유지매미는 새벽 시간에 울기 시작하여 이른 아침에 울음소리 강도가 증가하였고, 말매미는 아침과 오후에 울음소리가 정점에 달하며 일몰 시간대에는 멈추어 두 종의 울음 패턴에 차이를 보였다. 2) 유지매미의 울음 빈도는 말매미가 수많이 집중적으로 울기 시작할 때 감소하여 종간 영향(경쟁)을 나타냈다. 3) 기상 요인과 두 매미 종의 울음소리 간 상관관계 분석 결과, 두 종 모두 기온이 높을 때 더 많이 울고 비가 오는 날에는 적게 우는 경향을 보였다. 4) 야간으로 한정했을 때, 말매미는 야간 기온이 높을 때(24~30℃, 평균 27℃) 우는 경향을 보였으나, 유지매미는 기상 요인과 상관관계를 보이지 않았다. 그러나 유지매미는 인공 조명이 있는 지역에서 야간에 울었기 때문에 울음소리가 빛공해로 인한 것이라고 결론지었다.",
+        "summary_3lines": [
+          "도심지와 국립공원을 대상으로 열대야와 빛공해가 여름철 대표 매미인 유지매미와 말매미의 울음 패턴에 미치는 영향을 분석하였다.",
+          "기온이 높을수록 울음이 활발했고 강수 시 감소했으며, 말매미는 야간 고온에, 유지매미는 인공조명(빛공해)에 반응하여 야간에 울었다.",
+          "야간 탐방로나 공원 인접 시설의 조명 관리가 야생동물의 생태 교란을 줄이는 데 핵심적인 실무 요소임을 시사한다."
+        ],
+        "research_purpose": "본 연구는 도시 지역과 국립공원에서 열대야와 빛공해 같은 환경 요인이 여름철 대표 매미류인 유지매미와 말매미의 울음소리 패턴에 미치는 영향을 규명하고자 수행되었다. 특히 야간 시간대의 환경 스트레스 요인이 곤충의 생태적 행동에 미치는 상관관계를 분석하여 도시 생태계 관리 및 공원 주변 빛관리의 기초 자료를 제공하는 것을 목적으로 한다.",
+        "key_findings": [
+          "유지매미는 새벽에 울기 시작해 이른 아침에 강도가 높아지고, 말매미는 아침·오후에 정점에 달한 뒤 일몰 시 멈추는 등 종별 울음 패턴의 차이가 확인됨",
+          "두 종 모두 기온이 높을수록 울음이 증가하고 강수 시 감소하는 기온·강수 의존성을 보임",
+          "말매미는 야간 고온(24~30℃)에 반응해 야간 울음을 보였고, 유지매미는 기상 요인 대신 인공조명(빛공해)에 의해 야간에 울음소리가 발생함"
+        ],
+        "practical_applications": [
+          "국립공원 탐방로 및 탐방안내소 주변의 야간 조명(가로등 등)을 정비하여 빛공해로 인한 야생생물의 생태 교란 및 소음 피해 저감",
+          "공원 내 탐방객 밀집 지역의 야간 소음 민원 대응 시 매미의 야간 울음이 기온(열대야) 및 인공조명과 연관됨을 고려한 안내 및 관리",
+          "기후변화에 따른 열대야 현상 심화가 국립공원 내 야간 곤충 서식 및 생태계에 미치는 영향 모니터링 체계 구축"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 도심 인접형 탐방로나 공원 마을지구에서 열대야와 빛공해에 노출되어 있으며, 야간 탐방객 관리 및 민원(소음) 예방 측면에서 곤충 생태 연구 결과를 현장에 직접 적용할 수 있기 때문임",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제4조"
+        ],
+        "field_checklist": [
+          "공원 탐방로 주변 및 탐방안내소의 야간 조명(가로등, 투광등) 설치 현황 및 광원 방향 확인",
+          "열대야가 발생하는 한여름 야간 시간대(21:00~04:00) 탐방객 소음 및 매미 울음 민원 다발 구역 파악",
+          "공원 내 인공조명으로 인한 곤충의 행동 변화나 생태계 영향 여부 모니터링",
+          "야간 조도의 과도한 밝기나 불필요한 점등 시간 조정 계획 수립",
+          "주민 및 탐방객을 대상으로 빛공해와 야생생물 생태 교란에 대한 홍보물 비치"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "매미 울음소리는 자연적인 기온 변화와 종간 경쟁 등 복합적 요인의 작용을 받으므로 빛공해만으로 단정해 민원을 처리하지 않도록 주의",
+          "공원 내 조명 시설 개선 시 탐방객 안전과 보안등의 기능이 저하되지 않도록 관계 부서와 협의 필요"
+        ],
+        "tags": [
+          "매미 울음소리",
+          "빛공해",
+          "열대야",
+          "생태 교란",
+          "국립공원 야간관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 인공조명이 다른 야생 곤충류의 야간 행동에 미치는 영향 연구",
+          "기후변화에 따른 국립공원 내 여름철 소음 생태계 변화 장기 모니터링"
+        ],
+        "ai_recommended_topics": [
+          "urban light pollution cicada call",
+          "tropical night insect behavior",
+          "국립공원 빛공해 생태영향",
+          "매미 야간 울음 환경요인"
+        ],
+        "analyzed_at": "2026-12-05T11:36:09Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W1533030079",
       "source": "openalex",
       "title": "Principles of Sustainable Transportation in the National Parks",
@@ -322840,6 +322929,93 @@
           "protected area GIS database"
         ],
         "analyzed_at": "2026-12-03T01:37:02Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W4235942857",
+      "source": "openalex",
+      "title": "CLIMATE CHANGE AND COASTAL HAZARD VULNERABILITY OF INFRASTRUCTURE IN NATIONAL PARKS: ADAPTATION ALONG THE SOUTHEAST AND GULF COASTS",
+      "abstract": "The Program for the Study of Developed Shorelines, in partnership with the National Park Service (NPS), has established an approach for assessing the climate change and coastal hazard vulnerability of NPS infrastructure. This vulnerability assessment (VA) protocol standardizes the methodologies and data used, allowing managers to compare the vulnerability of assets across local, regional, and national levels. Asset-specific results can also be used to develop short- and long-term adaptation strategies. This VA protocol evaluates multiple coastal hazards, including sea-level rise, flooding, storm surge, tsunami, coastal erosion, and cliff retreat. Exposure and sensitivity are assessed to determine vulnerability for each asset; adaptive capacity is evaluated separately. Adaptive capacity for infrastructure depends on external influences, including cost, use, politics, and historic significance. In fact, the adaptive capacity evaluation process helps managers identify potential actions for reducing the exposure or sensitivity of an asset and, in turn, its vulnerability. Since 2015, this protocol has been applied at 25 coastal national parks. Currently, assessments are underway at the 17 remaining coastal parks in the NPS South Atlantic-Gulf Region. Recent storms have provided an opportunity to evaluate the accuracy of the VA protocol at multiple parks. For example, Hurricane Dorian (2019) severely impacted the North Carolina coast, including Cape Lookout National Seashore. Along North Core Banks, sound-side storm surge created over 90 ebb channels, and severely damaged NPS infrastructure; island-wide sand road access remains restricted to this day. Post-storm damage reports from Long Point Campground and Portsmouth Village confirmed the results of our VA completed in 2016. In addition, Dorian provided an opportunity to help the NPS develop long-term adaptation and relocation strategies for highly vulnerable infrastructure at Cape Lookout. Storms like Dorian underscore the need for managers to be more proactive to coastal hazards in the context of changing climate. With the completion of these VAs in the South Atlantic-Gulf Region, the NPS will have taken a critical first step toward developing, and implementing long-term resilience and adaption plans for vulnerable infrastructure.",
+      "authors": [
+        "Blair R. Tormey",
+        "Katie McDowell Peek",
+        "Robert S. Young"
+      ],
+      "year": 2021,
+      "journal": "Abstracts with programs - Geological Society of America",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.1130/abs/2021se-362275",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Vulnerability (computing)",
+        "Adaptation (eye)",
+        "Hazard",
+        "Climate change",
+        "Vulnerability assessment",
+        "Coastal hazards"
+      ],
+      "openalex_url": "https://openalex.org/W4235942857",
+      "ai_analysis": {
+        "title_ko": "국립공원 인프라의 기후변화 및 연안 재해 취약성: 남동 및 걸프 해안의 적응 전략",
+        "abstract_ko": "개발된 해안 연구 프로그램은 국립공원관리청(NPS)과 협력하여 NPS 인프라의 기후변화 및 연안 재해 취약성을 평가하기 위한 접근법을 확립했습니다. 이 취약성 평가(VA) 프로토콜은 사용되는 방법론과 데이터를 표준화하여 관리자가 지역, 지역, 국가 수준에서 자산의 취약성을 비교할 수 있도록 합니다. 자산별 결과는 단기 및 장기 적응 전략을 개발하는 데도 사용될 수 있습니다. 이 VA 프로토콜은 해수면 상승, 홍수, 폭풍해일, 쓰나미, 해안 침식, 절벽 후퇴 등 여러 연안 재해를 평가합니다. 노출도와 민감도를 평가하여 각 자산의 취약성을 결정하며, 적응 역량은 별도로 평가합니다. 인프라의 적응 역량은 비용, 이용, 정치, 역사적 중요성을 포함한 외부 영향에 따라 달라집니다. 실제로 적응 역량 평가 과정은 관리자가 자산의 노출이나 민감도, 그리고 결과적으로 취약성을 줄이기 위한 잠재적 조치를 식별하는 데 도움이 됩니다. 2015년 이후 이 프로토콜은 25개의 해안 국립공원에 적용되었습니다. 현재 NPS 남대서양-걸프 지역의 나머지 17개 해안 공원에서 평가가 진행 중입니다. 최근의 폭풍들은 여러 공원에서 VA 프로토콜의 정확성을 평가할 수 있는 기회를 제공했습니다. 예를 들어, 2019년 허리케인 도리안은 룩아웃 케이프 국립해안을 포함한 노스캐롤라이나 해안에 심각한 타격을 입혔습니다. 노스 코어 뱅크스에서는 사운드사이드 폭풍해일로 인해 90개 이상의 조류 채널이 생성되었고 NPS 인프라가 심각하게 파손되었으며, 섬 전체의 모래 도로는 오늘날까지도 통행이 제한되고 있습니다. 롱 포인트 야영장과 포츠머스 빌리지의 폭풍 후 피해 보고서는 2016년에 완료된 우리의 VA 결과를 확인시켜 주었습니다. 또한 도리안은 NPS가 룩아웃 케이프의 고도로 취약한 인프라를 위한 장기적인 적응 및 이전 전략을 개발하는 데 도움을 줄 수 있는 기회를 제공했습니다. 도리안과 같은 폭풍은 관리자들이 기후 변화의 맥락에서 연안 재해에 대해 더욱 사전 예방적으로 대처해야 할 필요성을 강조합니다. 남대서양-걸프 지역에서 이러한 VA가 완료됨에 따라, NPS는 취약한 인프라를 위한 장기적인 회복력 및 적응 계획을 개발하고 구현하는 데 있어 중요한 첫걸음을 내딛게 될 것입니다.",
+        "summary_3lines": [
+          "국립공원 내 해안 인프라의 기후변화 및 재해 취약성을 표준화된 방식으로 진단하고 적응 전략을 수립하기 위한 평가 프로토콜의 적용 성과를 분석함.",
+          "해수면 상승과 폭풍해일 등 다양한 연안 재해 요소를 바탕으로 노출도와 민감도를 평가하고, 실제 허리케인 피해 사례를 통해 평가 모델의 정확성을 검증함.",
+          "현장 관리자들이 기후변화에 선제적으로 대응하여 단·장기 인프라 이전 및 적응 계획을 수립할 수 있는 실무적 토대를 제공함."
+        ],
+        "research_purpose": "해안 국립공원 내 다양한 인프라가 직면한 기후변화 및 연안 재해(해수면 상승, 폭풍해일 등) 취약성을 객관적으로 진단하기 위한 표준화된 평가(VA) 프로토콜을 개발하고, 실제 허리케인 피해 사례를 통해 그 정확성을 검증하여 실효성 있는 적응 전략 수립의 기반을 마련하고자 함.",
+        "key_findings": [
+          "표준화된 취약성 평가(VA) 프로토콜을 통해 지역 및 국가 단위 간 공원 자산의 취약성을 상호 비교할 수 있음.",
+          "노출도, 민감도, 적응 역량(비용, 역사적 중요성 등 외부 요인 포함)을 다각도로 분석하여 자산별 맞춤형 대응 방안 도출이 가능함.",
+          "2019년 허리케인 도리안 내습 시 실제 피해 현황이 사전 수행된 취약성 평가 결과와 정확히 일치하여 모델의 신뢰성이 입증됨."
+        ],
+        "practical_applications": [
+          "해안가 탐방 시설 및 야영장 등 주요 인프라의 기후재해 취약성 등급을 주기적으로 재산정하고 등급별 관리 카드 작성",
+          "폭풍해일 및 해수면 상승 위험도가 높은 시설물에 대해 사후 복구 중심에서 장기적인 이전 및 철거를 포함한 선제적 적응 전략 수립",
+          "예산 제약과 역사적 가치를 고려한 적응 역량 평가를 병행하여 시설물 유지, 개선, 폐쇄에 대한 합리적 의사결정 체계 구축"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국의 해안·도서 국립공원(태안해안, 다도해해상 등) 역시 태풍, 해수면 상승, 해안 침식 등의 기후 재해에 빈번히 노출되므로, 탐방로와 야영장 등 해안 시설물 관리에 본 평가 프로토콜을 직접 적용하여 큰 효과를 거둘 수 있음.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "시설·인프라 관리",
+          "기후변화 대응",
+          "재난·안전 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "자연공원법 제37조"
+        ],
+        "field_checklist": [
+          "해안 국립공원 내 주요 탐방 시설 및 야영장의 해수면 상승 및 폭풍해일 노출 여부 확인",
+          "과거 태풍 및 호우 시 해안가 인프라(도로, 탐방로 등)의 침식 및 파손 이력 조사",
+          "시설물의 구조적 민감도(재질, 지반 높이 등)와 이동 가능성 평가",
+          "시설물 유지 보수에 소요되는 비용과 역사·문화적 중요성 등 적응 역량 요소 검토",
+          "고위험군 시설에 대한 장기적 이전 계획 및 탐방객 통제 대책 수립 여부 점검"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "미국 국립공원의 해안 환경과 한국의 해안·도서 국립공원은 지형적 특성과 소유권 구조가 다르므로 국내 실정에 맞게 지표 수정 필요",
+          "기후 재해 예측 모델 적용 시 지자체 및 유관기관과의 데이터 공유와 예산 확보가 선행되어야 함"
+        ],
+        "tags": [
+          "기후변화적응",
+          "연안재해",
+          "취약성평가",
+          "인프라관리",
+          "국립공원"
+        ],
+        "recommended_followup_research": [
+          "한국 해안·도서 국립공원 특성에 맞는 기후변화 취약성 평가(VA) 지표 개발 연구",
+          "태풍 및 해수면 상승에 따른 국립공원 탐방 인프라의 경제적 피해 비용 산정 모델 연구"
+        ],
+        "ai_recommended_topics": [
+          "Coastal infrastructure vulnerability assessment national parks",
+          "Climate change adaptation strategies for protected areas"
+        ],
+        "analyzed_at": "2026-12-05T11:35:55Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -519937,34 +520113,6 @@
       }
     },
     {
-      "id": "W2555731067",
-      "source": "openalex",
-      "title": "Effects of Tropical Night and Light Pollution on Cicadas Calls in Urban Areas",
-      "abstract": "Environmental factors that affect the singing of cicadas have not been studied extensively, especially those affecting the cicadas’ singing during the nighttime. Therefore, the objective of this study is to identify the effects of tropical night and light pollution on the cicadas’ singing in a downtown area. The study sites were an apartment complex in Seocho-gu, Seoul, and the Chiaksan National Park in Wonju-si. The study subjects were Hyalessa fuscata and Cryptotympana atrata, which are the dominant species in Korea during summer. Cicada songs were recorded 24 hours a day, every day. The recording period was between July and August, lasting 25 days at the Seoul site and 14 days at the Chiaksan National Park. Temperature, precipitation, humidity, and amount of sunshine were selected as the environmental factors that potentially affect the cicadas’ singing. Statistical analyses included correlations of meteorological factors with the cicadas’ singing per hour, per 24 hours, and at nighttime (21:00~04:00). The results showed that: 1) H. fuscata began singing during the dawn hours, and the singing increased in intensity early in the morning. C. atrata’s singing reached its peak in the morning and afternoon, ceased during sunset hours, thereby exhibiting a difference in the singing pattern of the two species. 2) The frequency of singing by H. fuscata decreased when C. atrata began to sing intensively in numbers, thereby exhibiting interspecific influence. 3) The results of the correlation analysis between meteorological factors and the singing of H. fuscata and C. atrata showed that both species tended to sing more when the temperature was higher and sang less on rainy days. 4) When limited to nighttime only, C. atrata showed a tendency of singing when the nighttime temperature was high (24–30°C, average 27°C), whereas H. fuscata did not show a correlation with meteorological factors. However, since H. fuscata sang during the night in areas with artificial lighting, it was concluded that its singing was due to light pollution.",
-      "authors": [
-        "Kyong–Seok Ki",
-        "Ji-Youn Gim",
-        "Ki-sang Yoon",
-        "Jaeyoon Lee"
-      ],
-      "year": 2016,
-      "journal": "Korean Journal of Environment and Ecology",
-      "cited_by_count": 14,
-      "doi": "https://doi.org/10.13047/kjee.2016.30.4.724",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Light pollution",
-        "Environmental science",
-        "Geography",
-        "Meteorology",
-        "Physics",
-        "Astronomy"
-      ],
-      "openalex_url": "https://openalex.org/W2555731067",
-      "ai_analysis": null
-    },
-    {
       "id": "W1971466649",
       "source": "openalex",
       "title": "Corrigendum: Good governance and tourism development in protected areas: The case of Phong Nha-Ke Bang National Park, central Vietnam",
@@ -520255,6 +520403,31 @@
         "Physical geography"
       ],
       "openalex_url": "https://openalex.org/W2415741337",
+      "ai_analysis": null
+    },
+    {
+      "id": "W967968297",
+      "source": "openalex",
+      "title": "The governance of commons in national parks :plurality and purpose",
+      "abstract": "Effective governance is key to the successful management of national parks and is particularly critical for commons in protected areas. This research explores how governance can be strengthened on commons in national parks to improve the delivery of multiple ecosystem services. Empirical data is presented from two case studies; Danau Sentarum, Indonesia and The Lake District, England. Appreciative Inquiry is used to discover commoners’ stories, design future options and consider them in the context of the plural legal and other normative orders in force. These highlight the strong motivation of commoners to govern for the purpose of delivering provisioning services that provide them with financial benefits and for which they have a cultural connection. The cases studies both reveal the difficult task of delivering conservation outcomes when no beneficial interest accrues to the provider, when property rights are uncertain or when there is no positive correlation between the provisioning service and biodiversity. The analysis uses three frameworks; Tamanaha’s typology of Legal Pluralism, Ostrom’s Institutional Analysis of Common Property Resources and Armitage et al’s Criteria for Adaptive Co-management. This tri-faceted process assesses these complex socio-ecological systems demonstrating that in neither case study will current governance structures deliver the full breadth of public and private ecosystem services society seeks. Three opportunities for strengthening governance are identified; 1) enhance linkages between the plural normative orders for the effective enforcement of rules, 2) manage access to common property resources to provide legal certainty regarding rights and responsibilities and 3) ensure the Ecosystem Approach incorporates property rights to harness the motivation of commoners as primary managers.",
+      "authors": [
+        "Julia Aglionby"
+      ],
+      "year": 2014,
+      "journal": "Newcastle University ePrints (Newcastle Univesity)",
+      "cited_by_count": 1,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://figshare.com/articles/thesis/The_governance_of_commons_in_national_parks_plurality_and_purpose/34674747",
+      "concepts": [
+        "Commons",
+        "Corporate governance",
+        "Political science",
+        "Environmental resource management",
+        "Public administration",
+        "Environmental planning"
+      ],
+      "openalex_url": "https://openalex.org/W967968297",
       "ai_analysis": null
     },
     {
@@ -521186,33 +521359,6 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
-      "ai_analysis": null
-    },
-    {
-      "id": "W4235942857",
-      "source": "openalex",
-      "title": "CLIMATE CHANGE AND COASTAL HAZARD VULNERABILITY OF INFRASTRUCTURE IN NATIONAL PARKS: ADAPTATION ALONG THE SOUTHEAST AND GULF COASTS",
-      "abstract": "The Program for the Study of Developed Shorelines, in partnership with the National Park Service (NPS), has established an approach for assessing the climate change and coastal hazard vulnerability of NPS infrastructure. This vulnerability assessment (VA) protocol standardizes the methodologies and data used, allowing managers to compare the vulnerability of assets across local, regional, and national levels. Asset-specific results can also be used to develop short- and long-term adaptation strategies. This VA protocol evaluates multiple coastal hazards, including sea-level rise, flooding, storm surge, tsunami, coastal erosion, and cliff retreat. Exposure and sensitivity are assessed to determine vulnerability for each asset; adaptive capacity is evaluated separately. Adaptive capacity for infrastructure depends on external influences, including cost, use, politics, and historic significance. In fact, the adaptive capacity evaluation process helps managers identify potential actions for reducing the exposure or sensitivity of an asset and, in turn, its vulnerability. Since 2015, this protocol has been applied at 25 coastal national parks. Currently, assessments are underway at the 17 remaining coastal parks in the NPS South Atlantic-Gulf Region. Recent storms have provided an opportunity to evaluate the accuracy of the VA protocol at multiple parks. For example, Hurricane Dorian (2019) severely impacted the North Carolina coast, including Cape Lookout National Seashore. Along North Core Banks, sound-side storm surge created over 90 ebb channels, and severely damaged NPS infrastructure; island-wide sand road access remains restricted to this day. Post-storm damage reports from Long Point Campground and Portsmouth Village confirmed the results of our VA completed in 2016. In addition, Dorian provided an opportunity to help the NPS develop long-term adaptation and relocation strategies for highly vulnerable infrastructure at Cape Lookout. Storms like Dorian underscore the need for managers to be more proactive to coastal hazards in the context of changing climate. With the completion of these VAs in the South Atlantic-Gulf Region, the NPS will have taken a critical first step toward developing, and implementing long-term resilience and adaption plans for vulnerable infrastructure.",
-      "authors": [
-        "Blair R. Tormey",
-        "Katie McDowell Peek",
-        "Robert S. Young"
-      ],
-      "year": 2021,
-      "journal": "Abstracts with programs - Geological Society of America",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.1130/abs/2021se-362275",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Vulnerability (computing)",
-        "Adaptation (eye)",
-        "Hazard",
-        "Climate change",
-        "Vulnerability assessment",
-        "Coastal hazards"
-      ],
-      "openalex_url": "https://openalex.org/W4235942857",
       "ai_analysis": null
     }
   ]
