@@ -101,11 +101,11 @@
     "national park restoration ecology": 6,
     "national park human wildlife conflict": 6,
     "national park visitor experience": 6,
-    "national park ranger management": 5,
-    "national park tourism impact": 5,
-    "national park boundary encroachment": 5,
-    "national park zoning planning": 5,
-    "national park cultural heritage management": 5,
+    "national park ranger management": 6,
+    "national park tourism impact": 6,
+    "national park boundary encroachment": 6,
+    "national park zoning planning": 6,
+    "national park cultural heritage management": 6,
     "national park entrance fee policy": 5,
     "national park signage interpretation": 5,
     "national park camping impact": 5,
@@ -120,7 +120,7 @@
     "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 5,
     "Dadohaehaesang": 5,
-    "Chiaksan": 2
+    "Chiaksan": 3
   },
-  "updated_at": "2026-12-05T11:35:46.744733"
+  "updated_at": "2026-12-06T11:27:14.886580"
 }

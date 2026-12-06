@@ -1,15 +1,15 @@
 {
   "meta": {
-    "total": 5914,
-    "analyzed": 5865,
+    "total": 5918,
+    "analyzed": 5870,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3668,
+    "high_applicability_count": 3671,
     "score_distribution": {
       "1": 91,
       "2": 401,
-      "3": 1704,
-      "4": 2384,
+      "3": 1706,
+      "4": 2387,
       "5": 1284
     },
     "year_distribution": {
@@ -61,7 +61,7 @@
       "2004": 89,
       "2005": 106,
       "2006": 112,
-      "2007": 120,
+      "2007": 121,
       "2008": 157,
       "2009": 155,
       "2010": 168,
@@ -70,32 +70,32 @@
       "2013": 255,
       "2014": 255,
       "2015": 233,
-      "2016": 258,
+      "2016": 259,
       "2017": 237,
       "2018": 229,
-      "2019": 279,
+      "2019": 280,
       "2020": 326,
       "2021": 300,
       "2022": 243,
       "2023": 258,
       "2024": 291,
       "2025": 350,
-      "2026": 355
+      "2026": 356
     },
-    "updated_at": "2026-12-05T11:36:21.876692"
+    "updated_at": "2026-12-06T11:28:09.080692"
   },
   "tag_index": {
-    "국립공원관리": 316,
+    "국립공원관리": 317,
     "탐방객관리": 238,
     "생태관광": 219,
     "생물다양성": 202,
     "기후변화": 196,
     "지역사회참여": 166,
     "생태계모니터링": 160,
-    "국립공원": 158,
-    "거버넌스": 154,
+    "국립공원": 160,
+    "거버넌스": 155,
     "보호지역관리": 140,
-    "주민참여": 136,
+    "주민참여": 137,
     "생태모니터링": 134,
     "시민과학": 129,
     "탐방로관리": 117,
@@ -104,8 +104,8 @@
     "생물다양성보전": 101,
     "원격탐사": 101,
     "외래식물": 92,
-    "생태계서비스": 84,
-    "역사문화자원": 83,
+    "생태계서비스": 85,
+    "역사문화자원": 84,
     "탐방객만족도": 82,
     "지리산국립공원": 82,
     "국립공원 관리": 80,
@@ -143,25 +143,25 @@
     "공원관리": 48,
     "장기모니터링": 47,
     "태백산분지": 47,
-    "모니터링": 46,
-    "공동관리": 46
+    "공동관리": 47,
+    "모니터링": 46
   },
   "work_area_index": {
     "생태계 모니터링·조사": 2904,
-    "탐방로·탐방객 관리": 2688,
-    "자원보전·복원": 1978,
-    "지역사회·거버넌스": 1609,
-    "공원계획·구역관리": 1343,
+    "탐방로·탐방객 관리": 2689,
+    "자원보전·복원": 1981,
+    "지역사회·거버넌스": 1614,
+    "공원계획·구역관리": 1346,
     "야생생물·서식지 관리": 1294,
-    "탐방객 서비스·안전": 702,
-    "환경 모니터링": 638,
+    "탐방객 서비스·안전": 703,
+    "환경 모니터링": 639,
     "기후변화 대응": 628,
     "시설·인프라 관리": 562,
     "재난·안전 관리": 561,
     "관광·경제 정책": 548
   },
   "location_index": {
-    "해외": 4580,
+    "해외": 4585,
     "국내": 1285
   },
   "papers": [
@@ -174287,6 +174287,93 @@
       }
     },
     {
+      "id": "W2924928919",
+      "source": "openalex",
+      "title": "Boundary, zoning, and land use management of the China National Parks: Learning from Nature Reserves and Scenic Areas",
+      "abstract": "Establishment of the China National Park system aims to re-organise the diversified management systems of protected areas to realize efficient and proper terrestrial land planning, natural capital conservation, and public welfare. This study reviews the development of theories and techniques of the nature reserves and scenic areas and summarizes progress of national park pilots, and proposed the general rules of boundary delineation and zoning of national parks. National park planning should aim to achieve conservation goals, learn from nature reserve zoning and itemize management objectives for sub-zoning, and learn from scenic area planning to take a landscapce value into consideration and balance socio-economic conditions, especially land tenure. It then should consider climate change and regional development goals in the long term to finalize the theoretical system. In the formation of the theory, realizing different ecosystem service bundles could be the target of spatial control. Under certain land tenure systems, ecological protection and community livelihood development could be balanced by implementing conservation easements to separate land ownership, use rights, and benefit rights to restrain community land use in certain areas with compensation.",
+      "authors": [
+        "何思源 He Siyuan",
+        "苏杨 SU Yang",
+        "闵庆文 MIN Qingwen"
+      ],
+      "year": 2019,
+      "journal": "Acta Ecologica Sinica",
+      "cited_by_count": 17,
+      "doi": "https://doi.org/10.5846/stxb201808271829",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Zoning",
+        "Nature reserve",
+        "China",
+        "Boundary (topology)",
+        "Geography",
+        "Environmental resource management"
+      ],
+      "openalex_url": "https://openalex.org/W2924928919",
+      "ai_analysis": {
+        "title_ko": "중국 국립공원의 경계, 용도지역 및 토지이용 관리: 자연보호구와 경관구의 시사점",
+        "abstract_ko": "중국 국립공원 체계의 구축은 효율적이고 적절한 국토 계획, 자연자본 보전, 공공 복지를 실현하기 위해 기존의 다양화된 보호구역 관리 체계를 재조직하는 것을 목표로 한다. 본 연구는 자연보호구와 경관구의 이론 및 기술적 발전을 검토하고, 국립공원 시범사업의 진행 상황을 요약하며, 국립공원의 경계 설정 및 용도지역 지정에 관한 일반적인 규칙을 제안한다. 국립공원 계획은 보전 목표 달성을 지향하고, 자연보호구의 용도지역 지정을 참고하여 하위 구역별 관리 목표를 세분화해야 하며, 경관구 계획을 참고하여 경관 가치를 고려하고 사회경제적 조건, 특히 토지 소유권을 균형 있게 다루어야 한다. 또한, 이론적 체계를 완성하기 위해 장기적인 기후 변화와 지역 발전 목표를 고려해야 한다. 이론 형성 과정에서 다양한 생태계 서비스 번들의 구현은 공간 관리의 목표가 될 수 있다. 특정 토지 소유권 체계 하에서, 토지 소유권, 이용권, 수익권을 분리하는 보전 지역 지역권(conservation easements)을 시행하고 보상을 통해 특정 지역의 지역사회 토지 이용을 제한함으로써 생태계 보호와 지역사회 생계 발전을 균형 있게 조화시킬 수 있다.",
+        "summary_3lines": [
+          "중국 국립공원 체계 도입에 따른 효율적인 경계 설정과 용도지역 관리 방안을 도출하고자 함",
+          "기존 자연보호구와 경관구의 관리 방식을 융합하고 보전과 지역사회 상생을 위한 공간 관리 원칙을 제시함",
+          "토지 소유권과 이용권의 분리를 통한 보전 지역 지역권 도입으로 생태 보전과 주민 생계를 동시에 달성할 수 있음"
+        ],
+        "research_purpose": "본 연구의 목적은 중국의 새로운 국립공원 체계 도입 과정에서 기존 자연보호구와 경관구의 관리 경험을 통합하여, 효과적인 국립공원 경계 설정 및 용도지역 계획 수립을 위한 이론적·기술적 지침을 마련하는 것이다. 특히 엄격한 생태계 보전과 지역사회 주민의 토지 이용 및 생계 유지 사이의 갈등을 해결하기 위한 공간 관리 전략을 모색한다.",
+        "key_findings": [
+          "국립공원 계획은 생태 보전 목표를 최우선으로 하되, 하위 용도지역별로 명확한 관리 목표를 설정해야 함",
+          "경관구의 관리 방식을 도입하여 빼어난 경관 가치를 보호하고 토지 소유권 등 사회경제적 여건을 조화시켜야 함",
+          "토지 소유권, 이용권, 수익권을 분리하는 보전 지역 지역권 제도를 통해 주민 토지 이용을 합리적으로 제한하고 보상할 수 있음"
+        ],
+        "practical_applications": [
+          "국립공원 용도지구(공원자연보존지, 공원자연환경지구 등) 재정비 시 생태계 서비스 가치와 경관 가치를 동시에 반영하는 공간 구획 기법 적용",
+          "사유지 포함 지역의 토지 갈등 해소를 위해 토지 소유권과 이용권을 분리하여 관리하는 인센티브 및 보상 제도 설계",
+          "기후변화와 지역 발전 목표를 장기 공원계획 수립 과정에 통합하여 지속가능한 관리 체계 구축"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 사유지 포함 비율이 높고 보전과 지역사회 주민의 생계·토지 이용 간 갈등이 상존하므로, 용도지역 세분화 및 토지 이용 규제 합리화 방안을 벤치마킹하는 데 매우 유용함",
+        "study_location": "해외",
+        "related_work_areas": [
+          "공원계획·구역관리",
+          "지역사회·거버넌스",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "자연공원법 제23조"
+        ],
+        "field_checklist": [
+          "국립공원 구역 내 사유지 현황 및 토지 소유권 분포 파악 여부",
+          "용도지구별 생태적 가치와 경관 가치가 적절히 반영되어 있는지 확인",
+          "주민 지원 사업 및 토지 매수 제도가 실효성 있게 작동하는지 점검",
+          "생태계 서비스 평가를 통한 핵심 보호구역 공간 구획 적정성 검토",
+          "기후변화 및 지역 발전 요인이 장기 공원계획에 포함되었는지 확인"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국내 법체계(자연공원법 등)의 토지 소유권 및 행위 제한 규정과 해외 보전 지역 지역권(Conservation Easement) 제도의 법적 차이 검토 필요",
+          "사유지 매수 및 주민 보상 예산 확보 방안이 선행되지 않을 경우 현장 적용에 한계가 있음"
+        ],
+        "tags": [
+          "국립공원",
+          "용도지역",
+          "경계설정",
+          "토지이용관리",
+          "보전지역지역권"
+        ],
+        "recommended_followup_research": [
+          "국내 국립공원 내 사유지 관리를 위한 보전 지역 지역권(Conservation Easement) 도입 타당성 연구",
+          "생태계 서비스 번들을 활용한 국립공원 용도지구 재구획 방법론 연구"
+        ],
+        "ai_recommended_topics": [
+          "protected area zoning and boundary delineation",
+          "conservation easements in national parks"
+        ],
+        "analyzed_at": "2026-12-06T11:27:31Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W3000338726",
       "source": "openalex",
       "title": "A New Procedure for an Effective Management of Geo-Hydrological Risks across the “Sentiero Verde-Azzurro” Trail, Cinque Terre National Park, Liguria (North-Western Italy)",
@@ -261444,6 +261531,92 @@
       }
     },
     {
+      "id": "W967968297",
+      "source": "openalex",
+      "title": "The governance of commons in national parks :plurality and purpose",
+      "abstract": "Effective governance is key to the successful management of national parks and is particularly critical for commons in protected areas. This research explores how governance can be strengthened on commons in national parks to improve the delivery of multiple ecosystem services. Empirical data is presented from two case studies; Danau Sentarum, Indonesia and The Lake District, England. Appreciative Inquiry is used to discover commoners’ stories, design future options and consider them in the context of the plural legal and other normative orders in force. These highlight the strong motivation of commoners to govern for the purpose of delivering provisioning services that provide them with financial benefits and for which they have a cultural connection. The cases studies both reveal the difficult task of delivering conservation outcomes when no beneficial interest accrues to the provider, when property rights are uncertain or when there is no positive correlation between the provisioning service and biodiversity. The analysis uses three frameworks; Tamanaha’s typology of Legal Pluralism, Ostrom’s Institutional Analysis of Common Property Resources and Armitage et al’s Criteria for Adaptive Co-management. This tri-faceted process assesses these complex socio-ecological systems demonstrating that in neither case study will current governance structures deliver the full breadth of public and private ecosystem services society seeks. Three opportunities for strengthening governance are identified; 1) enhance linkages between the plural normative orders for the effective enforcement of rules, 2) manage access to common property resources to provide legal certainty regarding rights and responsibilities and 3) ensure the Ecosystem Approach incorporates property rights to harness the motivation of commoners as primary managers.",
+      "authors": [
+        "Julia Aglionby"
+      ],
+      "year": 2014,
+      "journal": "Newcastle University ePrints (Newcastle Univesity)",
+      "cited_by_count": 1,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://figshare.com/articles/thesis/The_governance_of_commons_in_national_parks_plurality_and_purpose/34674747",
+      "concepts": [
+        "Commons",
+        "Corporate governance",
+        "Political science",
+        "Environmental resource management",
+        "Public administration",
+        "Environmental planning"
+      ],
+      "openalex_url": "https://openalex.org/W967968297",
+      "ai_analysis": {
+        "title_ko": "국립공원 내 공유지 거버넌스: 다양성과 목적",
+        "abstract_ko": "효과적인 거버넌스는 국립공원의 성공적인 관리에 핵심적이며, 특히 보호구역 내 공유지 관리에서 매우 중요하다. 본 연구는 다중 생태계 서비스의 전달을 개선하기 위해 국립공원 내 공유지 거버넌스를 어떻게 강화할 수 있는지 탐구한다. 인도네시아 다나우 센타룸과 영국 레이크 디스트릭트의 두 가지 사례 연구를 통해 실증 데이터를 제시한다. 감사 탐구(Appreciative Inquiry) 기법을 활용하여 지역 주민들의 이야기를 발굴하고, 미래 대안을 설계하며, 이를 당시 시행 중인 복수 법질서 및 규범적 질서의 맥락에서 고찰하였다. 이를 통해 주민들이 경제적 혜택을 제공하고 문화적으로 연계되어 있는 식량 및 자원 공급 서비스를 제공할 목적으로 거버넌스에 참여하려는 강한 동기를 가지고 있음을 확인했다. 사례 연구들은 공급 서비스와 생물다양성 간에 긍정적 상관관계를 찾기 어렵거나, 재산권이 불확실하거나, 공급자에게 실질적 이익이 돌아가지 않을 때 보전 성과를 달성하기가 매우 어렵다는 점을 보여준다. 분석에는 타마나하의 법적 다원주의 유형론, 오스트롬의 공유자원 제도적 분석, 그리고 아미티지 등의 적응적 공동관리 기준이라는 세 가지 프레임워크가 활용되었다. 이 다면적 분석 과정을 통해 현재의 거버넌스 구조로는 사회가 요구하는 광범위한 공공 및 사적 생태계 서비스를 온전히 제공할 수 없음이 입증되었다. 거버넌스 강화를 위한 세 가지 기회가 도출되었다. 첫째, 규칙의 효과적인 집행을 위해 다원적 규범 질서 간의 연계를 강화해야 한다. 둘째, 권리와 책임에 대한 법적 확실성을 제공하기 위해 공유자원 접근을 관리해야 한다. 셋째, 생태계 접근법에 재산권 요소를 통합하여 주민들을 핵심 관리자로서의 동기를 활용해야 한다.",
+        "summary_3lines": [
+          "보호구역 내 공유지에서 다중 생태계 서비스의 원활한 공급을 위한 거버넌스 강화 방안을 탐구하였다.",
+          "인도네시아와 영국의 사례를 다면적 프레임워크로 분석하여 주민의 참여 동기와 법적 질서의 한계를 규명하였다.",
+          "규칙 집행을 위한 규범 질서 연계, 명확한 권리 설정, 주민을 고려한 생태계 접근법 적용이 필요하다."
+        ],
+        "research_purpose": "본 연구는 국립공원 내 공유지에서 다양한 생태계 서비스를 효과적으로 제공하기 위해 현재의 거버넌스 구조를 진단하고 이를 강화할 수 있는 방안을 도출하는 것을 목적으로 한다. 이를 위해 복수의 사례 연구와 다면적 제도 분석 프레임워크를 활용하여 지역 주민들의 관리 동기와 법적·제도적 제약 요인을 분석하였다.",
+        "key_findings": [
+          "지역 주민들은 경제적 이익과 문화적 연계성이 있는 자원 공급 서비스를 관리하려는 강한 동기를 가지고 있다.",
+          "재산권이 불확실하거나 보전 활동에 따른 혜택이 주민에게 돌아가지 않을 경우 보전 성과를 달성하기 어렵다.",
+          "현재의 거버넌스 구조와 법적 다원성은 사회가 요구하는 공공 및 사적 생태계 서비스를 충족하는 데 한계가 있다."
+        ],
+        "practical_applications": [
+          "지역 주민이나 이해관계자가 참여하는 공원 관리 체계에서 권리와 책임을 명확히 규정하는 법적 가이드라인을 정비한다.",
+          "주민들의 전통적 규범과 공원 관리 법령 간의 연계성을 높여 현장 규칙 집행의 실효성을 확보한다.",
+          "생태계 서비스 제공에 기여하는 지역 주민들에게 실질적인 혜택이나 인센티브가 돌아갈 수 있는 관리 프로그램을 설계한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 내 사유지 및 공유지 혼재 지역, 그리고 주민 협력형 공원 관리가 필요한 구역에서 거버넌스 개선 및 주민 참여 정책을 수립할 때 직접적인 시사점을 제공한다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "지역사회·거버넌스",
+          "자원보전·복원",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제33조"
+        ],
+        "field_checklist": [
+          "공유지 내 이해관계자의 권리 및 책임 범위가 명확하게 문서화되어 있는지 확인",
+          "지역 주민과 공원 관리청 간의 소통 채널 및 협의체 운영 실태 점검",
+          "자원 보전 활동에 따른 주민 참여 동기 및 인센티브 구조 파악",
+          "현장 관리 규칙과 지역사회 규범 간의 마찰 여부 검토",
+          "생태계 서비스 증진과 주민 소득원 연계 가능성 평가"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국내 국립공원의 사유지 비율 및 토지 소유권 구조는 해외 공유지 사례와 법적 환경이 다르므로 적용 시 주의가 필요하다.",
+          "주민 참여형 거버넌스 도입 시 기존 법령과의 상충 여부를 면밀히 검토해야 한다."
+        ],
+        "tags": [
+          "공유지거버넌스",
+          "생태계서비스",
+          "주민참여",
+          "법적다원주의",
+          "적응적공동관리"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 내 사유지 및 주민 밀집 지역의 거버넌스 실태 분석",
+          "생태계 서비스 지불제(PES)와 연계한 국립공원 주민 참여 인센티브 모델 연구"
+        ],
+        "ai_recommended_topics": [
+          "Commons governance in protected areas",
+          "Adaptive co-management in national parks"
+        ],
+        "analyzed_at": "2026-12-06T11:27:52Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W7135510866",
       "source": "openalex",
       "title": "Hiking trails in the Krkonoše Mountains National Park",
@@ -323020,6 +323193,95 @@
       }
     },
     {
+      "id": "W7240030379",
+      "source": "openalex",
+      "title": "Spatial patterns of Land-use change and Landscape encroachment around Lake Nakuru National Park, Kenya, GIS analysis between 2015 and 2026.",
+      "abstract": "Protected areas in fast-urbanizing landscapes face pressure from land conversion at their edges. This study quantified land use/land cover (LULC) change in Lake Nakuru National Park (LNNP), Kenya (19,036 ha), and a 5 km buffer around it (38,264 ha) between 2015 and 2026, with a focus on three sub-locations bordering the park: Barut, Mwariki and Lake View. Dynamic World near-real-time 10 m LULC predictions derived from Sentinel-2 were reclassified into six classes and compared through post-classification overlays and gross gain/loss (transition) analysis in ArcGIS Pro. Inside the park, open water expanded from 5,702 ha (30.0%) to 7,060 ha (37.1%), a net gain of 1,358 ha, while grassland declined from 4,476 ha to 3,593 ha and woody vegetation from 8,716 ha to 8,287 ha. Settlements inside the park remained below 0.5% of its area (38 ha to 82 ha). In the buffer, settlements grew from 10,317 ha (27.0%) to 15,885 ha (41.5%), a gross gain of 5,568 ha, while woody vegetation fell by 2,625 ha and grassland by 3,690 ha. The buffer accounted for 99.2% of all conversion to settlements and 99.7% of all conversion to cropland recorded across the park and buffer. At the sub-location level, settlements in Barut rose from 51.5% to 91.2% of its area, mostly at the expense of woody vegetation (107.6 ha) and cropland (58.9 ha); Mwariki rose from 56.4% to 70.7%; and Lake View was already almost fully built up (96.5% to 99.5%). Encroachment around the national park is concentrated outside the park boundary, and the park’s northern edge has largely lost its vegetated transition zone. The findings identify Barut as a priority for land-use control and boundary management. Keywords: buffer; Dynamic World; Lake Nakuru National Park; land cover change; protected area; settlement encroachment; Sentinel-2.",
+      "authors": [
+        "Sharon Kemboi",
+        "Rose Nyakemiso Sagwe",
+        "Eliud Garry Michura"
+      ],
+      "year": 2026,
+      "journal": "Kabarak journal of research and innovation.",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.58216/kjri.v16i3.883",
+      "is_oa": true,
+      "oa_url": "https://journals.kabarak.ac.ke/index.php/kjri/article/download/883/496",
+      "concepts": [
+        "National park",
+        "Human settlement",
+        "Vegetation (pathology)",
+        "Geography",
+        "Forestry",
+        "Grassland"
+      ],
+      "openalex_url": "https://openalex.org/W7240030379",
+      "ai_analysis": {
+        "title_ko": "케냐 나쿠루 호수 국립공원 주변의 토지이용 변화 및 경관 침해 공간 패턴: 2015년~2026년 GIS 분석",
+        "abstract_ko": "도시화가 빠르게 진행되는 지역의 보호구역은 경계부의 토지 전용 압력에 직면해 있습니다. 본 연구는 2015년부터 2026년 사이 케냐 나쿠루 호수 국립공원(19,036 ha)과 공원 주변 5km 완충구역(38,264 ha)을 대상으로 토지이용 및 토지피복(LULC) 변화를 수량화했으며, 특히 공원과 인접한 세 하위 구역인 바루트, Mwariki, 레이크 뷰에 주목했습니다. Sentinel-2 위성 데이터를 기반으로 한 Dynamic World 실시간 10m LULC 예측 자료를 6개 등급으로 재분류하고, ArcGIS Pro를 활용한 사후 분류 중첩 분석 및 총증가/감소(전환) 분석을 통해 비교했습니다. 공원 내부의 경우, 개방水면은 5,702 ha(30.0%)에서 7,060 ha(37.1%)로 1,358 ha 순증가한 반면, 초지는 4,476 ha에서 3,593 ha로, 목본 식생은 8,716 ha에서 8,287 ha로 감소했습니다. 공원 내부의 정착지는 전체 면적의 0.5 미만(38 ha에서 82 ha)을 유지했습니다. 완충구역에서는 정착지가 10,317 ha(27.0%)에서 15,885 ha(41.5%)로 5,568 ha 순증가한 반면, 목본 식생은 2,625 ha, 초지는 3,690 ha 감소했습니다. 완충구역은 공원과 완충구역 전체에서 기록된 정착지 전환의 99.2%, 농경지 전환의 99.7%를 차지했습니다. 하위 구역별로는 바루트의 정착지가 면적의 51.5%에서 91.2%로 증가했으며, 주로 목본 식생(107.6 ha)과 농경지(58.9 ha)가 대체되었습니다. Mwariki는 56.4%에서 70.7%로 증가했고, 레이크 뷰는 이미 거의 완전히 시가화되었습니다(96.5%에서 99.5%). 국립공원 주변의 침해는 공원 경계 외부에서 집중적으로 발생하고 있으며, 공원의 북쪽 경계부는 식생 완충지대를 대부분 상실했습니다. 본 연구 결과는 바루트 지역이 토지이용 통제 및 경계 관리를 위한 최우선 관리 대상임을 확인해 줍니다.",
+        "summary_3lines": [
+          "급속한 도시화 속에서 국립공원 경계부의 토지이용 변화와 완충구역 침해 실태를 공간 분석하기 위해 본 연구를 수행하였다.",
+          "위성 데이터 기반 GIS 분석 결과, 공원 내부보다 5km 완충구역에서 정착지와 농경지가 급격히 팽창하여 식생 완충지대가 훼손되었다.",
+          "보호구역 외곽의 무분별한 토지 전용을 막기 위해 경계부 완충구역에 대한 강력한 토지이용 통제와 우선 관리 구역 지정이 시급하다."
+        ],
+        "research_purpose": "급속한 도시화가 진행되는 보호구역 주변의 토지이용 및 토지피복(LULC) 변화 양상을 파악하고, 특히 국립공원 경계부 완충구역에서의 인위적 침해 실태를 정량화하여 우선 관리 지역을 도출하는 것을 목적으로 한다.",
+        "key_findings": [
+          "공원 내부의 개방 수면은 증가했으나 초지와 목본 식생은 감소하였으며, 내부 정착지 비율은 0.5% 미만으로 미미했다.",
+          "공원 외곽 5km 완충구역에서 정착지가 대폭 증가하여 전체 전환 면적의 99% 이상을 차지했다.",
+          "특정 하위 구역(바루트 등)에서는 정착지가 90% 이상을 차지하며 식생과 농경지를 급격히 대체하여 경계부 완충지대가 붕괴되었다."
+        ],
+        "practical_applications": [
+          "국립공원 경계 외곽 5km 이내의 완충구역에 대한 주기적인 위성 기반 토지피복 변화 모니터링 체계를 구축한다.",
+          "식생 완충지대가 소실되어 침해 압력이 높은 특정 경계 지역을 토지이용 규제 및 특별 관리 구역으로 우선 지정한다.",
+          "지자체 도시계획 부서와 협력하여 국립공원 인접 지역의 무분별한 시가화 및 건축 행위를 제한하는 완충 구역 관리 조례를 정비한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 도심 인접 지역이나 공원구역 외곽 완충지대에서 개발 압력과 시가화 침해 문제를 겪고 있어, 위성 기반의 토지이용 변화 분석 및 경계부 관리 기법을 현업 공원 계획에 직접 적용할 수 있기 때문이다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "공원계획·구역관리",
+          "환경 모니터링",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "자연공원법 제22조",
+          "환경영향평가법 제22조"
+        ],
+        "field_checklist": [
+          "국립공원 경계 외곽 완충지역(예: 1~5km 반경) 내 신규 건축물 및 나대지 개발 현황을 확인했는가?",
+          "위성 영상(Sentinel 등) 및 GIS 툴을 활용하여 최근 수년간의 식생 및 농경지 면적 변화 추이를 분석했는가?",
+          "경계부에서 식생 완충지대가 훼손되어 야생동물 이동 통로가 단절된 구간이 있는지 현장 조사를 실시했는가?",
+          "개발 압력이 집중되는 취약 지구(예: 바루트 유사 지역)에 대한 특별 관리 대책을 수립했는가?",
+          "지자체 인허가 부서와 공유하여 공원 경계부 불법 형질변경 및 무허가 개발에 대한 합동 단속을 시행했는가?"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "고해상도 위성 데이터 분석 시 지형적 특성과 분류 정확도를 검증하기 위한 현장 교차 검증(Ground Truthing)이 필수적이다.",
+          "완충구역은 공원구역 외부에 위치하므로 직접적인 행정처분보다는 지자체 협력 및 도시계획적 접근이 선행되어야 한다."
+        ],
+        "tags": [
+          "토지이용변화",
+          "완충구역",
+          "GIS분석",
+          "위성모니터링",
+          "경계부관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 경계부 토지이용 변화가 야생동물 이동 및 서식지 연결성에 미치는 영향 연구",
+          "AI 기반 실시간 위성 영상을 활용한 국립공원 외곽 불법 개발 자동 탐지 시스템 구축 연구"
+        ],
+        "ai_recommended_topics": [
+          "Protected area buffer zone land use change",
+          "Sentinel-2 LULC classification GIS",
+          "Urban encroachment national park boundaries"
+        ],
+        "analyzed_at": "2026-12-06T11:27:22Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2011159906",
       "source": "openalex",
       "title": "Pretectonic and posttectonic emplacements of the granitoids in the south central Okchon belt, South Korea: Implications for the timing of strike‐slip shearing and thrusting",
@@ -350379,6 +350641,92 @@
           "수질 다중 프로브 센서 활용"
         ],
         "analyzed_at": "2026-11-27T11:53:54Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7110564037",
+      "source": "openalex",
+      "title": "Interpretation of cultural heritage sites the case: Boston National Historical Park in the U.S.A.",
+      "abstract": "This study focuses on how cultural heritage interpretation can effectively be planned and operated as an integral part of preservation process. The ICOMOS Charter for the Interpretation and Presentation of Cultural Heritage Sites, which was initiated by the International Council on Monuments and Sites (ICOMOS), offers professional principles for effectively interpreting cultural heritage sites. This study apply these principles as analysis and evaluation criteria of the case study. The Charter principles include ‘access and understanding’, soundness of ‘information sources’, attention to ‘setting and context’, preservation of ‘authenticity’, planning for ‘sustainability’, concern for ‘inclusiveness’, and importance of ‘research, evaluation and training’. Considering the necessity of correlating these international principles with interpretation practices, this study analyzes and assesses interpretation at the Boston National Historical Park, a unit of the National Park Service in the US; and at the same time tests the practicality of the Charter principles. This park is composed of eight nationally significant historical sites located separately in an urban context. This study examines certain aspects of the park that affect the effectiveness of its interpretation activities i.e., management policies, organizational model, partnerships with stakeholders, fiscal resources, management planning, and interpretive planning. Besides on-site interpretation at three sites of the park - the Charlestown Navy Yard, Old South Meeting House and Paul Revere House- are analyzed in detail within to the ICOMOS Charter framework. Finally, recommendations have been developed for the ongoing work of the ICOMOS, for the Boston National Historical Park as well as for other cultural heritage sites.",
+      "authors": [
+        "SİBEL YILDIRIM ESEN"
+      ],
+      "year": 2007,
+      "journal": "Middle East Technical University - AVESIS",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Charter",
+        "Interpretation (philosophy)",
+        "Cultural heritage",
+        "Cultural heritage management",
+        "Work (physics)",
+        "Navy"
+      ],
+      "openalex_url": "https://openalex.org/W7110564037",
+      "ai_analysis": {
+        "title_ko": "문화유산 해석의 기획과 운영: 미국 보스턴 국립역사공원 사례",
+        "abstract_ko": "본 연구는 문화유산 해석이 보존 과정의 필수적인 부분으로서 어떻게 효과적으로 기획되고 운영될 수 있는지에 초점을 맞춘다. 국제기념물유적협의회(ICOMOS)가 제정한 '문화유산 해석과 프레젠테이션을 위한 ICOMOS 헌장'은 문화유산 해석을 위한 전문적인 원칙을 제공한다. 본 연구는 이 원칙들을 사례 연구의 분석 및 평가 기준으로 적용한다. 헌장의 원칙에는 '접근성과 이해', '정보 출처의 건전성', '주변 환경과 맥락에 대한 고려', '진정성 보전', '지속가능성 계획', '포용성에 대한 배려', '연구, 평가, 교육의 중요성'이 포함된다. 이러한 국제적 원칙을 해석 실무와 연계할 필요성을 고려하여, 본 연구는 미국 국립공원청(NPS)의 단위 공원인 보스턴 국립역사공원의 해석 활동을 분석 및 평가하는 동시에 헌장 원칙의 실효성을 검증한다. 이 공원은 도심 속에 서로 떨어져 위치한 8개의 국가적 중요 역사 유적지로 구성된다. 본 연구는 관리 정책, 조직 모델,해외 이해관계자 파트너십, 재정 자원, 관리 계획, 해석 계획 등 해석 활동의 효과성에 영향을 미치는 공원의 특정 측면들을 검토한다. 또한 찰스타운 해군 조선소, 올드 사우스 회의소, 폴 리비어 하우스 등 공 내 세 곳의 현장 해석을 ICOMOS 헌장 프레임워크 내에서 상세히 분석했다. 마지막으로 ICOMOS의 지속적인 작업, 보스턴 국립역사공원, 그리고 기타 문화유산 지역들을 위한 권고사항이 도출되었다.",
+        "summary_3lines": [
+          "ICOMOS 문화유산 해석 헌장의 국제적 원칙을 활용하여 미국 보스턴 국립역사공원의 현장 해석 실태를 분석하고 실효성을 검증하였다.",
+          "관리 정책, 조직 모델, 이해관계자 파트너십 등 해석 활동에 영향을 미치는 요소들을 세부 유적지와 함께 심층 분석하였다.",
+          "문화유산 해석의 효과성을 높이기 위해 접근성, 진정성 보전, 지속가능성, 포용성을 통합적으로 고려한 관리 지침을 제안하였다."
+        ],
+        "research_purpose": "본 연구는 ICOMOS의 문화유산 해석 헌장에서 제시하는 원칙들이 실제 현장 관리에서 어떻게 적용되고 효과를 발휘하는지 분석하는 것을 목적으로 한다. 보스턴 국립역사공원을 사례로 삼아 조직 모델, 재정 자원, 이해관계자 파트너십, 해석 계획 등이 현장 해석의 질에 미치는 영향을 평가하고, 이를 통해 문화유산 보존과 탐방객 이해를 동시에 달성하기 위한 실무적 개선 방안을 도출하고자 한다.",
+        "key_findings": [
+          "ICOMOS 헌장의 7대 원칙(접근성, 정보 건전성, 맥락, 진정성, 지속가능성, 포용성, 연구·평가)은 문화유산 해석의 품질을 평가하는 타당한 기준이다.",
+          "도심 속에 분산된 역사 유적지를 통합적으로 관리하기 위해서는 체계적인 조직 모델과 다부서 간 파트너십이 필수적이다.",
+          "현장 해석 프로그램은 단순한 정보 전달을 넘어 유산의 진정성을 보전하고 지역 사회 및 탐방객의 포용적 참여를 이끌어낼 때 효과적이다."
+        ],
+        "practical_applications": [
+          "국립공원 내 역사문화 자원 해석 계획을 수립할 때 ICOMOS 헌장의 7대 원칙(접근성, 진정성, 포용성 등)을 체크리스트로 활용한다.",
+          "분산된 역사문화 자원을 연계 관리하기 위해 지자체, 지역 주민, 전문가 그룹과의 거버넌스 및 파트너십 체계를 구축한다.",
+          "탐방객 대상 해설 프로그램과 안내 인프라의 효과성을 정기적으로 모니터링하고 평가하는 환류 체계를 도입한다."
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국 국립공원 내에 지정된 다수의 역사문화 자원(사찰, 유적지 등)의 탐방객 해설 및 보존 관리 업무에 직접 적용할 수 있으나, 본 연구는 도심형 역사공원을 대상으로 하여 산악 중심의 한국 국립공원과는 공간적 맥락에 차이가 있다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제37조",
+          "문화재보호법 제3조",
+          "국립공원공단법 제7조"
+        ],
+        "field_checklist": [
+          "역사문화 자원 해설 내용의 학술적 진정성과 정보 출처의 건전성이 확보되어 있는가?",
+          "교통 약자를 포함한 모든 탐방객이 문화유산 해설 서비스에 쉽게 접근할 수 있는가?",
+          "유산의 주변 환경과 역사적 맥락이 훼손되지 않도록 관리되고 있는가?",
+          "해설 프로그램 기획 및 운영 과정에 지역 주민과 이해관계자의 의견이 반영되는가?",
+          "해설 활동의 효과성을 평가하고 개선하기 위한 정기적인 모니터링이 이루어지는가?"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국내 국립공원의 경우 자연공원법과 문화재보호법이 중복 적용될 수 있으므로 관련 규제 검토가 선행되어야 한다.",
+          "도심형 역사공원과 산악형 국립공원의 탐방객 특성과 접근성이 다르므로 획일적 적용에 유의해야 한다."
+        ],
+        "tags": [
+          "문화유산해석",
+          "ICOMOS헌장",
+          "역사문화자원",
+          "탐방해설",
+          "국립공원관리"
+        ],
+        "recommended_followup_research": [
+          "국내 산악형 국립공원 내 역사문화 자원 해설 실태와 탐방객 만족도 조사 연구",
+          "ICOMOS 헌장 원칙을 반영한 한국형 국립공원 문화유산 해설 가이드라인 개발 연구"
+        ],
+        "ai_recommended_topics": [
+          "Cultural heritage interpretation in national parks",
+          "ICOMOS interpretation charter application"
+        ],
+        "analyzed_at": "2026-12-06T11:28:02Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -425433,6 +425781,90 @@
           "ungulate phytomass utilization GIS model"
         ],
         "analyzed_at": "2026-12-04T04:00:34Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2727525340",
+      "source": "openalex",
+      "title": "Murujuga National Park:Co-Management of Cultural Heritage through a Future Act Agreement",
+      "abstract": "The Dampier Archipelago (or Murujuga, as it is known to the local Aboriginal communities) contains one of the world’s largest collections of rock art, which has national heritage significance. The Ngarluma and Yindjibarndi native title determination resulted in native title being granted across the majority of the claim area (Daniel v. Western Australia [2003] FCA 666), but the Ngarluma and Yindjibarndi peoples effectively ceded their claim to the archipelago. Overlapping claims by Yaburara, Mardudhunera and Wong-Goo-TT-Oo were not successful. Instead of native title over this place, the Ngarluma–Yindjibarndi — and Yaburara, Mardudhunera and Wong-Goo-TT-Oo — were party to the Burrup and Maitland Industrial Estates Agreement. This chapter discusses the current governance structure and the implications for heritage management resulting from this negotiated outcome.",
+      "authors": [
+        "Jo McDonald"
+      ],
+      "year": 2016,
+      "journal": "UWA Profiles and Research Repository (UWA)",
+      "cited_by_count": 2,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Cultural heritage",
+        "Environmental resource management",
+        "Political science",
+        "Agreement",
+        "Geography"
+      ],
+      "openalex_url": "https://openalex.org/W2727525340",
+      "ai_analysis": {
+        "title_ko": "무루주가 국립공원: 미래 협정(Future Act Agreement)을 통한 문화유산 공동 관리",
+        "abstract_ko": "댐피어 군도(지역 원주민 사회에서는 무루주가로 불림)는 국가적 유산 가치를 지닌 세계 최대 규모의 암각화 군락 중 하나를 품고 있다. 응알루마 및 인지바르디 원주민의 토지 소유권(Native Title) 판결로 대부분의 청구 지역에 대한 권리가 인정되었으나, 이들은 군도 지역에 대한 권리 청구는 철회하였다. 야부라라, 마르두두네라, 웡구투오 원주민의 중복 청구는 기각되었다. 대신 이들 원주민 집단은 토지 소유권 확보 대신 '부럽 및 메이트랜드 산업단지 협정(Burrup and Maitland Industrial Estates Agreement)'의 당사자가 되었다. 본 장에서는 이러한 협상 결과로 나타난 현재의 거버넌스 구조와 유산 관리상의 시사점에 대해 논한다.",
+        "summary_3lines": [
+          "원주민 토지 소유권 청구 과정의 갈등과 협상을 통해 체결된 산업단지 협정이 국립공원 문화유산 거버넌스에 미친 영향을 분석한다.",
+          "법적 소유권 다툼 대신 체결된 대규모 협정을 통해 지역 원주민들이 유산 관리의 주요 당사자로 참여하는 구조를 도출하였다.",
+          "보호지역 내 중요한 문화자원 관리를 위해 법적 소유권을 넘어선 실질적인 지역사회 공동 관리 체계 구축의 중요성을 시사한다."
+        ],
+        "research_purpose": "본 연구는 호주 무루주가 국립공원(댐피어 군도) 사례를 통해, 원주민의 토지 소유권 청구 과정과 대체 협정 체결이 문화유산 관리 거버넌스에 어떤 영향을 미쳤는지 분석하는 것을 목적으로 한다. 법적 소유권 분쟁을 해결하는 과정에서 도출된 협약이 어떻게 현장 유산 공동 관리를 가능하게 하는지 고찰한다.",
+        "key_findings": [
+          "원주민 집단과 개발 주체 간의 협상을 통해 법적 소유권 분쟁을 대체하는 거버넌스 협정이 체결됨",
+          "토지 소유권을 직접 확보하지 못한 원주민들도 협정 당사자로서 문화유산 관리와 의사결정에 참여할 수 있는 기반이 마련됨",
+          "다양한 원주민 집단의 중복 청구 및 이해관계 조정이 공원 내 문화유산 보존과 관리에 직접적인 영향을 미침"
+        ],
+        "practical_applications": [
+          "국립공원 내 문화자원 및 원주민 유적지 관리 시 지역 주민과의 협약 기반 공동 관리 체계 도입 검토",
+          "공원 관리청과 지역 원주민 또는 지역사회 간의 이해관계 충돌 시 법적 소송 외에 상생 협정 체결 방안 모색",
+          "문화유산 보호구역 지정 및 운영 과정에서 이해당사자들의 참여 보장을 위한 거버넌스 프로토콜 마련"
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국의 국립공원은 호주와 같은 원주민 토지 소유권 제도는 없으나, 사유지 포함 문제와 공원 내 역사·문화자원 보전 과정에서 지역 주민 및 이해관계자와의 갈등 조정 및 거버넌스 구축 측면에서 간접적인 시사점을 제공함.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "지역사회·거버넌스",
+          "자원보전·복원"
+        ],
+        "related_laws": [
+          "문화재보호법 제00조",
+          "자연공원법 제00조"
+        ],
+        "field_checklist": [
+          "공원 내 문화유산 및 역사 자원 주변의 이해관계자 현황을 파악하였는가",
+          "지역 주민 또는 관련 단체와의 갈등 요소나 중복 주장이 존재하는지 확인하였는가",
+          "문화자원 관리에 지역사회를 참여시킬 수 있는 협의체나 협정 기반이 마련되어 있는가",
+          "개발 사업과 유산 보호가 충돌할 때 상생을 위한 제도적 대안이 검토되었는가",
+          "유산 공동 관리 과정에서 각 주체의 역할과 책임이 명확히 규정되어 있는가"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "국내 법체계 및 토지 소유 제도가 호주와 상이하므로 원주민 협정 모델을 그대로 적용하는 데 한계가 있음",
+          "지역 주민과의 협의 과정에서 이해관계가 복잡하게 얽혀 있을 경우 장기적인 갈등 관리 비용이 발생할 수 있음"
+        ],
+        "tags": [
+          "문화유산",
+          "공동관리",
+          "거버넌스",
+          "원주민권리",
+          "국립공원"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 내 문화자원 관리에 있어 지역사회 참여형 거버넌스 모델 구축 방안 연구",
+          "보호지역 갈등 관리를 위한 법적 협약 및 상생 협력 체계 사례 비교 연구"
+        ],
+        "ai_recommended_topics": [
+          "Indigenous co-management national parks",
+          "Cultural heritage governance agreements"
+        ],
+        "analyzed_at": "2026-12-06T11:27:41Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -520403,31 +520835,6 @@
         "Physical geography"
       ],
       "openalex_url": "https://openalex.org/W2415741337",
-      "ai_analysis": null
-    },
-    {
-      "id": "W967968297",
-      "source": "openalex",
-      "title": "The governance of commons in national parks :plurality and purpose",
-      "abstract": "Effective governance is key to the successful management of national parks and is particularly critical for commons in protected areas. This research explores how governance can be strengthened on commons in national parks to improve the delivery of multiple ecosystem services. Empirical data is presented from two case studies; Danau Sentarum, Indonesia and The Lake District, England. Appreciative Inquiry is used to discover commoners’ stories, design future options and consider them in the context of the plural legal and other normative orders in force. These highlight the strong motivation of commoners to govern for the purpose of delivering provisioning services that provide them with financial benefits and for which they have a cultural connection. The cases studies both reveal the difficult task of delivering conservation outcomes when no beneficial interest accrues to the provider, when property rights are uncertain or when there is no positive correlation between the provisioning service and biodiversity. The analysis uses three frameworks; Tamanaha’s typology of Legal Pluralism, Ostrom’s Institutional Analysis of Common Property Resources and Armitage et al’s Criteria for Adaptive Co-management. This tri-faceted process assesses these complex socio-ecological systems demonstrating that in neither case study will current governance structures deliver the full breadth of public and private ecosystem services society seeks. Three opportunities for strengthening governance are identified; 1) enhance linkages between the plural normative orders for the effective enforcement of rules, 2) manage access to common property resources to provide legal certainty regarding rights and responsibilities and 3) ensure the Ecosystem Approach incorporates property rights to harness the motivation of commoners as primary managers.",
-      "authors": [
-        "Julia Aglionby"
-      ],
-      "year": 2014,
-      "journal": "Newcastle University ePrints (Newcastle Univesity)",
-      "cited_by_count": 1,
-      "doi": "",
-      "is_oa": true,
-      "oa_url": "https://figshare.com/articles/thesis/The_governance_of_commons_in_national_parks_plurality_and_purpose/34674747",
-      "concepts": [
-        "Commons",
-        "Corporate governance",
-        "Political science",
-        "Environmental resource management",
-        "Public administration",
-        "Environmental planning"
-      ],
-      "openalex_url": "https://openalex.org/W967968297",
       "ai_analysis": null
     },
     {
