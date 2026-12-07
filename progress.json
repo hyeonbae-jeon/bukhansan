@@ -106,11 +106,11 @@
     "national park boundary encroachment": 6,
     "national park zoning planning": 6,
     "national park cultural heritage management": 6,
-    "national park entrance fee policy": 5,
-    "national park signage interpretation": 5,
-    "national park camping impact": 5,
-    "national park air quality monitoring": 5,
-    "national park water quality monitoring": 5,
+    "national park entrance fee policy": 6,
+    "national park signage interpretation": 6,
+    "national park camping impact": 6,
+    "national park air quality monitoring": 6,
+    "national park water quality monitoring": 6,
     "national park soil erosion control": 5,
     "national park economic valuation": 5,
     "national park community engagement": 5,
@@ -120,7 +120,7 @@
     "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 5,
     "Dadohaehaesang": 5,
-    "Chiaksan": 3
+    "Chiaksan": 4
   },
-  "updated_at": "2026-12-06T11:27:14.886580"
+  "updated_at": "2026-12-07T12:40:47.451704"
 }

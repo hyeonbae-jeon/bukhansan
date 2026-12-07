@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 5918,
+    "total": 5919,
     "analyzed": 5870,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
@@ -45,7 +45,7 @@
       "1988": 12,
       "1989": 12,
       "1990": 20,
-      "1991": 17,
+      "1991": 18,
       "1992": 17,
       "1993": 23,
       "1994": 23,
@@ -82,7 +82,7 @@
       "2025": 350,
       "2026": 356
     },
-    "updated_at": "2026-12-06T11:28:09.080692"
+    "updated_at": "2026-12-07T12:40:57.637673"
   },
   "tag_index": {
     "국립공원관리": 317,
@@ -521766,6 +521766,31 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7170993414",
+      "source": "openalex",
+      "title": "Recreational development on an urban riverfront corridor",
+      "abstract": "A corridor along the Red River between Fargo, North Dakota, and Moorhead, Minnesota, currently is being expanded to meet the recreation and leisure needs of the two communities. The principal land use problems in this corridor are determining appropriate siting of additional recreational trails and identification of facilities and unique features. Documentation of historic, cultural, physical, and recreational attributes is needed for appropriate signage of sites and publication of tourist maps, brochures, and booklets. The methodology used in this thesis includes library research, review of publications, and field reconnaissance of the sites by automobile, bicycle, walking, and skiing. The library research emphasized the evolution of cultural, historical, physical and recreational features of the corridor. Results of the documentation about the river corridor can be used by the parks departments and the River Keepers to provide information for tourists and residents utilizing the corridor. Additionally, a map for a tourist brochure was created. The scope of the information includes existing facilities proposed nature trails and interpretive walks focusing on features of river geology, flora, and fauna.ix To Marie Dormanen CHAPTER ONE A selected sampling of aerial photographs of the Red River corridor was obtained from a series taken for the Minnesota-North Dakota Red River Forest Resource Survey in 1988. The sampled sites included the area from Cardinal Muench Seminary south to the Moorhead Country Club and from Gooseberry Mound Park south to Lemke Park. Based on the 35 millimeter color infrared slides, 3.5\" x 5\" prints were processed. There was sufficient overlay in frames to allow stereoscopic imagery for interpretation. The slides were obtained from Dr. Robert Stack of the Plant Pathology Department at North Dakota State University in Fargo. Library research included use of public libraries in Fargo-Moorhead and university libraries in Grand Forks, Fargo, and Moorhead. Another source of data was a draft of park district master plans of Fargo and Moorhead. An important aspect of this research was to evaluate publications and maps from greenways throughout the United States. Solicitation of these brochures and related information was made from entities that have developed or are starting to develop greenways or corridor parks.A listing was made of ninety-four greenways from the data base of \"American Greenways\", a division of \"The Conservation Fund\". Nine other greenway sites were determined from an article on greenways in National Geographic (Grove 1990). The greenways are shown on Figure 1. Based upon the above list, fifty-eight requests were made for information",
+      "authors": [
+        "Dean L Dormanen"
+      ],
+      "year": 1991,
+      "journal": "UND Scholarly Commons (University of North Dakota)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://commons.und.edu/context/theses/article/13302/viewcontent/T1991_20D735_20WORMANEN_201992_20MASTER_27S_20THESIS.pdf",
+      "concepts": [
+        "Signage",
+        "Recreation",
+        "Geography",
+        "Tourism",
+        "Environmental planning",
+        "Documentation"
+      ],
+      "openalex_url": "https://openalex.org/W7170993414",
       "ai_analysis": null
     }
   ]
