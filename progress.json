@@ -111,16 +111,16 @@
     "national park camping impact": 6,
     "national park air quality monitoring": 6,
     "national park water quality monitoring": 6,
-    "national park soil erosion control": 5,
-    "national park economic valuation": 5,
-    "national park community engagement": 5,
-    "national park drone remote sensing": 5,
-    "national park citizen science monitoring": 5,
+    "national park soil erosion control": 6,
+    "national park economic valuation": 6,
+    "national park community engagement": 6,
+    "national park drone remote sensing": 6,
+    "national park citizen science monitoring": 6,
     "national park wetland management": 5,
     "national park landscape connectivity corridor": 5,
     "national park disaster risk management": 5,
     "Dadohaehaesang": 5,
-    "Chiaksan": 4
+    "Chiaksan": 5
   },
-  "updated_at": "2026-12-07T12:40:47.451704"
+  "updated_at": "2026-12-08T14:03:12.040564"
 }

@@ -521625,6 +521625,260 @@
       "Documentation"
     ],
     "openalex_url": "https://openalex.org/W7170993414",
+    "ai_analysis": {
+      "title_ko": "도시 하천변 회랑의 레크리에이션 개발",
+      "abstract_ko": "미국 노스다코타주 파고와 미네소타주 무어헤드 사이의 레드 리버(Red River)를 따라 조성된 하천 회랑은 현재 두 지역 사회의 레크리에이션 및 여가 수요를 충족하기 위해 확장되고 있습니다. 이 회랑의 주요 토지 이용 문제는 추가적인 레크리에이션 탐방로의 적절한 입지 선정과 시설 및 고유 자원의 파악입니다. 자원의 적절한 안내판 설치와 관광 지도, 안내책자, 소책자의 발간을 위해서는 역사적, 문화적, 물리적, 레크리에이션적 속성에 대한 기록이 필요합니다. 본 논문의 방법론은 문헌 연구, 출판물 검토, 그리고 자동차, 자전거, 도보, 스키를 통한 현장 답사를 포함합니다. 문헌 연구는 회랑의 문화적, 역사적, 물리적, 레크리에이션적 특성의 진화 과정에 중점을 두었습니다. 하천 회랑 기록화의 결과는 공원 부서와 리버 키퍼스(River Keepers)가 회랑을 이용하는 관광객과 주민들에게 정보를 제공하는 데 활용될 수 있습니다. 또한, 관광객용 안내책자에 실릴 지도가 제작되었습니다. 정보의 범위에는 기존 시설, 제안된 자연 탐방로, 하천 지질학, 식생, 동물상을 중심으로 한 해설 프로그램이 포함됩니다. (중략) 레드 리버 회랑의 항공사진 표본은 1988년 미네소타-노스다코타 레드 리버 삼림 자원 조사를 위해 촬영된 시리즈에서 획득되었습니다. 표본 추출 지역에는 카디날 뮌슈 신학교 남쪽부터 무어헤드 컨트리클럽까지, 그리고 구스베리 마운드 공원 남쪽부터 렘케 공원까지가 포함되었습니다. 35밀리미터 컬러 적외선 슬라이드를 바탕으로 3.5인치 x 5인치 인화물이 처리되었습니다. 판독을 위한 입체 영상을 가능하게 할 만큼 프레임이 충분히 중첩되었습니다. 미국 전역의 그린웨이 관련 출판물과 지도 평가가 수행되었으며, 미국 그린웨이 데이터베이스와 내셔널 지오그래픽 기사를 바탕으로 전국 100여 곳의 그린웨이 사례를 조사하고 자료를 요청했습니다.",
+      "summary_3lines": [
+        "도시 하천변 회랑을 지역 주민과 관광객을 위한 레크리에이션 공간으로 확장하기 위해 역사·문화·자연 자원을 조사하고 입지 전략을 수립하는 것을 목적으로 한다.",
+        "문헌 연구, 항공사진 판독, 그리고 자동차·자전거·도보·스키를 이용한 현장 답사를 병행하여 하천 주변의 지형, 식생, 기존 시설 및 해외 그린웨이 사례를 분석했다.",
+        "조사 결과를 바탕으로 탐방로 노선 선정, 안내판 설치, 해설 프로그램 운영 및 관광 지도 제작 등 하천변 공원 관리 실무에 즉시 활용할 수 있는 기초 자료를 제공했다."
+      ],
+      "research_purpose": "본 연구는 도시 하천 주변의 회랑 지역을 레크리에이션 및 여가 공간으로 개발하기 위해 필요한 기초 자원 조사 방법과 탐방로 입지 선정 기준을 마련하는 것을 목적으로 합니다. 특히 역사적, 문화적, 생태적 자원을 체계적으로 기록하고 안내 체계를 구축하여 방문객의 만족도를 높이고 효율적인 공원 관리를 도모하고자 합니다.",
+      "key_findings": [
+        "레드 리버 회랑 내 역사, 문화, 지질, 동식물 자원의 분포를 공간적으로 기록하고 체계화함",
+        "항공사진 적외선 슬라이드와 입체 영상 판독을 통해 하천 주변 식생 및 지형 변화를 효과적으로 분석함",
+        "미국 전역의 그린웨이 사례 조사를 통해 도시 하천 탐방로 및 녹지축 조성의 모범 사례와 운영 방안을 도출함"
+      ],
+      "practical_applications": [
+        "국립공원 인근 하천 및 수변 구역 탐방로 노선 선정 시 지형·생태적 특성을 고려한 입지 분석 기법 활용",
+        "탐방객 대상 안내판 설치, 해설 프로그램 운영 및 자원 정보를 담은 고품질 탐방 지도·안내책자 제작",
+        "항공사진 및 공간정보를 활용한 공원 자원 현황 조사 및 장기 공원계획 수립 시 기초 자료로 활용"
+      ],
+      "korea_np_applicability_score": 4,
+      "korea_np_applicability_reason": "한국의 국립공원 역시 하천을 끼고 있는 경우가 많아 수변 구역 탐방로 조성과 생태 해설 프로그램 운영에 직접적인 시사점을 제공합니다. 다만 국내는 자연공원법에 따른 엄격한 규제와 보호구역 관리가 적용되므로 개발 중심보다는 보전과 지속 가능한 이용의 조화가 필요합니다.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "탐방로·탐방객 관리",
+        "공원계획·구역관리"
+      ],
+      "related_laws": [
+        "자연공원법 제23조",
+        "야생생물 보호 및 관리에 관한 법률 제4조"
+      ],
+      "field_checklist": [
+        "하천변 탐방로 노선 주변의 지형 및 식생 훼손 여부 확인",
+        "역사·문화 자원 및 특이 지형 지점에 대한 안내판 설치 적정성 점검",
+        "항공사진 및 공간정보를 활용한 최근 수변 구역 토지 이용 변화 파악",
+        "탐방객 및 지역 주민을 위한 해설 프로그램 노선 안전성 검토",
+        "기존 탐방로 시설물(이정표, 휴게시설 등)의 파손 상태 및 정비 소요 확인"
+      ],
+      "practical_utility_score": 4,
+      "cautions": [
+        "국내 국립공원 수변 구역은 철저한 용도지구(자연보존지구·자연환경지구 등) 규제를 받으므로 과도한 시설물 설치나 개발은 불가함",
+        "홍수기 등 계절적 하천 수위 변화를 고려한 탐방로 입지 선정 및 안전 대책 마련 필수"
+      ],
+      "tags": [
+        "하천회랑",
+        "그린웨이",
+        "탐방로입지",
+        "자원조사",
+        "탐방지도"
+      ],
+      "recommended_followup_research": [
+        "한국 국립공원 내 수변 탐방로 이용객의 만족도 및 생태계 영향 평가 연구",
+        "디지털 항공사진 및 GIS를 활용한 공원 내 하천 생태축 모니터링 기법 고도화 연구"
+      ],
+      "ai_recommended_topics": [
+        "urban riverfront corridor recreation",
+        "greenway planning and management"
+      ],
+      "analyzed_at": "2026-12-08T14:04:17Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W7247338136",
+    "source": "openalex",
+    "title": "Understanding Environmental Drivers in Order to Control Soil Erosion by Water: The Case of Sierra De Las Nieves National Park (Spain)",
+    "abstract": "Soil erosion by water is a significant threat to the sustainability of natural ecosystems. To manage this problem, the specific factors of erodibility for the area in question must be identified. The present study has the following objectives: (i) to analyze the erosive response of representative plant formations in Sierra de las Nieves National Park (grasslands, scrublands, pine, oak and Spanish fir forests); (ii) to analyze the influence of slope gradient, soil characteristics and vegetation cover on water-driven soil erosion, in order to determine the major erodibility factors in this context. The results indicated that grasslands and scattered scrubland had the highest erosion rates, with 71.0 and 50.8 t ha−1 yr−1, affecting 13.7% and 11.4% of the soil surface, respectively. In contrast, erosion was lowest in dense scrubland and forests, with 0.0 and 8.0 t ha−1 yr−1, affecting 0.0% and 2.2% of the soil surface. The most important erodibility factor was litter cover (p < .001). The relationship was non-linear, and at least 60% litter cover is required to stabilize soil erosion. These findings identify the most effective soil conservation measures for the study area, thereby facilitating the application of appropriate strategies to protect the soil against climate variability.",
+    "authors": [
+      "J. Nicolás Oliveros-Ramírez",
+      "Rafael Blanco-Sepúlveda",
+      "Francisco Lima"
+    ],
+    "year": 2026,
+    "journal": "Figshare",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.6084/m9.figshare.35233781",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.6084/m9.figshare.35233781",
+    "concepts": [
+      "Shrubland",
+      "Environmental science",
+      "Soil conservation",
+      "Erosion",
+      "Vegetation (pathology)",
+      "National park"
+    ],
+    "openalex_url": "https://openalex.org/W7247338136",
     "ai_analysis": null
+  },
+  {
+    "id": "W7246071557",
+    "source": "openalex",
+    "title": "Understanding Environmental Drivers in Order to Control Soil Erosion by Water: The Case of Sierra De Las Nieves National Park (Spain)",
+    "abstract": "Soil erosion by water is a significant threat to the sustainability of natural ecosystems. To manage this problem, the specific factors of erodibility for the area in question must be identified. The present study has the following objectives: (i) to analyze the erosive response of representative plant formations in Sierra de las Nieves National Park (grasslands, scrublands, pine, oak and Spanish fir forests); (ii) to analyze the influence of slope gradient, soil characteristics and vegetation cover on water-driven soil erosion, in order to determine the major erodibility factors in this context. The results indicated that grasslands and scattered scrubland had the highest erosion rates, with 71.0 and 50.8 t ha−1 yr−1, affecting 13.7% and 11.4% of the soil surface, respectively. In contrast, erosion was lowest in dense scrubland and forests, with 0.0 and 8.0 t ha−1 yr−1, affecting 0.0% and 2.2% of the soil surface. The most important erodibility factor was litter cover (p < .001). The relationship was non-linear, and at least 60% litter cover is required to stabilize soil erosion. These findings identify the most effective soil conservation measures for the study area, thereby facilitating the application of appropriate strategies to protect the soil against climate variability.",
+    "authors": [
+      "J. Nicolás Oliveros-Ramírez",
+      "Rafael Blanco Sepúlveda",
+      "Francisco Lima"
+    ],
+    "year": 2026,
+    "journal": "Journal of Sustainable Forestry",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.1080/10549811.2026.2773002",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Shrubland",
+      "Environmental science",
+      "Soil conservation",
+      "Erosion",
+      "National park",
+      "Vegetation (pathology)"
+    ],
+    "openalex_url": "https://openalex.org/W7246071557",
+    "ai_analysis": {
+      "title_ko": "물에 의한 토양 침식 제어를 위한 환경 요인 분석: 스페인 시에라 데 라스 니에베스 국립공원의 사례",
+      "abstract_ko": "물에 의한 토양 침식은 자연 생태계의 지속 가능성을 위협하는 주요 요인입니다. 이 문제를 관리하려면 해당 지역의 토양 침식 취약성을 결정하는 구체적인 요인을 파악해야 합니다. 본 연구의 목적은 첫째, 시에라 데 라스 니에베스 국립공원의 대표적인 식생 유형(초지, 관목지, 소나무, 참나무, 스페인 전나무 숲)의 침식 반응을 분석하고, 둘째, 경사도, 토양 특성, 식생 피복이 수계 토양 침식에 미치는 영향을 분석하여 주요 침식 요인을 규명하는 것입니다. 연구 결과, 초지와 드문 관목지의 침식률이 각각 71.0 t ha−1 yr−1과 50.8 t ha−1 yr−1로 가장 높았으며, 전체 토양 면적의 13.7%와 11.4%에 영향을 미치는 것으로 나타났습니다. 반면, 밀집 관목지와 숲은 각각 0.0과 8.0 t ha−1 yr−1로 침식이 가장 낮았고 토양 면적의 0.0%와 2.2%에만 영향을 미쳤습니다. 가장 중요한 침식 요인은 낙엽 피복(p < .001)이었습니다. 이 관계는 비선형적이었으며, 토양 침식을 안정화하려면 최소 60% 이상의 낙엽 피복이 필요합니다. 이러한 연구 결과는 연구 지역에 가장 효과적인 토양 보전 조치를 도출하며, 기후 변동성으로부터 토양을 보호하기 위한 적절한 전략 적용을 용이하게 합니다.",
+      "summary_3lines": [
+        "국립공원 내 대표적인 식생 유형별 물에 의한 토양 침식 특성을 분석하여 주요 침식 유발 요인을 규명하고자 하였습니다.",
+        "초지와 드문 관목지의 침식률이 가장 높은 반면, 밀집 관목지와 숲은 매우 낮았으며, 핵심 침식 제어 요인은 낙엽 피복으로 확인되었습니다.",
+        "토양 침식을 효과적으로 안정화하기 위해서는 최소 60% 이상의 낙엽 피복 유지가 필수적이며, 이는 기후변화 대응 토양 보전 전략에 활용될 수 있습니다."
+      ],
+      "research_purpose": "본 연구는 국립공원 내 대표적인 식생 유형(초지, 관목지, 숲)별 수계 토양 침식 반응을 분석하고, 경사도·토양 특성·식생 피복 등 환경 요인이 침식에 미치는 영향을 파악하여 토양 침식을 제어하기 위한 핵심 요인을 규명하는 것을 목적으로 합니다.",
+      "key_findings": [
+        "초지(71.0 t ha−1 yr−1)와 드문 관목지(50.8 t ha−1 yr−1)에서 토양 침식률이 가장 높게 나타났습니다.",
+        "밀집 관목지와 숲 지역은 토양 침식률이 0.0~8.0 t ha−1 yr−1로 매우 낮아 탁월한 토양 보호 효과를 보였습니다.",
+        "토양 침식에 가장 큰 영향을 미치는 핵심 요인은 낙엽 피복이며, 토양 안정을 위해서는 최소 60% 이상의 낙엽 피복 유지가 필요합니다."
+      ],
+      "practical_applications": [
+        "탐방로변 및 훼손된 초지 지역 주변의 토양 침식 방지를 위해 낙엽이나 유기물 피복을 최소 60% 이상 유지하는 현장 복원 기준을 마련합니다.",
+        "침식 취약 지역인 초지 및 희박한 관목지에 대해 식생 복원 및 사면 안정화 사업을 우선적으로 시행합니다.",
+        "기후변화에 따른 집중호우 시 토양 유실을 막기 위해 숲 하층부의 낙엽층을 인위적으로 쓸어내거나 제거하는 행위를 통제합니다."
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "한국 국립공원 역시 탐방로 주변, 나지, 훼손된 초지 및 과거 경작지 복원지에서 집중호우로 인한 토양 유실 문제가 빈번하게 발생하므로, 식생 피복 및 낙엽층 유지를 통한 침식 방지 연구 결과는 현장 사면 안정화 및 훼손지 복원 사업에 직접적으로 활용할 수 있습니다.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "자원보전·복원",
+        "탐방로·탐방객 관리",
+        "기후변화 대응"
+      ],
+      "related_laws": [
+        "자연공원법 제20조",
+        "산림자원의 조성 및 관리에 관한 법률 제19조"
+      ],
+      "field_checklist": [
+        "공원 내 나지, 초지, 훼손된 탐방로변의 토양 침식 흔적 및 유실량을 정기적으로 모니터링하고 있는가?",
+        "사면 복원지 및 식생 지역의 지표면 낙엽(유기물) 피복률이 60% 이상 유지되고 있는지 확인했는가?",
+        "집중호우 대비 취약 지역(경사가 급하고 초지나 관목이 드문 곳)에 대한 사전 안전 점검을 실시했는가?",
+        "탐방로 주변 사면 정비 시 지표면 보호를 위한 적정 유기물 피복 자재를 확보하고 있는가?",
+        "기후변화에 따른 강우 패턴 변화를 고려하여 토양 유실 방지 대책이 수립되어 있는가?"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "낙엽 피복 60% 기준은 연구 지역의 지형과 기후 특성을 바탕으로 한 것이므로, 국내 국립공원의 토양 및 강수 특성에 맞춰 탄력적으로 적용해야 합니다.",
+        "산불 예방을 위한 낙엽 제거 지침과 토양 보전을 위한 낙엽 피복 유지 정책 간의 현장 조율이 필요합니다."
+      ],
+      "tags": [
+        "토양침식",
+        "식생피복",
+        "낙엽층",
+        "사면안정화",
+        "훼손지복원"
+      ],
+      "recommended_followup_research": [
+        "국내 국립공원 주요 지형 및 토양 조건에 따른 임계 낙엽 피복률 검증 연구",
+        "집중호우 강도와 식생 유형별 토양 유실량 관계에 대한 장기 모니터링"
+      ],
+      "ai_recommended_topics": [
+        "Soil erosion in national parks",
+        "Litter cover soil stabilization",
+        "Vegetation cover and water erosion"
+      ],
+      "analyzed_at": "2026-12-08T14:03:28Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W2933842361",
+    "source": "openalex",
+    "title": "Wątrobowiec Frullania dilatata w Wigierskim Parku Narodowym na tle jego występowania w Polsce",
+    "abstract": "Presented work is aimed at investigating potential correlations between remote sensing vegetation indices and local ant populations. Research was conducted in summer of 2017 in Wigry National Park in two types of forest habitats: coniferous (Serratulo-Pinetum) and deciduous (Tilio-Carpinetum). NDVI and MCARI2 vegetation indices were measured with the use of a drone and yielded comparable correlations with ant-related quantities. We determined that the presence of ants from Formica group is positively correlated with vegetation indices, while the correlation between Myrmica and Lasius ants and vegetation indices is more complex.",
+    "authors": [
+      "Piotr Górski",
+      "Maciej Romański"
+    ],
+    "year": 2019,
+    "journal": "Steciana",
+    "cited_by_count": 4,
+    "doi": "https://doi.org/10.12657/steciana.022.012",
+    "is_oa": true,
+    "oa_url": "http://www1.up.poznan.pl/steciana/wp-content/uploads/2019/04/Chilinski_etal_Wigry.pdf",
+    "concepts": [
+      "Geography"
+    ],
+    "openalex_url": "https://openalex.org/W2933842361",
+    "ai_analysis": {
+      "title_ko": "비그리 국립공원의 드론 기반 식생 지수와 지역 개미 개체군의 상관관계 분석",
+      "abstract_ko": "본 연구는 원격탐사 식생 지수와 지역 개미 개체군 사이의 잠재적 상관관계를 조사하는 것을 목적으로 합니다. 연구는 2017년 여름 비그리 국립공원의 침엽수림(세라툴로-피네툼)과 활엽수림(틸리오-카르피네툼) 두 가지 유형의 산림 서식지에서 수행되었습니다. 드론을 이용하여 NDVI 및 MCARI2 식생 지수를 측정하였으며, 개미 관련 수치와 비교 가능한 수준의 상관관계를 도출했습니다. 곰개미(Formica) 그룹 개미의 출현은 식생 지수와 양의 상관관계를 보이는 반면, 붉은개미(Myrmica) 및 가시개미(Lasius) 그룹과 식생 지수 간의 상관관계는 더 복잡한 양상을 나타냄을 확인했습니다.",
+      "summary_3lines": [
+        "드론을 활용한 원격탐사 식생 지수와 산림 내 개미 개체군 간의 상관관계를 파악하기 위해 연구를 수행함.",
+        "드론으로 측정된 NDVI 및 MCARI2 지수와 곰개미 등 특정 개미 그룹의 서식 분포 간에 유의미한 상관관계가 확인됨.",
+        "무인 항공기를 활용한 효율적인 생태계 건강성 및 지표생물 모니터링 기법을 현장에 즉시 적용할 수 있음."
+      ],
+      "research_purpose": "본 연구는 드론 기반의 원격탐사 기술을 활용하여 산림 생태계의 식생 지수(NDVI, MCARI2)와 주요 지표생물인 개미 개체군 간의 상관관계를 밝히고자 했습니다. 특히 침엽수림과 활엽수림 등 서식지 유형별로 개미 그룹(Formica, Myrmica, Lasius 등)의 분포 특성이 식생 상태와 어떻게 연관되는지 분석하여 생태계 모니터링의 효율성을 높이고자 했습니다.",
+      "key_findings": [
+        "드론을 이용한 NDVI 및 MCARI2 식생 지수는 산림 내 개미 개체군 조사와 유의미한 상관관계를 보였습니다.",
+        "곰개미(Formica) 그룹의 출현은 식생 지수와 명확한 양(+)의 상관관계를 나타냈습니다.",
+        "붉은개미(Myrmica) 및 가시개미(Lasius) 그룹과 식생 지수 간의 상관관계는 서식지 특성에 따라 복잡하게 나타났습니다."
+      ],
+      "practical_applications": [
+        "국립공원 산림 생태계 조사 시 드론을 활용하여 식생 지수를 측정하고 지표생물의 서식 현황을 예측하는 모니터링 체계를 도입합니다.",
+        "곰개미 등 주요 지표종의 서식 선호 지역을 비대면 원격탐사 기법으로 사전에 파악하여 현장 정밀조사 인력을 효율적으로 배치합니다.",
+        "침엽수림과 활엽수림 등 서식지 유형별 생태 건강성 평가 지표로 드론 기반 식생 지수와 곤충상 데이터를 결합하여 활용합니다."
+      ],
+      "korea_np_applicability_score": 4,
+      "korea_np_applicability_reason": "한국 국립공원에서도 드론을 활용한 자원 조사 및 생태계 모니터링이 활발히 도입되고 있으며, 산림 생태계 내 지표생물(곤충류)과 식생 간의 관계를 분석하는 기법은 공원 자원 보전 및 관리 업무에 직접 적용할 수 있습니다.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "환경 모니터링"
+      ],
+      "related_laws": [
+        "자연공원법 제18조",
+        "야생생물 보호 및 관리에 관한 법률 제2조"
+      ],
+      "field_checklist": [
+        "조사 대상 구역 내 드론 비행 승인 및 안전 수칙 준수 여부 확인",
+        "다중분광 카메라를 활용한 NDVI 및 MCARI2 식생 지수 데이터 취득",
+        "현장 트랩 설치 및 육안 조사를 통한 곰개미 등 주요 개미 그룹 서식 확인",
+        "침엽수림과 활엽수림 등 서식지 유형별 식생 지수와 개체군 밀도 비교",
+        "원격탐사 결과와 현장 실측 데이터 간의 오차 분석 및 보정"
+      ],
+      "practical_utility_score": 4,
+      "cautions": [
+        "기상 조건(풍속, 일조량 등)에 따라 드론 촬영 이미지 및 식생 지수 산출 결과에 오차가 발생할 수 있습니다.",
+        "계절적 요인에 따른 곤충의 활동성 변화를 고려하여 조사 시기를 신중하게 선정해야 합니다."
+      ],
+      "tags": [
+        "드론",
+        "원격탐사",
+        "식생지수",
+        "개미",
+        "생태계모니터링"
+      ],
+      "recommended_followup_research": [
+        "계절 변화에 따른 드론 식생 지수와 개미 개체군의 시계열 상관관계 분석",
+        "다른 곤충 분류군 및 식물 다양성 지표를 포함한 통합 생태계 건강성 평가 연구"
+      ],
+      "ai_recommended_topics": [
+        "drone vegetation indices ant habitat",
+        "Formica ant distribution NDVI remote sensing"
+      ],
+      "analyzed_at": "2026-12-08T14:03:41Z",
+      "model": "gemini-flash-lite-latest"
+    }
   }
 ]
