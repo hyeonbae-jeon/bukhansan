@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 5922,
+    "total": 5929,
     "analyzed": 5873,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
@@ -61,7 +61,7 @@
       "2004": 89,
       "2005": 106,
       "2006": 112,
-      "2007": 121,
+      "2007": 122,
       "2008": 157,
       "2009": 155,
       "2010": 168,
@@ -70,19 +70,19 @@
       "2013": 255,
       "2014": 255,
       "2015": 233,
-      "2016": 259,
+      "2016": 260,
       "2017": 237,
       "2018": 229,
       "2019": 281,
       "2020": 326,
       "2021": 300,
-      "2022": 243,
+      "2022": 245,
       "2023": 258,
       "2024": 291,
-      "2025": 350,
-      "2026": 358
+      "2025": 352,
+      "2026": 359
     },
-    "updated_at": "2026-12-08T14:04:24.629701"
+    "updated_at": "2026-12-09T16:01:10.083928"
   },
   "tag_index": {
     "국립공원관리": 317,
@@ -520882,6 +520882,30 @@
       "ai_analysis": null
     },
     {
+      "id": "W4411519997",
+      "source": "openalex",
+      "title": "Barriers and facilitators to park accessibility: a scoping review of YouTube videos",
+      "abstract": "Spending time in nature can provide many health benefits. Yet, spaces like national, provincial, territorial or state parks that should encourage people to experience these benefits remain surprisingly inaccessible to individuals with disabilities. The objective of this project was to conduct a scoping review of YouTube videos that discuss barriers and facilitators to park accessibility. Our initial search identified 18,716 videos, 308 of which met our inclusion criteria related to identifying barriers or facilitators to park accessibility. These videos generally fell into two broad categories: people with disabilities describing their lived experiences and webinars/conferences/panel discussions on the topic of park accessibility. Each barrier/facilitator identified was categorized into themes related to social issues, physical access, sensory issues, financial concerns, wayfinding, policy/governance, informational needs, and adaptive equipment. The most frequently identified barriers/facilitators were related to physical barriers, the role of policy/governance, and access to adaptive equipment. A link to a list of our final included videos is provided to help raise awareness of barriers and facilitators to park accessibility for land managers and policy makers.",
+      "authors": [
+        "Neha Dewan",
+        "Alison Whiting",
+        "Zeyad Ghulam",
+        "Tilak Dutta"
+      ],
+      "year": 2025,
+      "journal": "World Leisure Journal",
+      "cited_by_count": 6,
+      "doi": "https://doi.org/10.1080/16078055.2025.2516646",
+      "is_oa": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/16078055.2025.2516646?needAccess=true",
+      "concepts": [
+        "Psychology",
+        "Sociology"
+      ],
+      "openalex_url": "https://openalex.org/W4411519997",
+      "ai_analysis": null
+    },
+    {
       "id": "W2793900124",
       "source": "openalex",
       "title": "Gyeongju: the capital of Golden Silla",
@@ -522045,6 +522069,168 @@
         "National park"
       ],
       "openalex_url": "https://openalex.org/W7247338136",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7163339382",
+      "source": "openalex",
+      "title": "National parks as urban ecological infrastructure: evidence from landscape change in Qianjiangyuan national park",
+      "abstract": "As urban vulnerability to climate risks intensifies, climate-resilient planning increasingly requires nature-based and network-oriented infrastructure that can complement conventional grey systems. This paper examines Qianjiangyuan National Park and Kaihua County as a coupled upstream-downstream landscape system. Using multi-temporal land-use data from 1995 to 2024, landscape metrics and policy-event interpretation, it analyses how changes in forest, cropland, water and impervious surfaces at the park scale relate to county-scale ecological security and resilience planning. The results show that forest patches inside the park reached a highly aggregated and connected state earlier than the county as a whole, while cropland contracted and impervious surfaces expanded mainly along towns, valleys and transport corridors. The comparison between metric turning points and policy events indicates a typical three-to five-year lag between institutional intervention, land-use adjustment and landscape response. The study argues that the park functions not only as a protected area, but also as upstream ecological infrastructure that supports connectivity, runoff regulation and regional climate resilience. It contributes a Pattern-Process-Service-Resilience framework for translating landscape-pattern assessment into planning recommendations, while highlighting the need to connect park buffer zones with downstream blue-green infrastructure networks.",
+      "authors": [
+        "Xiang Chen"
+      ],
+      "year": 2025,
+      "journal": "ISOCARP World Planning Congress",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.47472/4ft42ny2",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.47472/4ft42ny2",
+      "concepts": [
+        "Impervious surface",
+        "National park",
+        "Geography",
+        "Vulnerability (computing)",
+        "Environmental resource management",
+        "Urban park"
+      ],
+      "openalex_url": "https://openalex.org/W7163339382",
+      "ai_analysis": null
+    },
+    {
+      "id": "W641795132",
+      "source": "openalex",
+      "title": "A transportation corridor runs through it: people, wildlife, and transportation systems in national parks and beyond",
+      "abstract": "A TRANSPORTATION CORRIDOR RUNS THROUGH IT: PEOPLE, WILDLIFE, AND TRANSPORTATION IN NATIONAL PARKS AND BEYOND Transportation systems are the arteries of society; our quality of life depends on the mobility of goods, services, and connectivity to other communities. Transportation infrastructure also shapes and drives our interactions with landscapes, habitat, and wildlife. In this dissertation, I assessed how the construction and use of a recreational pathway in a national park affected ungulates, human activities, and wildlife viewing opportunities in an existing transportation corridor. Shifting gears from the effects of transportation on wildlife and human activities in national parks, I also describe pioneering efforts to adapt how transportation and environmental regulatory agencies offset unavoidable impacts of transportation projects, with goals of improving the efficiency of transportation project delivery and effectiveness of ecological mitigation across larger landscapes. Expanding transportation corridors in national parks to incorporate recreational pathways can affect wildlife, visitors, and opportunities to see wildlife. I conducted a Before-After-Control-Impact assessment of elk (Cervus canadensis) and pronghorn antelope (Antilocapra americana) responses to recreational pathway construction and use in an existing transportation corridor in Grand Teton National Park, USA. I measured activities of these ungulates and humans before pathway construction (2007), during construction (2008), and for two years after the pathway opened to public use (2009, 2010) in a treatment area with the pathway and an adjacent control area without it. If ungulates avoided pathway activities, I predicted that, in the treatment as compared to the control: 1) standardized counts of ungulates viewed from the road would decline; 2) ungulates would be seen farther from the road; 3) the probability of ungulates responding behaviorally would increase, and 4) observations of vehicles stopped, people afoot and wildlife viewing activities would decrease given fewer opportunities to view wildlife during and after pathway construction. Contrary to predictions, the number of elk viewed did not decrease and the distance of elk from the road did not increase in the treatment relative to the control after pathway installation. Further, the probability of elk behaviorally responding in the treatment was lower, not higher, compared to the control during and after pathway construction, particularly in early season, potentially suggesting tolerance or habituation to human activities. Although the number of pronghorn viewed and their behavioral responsiveness did not differ in the treatment relative to the control, pronghorn shifted farther from the road after construction in the treatment, supporting the prediction that pronghorn avoided pathway activities during the mid-season peak in park visitation. In contrast to the prediction of reduced wildlife viewing opportunities following pathway construction, I observed more vehicles parked and people afoot in 2010 in the treatment than in other years, particularly in the late season. Although I saw fewer people engaged in viewing wildlife in the treatment and control in 2009, wildlife viewing activities recovered in the treatment relative to the control in 2010. Despite direct habitat loss, widening the human footprint, and a shift in pronghorn groups away from the transportation corridor during the annual peak in park visitation, pathway construction and use did not appear to greatly impact ungulates or reduce visitor opportunities to see elk and pronghorn in the travel corridor. In addition to quantifying patterns in ungulate and human activities as defined above, I conducted a repeated measures study assessing vehicle, pedestrian, and bicycle activities occurring at times when ungulates were visible near an existing transportation corridor in Grand Teton National Park between June and October, before (2007), during (2008), and for two years",
+      "authors": [
+        "Amanda R. Hardy",
+        "Crooks, Kevin",
+        "Angeloni, Lisa",
+        "Newman, Peter",
+        "Tara L. Teel",
+        "Theobald, Dave"
+      ],
+      "year": 2007,
+      "journal": "Digital Collections of Colorado (Colorado State University)",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.25675/3.022445",
+      "is_oa": true,
+      "oa_url": "http://hdl.handle.net/10217/71562",
+      "concepts": [
+        "Wildlife",
+        "Transport engineering",
+        "Geography",
+        "Environmental planning",
+        "Engineering",
+        "Ecology"
+      ],
+      "openalex_url": "https://openalex.org/W641795132",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7241585070",
+      "source": "openalex",
+      "title": "Accessible Nature-Based Tourism in China’s National Parks: A Governance Analysis of the Barriers to Sustainable and Inclusive Outdoor Recreation for People with Disabilities",
+      "abstract": "Nature-based tourism in national parks serves the Sustainable Development Goals only when every visitor, including persons with disabilities, takes part on equal terms. China has been expanding its national park system since 2015; yet, access for its more than 85 million registered persons with disabilities remains uneven, and most research still treats barriers as separate deficiencies rather than one coupled system. This study asks which systemic factors shape accessible nature-based recreation, how driving power and dependence order them, and which sit most upstream. Policy text analysis of central-government documents is combined with a 24-member expert panel, applying Interpretive Structural Modelling, MICMAC, and DEMATEL to seventeen factors. These prove strongly interdependent, but their diagnostic value lies in how sharply their positions differ. Cross-departmental coordination (F9) is the dominant net cause (R − C = 1.393), upstream of funding and standards, whereas public awareness (F7) carries the lowest driving power of any factor and sits on the outcome side, while digital provisions act as transmission channels. The ordering holds across thresholds and intensity rules. Durable improvement depends first on a standing coordination mechanism and only secondarily on isolated investment in funding, standards, or awareness. The social pillar of sustainable nature-based tourism is thus tied to conservation, since people cut off from nature are also a shrinking base for conservation.",
+      "authors": [
+        "Lin Du",
+        "Wenquan Wang",
+        "Liang Zhuohui"
+      ],
+      "year": 2026,
+      "journal": "Sustainability",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.3390/su182312194",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.3390/su182312194",
+      "concepts": [
+        "Tourism",
+        "Corporate governance",
+        "Pillar",
+        "Recreation",
+        "Business",
+        "Sustainability"
+      ],
+      "openalex_url": "https://openalex.org/W7241585070",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7245764347",
+      "source": "openalex",
+      "title": "Accessible tourism in the national parks of the Republic of Croatia",
+      "abstract": "Today's tourism is becoming increasingly socially responsible and accessible to all types of tourist demand, from younger generations, gray-haired tourists to vulnerable groups. All megatrends point to these facts. Social responsibility in the form of accessible tourism is of extreme importance for the development of certain tourist destinations and areas. Tourist offer needs to be adjusted to people with disabilities, who are part of the tourist demand. Accessible infrastructure, multidisciplinary approach to the guest and understanding of all stakeholders in tourism towards vulnerable groups are important factors in creating a specific tourist offer. Considering that tourist communication is based on direct access to the guest, it is necessary to use different methods and tools to approach people with disabilities. In terms of the necessary adaptation of tourism content for people with disabilities, the aim of the paper is to show the extent to which there are tools for easier interpretation of the content within the national parks in the Republic of Croatia. Empirical research is focused on the identification and analysis of the existence of: adapted websites for people with visual impairments, parking spaces for the disabled, lines for easier orientation, tactile digital sensors, adapted mobile applications, audio descriptions at locations, adapted sanitary facilities and other. The research instrument was an in-depth interview, and the research was conducted on a convenience sample consisting of directors of Croatian national parks. The contribution of the work is reflected in the presentation of the current state of equipment of the national parks for the needs of the development of accessible tourism.",
+      "authors": [
+        "Dejan Tubić",
+        "Ivana Vidak",
+        "Kovačević, Martina, Maćešić, Dubravko"
+      ],
+      "year": 2022,
+      "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Tourism",
+        "Tourist destinations",
+        "Destinations",
+        "Presentation (obstetrics)",
+        "Business",
+        "The Republic"
+      ],
+      "openalex_url": "https://openalex.org/W7245764347",
+      "ai_analysis": null
+    },
+    {
+      "id": "W4307883151",
+      "source": "openalex",
+      "title": "Loon Watch – 25 years of successful volunteer citizen science at Kejimkujik National Park, Nova Scotia",
+      "abstract": "Stemming from previous research, in 1988 the Canadian Wildlife Service (CWS), part of Environment Canada, launched a new study of the abundance and distribution of water birds in Kejimkujik National Park and National Historic Site (Kejimkujik) (Kerekes 1990a). The emphasis was on the Common Loon (Gavia immer) on Kejimkujik's lakes and was within the ongoing long-range transport of air pollutants (LRTAP) program. This Common Loon population study in later years attracted other investigations of the Common Loon on the same lakes (Burgess et al. 1998, Nocera &Taylor 1998, Hope 2006).",
+      "authors": [
+        "Joseph J. Kerekes",
+        "Peter Hope"
+      ],
+      "year": 2022,
+      "journal": "Proceedings of the Nova Scotian Institute of Science",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.15273/pnsis.v52i2.11494",
+      "is_oa": true,
+      "oa_url": "https://ojs.library.dal.ca/nsis/article/download/nsis52-2kerekes%2Chope/10295",
+      "concepts": [
+        "Nova scotia",
+        "Citizen science",
+        "National park",
+        "Nova (rocket)",
+        "Geography",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W4307883151",
+      "ai_analysis": null
+    },
+    {
+      "id": "W2497830590",
+      "source": "openalex",
+      "title": "TRAINING AIDS FOR STEM EDUCATION AT PRIMARY AND MIDDLE SCHOOL LEVEL",
+      "abstract": "The 21th globalized job market requires specific skills provided through a balanced funded STEM (science, technology, engineering, and mathematics) education, along with entrepreneurial and innovation capabilities of the future employee. The concern on the shortage of STEM related workforce is present not only in Europe, but also in the United States, for quite a long time. Within this context and in the frame of national curriculum, the Center for Science Education and Training at the National Institute for Laser, Plasma and Radiation Physics is running a research project to promote STEM education through inquiry at primary and middle school levels. The project targets science teachers’ training through: (i) science teaching classes, (ii) e-learning and (iii) practical hands-on sessions. The last approach implies practical science lessons run by participating teachers in their respective schools. In order to support these activities we developed several training kits along with the associated teachers’ booklet and students’ worksheets. They refer to subjects such as: light, color and optics; sound and noise pollution, UV radiation hazards; application of solar energy; measurement science; electronic circuits and sensors. In some cases (e.g. noise pollution, UV radiation effects, water quality) school students who perform the investigations in their surrounding environments (school, town, national parks) can upload periodically their measurement results on a collaborative platform where their class is registered. In this way, teachers, students, parents, local communities can access the data over a school year. The presentation will describe some of these kits and will highlight our major achievements within the project “Inquiry-Based Education in Science and Technology” – IBEST (http://education.inflpr.ro /ro/IBEST.htm ) through which we coordinate all these educational activities. The authors acknowledge the financial support of the Romanian Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), under research grant 223/2012.",
+      "authors": [
+        "Adelina Sporea",
+        "Dan G. Sporea",
+        "Cristian Iacob"
+      ],
+      "year": 2016,
+      "journal": "EDULEARN proceedings",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.21125/edulearn.2016.1855",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Mathematics education",
+        "Computer aided instruction",
+        "School teachers",
+        "Power (physics)",
+        "Middle level",
+        "Physics"
+      ],
+      "openalex_url": "https://openalex.org/W2497830590",
       "ai_analysis": null
     }
   ]
