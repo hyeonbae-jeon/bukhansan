@@ -1,16 +1,16 @@
 {
   "meta": {
-    "total": 5929,
-    "analyzed": 5873,
+    "total": 5935,
+    "analyzed": 5881,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3674,
+    "high_applicability_count": 3682,
     "score_distribution": {
       "1": 91,
       "2": 401,
       "3": 1706,
-      "4": 2389,
-      "5": 1285
+      "4": 2395,
+      "5": 1287
     },
     "year_distribution": {
       "1895": 1,
@@ -67,37 +67,37 @@
       "2010": 168,
       "2011": 194,
       "2012": 210,
-      "2013": 255,
+      "2013": 256,
       "2014": 255,
       "2015": 233,
-      "2016": 260,
+      "2016": 261,
       "2017": 237,
-      "2018": 229,
+      "2018": 230,
       "2019": 281,
       "2020": 326,
       "2021": 300,
       "2022": 245,
       "2023": 258,
-      "2024": 291,
+      "2024": 292,
       "2025": 352,
-      "2026": 359
+      "2026": 361
     },
-    "updated_at": "2026-12-09T16:01:10.083928"
+    "updated_at": "2026-12-10T17:47:46.852538"
   },
   "tag_index": {
     "국립공원관리": 317,
     "탐방객관리": 238,
     "생태관광": 219,
-    "생물다양성": 202,
-    "기후변화": 196,
+    "생물다양성": 203,
+    "기후변화": 197,
     "지역사회참여": 166,
     "생태계모니터링": 161,
     "국립공원": 160,
     "거버넌스": 155,
     "보호지역관리": 140,
     "주민참여": 137,
-    "생태모니터링": 134,
-    "시민과학": 129,
+    "생태모니터링": 135,
+    "시민과학": 131,
     "탐방로관리": 117,
     "기후변화적응": 108,
     "수질모니터링": 107,
@@ -105,7 +105,7 @@
     "생물다양성보전": 101,
     "외래식물": 92,
     "생태계서비스": 85,
-    "역사문화자원": 84,
+    "역사문화자원": 85,
     "탐방객만족도": 82,
     "지리산국립공원": 82,
     "국립공원 관리": 80,
@@ -136,8 +136,8 @@
     "산불관리": 52,
     "지질유산": 51,
     "토양침식": 50,
+    "환경모니터링": 49,
     "재난관리": 49,
-    "환경모니터링": 48,
     "야생동물관리": 48,
     "생태계관리": 48,
     "공원관리": 48,
@@ -147,22 +147,22 @@
     "모니터링": 46
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2905,
-    "탐방로·탐방객 관리": 2691,
-    "자원보전·복원": 1982,
-    "지역사회·거버넌스": 1614,
-    "공원계획·구역관리": 1347,
-    "야생생물·서식지 관리": 1294,
-    "탐방객 서비스·안전": 703,
-    "환경 모니터링": 640,
-    "기후변화 대응": 629,
-    "시설·인프라 관리": 562,
+    "생태계 모니터링·조사": 2909,
+    "탐방로·탐방객 관리": 2695,
+    "자원보전·복원": 1983,
+    "지역사회·거버넌스": 1615,
+    "공원계획·구역관리": 1348,
+    "야생생물·서식지 관리": 1297,
+    "탐방객 서비스·안전": 705,
+    "환경 모니터링": 641,
+    "기후변화 대응": 631,
+    "시설·인프라 관리": 564,
     "재난·안전 관리": 561,
     "관광·경제 정책": 548
   },
   "location_index": {
-    "해외": 4588,
-    "국내": 1285
+    "해외": 4593,
+    "국내": 1288
   },
   "papers": [
     {
@@ -83701,6 +83701,181 @@
           "Vegetation cover and water erosion"
         ],
         "analyzed_at": "2026-12-08T14:03:28Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7242475522",
+      "source": "openalex",
+      "title": "Assessing mammal diversity in a national park containing a military zone: a case study from Gyeryongsan National Park",
+      "abstract": "Military zones (MZs) can provide important opportunities for conserving natural ecosystems. Gyeryongsan National Park contains both MZs and non-military zones (NMZs), offering a setting to assess the role of MZs in biodiversity conservation. To examine medium- and large-sized mammal distribution, we deployed 21 camera-traps from May to November 2021—six in the MZ and 15 in the NMZ—and compiled 36 environmental predictors across multiple spatial scales. Temporal activity patterns were compared between zones using kernel density estimation, and spatial habitat use was assessed with Bayesian single-species occupancy models. Community composition was broadly similar between zones; however, two disturbance-sensitive carnivores, the leopard cat (Prionailurus bengalensis) and yellow-throated marten (Martes flavigula), differed in their spatiotemporal responses. The leopard cat showed higher estimated occupancy in the MZ, whereas the marten exhibited zone-specific diel activity patterns. In contrast, several more disturbance-tolerant or generalist species, including water deer (Hydropotes inermis), wild boar (Sus scrofa), raccoon dog (Nyctereutes procyonoides), and Asian badger (Meles leucurus) were more strongly associated with the NMZ. Taken together, our results suggest that MZs can function as low-disturbance refuges for sensitive species and provide conservation value complementary to NMZs, although long-term, multi-site monitoring is needed to determine whether these findings can be generalized across military zones.",
+      "authors": [
+        "Mihyeon Kim",
+        "Chaeho Noe",
+        "Hyo Gyeom Kim",
+        "Jeong Chan Moon",
+        "Eui-Kyeong Kim",
+        "Sungwon Hong"
+      ],
+      "year": 2026,
+      "journal": "Figshare",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.6084/m9.figshare.c.8882859",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.6084/m9.figshare.c.8882859",
+      "concepts": [
+        "National park",
+        "Leopard",
+        "Geography",
+        "Occupancy",
+        "Habitat",
+        "Biodiversity"
+      ],
+      "openalex_url": "https://openalex.org/W7242475522",
+      "ai_analysis": {
+        "title_ko": "군사구역을 포함한 국립공원의 포유류 다양성 평가: 계룡산국립공원 사례연구",
+        "abstract_ko": "군사구역은 자연 생태계 보전을 위한 중요한 기회를 제공할 수 있다. 계룡산국립공원은 군사구역과 비군사구역을 모두 포함하고 있어, 생태계 보전에서 군사구역의 역할을 평가할 수 있는 환경을 제공한다. 중·대형 포유류의 분포를 조사하기 위해 2021년 5월부터 11월까지 21대의 무인센서카메라를 설치(군사구역 6대, 비군사구역 15대)하였으며, 다중 공간 규모에서 36개의 환경 예측 변수를 수집하였다. 커널 밀도 추정을 사용하여 두 구역 간의 시간별 활동 패턴을 비교하였고, 베이즈 단일종 점유 모델을 사용하여 공간적 서식지 이용을 평가하였다. 군집 구성은 두 구역 간에 전반적으로 유사했으나, 교란에 민감한 두 육식동물인 삵과 노란목도리담비는 시공간적 반응에서 차이를 보였다. 삵은 군사구역에서 더 높은 추정 점유율을 보인 반면, 담비는 구역별로 다른 일주기 활동 패턴을 나타냈다. 대조적으로 고라니, 멧돼지, 너구리, 오소리 등 교란에 더 강하거나 일반적인 종들은 비군사구역과 더 강한 연관성을 보였다. 종합하면, 본 연구 결과는 장기적이고 다지점 모니터링을 통해 이러한 발견이 모든 군사구역에 일반화될 수 있는지 확인할 필요는 있으나, 군사구역이 민감한 종들을 위한 저교란 피난처로 기능하며 비군사구역을 상호 보완하는 보전 가치를 제공할 수 있음을 시사한다.",
+        "summary_3lines": [
+          "국립공원 내 군사구역이 야생동물의 서식 및 생태계 보전에 미치는 영향을 파악하기 위해 무인센서카메라를 활용한 포유류 분포 조사를 수행하였다.",
+          "조사 결과 전반적인 포유류 군집은 유사했으나, 삵은 군사구역에서 높은 점유율을 보인 반면 고라니 등 일반종은 비군사구역 이용이 높았다.",
+          "군사구역은 인간의 출입 통제로 인해 교란에 민감한 야생동물의 저교란 피난처로 활용될 수 있으므로 공원 관리 시 이를 반영한 서식지 보전 전략이 필요하다."
+        ],
+        "research_purpose": "본 연구는 국립공원 내에 존재하는 군사구역이 중·대형 포유류의 공간 분포와 행동 패턴에 미치는 영향을 파악하고자 수행되었다. 군사구역의 출입 통제 등 인위적 간섭 부재가 생물다양성 보전에 기여하는 바를 비군사구역과 비교하여 분석하고, 향후 보호지역 내 군사시설 구역의 생태적 가치 활용 방안을 모색하는 것을 목적으로 한다.",
+        "key_findings": [
+          "포유류 군집 구성은 군사구역과 비군사구역 간에 전반적으로 유사하게 나타났다.",
+          "교란에 민감한 육식동물인 삵은 군사구역에서 더 높은 서식 점유율을 보였다.",
+          "고라니, 멧돼지, 너구리 등 교란에 내성이 있는 일반종은 비군사구역과 더 강한 연관성을 보였다."
+        ],
+        "practical_applications": [
+          "국립공원 내 군사구역 인접 지역에 대한 생태계 조사 시, 일반 탐방로와는 다른 저교란 피난처 특성을 고려하여 모니터링 지점을 배치한다.",
+          "삵 등 교란에 민감한 법정보호종 및 야생동물 보호를 위해 군사구역 경계부 주변의 인위적 훼손과 간섭을 최소화하는 관리 방안을 수립한다.",
+          "무인센서카메라 장기 모니터링 데이터를 활용하여 군사구역과 비군사구역 간의 야생동물 이동 통로 및 서식지 연결성을 평가한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국의 많은 국립공원(계룡산, 북한산 등)이 군사시설 및 군사구역을 내부에 포함하고 있어, 군사구역의 생태적 기능 평가와 야생동물 서식지 관리라는 현장 실무 과제에 직접적으로 적용할 수 있기 때문이다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조(공원구역의 지정)",
+          "야생생물 보호 및 관리에 관한 법률 제4조(국가 및 지방자치단체의 책무)"
+        ],
+        "field_checklist": [
+          "조사 대상 공원 내 군사구역 및 인접 비군사구역의 경계 현황 파악 여부",
+          "무인센서카메라 설치 시 군사 작전 및 보안에 지장이 없는 지역 선정 여부",
+          "삵, 담비 등 주요 민감종의 출현 빈도 및 시공간적 활동 패턴 분석 여부",
+          "탐방객 출입 통제 구역과 군사구역 간의 야생동물 서식 밀도 비교 여부",
+          "장기 모니터링을 위한 계절별·연도별 조사 데이터베이스 구축 여부"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "군사구역 내 조사 시 군부대와의 사전 협의 및 보안 규정 준수가 필수적이다.",
+          "단기 조사의 한계를 극복하기 위해 다년도에 걸친 데이터 수집과 분석이 요구된다."
+        ],
+        "tags": [
+          "군사구역",
+          "생물다양성",
+          "무인센서카메라",
+          "포유류",
+          "서식지 점유 모델"
+        ],
+        "recommended_followup_research": [
+          "전국 국립공원 내 군사구역이 야생동물 이동에 미치는 영향에 대한 광역적 평가",
+          "군사구역 내 인위적 교란 요인 변화가 포유류 행동 패턴에 미치는 장기 추적 연구"
+        ],
+        "ai_recommended_topics": [
+          "military zones biodiversity conservation national park",
+          "camera trap wildlife occupancy model protected areas"
+        ],
+        "analyzed_at": "2026-12-10T17:45:34Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7247732567",
+      "source": "openalex",
+      "title": "Estimating Changes in Termite Damage Risk to Wooden Architectural Heritage in Gyeryongsan National Park under Climate Change Scenarios",
+      "abstract": "Termites are among the primary causes of deterioration of wooden architectural heritage in Korea, and climate change and invasive species are expected to intensify the damage. For Gyeryongsan National Park, however, these risks have remained largely unassessed, and severe termite damage was confirmed at Jeokmukdang Hall of Gapsa Temple during dismantling repair in 2026. Using 1-km gridded daily temperature data (2000-2019) and four SSP scenarios (2021-2100), we estimated changes in termite damage risk at three grid cells (Gapsa, Sinwonsa, and Donghaksa) covering all 13 designated wooden heritage buildings in the park, with three indices: annual termite activity days (ATAD), relative termite damage potential index (RTDPI), and climatic suitability of the Formosan subterranean termite (Coptotermes formosanus). ATAD averaged 211 days at the Gapsa and Sinwonsa cells and 194 days at the Donghaksa cell, increasing by 19-53 days by the end of the century. The relative termite damage potential index (RTDPI), scaled so that the 2000-2019 mean of the coolest grid (Donghaksa) equals 100, was already 150 at Gapsa and 153 at Sinwonsa in the reference period, and is projected to reach 477 and 486, respectively, under SSP5-8.5 by the late 21st century, with Donghaksa reaching 318. Establishment of C. formosanus appears unlikely under most scenarios, although qualifying years emerge from the 2040s under high-emission pathways. Area-wide termite management, a monitoring-control feedback system, and coordination between the municipality and the park authority are required.",
+      "authors": [
+        "Sihyun Kim",
+        "Oh-young Kwon"
+      ],
+      "year": 2026,
+      "journal": "Korea National Park Research Institute",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.54406/jnpr.2026.17.2.490",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Climate change",
+        "Environmental science",
+        "Geography",
+        "World heritage",
+        "Index (typography)"
+      ],
+      "openalex_url": "https://openalex.org/W7247732567",
+      "ai_analysis": {
+        "title_ko": "기후변화 시나리오에 따른 계룡산국립공원 내 목조 건축문화재 흰개미 피해 위험 변화 예측",
+        "abstract_ko": "흰개미는 한국의 목조 건축문화재 손상의 주요 원인 중 하나이며, 기후변화와 외래종 유입으로 인해 그 피해가 더욱 심화될 것으로 예상됩니다. 그러나 계룡산국립공원의 경우 이러한 위험성이 제대로 평가되지 않았으며, 실제로 2026년 갑사 적목당 해체 보수 과정에서 심각한 흰개미 피해가 확인되었습니다. 본 연구는 1km 격자 일별 기온 데이터(2000-2019년)와 4개의 SSP 시나리오(2021-2100년)를 활용하여 공원 내 13개의 지정 목조 문화재 건물을 모두 포함하는 3개 격자셀(갑사, 신원사, 동학사)의 흰개미 피해 위험 변화를 연간 흰개미 활동일수(ATAD), 상대적 흰개미 피해 잠재지수(RTDPI), 그리고 대만흰개미(Coptotermes formosanus)의 기후 적합성이라는 세 가지 지표를 통해 추정했습니다. 연간 흰개미 활동일수는 갑사와 신원사 셀에서 평균 211일, 동학사 셀에서 194일이었으며, 세기말까지 19-53일 증가할 것으로 나타났습니다. 가장 서늘한 격자인 동학사의 2000-2019년 평균을 100으로 기준 삼은 상대적 흰개미 피해 잠재지수는 기준 기간에 이미 갑사 150, 신원사 153을 기록했으며, 21세기 말 고탄소 시나리오(SSP5-8.5) 하에서는 각각 477과 486에 달하고 동학사는 318에 이를 것으로 전망됩니다. 대만흰개미의 정착은 대부분의 시나리오에서 가능성이 낮아 보이지만, 고배출 경로에서는 2040년대부터 조건에 부합하는 해가 나타나기 시작합니다. 따라서 광역적 흰개미 관리, 모니터링-방제 피드백 시스템, 그리고 지자체와 공원 관리청 간의 협력이 요구됩니다.",
+        "summary_3lines": [
+          "기후변화에 따른 계룡산국립공원 내 목조 건축문화재의 흰개미 피해 위험 변화를 예측하고 실무적 대응 방안을 마련하고자 함.",
+          "1km 격자 기온 데이터와 SSP 시나리오를 활용해 2000년부터 2100년까지 흰개미 활동일수와 피해 잠재지수를 분석한 결과, 세기말까지 피해 위험이 급증할 것으로 예측됨.",
+          "목조 문화재 보호를 위해 광역 단위의 상시 모니터링 체계 구축과 유관기관 간 협력적 방제 시스템 도입이 시급함."
+        ],
+        "research_purpose": "본 연구는 기후변화 시나리오에 따른 계룡산국립공원 내 목조 건축문화재의 흰개미 피해 위험성을 공간적으로 평가하고, 미래의 기온 상승이 흰개미 활동과 피해 잠재성에 미치는 영향을 분석하는 것을 목적으로 합니다. 특히 최근 문화재 해체 보수 과정에서 실제 피해가 확인됨에 따라, 과학적 데이터 기반의 장기적인 예방 관리 전략 수립을 위한 기초 자료를 제공하고자 합니다.",
+        "key_findings": [
+          "연간 흰개미 활동일수는 갑사와 신원사에서 평균 211일, 동학사에서 194일이었으며, 21세기 말까지 최대 53일 증가할 것으로 예측됨.",
+          "상대적 흰개미 피해 잠재지수는 고탄소 시나리오(SSP5-8.5) 하에서 21세기 말 기준 기준년도 대비 최대 3~4배 이상 급증할 것으로 나타남.",
+          "대만흰개미의 정착 가능성은 전반적으로 낮으나, 2040년대부터 고배출 시나리오를 중심으로 기후 적합 조건을 충족하는 해가 발생하기 시작함."
+        ],
+        "practical_applications": [
+          "국립공원 내 목조 문화재 주변에 상시 모니터링 트랩을 설치하고 정기적인 예찰 활동을 강화한다.",
+          "지방자치단체 및 문화재 소유 관리 주체와 협력하여 통합 방제 피드백 시스템을 구축한다.",
+          "기후변화 시나리오를 반영한 국립공원 내 문화재 보존 관리 지침 및 우선순위 정비 계획을 수립한다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "한국의 국립공원 다수 구역에 사찰 등 목조 건축문화재가 산재해 있으며, 최근 기후변화로 인한 생물학적 피해 위험이 커지고 있어 현장 관리 지침 마련에 직접적으로 적용할 수 있기 때문입니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "시설·인프라 관리",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "문화재보호법 제34조"
+        ],
+        "field_checklist": [
+          "공원 내 목조 문화재 건축물의 하부 및 목재 접합부 흰개미 피해 흔적 유무 육안 점검",
+          "목조 문화재 주변 토양의 온·습도 및 흰개미 모니터링 트랩 설치 상태 확인",
+          "문화재 주변 배수 상태 및 누수 여부 점검을 통한 습기 유입 차단 확인",
+          "지자체 및 문화재 관리 담당자와의 비상 연락망 및 합동 점검 이력 확인",
+          "연도별 기온 상승에 따른 흰개미 예찰 주기 단축 여부 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "문화재 구역 내 방제 약품 살포 시 자연공원법 및 문화재보호법에 따른 사전 허가와 친환경 약품 사용 여부를 확인해야 함.",
+          "목조 문화재 수리 및 방제는 문화재 보존 전문 인력과의 협업이 필수적이므로 공원 단독 시행 시 한계가 있을 수 있음."
+        ],
+        "tags": [
+          "흰개미",
+          "목조문화재",
+          "기후변화",
+          "계룡산국립공원",
+          "생물학적피해"
+        ],
+        "recommended_followup_research": [
+          "국내 타 국립공원 내 목조 문화재를 대상으로 한 광역적 흰개미 피해 위험성 전수 조사",
+          "기후변화에 대응하는 친환경 목조 문화재 보존 및 상시 방제 시스템 효과성 검증 연구"
+        ],
+        "ai_recommended_topics": [
+          "Termite damage risk wooden heritage climate change",
+          "Cultural heritage pest monitoring national park"
+        ],
+        "analyzed_at": "2026-12-10T17:45:52Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -210908,6 +211083,91 @@
       }
     },
     {
+      "id": "W4411519997",
+      "source": "openalex",
+      "title": "Barriers and facilitators to park accessibility: a scoping review of YouTube videos",
+      "abstract": "Spending time in nature can provide many health benefits. Yet, spaces like national, provincial, territorial or state parks that should encourage people to experience these benefits remain surprisingly inaccessible to individuals with disabilities. The objective of this project was to conduct a scoping review of YouTube videos that discuss barriers and facilitators to park accessibility. Our initial search identified 18,716 videos, 308 of which met our inclusion criteria related to identifying barriers or facilitators to park accessibility. These videos generally fell into two broad categories: people with disabilities describing their lived experiences and webinars/conferences/panel discussions on the topic of park accessibility. Each barrier/facilitator identified was categorized into themes related to social issues, physical access, sensory issues, financial concerns, wayfinding, policy/governance, informational needs, and adaptive equipment. The most frequently identified barriers/facilitators were related to physical barriers, the role of policy/governance, and access to adaptive equipment. A link to a list of our final included videos is provided to help raise awareness of barriers and facilitators to park accessibility for land managers and policy makers.",
+      "authors": [
+        "Neha Dewan",
+        "Alison Whiting",
+        "Zeyad Ghulam",
+        "Tilak Dutta"
+      ],
+      "year": 2025,
+      "journal": "World Leisure Journal",
+      "cited_by_count": 6,
+      "doi": "https://doi.org/10.1080/16078055.2025.2516646",
+      "is_oa": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/16078055.2025.2516646?needAccess=true",
+      "concepts": [
+        "Psychology",
+        "Sociology"
+      ],
+      "openalex_url": "https://openalex.org/W4411519997",
+      "ai_analysis": {
+        "title_ko": "공원 접근성의 장애물과 촉진 요인: 유튜브 동영상을 활용한 범위 문헌고찰",
+        "abstract_ko": "자연 속에서 시간을 보내는 것은 많은 건강상의 이점을 제공합니다. 그러나 장애인이 이러한 혜택을 누릴 수 있도록 장려해야 할 국립공원, 도립공원 등의 공간은 놀랍게도 여전히 접근하기 어려운 상태로 남아 있습니다. 본 연구의 목적은 공원 접근성의 장애물과 촉진 요인을 다룬 유튜브 동영상을 대상으로 범위 문헌고찰을 수행하는 것이었습니다. 초기 검색을 통해 1만 8,716개의 동영상이 확인되었으며, 이 중 공원 접근성의 장애물이나 촉진 요인을 다룬 선정 기준을 충족한 308개의 동영상을 분석했습니다. 이 동영상들은 일반적으로 장애인이 자신의 실제 경험을 설명하는 영상과 공원 접근성을 주제로 한 웨비나, 컨퍼런스, 패널 토론 등 두 가지 범주로 나뉘었습니다. 확인된 각 장애물과 촉진 요인은 사회적 이슈, 물리적 접근성, 감각적 이슈, 재정적 우려, 길찾기, 정책 및 거버넌스, 정보 요구, 보조기구와 관련된 주제로 분류되었습니다. 가장 빈번하게 확인된 장애물과 촉진 요인은 물리적 장벽, 정책 및 거버넌스의 역할, 보조기구 접근성과 관련이 있었습니다. 토지 관리자와 정책 입안자가 공원 접근성의 장애물과 촉진 요인에 대한 인식을 높일 수 있도록 최종 포함된 동영상 목록 링크가 제공됩니다.",
+        "summary_3lines": [
+          "장애인의 국립공원 접근성을 가로막는 장애물과 촉진 요인을 파악하기 위해 유튜브 동영상을 분석했다.",
+          "물리적 장벽, 정책 및 거버넌스, 보조기구 접근성이 탐방 접근성에 가장 큰 영향을 미치는 주요 요인으로 확인되었다.",
+          "현장 관리자와 정책 입안자는 이번 연구에서 도출된 요인을 바탕으로 무장애 탐방 환경 조성 및 정책을 개선해야 한다."
+        ],
+        "research_purpose": "본 연구는 장애인들이 국립공원 등의 자연공원을 이용할 때 직면하는 물리적·사회적·제도적 장애물과 이를 극복하기 위한 촉진 요인을 파악하기 위해 수행되었다. 특히 소셜 미디어인 유튜브를 활용해 실제 장애인의 경험과 전문가 논의를 분석함으로써 현장의 숨겨진 접근성 문제를 다각도로 도출하고자 했다.",
+        "key_findings": [
+          "총 308개의 유튜브 영상 분석 결과, 물리적 접근성, 정책 및 거버넌스, 보조기구 이용 가능성이 핵심 요인으로 나타났다.",
+          "동영상은 주로 장애인 당사자의 생생한 탐방 경험담과 전문가들의 웨비나 및 패널 토론 형태로 구분되었다.",
+          "접근성 관련 주제는 물리적 장벽 외에도 감각적 이슈, 정보 요구, 길찾기, 재정적 문제 등 다양한 영역으로 분류되었다."
+        ],
+        "practical_applications": [
+          "국립공원 무장애 탐방로(배려탐방로) 조성 시 실제 이용자의 목소리를 반영하여 물리적 경사도 및 노면 상태를 개선한다.",
+          "공원 내 정보 제공 시 시각·청각 장애인을 위한 다중 감각 안내 체계와 맞춤형 디지털 길찾기 서비스를 도입한다.",
+          "탐방지원센터에 휠체어 등 보조기구를 확충하고, 현장 직원들을 대상으로 장애인 응대 및 보조기구 활용 교육을 실시한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원도 '정비된 무장애 탐방로(나누리길)'를 확대하고 있으며, 탐방 약자의 접근성 향상이 주요 과제이므로 해외의 장애물 및 촉진 요인 분석 결과를 현장 시설 개선과 정책 수립에 직접 적용할 수 있다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "시설·인프라 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "자연공원법 제37조"
+        ],
+        "field_checklist": [
+          "탐방로 입구부터 주요 거점까지 휠체어 및 유모차 통행이 가능한 유효 폭(1.5m 이상)이 확보되었는가?",
+          "탐방로 경사도가 휠체어 이용자 등 교통약자가 통행하기에 적합한 기준(8% 이하 등)을 준수하고 있는가?",
+          "시각·청각 장애인을 위한 점자 안내판, 음성 안내기, 수어 동영상 등 다중 감각 정보가 제공되는가?",
+          "탐방지원센터에 전동휠체어 충전기 및 보조기구(트레킹 휠체어 등)가 상시 비치되어 관리되는가?",
+          "탐방객용 누리집이나 안내 팸플릿에 노면 상태, 화장실 위치 등 상세한 접근성 정보가 사전에 제공되는가?"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국립공원의 특성상 산악 지형이 많아 전 구간의 무장애화에는 물리적·환경적 한계가 존재하므로 선택과 집중이 필요하다.",
+          "보조기구 도입 및 유지관리를 위한 예산 확보와 정기적인 안전 점검 체계가 선행되어야 한다."
+        ],
+        "tags": [
+          "무장애탐방로",
+          "교통약자접근성",
+          "국립공원서비스",
+          "보조기구",
+          "유튜브분석"
+        ],
+        "recommended_followup_research": [
+          "국내 국립공원 탐방 약자의 실제 이용 후기 및 유튜브 등 소셜 미디어 영상 콘텐츠 분석 연구",
+          "무장애 탐방 서비스 이용 만족도가 교통약자의 국립공원 재방문 의사에 미치는 영향 분석"
+        ],
+        "ai_recommended_topics": [
+          "national park accessibility barriers",
+          "disability nature recreation scoping review",
+          "accessible tourism adaptive equipment"
+        ],
+        "analyzed_at": "2026-12-10T17:46:19Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2099353125",
       "source": "openalex",
       "title": "Sustainable Trail Management in Costa Rica National Park: The use of photography in trail surface decisions under tropical rainforest conditions",
@@ -323530,6 +323790,440 @@
           "greenway planning and management"
         ],
         "analyzed_at": "2026-12-08T14:04:17Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7163339382",
+      "source": "openalex",
+      "title": "National parks as urban ecological infrastructure: evidence from landscape change in Qianjiangyuan national park",
+      "abstract": "As urban vulnerability to climate risks intensifies, climate-resilient planning increasingly requires nature-based and network-oriented infrastructure that can complement conventional grey systems. This paper examines Qianjiangyuan National Park and Kaihua County as a coupled upstream-downstream landscape system. Using multi-temporal land-use data from 1995 to 2024, landscape metrics and policy-event interpretation, it analyses how changes in forest, cropland, water and impervious surfaces at the park scale relate to county-scale ecological security and resilience planning. The results show that forest patches inside the park reached a highly aggregated and connected state earlier than the county as a whole, while cropland contracted and impervious surfaces expanded mainly along towns, valleys and transport corridors. The comparison between metric turning points and policy events indicates a typical three-to five-year lag between institutional intervention, land-use adjustment and landscape response. The study argues that the park functions not only as a protected area, but also as upstream ecological infrastructure that supports connectivity, runoff regulation and regional climate resilience. It contributes a Pattern-Process-Service-Resilience framework for translating landscape-pattern assessment into planning recommendations, while highlighting the need to connect park buffer zones with downstream blue-green infrastructure networks.",
+      "authors": [
+        "Xiang Chen"
+      ],
+      "year": 2025,
+      "journal": "ISOCARP World Planning Congress",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.47472/4ft42ny2",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.47472/4ft42ny2",
+      "concepts": [
+        "Impervious surface",
+        "National park",
+        "Geography",
+        "Vulnerability (computing)",
+        "Environmental resource management",
+        "Urban park"
+      ],
+      "openalex_url": "https://openalex.org/W7163339382",
+      "ai_analysis": {
+        "title_ko": "도시 생태 인프라로서의 국립공원: 치안장위안 국립공원의 경관 변화를 통한 실증 분석",
+        "abstract_ko": "기후 리스크에 따른 도시의 취약성이 심화됨에 따라, 기후 회복력 있는 계획은 기존의 회색 인프라를 보완할 수 있는 자연 기반 및 네트워크 중심 인프라의 필요성을 점차 높이고 있다. 본 연구는 치안장위안 국립공원과 카이화현을 상·하류가 연결된 하나의 경관 시스템으로 분석하였다. 1995년부터 2024년까지의 시계열 토지이용 데이터, 경관 지표, 정책 이벤트 해석을 활용하여 공원 규모의 산림, 농경지, 수계, 불투수면 변화가 군(county) 규모의 생태 안전 및 회복력 계획과 어떻게 연관되는지 분석하였다. 분석 결과, 공원 내부의 산림 패치는 군 전체보다 더 일찍 고도로 응집되고 연결된 상태에 도달한 반면, 농경지는 축소되고 불투수면은 주로 도시, 계곡, 교통망을 따라 확장된 것으로 나타났다. 경관 지표의 변곡점과 정책 이벤트의 비교는 제도적 개입, 토지이용 조정, 경관 반응 사이에 전형적으로 3년에서 5년의 시차가 있음을 보여준다. 본 연구는 국립공원이 단순한 보호지역의 역할을 넘어, 생태계 연결성, 유출 조절, 지역 기후 회복력을 지원하는 상류 생태 인프라로 기능함을 주장한다. 또한 경관 패턴 평가를 계획 권고사항으로 전환하기 위한 패턴-과정-서비스-회복력 프레임워크를 제시하며, 공원 완충구역을 하류의 블루그린 인프라 네트워크와 연결해야 할 필요성을 강조한다.",
+        "summary_3lines": [
+          "기후변화 대응을 위해 국립공원을 단순 보호구역을 넘어 지역 전체의 기후 회복력을 지원하는 상류 생태 인프라로 평가하고자 연구를 수행했습니다.",
+          "1995년부터 2024년까지의 토지이용 데이터와 경관 지표를 분석한 결과, 공원 내 산림은 빠르게 연결성을 회복한 반면 정책 시행과 실제 경관 반응 사이에는 3~5년의 시차가 존재함을 확인했습니다.",
+          "공원 완충구역과 하류 지역의 블루그린 인프라를 통합 관리하여 유출 조절 및 생태계 연결성을 강화하는 방향으로 공원 계획을 수립해야 합니다."
+        ],
+        "research_purpose": "본 연구는 국립공원이 단절된 보호구역이 아닌 상류 생태 인프라로서 하류 지역의 기후 회복력에 기여하는 방식을 규명하는 것을 목적으로 합니다. 30년간의 토지이용 변화와 정책 시행 간의 시차를 분석하여, 경관 패턴 평가를 실제 공원 및 주변 지역 통합 관리 계획으로 연결하기 위한 프레임워크를 제공하고자 합니다.",
+        "key_findings": [
+          "공원 내부의 산림 패치는 주변 지역 전체보다 훨씬 일찍 고도로 응집되고 연결된 생태적 안정 상태에 도달했습니다.",
+          "농경지는 감소한 반면, 불투수면은 주로 도시 지역, 계곡부, 교통망을 따라 확장되었습니다.",
+          "제도적 정책 개입과 실제 현장의 경관 반응 사이에는 약 3년에서 5년의 시차가 발생하는 것으로 나타났습니다."
+        ],
+        "practical_applications": [
+          "공원 경계 및 완충구역의 토지이용 변화를 주기적으로 모니터링하여 불투수면 확산을 조기에 통제합니다.",
+          "공원 상류의 산림 연결성 유지 및 수계 관리 기능을 하류 지역의 블루그린 인프라 계획과 연계합니다.",
+          "보호지역 정책 수립 시 제도 시행 후 3~5년의 시차를 고려하여 장기적인 관점에서 효과를 검증하고 예산을 집행합니다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국의 국립공원 역시 대부분 산악형 상류 지역에 위치하며 하류 도시 및 농경지 생태계와 밀접하게 연결되어 있어, 공원을 광역 생태 인프라로 바라보는 본 논문의 시각과 분석 방법론을 공원계획 및 완충구역 관리에 직접 적용하기 매우 유용합니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "공원계획·구역관리",
+          "생태계 모니터링·조사",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "자연공원법 제20조",
+          "야생생물 보호 및 관리에 관한 법률 제4조"
+        ],
+        "field_checklist": [
+          "공원 경계부 및 완충지역 내 불투수면적 증가 추이 확인",
+          "상류 산림 지역의 패치 연결성 및 파편화 상태 점검",
+          "주요 하천 수계의 유출 조절 기능 및 수질 변화 모니터링",
+          "과거 시행된 공원 관리 정책에 따른 식생 및 토지이용의 시차 반응 분석",
+          "하류 지자체와의 생태 인프라(블루그린 네트워크) 연계 현황 확인"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "해당 연구는 중국의 특정 국립공원과 행정구역(현) 단위의 사례를 바탕으로 하므로 한국의 지형 및 토지소유 구조에 맞게 보정해야 합니다.",
+          "정책 시행과 경관 반응 사이의 3~5년 시차를 고려하여 단기 성과 위주의 평가를 지양해야 합니다."
+        ],
+        "tags": [
+          "생태인프라",
+          "토지이용변화",
+          "경관지표",
+          "기후회복력",
+          "완충구역관리"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 완충구역의 토지이용 변화가 하류 도심지 홍수 조절능력에 미치는 정량적 영향 평가",
+          "보호지역 지정 및 관리 정책 변화에 따른 국내 산림 패치 연결성의 시차 반응 분석"
+        ],
+        "ai_recommended_topics": [
+          "Urban ecological infrastructure national park",
+          "Landscape metrics and policy lag in protected areas"
+        ],
+        "analyzed_at": "2026-12-10T17:46:03Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W641795132",
+      "source": "openalex",
+      "title": "A transportation corridor runs through it: people, wildlife, and transportation systems in national parks and beyond",
+      "abstract": "A TRANSPORTATION CORRIDOR RUNS THROUGH IT: PEOPLE, WILDLIFE, AND TRANSPORTATION IN NATIONAL PARKS AND BEYOND Transportation systems are the arteries of society; our quality of life depends on the mobility of goods, services, and connectivity to other communities. Transportation infrastructure also shapes and drives our interactions with landscapes, habitat, and wildlife. In this dissertation, I assessed how the construction and use of a recreational pathway in a national park affected ungulates, human activities, and wildlife viewing opportunities in an existing transportation corridor. Shifting gears from the effects of transportation on wildlife and human activities in national parks, I also describe pioneering efforts to adapt how transportation and environmental regulatory agencies offset unavoidable impacts of transportation projects, with goals of improving the efficiency of transportation project delivery and effectiveness of ecological mitigation across larger landscapes. Expanding transportation corridors in national parks to incorporate recreational pathways can affect wildlife, visitors, and opportunities to see wildlife. I conducted a Before-After-Control-Impact assessment of elk (Cervus canadensis) and pronghorn antelope (Antilocapra americana) responses to recreational pathway construction and use in an existing transportation corridor in Grand Teton National Park, USA. I measured activities of these ungulates and humans before pathway construction (2007), during construction (2008), and for two years after the pathway opened to public use (2009, 2010) in a treatment area with the pathway and an adjacent control area without it. If ungulates avoided pathway activities, I predicted that, in the treatment as compared to the control: 1) standardized counts of ungulates viewed from the road would decline; 2) ungulates would be seen farther from the road; 3) the probability of ungulates responding behaviorally would increase, and 4) observations of vehicles stopped, people afoot and wildlife viewing activities would decrease given fewer opportunities to view wildlife during and after pathway construction. Contrary to predictions, the number of elk viewed did not decrease and the distance of elk from the road did not increase in the treatment relative to the control after pathway installation. Further, the probability of elk behaviorally responding in the treatment was lower, not higher, compared to the control during and after pathway construction, particularly in early season, potentially suggesting tolerance or habituation to human activities. Although the number of pronghorn viewed and their behavioral responsiveness did not differ in the treatment relative to the control, pronghorn shifted farther from the road after construction in the treatment, supporting the prediction that pronghorn avoided pathway activities during the mid-season peak in park visitation. In contrast to the prediction of reduced wildlife viewing opportunities following pathway construction, I observed more vehicles parked and people afoot in 2010 in the treatment than in other years, particularly in the late season. Although I saw fewer people engaged in viewing wildlife in the treatment and control in 2009, wildlife viewing activities recovered in the treatment relative to the control in 2010. Despite direct habitat loss, widening the human footprint, and a shift in pronghorn groups away from the transportation corridor during the annual peak in park visitation, pathway construction and use did not appear to greatly impact ungulates or reduce visitor opportunities to see elk and pronghorn in the travel corridor. In addition to quantifying patterns in ungulate and human activities as defined above, I conducted a repeated measures study assessing vehicle, pedestrian, and bicycle activities occurring at times when ungulates were visible near an existing transportation corridor in Grand Teton National Park between June and October, before (2007), during (2008), and for two years",
+      "authors": [
+        "Amanda R. Hardy",
+        "Crooks, Kevin",
+        "Angeloni, Lisa",
+        "Newman, Peter",
+        "Tara L. Teel",
+        "Theobald, Dave"
+      ],
+      "year": 2007,
+      "journal": "Digital Collections of Colorado (Colorado State University)",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.25675/3.022445",
+      "is_oa": true,
+      "oa_url": "http://hdl.handle.net/10217/71562",
+      "concepts": [
+        "Wildlife",
+        "Transport engineering",
+        "Geography",
+        "Environmental planning",
+        "Engineering",
+        "Ecology"
+      ],
+      "openalex_url": "https://openalex.org/W641795132",
+      "ai_analysis": {
+        "title_ko": "교통축이 관통하는 곳: 국립공원 및 그 외 지역의 사람, 야생동물, 그리고 교통 체계",
+        "abstract_ko": "교통 체계는 사회의 동맥으로 상품, 서비스의 이동과 다른 지역사회의 연결성을 제공하지만, 동시에 경관, 서식지, 야생동물과의 상호작용에도 큰 영향을 미칩니다. 본 연구에서는 미국 그랜드 티톤 국립공원의 기존 교통축 내에서 레저용 탐방로(자전거 및 보행자 도로)의 건설과 이용이 유제류, 인간의 활동, 그리고 야생동물 관람 기회에 미치는 영향을 평가하였습니다. 공원 내 교통이 야생동물과 인간에게 미치는 영향에서 시선을 넓혀, 교통 및 환경 규제 기관이 대규모 경관 생태계에서 생태적 완화의 효과성을 높이고 교통 사업의 효율성을 개선하기 위해 완화 조치를 조정하는 선구적인 노력도 함께 다루었습니다. 국립공원 내 교통축을 확장하여 레저용 탐방로를 조성하는 것은 야생동물, 탐방객, 그리고 야생동물 관람 기회에 영향을 줄 수 있습니다. 이에 따라 저자는 탐방로 건설 전(2007년), 건설 중(2008년), 그리고 개방 후 2년(2009년, 2010년) 동안 엘크(Cervus canadensis)와 프롱호른 영양(Antilocapra americana)의 반응을 탐방로가 있는 처리 구역과 없는 대조 구역을 비교하는 전후-대조-영향(BACI) 방식으로 조사했습니다. 유제류가 탐방로 활동을 회피할 것이라는 예측과 달리, 탐방로 설치 후 처리 구역에서 관찰된 엘크의 수는 감소하지 않았고 도로로부터의 거리도 멀어지지 않았습니다. 오히려 엘크는 특히 시즌 초반에 대조 구역에 비해 처리 구역에서 행동적 반응을 보일 확률이 낮았는데, 이는 인간 활동에 대한 내성이나 순치(habituation)를 시사할 수 있습니다. 반면 프롱호른은 개체수나 행동 반응에는 차이가 없었으나, 공원 탐방객이 절정에 달하는 시즌 중반에 탐방로 건설 이후 도로에서 더 멀리 떨어진 곳으로 이동하여 탐방로 활동을 회피한다는 가정을 부분적으로 뒷받침했습니다.",
+        "summary_3lines": [
+          "국립공원 내 기존 교통축에 레저용 탐방로를 조성하는 것이 대형 유제류의 행동과 야생동물 관람 기회에 미치는 영향을 평가했습니다.",
+          "현장 조사 결과, 엘크는 인간 활동에 순치되어 탐방로 주변에서 감소하지 않은 반면, 프롱호른은 탐방객 집중 시기에 도로로부터 멀어지는 회피 행동을 보였습니다.",
+          "교통축 확장에 따른 생태계 영향은 종별 특성과 탐방객 이용 시기에 따라 다르게 나타나므로, 맞춤형 완화 대책과 모니터링이 필요합니다."
+        ],
+        "research_purpose": "본 연구는 국립공원 내 교통축 확장(레저용 탐방로 건설)이 대형 유제류(엘크, 프롱호른)의 행동과 분포, 그리고 탐방객의 야생동물 관람 기회에 미치는 영향을 실증적으로 평가하고자 했습니다. 또한 교통 및 환경 규제 기관이 대규모 경관 차원에서 생태적 완화 조치의 효과를 높일 수 있는 방안을 모색하는 것을 목적으로 하였습니다.",
+        "key_findings": [
+          "엘크는 탐방로 건설 및 이용 이후에도 개체수가 감소하지 않았으며 도로와의 거리도 멀어지지 않아 인간 활동에 대한 순치 가능성을 보였습니다.",
+          "엘크는 특히 시즌 초반에 대조 구역보다 처리 구역에서 행동적 반응을 보일 확률이 오히려 낮았습니다.",
+          "프롱호른은 탐방객이 최절정에 달하는 시즌 중반에 탐방로 건설 이후 도로로부터 더 멀리 이동하여 회피 행동을 나타냈습니다."
+        ],
+        "practical_applications": [
+          "공원 내 탐방로 등 교통축 확정 시 야생동물 종별(엘크와 프롱호른 등) 생태적 특성과 행동 반응의 차이를 고려한 맞춤형 입지 선정 기준을 마련합니다.",
+          "탐방객 집중 시기(성수기)와 취약 시기(번식기 등)에 따른 야생동물 서식지 보호를 위해 탐방로 이용 제한 또는 완충 구역(Buffer zone)을 운영합니다.",
+          "대규모 탐방로 인프라 사업 시행 시 사후 모니터링 체계를 의무화하고, 생태 완화 조치의 효과성을 주기적으로 검증합니다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 내에도 탐방로와 도로가 인접한 구간이 많으며, 산양, 고라니, 멧돼지 등 야생동물 서식지와 탐방객 이용 간의 상충 문제가 빈번히 발생하므로 본 연구의 모니터링 기법과 종별 반응 분석 방법론을 현장 관리에 직접 적용할 수 있습니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제12조"
+        ],
+        "field_checklist": [
+          "탐방로 조성 예정지 및 인근 지역의 주요 야생동물 출현 빈도 사전 조사 여부 확인",
+          "탐방로 건설 전, 건설 중, 개방 후 단계별 야생동물 행동 반응(거리, 경계 반응 등) 모니터링 계획 수립",
+          "탐방객 성수기 및 특정 계절에 따른 야생동물 회피 거리 변화 양상 파악",
+          "도로와 탐방로가 중첩되는 복합 교통축 구간 내 차폐 식생 및 완충 공간 확보 여부 점검",
+          "생태적 완화 조치(Mitigation)의 이행 전후 효과성 평가 지표 설정"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "대상 동물의 종(Species) 특성에 따라 인간 활동에 대한 반응이 다르므로(순치 vs 회피), 일률적인 탐방로 관리 방식을 적용하지 않도록 주의해야 합니다.",
+          "공원별 지형 조건과 탐방객 밀도가 상이하므로 해외 연구 결과를 국내 도입할 때는 현장 여건에 맞는 보정이 필요합니다."
+        ],
+        "tags": [
+          "교통축",
+          "탐방로",
+          "유제류",
+          "서식지 이용",
+          "생태적 완화"
+        ],
+        "recommended_followup_research": [
+          "국내 국립공원 탐방로 이용객 증가가 산양 등 주요 보호 야생동물의 행동권 및 이동에 미치는 영향 연구",
+          "교통축 내 생태 완화 시설(생태통로, 유도울타리 등)의 실제 차단 및 연결 효과성 평가"
+        ],
+        "ai_recommended_topics": [
+          "Wildlife response to recreational trails",
+          "Transportation corridors in protected areas"
+        ],
+        "analyzed_at": "2026-12-10T17:47:39Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W4307883151",
+      "source": "openalex",
+      "title": "Loon Watch – 25 years of successful volunteer citizen science at Kejimkujik National Park, Nova Scotia",
+      "abstract": "Stemming from previous research, in 1988 the Canadian Wildlife Service (CWS), part of Environment Canada, launched a new study of the abundance and distribution of water birds in Kejimkujik National Park and National Historic Site (Kejimkujik) (Kerekes 1990a). The emphasis was on the Common Loon (Gavia immer) on Kejimkujik's lakes and was within the ongoing long-range transport of air pollutants (LRTAP) program. This Common Loon population study in later years attracted other investigations of the Common Loon on the same lakes (Burgess et al. 1998, Nocera &Taylor 1998, Hope 2006).",
+      "authors": [
+        "Joseph J. Kerekes",
+        "Peter Hope"
+      ],
+      "year": 2022,
+      "journal": "Proceedings of the Nova Scotian Institute of Science",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.15273/pnsis.v52i2.11494",
+      "is_oa": true,
+      "oa_url": "https://ojs.library.dal.ca/nsis/article/download/nsis52-2kerekes%2Chope/10295",
+      "concepts": [
+        "Nova scotia",
+        "Citizen science",
+        "National park",
+        "Nova (rocket)",
+        "Geography",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W4307883151",
+      "ai_analysis": {
+        "title_ko": "룬 워치 – 캐나다 노바스코샤 케지쿠직 국립공원에서 25년간 성공적으로 운영된 자원봉사자 시민과학",
+        "abstract_ko": "선행 연구를 바탕으로 캐나다 환경부 산하 캐나다 야생동물국(CWS)은 1988년 케지쿠직 국립공원 및 국립사적지의 물새 풍부도와 분포에 관한 새로운 조사를 시작했습니다. 이 연구는 광역 대기오염 장거리 이동(LRTAP) 프로그램의 일환으로 케지쿠직 호수의 큰비둘기(Common Loon)에 초점을 맞추었습니다. 이 큰비둘기 개체군 연구는 이후 수년간 동일한 호수에서 큰비둘기에 대한 다른 연구들도 유치하게 되었습니다.",
+        "summary_3lines": [
+          "캐나다 케지쿠직 국립공원에서 대기오염 장거리 이동 프로그램의 일환으로 물새 및 큰비둘기 개체군 조사를 시작했습니다.",
+          "정부 기관과 자원봉사자들의 협력을 통해 25년 이상 장기적인 시민과학 모니터링 체계를 성공적으로 구축했습니다.",
+          "현장 보호구역에서 장기 생태 모니터링을 수행할 때 시민과학과 자원봉사자 참여가 핵심적인 역할을 함을 시사합니다."
+        ],
+        "research_purpose": "본 연구는 캐나다 케지쿠직 국립공원에서 대기오염이 생태계에 미치는 영향을 파악하기 위해 물새, 특히 큰비둘기(Common Loon)의 개체 수와 분포를 장기간 모니터링한 배경과 그 과정에서 자원봉사자 기반의 시민과학이 어떻게 발전했는지 기록하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "1988년부터 캐나다 야생동물국 주도로 케지쿠직 국립공원 내 물새 조사가 시작되었습니다.",
+          "조사의 핵심 대상이었던 큰비둘기(Common Loon) 개체군 연구가 장기간 지속되었습니다.",
+          "해당 장기 연구는 이후 학계 및 기관의 추가적인 후속 생태 조사들을 지속해서 유치하는 기반이 되었습니다."
+        ],
+        "practical_applications": [
+          "국내 국립공원 내 호수 및 습지 생태계 조사를 위한 시민과학 프로그램 및 자원봉사자 참여 모델을 도입합니다.",
+          "조류(특히 물새류) 모니터링 시 장기 데이터 확보를 위한 민관 협력 조사 체계를 구축합니다.",
+          "환경오염 지표종 연구와 연계된 현장 모니터링 지침을 마련합니다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 내 주요 호수 및 습지(예: 주왕산 주산지, 소백산, 한려해상 등)에서 철새 및 물새류를 모니터링할 때 자원봉사자(시민과학)를 활용하는 방안에 직접적으로 참고할 수 있습니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제4조"
+        ],
+        "field_checklist": [
+          "공원 내 호수 및 습지별 물새(조류) 서식 현황을 주기적으로 관측하고 있는가",
+          "조류 모니터링 과정에 참여하는 자원봉사자(시민과학자) 교육 프로그램을 운영하고 있는가",
+          "장기 생태계 변화 추적을 위한 데이터베이스가 일관성 있게 유지되고 있는가",
+          "환경오염 지표종 조사 결과가 공원 보전 및 관리 계획에 반영되고 있는가",
+          "주민 및 방문객을 대상으로 한 생태 모니터링 참여 홍보가 이루어지고 있는가"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "자원봉사자 데이터의 신뢰성과 일관성을 확보하기 위해 표준화된 조사 지침과 사전 교육이 필수적입니다.",
+          "장기 모니터링 프로젝트의 지속성을 위해 행정적·재정적 지원 체계가 안정적으로 뒷받침되어야 합니다."
+        ],
+        "tags": [
+          "시민과학",
+          "자원봉사자",
+          "생태모니터링",
+          "물새",
+          "큰비둘기"
+        ],
+        "recommended_followup_research": [
+          "국내 국립공원 습지 생태계 모니터링을 위한 자원봉사자 참여 프로그램 운영 모델 개발 연구",
+          "시민과학 기반 조류 조사 데이터의 정확도 검증 및 활용 방안 연구"
+        ],
+        "ai_recommended_topics": [
+          "Citizen science in national parks",
+          "Waterbird monitoring volunteer programs"
+        ],
+        "analyzed_at": "2026-12-10T17:46:49Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2497830590",
+      "source": "openalex",
+      "title": "TRAINING AIDS FOR STEM EDUCATION AT PRIMARY AND MIDDLE SCHOOL LEVEL",
+      "abstract": "The 21th globalized job market requires specific skills provided through a balanced funded STEM (science, technology, engineering, and mathematics) education, along with entrepreneurial and innovation capabilities of the future employee. The concern on the shortage of STEM related workforce is present not only in Europe, but also in the United States, for quite a long time. Within this context and in the frame of national curriculum, the Center for Science Education and Training at the National Institute for Laser, Plasma and Radiation Physics is running a research project to promote STEM education through inquiry at primary and middle school levels. The project targets science teachers’ training through: (i) science teaching classes, (ii) e-learning and (iii) practical hands-on sessions. The last approach implies practical science lessons run by participating teachers in their respective schools. In order to support these activities we developed several training kits along with the associated teachers’ booklet and students’ worksheets. They refer to subjects such as: light, color and optics; sound and noise pollution, UV radiation hazards; application of solar energy; measurement science; electronic circuits and sensors. In some cases (e.g. noise pollution, UV radiation effects, water quality) school students who perform the investigations in their surrounding environments (school, town, national parks) can upload periodically their measurement results on a collaborative platform where their class is registered. In this way, teachers, students, parents, local communities can access the data over a school year. The presentation will describe some of these kits and will highlight our major achievements within the project “Inquiry-Based Education in Science and Technology” – IBEST (http://education.inflpr.ro /ro/IBEST.htm ) through which we coordinate all these educational activities. The authors acknowledge the financial support of the Romanian Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), under research grant 223/2012.",
+      "authors": [
+        "Adelina Sporea",
+        "Dan G. Sporea",
+        "Cristian Iacob"
+      ],
+      "year": 2016,
+      "journal": "EDULEARN proceedings",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.21125/edulearn.2016.1855",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Mathematics education",
+        "Computer aided instruction",
+        "School teachers",
+        "Power (physics)",
+        "Middle level",
+        "Physics"
+      ],
+      "openalex_url": "https://openalex.org/W2497830590",
+      "ai_analysis": {
+        "title_ko": "초·중등학교 STEM 교육을 위한 교육 보조 도구",
+        "abstract_ko": "제21세기 글로벌 노동 시장은 균형 잡힌 재정 지원의 STEM(과학, 기술, 공학, 수학) 교육과 미래 직원의 기업가정신 및 혁신 역량을 통해 제공되는 특정한 기술을 요구합니다. STEM 관련 노동력 부족에 대한 우려는 유럽뿐만 아니라 미국에서도 꽤 오랜 기간 존재해왔습니다. 이러한 맥락과 국가 교육과정의 틀 안에서 국립 레이저·플라즈마·방사선물리학연구소 산하 과학교육훈련센터는 초·중등학교 수준에서 탐구 중심의 STEM 교육을 촉진하기 위한 연구 프로젝트를 운영하고 있습니다. 이 프로젝트는 (i) 과학 수업, (ii) 이러닝, (iii) 실습 세션을 통해 과학 교사 연수를 목표로 합니다. 마지막 접근 방식은 참여 교사들이 각자의 학교에서 직접 과학 실습 수업을 진행하는 것을 의미합니다. 이러한 활동을 지원하기 위해 우리는 관련 교사 지침서 및 학생 활동지와 함께 여러 교육 키트를 개발했습니다. 이 키트들은 빛·색·광학, 소음 공해, 자외선(UV) 복사 위험, 태양에너지 응용, 측정 과학, 전자 회로 및 센서 등의 주제를 다룹니다. 어떤 경우(예: 소음 공해, 자외선 영향, 수질)에는 주변 환경(학교, 도시, 국립공원)에서 조사를 수행하는 학생들이 자신의 학급이 등록된 협업 플랫폼에 측정 결과를 주기적으로 업로드할 수 있습니다. 이를 통해 교사, 학생, 학부모, 지역 사회는 학년도 내내 데이터에 접근할 수 있습니다. 본 발표에서는 이러한 키트 중 일부를 설명하고, 이러한 모든 교육 활동을 조정하는 '과학 기술 교육의 탐구 기반 교육(IBEST)' 프로젝트 내에서 우리의 주요 성과를 강조할 것입니다. 저자들은 223/2012 연구 과제에 따라 루마니아 고등교육연구개발혁신지금청(UEFISCDI)의 재정적 지원에 감사를 표합니다.",
+        "summary_3lines": [
+          "초·중등학생들이 국립공원 등 주변 환경에서 직접 환경 데이터를 측정하고 공유할 수 있는 탐구 기반 STEM 교육 키트와 프로그램을 개발함.",
+          "빛, 소음, 자외선, 수질 등을 측정하는 교육용 키트와 교사 지침서, 협업 플랫폼을 활용해 교사와 학생이 참여하는 실습 중심 교육을 수행함.",
+          "국립공원 생태계 및 환경 모니터링 프로그램에 학생들의 시민과학 참여를 유도하는 실무적인 탐방 교육 모델로 활용할 수 있음."
+        ],
+        "research_purpose": "본 연구는 초·중등학교 학생들이 학교와 국립공원 등 주변 환경에서 빛, 소음, 자외선, 수질 등을 직접 측정하고 협업 플랫폼에 공유할 수 있는 탐구 중심 STEM 교육 키트와 교사 연수 프로그램을 개발하고 보급하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "빛, 소음, 자외선, 수질 등 환경 요소를 직접 측정할 수 있는 실습용 교육 키트 및 학습지 개발",
+          "학생들이 국립공원 등 현장에서 수집한 환경 데이터를 온라인 협업 플랫폼에 주기적으로 업로드하여 공유하는 체계 구축",
+          "교사 대상의 과학 교수법, 이러닝, 현장 실습 세션을 결합한 종합적인 연수 프로그램 운영 성과 도출"
+        ],
+        "practical_applications": [
+          "국립공원 탐방프로그램 운영 시 학생들이 수질, 소음, 자외선 등을 직접 측정이 가능한 교육용 키트 활용",
+          "국립공원 생태계 모니터링 과정에 청소년 시민과학(Citizen Science) 프로그램을 도입하여 데이터 수집 참여 유도",
+          "학교와 국립공원 간 연계 교육을 위한 협업 온라인 플랫폼을 구축하여 탐방 학습 결과물 상시 공유"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원은 다양한 자연환경과 탐방 인프라를 갖추고 있어, 탐방객 및 청소년 대상의 생태·환경 교육 및 시민과학 프로그램(수질, 소음 측정 등)과 직접 연계하여 현장 적용성이 높음.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "환경 모니터링"
+        ],
+        "related_laws": [
+          "자연공원법 제22조",
+          "환경보건법 제4조"
+        ],
+        "field_checklist": [
+          "국립공원 내 환경 교육용 측정 키트(소음계, 수질 측정기 등)의 작동 상태 및 안전성 확인",
+          "학생 및 탐방객 대상 시민과학 프로그램 운영 시 현장 안전 수칙 및 인솔 교사 동행 여부 점검",
+          "온라인 플랫폼을 통해 수집되는 환경 데이터의 정확성 및 개인정보 보호 조치 확인",
+          "공원 내 탐방로 및 자연환경에 영향을 주지 않는 범위 내에서 현장 실습 활동 계획 수립",
+          "참여 학교 및 지역사회와의 사전 협력 체계 및 비상 연락망 구축 여부 점검"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "공원 내 미성년자 학생들의 현장 실습 시 안전사고 예방을 위한 철저한 통솔과 안전 장비 착용 필수",
+          "학생들이 측정하는 환경 데이터의 신뢰성을 확보하기 위한 사전 장비 보정 및 가이드라인 제공 필요"
+        ],
+        "tags": [
+          "STEM교육",
+          "시민과학",
+          "탐방교육",
+          "환경모니터링",
+          "교육키트"
+        ],
+        "recommended_followup_research": [
+          "국립공원 현장 기반의 청소년 STEM 교육 프로그램의 장기적 생태 지식 함양 효과 분석",
+          "학생 주도형 환경 측정 데이터와 국립공원 공식 모니터링 데이터 간의 정확도 비교 검증 연구"
+        ],
+        "ai_recommended_topics": [
+          "Citizen science in national parks",
+          "Inquiry-based STEM education in protected areas"
+        ],
+        "analyzed_at": "2026-12-10T17:47:10Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2918462570",
+      "source": "openalex",
+      "title": "The Consciousness of Writers and the Types of Yusan Culture, Shown in Gayasan Yusanki",
+      "abstract": "伽倻山은 嶺南의 명산이다. 선현들은 伽倻山 유람을 즐겨하였다. 선현들은 山水遊覽을 통해 다양한 의식을 발현하였고 이를 통한 다양한 遊山文化를 표출하였다. 伽倻山 山水遊覽을 통한 作家意識은 선현에 대한 尊崇과 紅流洞 · 牛頭峯에 대한 자긍과 애착, 海印寺에 대한 비평으로 나타나고 있었다. 그리고 遊山文化는 好學文化, 風流文化로 나타나고 있었다. 먼저 作家意識은 선현에 대한 尊崇이 일어났다. 선현에 대한 尊崇을 통해 내면적 수양을 하고 인격을 도야하고자 하였다. 선현은 崔致遠을 비롯해 伽倻山에자취를 남긴 사람들이었다. 나아가 伽倻山 주변 산하를 바라보며 선현에 대한숭모도 일어났다. 또 紅流洞 · 牛頭峯에 대한 자긍과 애착이 일어났다. 紅流洞은 海印寺의 대표적인 명승지이다. 이와 더불어 崔致遠의 유적이 함께 내재했기 때문에 더욱 자긍심과 애착이 생겨났다. 牛頭峯에 올라서는 주변 산하가 四面으로 모두 확 트여 호연지기를 기르고 嶺南을 인식하기에 좋았다. 한편 海印寺에 대한 평은 다양하게 나타났다. 海印寺는 伽倻山의 명승지이고팔만대장경으로 유명했다. 하지만 불교에 대한 비판은 자연스레 일어났고 崔致遠의 유적과 주변 山水의 아름다움을 찬미하였다. 사찰의 찬란함을 바라보면서민생의 노고와 목민관의 마음을 가지기도 했다. 다음으로 遊山文化를 살펴보았다. 遊山文化의 유형은 好學文化, 風流文化의양상을 보였다. 好學文化의 대표는 독서문화이다. 독서문화는 山水遊覽을 하면서직접 독서한 경우와 선현의 독서 유적지와 그들의 문화를 간접적으로 인식한 독서문화가 일어나 훗날 독서의 장으로 삼고자 하였다. 風流文化는 好學文化와 같이 중요한 구실을 하는 바이다. 孔子가 그러했듯이 선현들도 아름다운 山水에서 風流를 즐기고자 하였다. 먼저 음악을 통해 피리를 불고, 노래하고, 춤추고, 시를 읊조리는 風流를 즐기고자 하였다. 이는 심성을수양하고 호연한 기상을 함양하고자 하는 도구와 방편이 되었다. 다음으로 도가적 신선이 아닌 유가적 신선을 지향하는 風流文化가 이뤄졌다. 崔致遠의 삶과행적의 유적을 찾아 함께 노닐고자 하였고 세속을 떠나 티끌을 잊어버리는 仙境에 들어가고자 하였다. 崔致遠의 유적뿐만 아니라 紅流洞, 牛頭峯 등 仙境의 분위기가 연출되는 곳에서는 ‘遏人欲存天理’의 風流文化가 자연스레 일어났다. 이러한 作家意識과 遊山文化는 嶺南第一勝地를 경험하고 聖賢自期論을 희망하는 중요한 의미를 내포하였다. 嶺南第一勝地인 伽倻山을 직접 유람하여 관련된 유적과 山水를 몸소 체험하고자 하였다. 이를 통해 聖賢自期論을 희망하고자하였다. ‘讀書如遊山’이라는 말이 있듯이 학문의 길, 도학의 길은 山水 유람과유사하고 이는 성현으로 가는 길이기도 한 것이다.",
+      "authors": [
+        "Kim Jong-Gu"
+      ],
+      "year": 2013,
+      "journal": "어문론총",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.22784/eomun.2013..59.259",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Consciousness",
+        "Aesthetics",
+        "Philosophy",
+        "Sociology",
+        "Literature",
+        "Epistemology"
+      ],
+      "openalex_url": "https://openalex.org/W2918462570",
+      "ai_analysis": {
+        "title_ko": "가야산유산기에 나타난 작가 의식과 유산 문화의 유형",
+        "abstract_ko": "가야산은 영남의 명산으로, 선현들은 산수 유람을 통해 다양한 의식을 발현하고 유산 문화를 표출하였습니다. 가야산 유람을 통한 작가 의식은 선현에 대한 존숭, 홍류동과 우두봉에 대한 자긍과 애착, 해인사에 대한 비평으로 나타났습니다. 유산 문화는 호학 문화와 풍류 문화의 양상을 보였습니다. 선현들은 산수 유람을 통해 심성을 수양하고 성현의 경지에 이르기를 희망하였습니다. 이러한 경험은 영남제일승지를 직접 체험하고 성현자기론을 실현하고자 하는 중요한 의미를 내포하고 있습니다.",
+        "summary_3lines": [
+          "선현들의 가야산 유람 기록인 유산기를 분석하여 산수 유람 과정에서 나타난 작가 의식과 유산 문화의 유형을 파악하고자 함",
+          "가야산 유람을 통해 선현 존숭, 명소에 대한 자긍심, 사찰에 대한 비평적 시각, 호학 및 풍류 문화가 발현되었음을 확인함",
+          "국립공원 탐방객들의 인문학적 탐방 행태를 이해하고, 자연과 역사문화자원을 연계한 탐방 프로그램 기획에 활용할 수 있음"
+        ],
+        "research_purpose": "본 연구는 선현들이 가야산을 유람하며 남긴 유산기를 분석하여 그들의 작가 의식과 유산 문화의 양상을 고찰하고자 합니다. 이를 통해 과거 국립공원 지역이었던 가야산에서 이루어진 전통적 탐방 문화의 의미를 밝히고, 오늘날 인문학적 자산을 활용한 탐방객 관리 및 프로그램 개발의 기초 자료를 제공하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "가야산 유람을 통한 작가 의식은 최치원 등 선현에 대한 존숭과 내면적 수양으로 나타났다.",
+          "홍류동과 우두봉 등 주요 명승지에 대한 자긍심과 애착이 강하게 표현되었다.",
+          "유산 문화는 독서와 학습을 중시하는 '호학 문화'와 자연 속에서 심성을 수양하는 '풍류 문화'의 양상을 보였다."
+        ],
+        "practical_applications": [
+          "가야산국립공원의 역사문화 탐방로(홍류동 계곡 등)에 선현들의 유산기 내용을 담은 스토리텔링형 안내판을 설치합니다.",
+          "자연경관 감상에 치우친 탐방을 넘어 인문학적 사유와 심성 수양을 결합한 체류형 탐방 프로그램을 개발합니다.",
+          "전통적인 산수 유람 문화의 가치를 현대적으로 재해석하여 국립공원 문화자원 해설 콘텐츠로 활용합니다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "연구 대상지가 한국의 국립공원(가야산)이며, 역사문화 자원을 활용한 탐방객 관리 및 해설 프로그램 기획에 직접적인 시사점을 제공하기 때문입니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "문화재보호법 제2조"
+        ],
+        "field_checklist": [
+          "역사문화 탐방로 주변의 안내판 및 스토리텔링 시설물 상태 점검",
+          "탐방객 대상 인문·역사 해설 프로그램 운영 현황 확인",
+          "주요 명승지(홍류동, 우두봉 등)의 경관 훼손 여부 및 탐방 환경 점검",
+          "탐방객의 문화자원 만족도 및 해설 서비스 이용 실태 조사",
+          "전통 유적지 주변 환경 정비 및 보존 상태 확인"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "역사문화 자원 활용 시설물 설치 시 국립공원 경관 및 생태계에 미치는 영향을 최소화해야 합니다.",
+          "해설 콘텐츠 제작 시 역사적 사실에 대한 철저한 고증이 선행되어야 합니다."
+        ],
+        "tags": [
+          "가야산",
+          "유산기",
+          "탐방문화",
+          "역사문화자원",
+          "스토리텔링"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 전통 유산기의 현대적 활용 방안에 관한 연구",
+          "역사문화 탐방로 이용객의 인식 변화 및 만족도 조사"
+        ],
+        "ai_recommended_topics": [
+          "전통 유산기",
+          "국립공원 역사문화자원",
+          "산수유람 문화",
+          "탐방로 스토리텔링"
+        ],
+        "analyzed_at": "2026-12-10T17:47:27Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -520852,6 +521546,31 @@
       "ai_analysis": null
     },
     {
+      "id": "W2559948404",
+      "source": "openalex",
+      "title": "Classification and Stand Characteristics of Subalpine Forest Vegetation at Hyangjeukbong and Jungbong in Mt. Deogyusan",
+      "abstract": "본 연구는 덕유산국립공원 향적봉 및 중봉 아고산대를 대상으로 총 48개소의 고정방형구를 설치하여 Z-M 식물사회학적 방법으로 군락유형분류와 임분 구조를 분석하였던 바, 신갈나무군락군에서 군락단위로 가문비나무군락, 까치박달군락, 피나무군락으로 분류되었으며 가문비나무군락은 물참대군, 백당나무군으로 세분되었다. 군단위로 물참대군은 복장나무소군과 까치밥나무소군으로 세분되었으며, 백당나무군은 각시원추리소군과 귀룽나무소군으로 세분되었다. 중요치를 분석한 결과, 교목층을 구성하는 주요 종으로는 신갈나무(23.9%), 구상나무(14.7%), 주목(10.2%), 가문나무(8.2%), 사스래나무(7.4%)로 나타났으며, 아교목층은 시닥나무(18.6%), 당단풍나무(18.4%), 신갈나무(8.9%)로 나타났으며, 관목층은 철쭉(20.7%), 당단풍나무(17.4%), 노린재나무(8.5%)로 나타났다. 식생단위 1의 지표종은 산수국, 들메나무, 물참대와 같은 아고산의 적습한 계곡부 또는 전석지 환경을 선호하는 종들이 나타났다. 종다양도는 식생단위 1, 4, 5는 생육환경이 이질적이고 복잡하거나 국소적인 교란이 있었을 것으로 사료된다. 가문비나무군락의 하위단위인 복장나무아군, 까치밥나무아군, 각시원추리아군, 귀룽나무아군의 식생단위 1, 2, 3, 4는 유사도 지수가 0.5 이상으로 식생단위 간 유사도가 높은 경향으로 나타나, 식생단위 간 구성종의 차이가 크지 않은 것으로 판단된다.",
+      "authors": [
+        "Chung-Weon Yun"
+      ],
+      "year": 2016,
+      "journal": "한국산림과학회지(구 한국임학회지)",
+      "cited_by_count": 8,
+      "doi": "https://doi.org/10.14578/jkfs.2016.105.1.48",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Montane ecology",
+        "Vegetation (pathology)",
+        "Subalpine forest",
+        "Forestry",
+        "Geography",
+        "Environmental science"
+      ],
+      "openalex_url": "https://openalex.org/W2559948404",
+      "ai_analysis": null
+    },
+    {
       "id": "W3157672412",
       "source": "openalex",
       "title": "Practice of disaster risk management in global national parks and its enlightenment to China",
@@ -520879,30 +521598,6 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W3157672412",
-      "ai_analysis": null
-    },
-    {
-      "id": "W4411519997",
-      "source": "openalex",
-      "title": "Barriers and facilitators to park accessibility: a scoping review of YouTube videos",
-      "abstract": "Spending time in nature can provide many health benefits. Yet, spaces like national, provincial, territorial or state parks that should encourage people to experience these benefits remain surprisingly inaccessible to individuals with disabilities. The objective of this project was to conduct a scoping review of YouTube videos that discuss barriers and facilitators to park accessibility. Our initial search identified 18,716 videos, 308 of which met our inclusion criteria related to identifying barriers or facilitators to park accessibility. These videos generally fell into two broad categories: people with disabilities describing their lived experiences and webinars/conferences/panel discussions on the topic of park accessibility. Each barrier/facilitator identified was categorized into themes related to social issues, physical access, sensory issues, financial concerns, wayfinding, policy/governance, informational needs, and adaptive equipment. The most frequently identified barriers/facilitators were related to physical barriers, the role of policy/governance, and access to adaptive equipment. A link to a list of our final included videos is provided to help raise awareness of barriers and facilitators to park accessibility for land managers and policy makers.",
-      "authors": [
-        "Neha Dewan",
-        "Alison Whiting",
-        "Zeyad Ghulam",
-        "Tilak Dutta"
-      ],
-      "year": 2025,
-      "journal": "World Leisure Journal",
-      "cited_by_count": 6,
-      "doi": "https://doi.org/10.1080/16078055.2025.2516646",
-      "is_oa": true,
-      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/16078055.2025.2516646?needAccess=true",
-      "concepts": [
-        "Psychology",
-        "Sociology"
-      ],
-      "openalex_url": "https://openalex.org/W4411519997",
       "ai_analysis": null
     },
     {
@@ -522072,61 +522767,6 @@
       "ai_analysis": null
     },
     {
-      "id": "W7163339382",
-      "source": "openalex",
-      "title": "National parks as urban ecological infrastructure: evidence from landscape change in Qianjiangyuan national park",
-      "abstract": "As urban vulnerability to climate risks intensifies, climate-resilient planning increasingly requires nature-based and network-oriented infrastructure that can complement conventional grey systems. This paper examines Qianjiangyuan National Park and Kaihua County as a coupled upstream-downstream landscape system. Using multi-temporal land-use data from 1995 to 2024, landscape metrics and policy-event interpretation, it analyses how changes in forest, cropland, water and impervious surfaces at the park scale relate to county-scale ecological security and resilience planning. The results show that forest patches inside the park reached a highly aggregated and connected state earlier than the county as a whole, while cropland contracted and impervious surfaces expanded mainly along towns, valleys and transport corridors. The comparison between metric turning points and policy events indicates a typical three-to five-year lag between institutional intervention, land-use adjustment and landscape response. The study argues that the park functions not only as a protected area, but also as upstream ecological infrastructure that supports connectivity, runoff regulation and regional climate resilience. It contributes a Pattern-Process-Service-Resilience framework for translating landscape-pattern assessment into planning recommendations, while highlighting the need to connect park buffer zones with downstream blue-green infrastructure networks.",
-      "authors": [
-        "Xiang Chen"
-      ],
-      "year": 2025,
-      "journal": "ISOCARP World Planning Congress",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.47472/4ft42ny2",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.47472/4ft42ny2",
-      "concepts": [
-        "Impervious surface",
-        "National park",
-        "Geography",
-        "Vulnerability (computing)",
-        "Environmental resource management",
-        "Urban park"
-      ],
-      "openalex_url": "https://openalex.org/W7163339382",
-      "ai_analysis": null
-    },
-    {
-      "id": "W641795132",
-      "source": "openalex",
-      "title": "A transportation corridor runs through it: people, wildlife, and transportation systems in national parks and beyond",
-      "abstract": "A TRANSPORTATION CORRIDOR RUNS THROUGH IT: PEOPLE, WILDLIFE, AND TRANSPORTATION IN NATIONAL PARKS AND BEYOND Transportation systems are the arteries of society; our quality of life depends on the mobility of goods, services, and connectivity to other communities. Transportation infrastructure also shapes and drives our interactions with landscapes, habitat, and wildlife. In this dissertation, I assessed how the construction and use of a recreational pathway in a national park affected ungulates, human activities, and wildlife viewing opportunities in an existing transportation corridor. Shifting gears from the effects of transportation on wildlife and human activities in national parks, I also describe pioneering efforts to adapt how transportation and environmental regulatory agencies offset unavoidable impacts of transportation projects, with goals of improving the efficiency of transportation project delivery and effectiveness of ecological mitigation across larger landscapes. Expanding transportation corridors in national parks to incorporate recreational pathways can affect wildlife, visitors, and opportunities to see wildlife. I conducted a Before-After-Control-Impact assessment of elk (Cervus canadensis) and pronghorn antelope (Antilocapra americana) responses to recreational pathway construction and use in an existing transportation corridor in Grand Teton National Park, USA. I measured activities of these ungulates and humans before pathway construction (2007), during construction (2008), and for two years after the pathway opened to public use (2009, 2010) in a treatment area with the pathway and an adjacent control area without it. If ungulates avoided pathway activities, I predicted that, in the treatment as compared to the control: 1) standardized counts of ungulates viewed from the road would decline; 2) ungulates would be seen farther from the road; 3) the probability of ungulates responding behaviorally would increase, and 4) observations of vehicles stopped, people afoot and wildlife viewing activities would decrease given fewer opportunities to view wildlife during and after pathway construction. Contrary to predictions, the number of elk viewed did not decrease and the distance of elk from the road did not increase in the treatment relative to the control after pathway installation. Further, the probability of elk behaviorally responding in the treatment was lower, not higher, compared to the control during and after pathway construction, particularly in early season, potentially suggesting tolerance or habituation to human activities. Although the number of pronghorn viewed and their behavioral responsiveness did not differ in the treatment relative to the control, pronghorn shifted farther from the road after construction in the treatment, supporting the prediction that pronghorn avoided pathway activities during the mid-season peak in park visitation. In contrast to the prediction of reduced wildlife viewing opportunities following pathway construction, I observed more vehicles parked and people afoot in 2010 in the treatment than in other years, particularly in the late season. Although I saw fewer people engaged in viewing wildlife in the treatment and control in 2009, wildlife viewing activities recovered in the treatment relative to the control in 2010. Despite direct habitat loss, widening the human footprint, and a shift in pronghorn groups away from the transportation corridor during the annual peak in park visitation, pathway construction and use did not appear to greatly impact ungulates or reduce visitor opportunities to see elk and pronghorn in the travel corridor. In addition to quantifying patterns in ungulate and human activities as defined above, I conducted a repeated measures study assessing vehicle, pedestrian, and bicycle activities occurring at times when ungulates were visible near an existing transportation corridor in Grand Teton National Park between June and October, before (2007), during (2008), and for two years",
-      "authors": [
-        "Amanda R. Hardy",
-        "Crooks, Kevin",
-        "Angeloni, Lisa",
-        "Newman, Peter",
-        "Tara L. Teel",
-        "Theobald, Dave"
-      ],
-      "year": 2007,
-      "journal": "Digital Collections of Colorado (Colorado State University)",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.25675/3.022445",
-      "is_oa": true,
-      "oa_url": "http://hdl.handle.net/10217/71562",
-      "concepts": [
-        "Wildlife",
-        "Transport engineering",
-        "Geography",
-        "Environmental planning",
-        "Engineering",
-        "Ecology"
-      ],
-      "openalex_url": "https://openalex.org/W641795132",
-      "ai_analysis": null
-    },
-    {
       "id": "W7241585070",
       "source": "openalex",
       "title": "Accessible Nature-Based Tourism in China’s National Parks: A Governance Analysis of the Barriers to Sustainable and Inclusive Outdoor Recreation for People with Disabilities",
@@ -522181,56 +522821,58 @@
       "ai_analysis": null
     },
     {
-      "id": "W4307883151",
+      "id": "W2915483633",
       "source": "openalex",
-      "title": "Loon Watch – 25 years of successful volunteer citizen science at Kejimkujik National Park, Nova Scotia",
-      "abstract": "Stemming from previous research, in 1988 the Canadian Wildlife Service (CWS), part of Environment Canada, launched a new study of the abundance and distribution of water birds in Kejimkujik National Park and National Historic Site (Kejimkujik) (Kerekes 1990a). The emphasis was on the Common Loon (Gavia immer) on Kejimkujik's lakes and was within the ongoing long-range transport of air pollutants (LRTAP) program. This Common Loon population study in later years attracted other investigations of the Common Loon on the same lakes (Burgess et al. 1998, Nocera &Taylor 1998, Hope 2006).",
+      "title": "A Study researching on Surface Effects in Korean Buncheong Ceramics - Focus on Buncheong Fish motifs using Iron Oxide of Gyeryongsan Mountain -",
+      "abstract": "분청사기는 고려 후기에서 조선 전기에 걸쳐 제작된 자기의 일종으로 세종 연간(1419~1450) 을 전후해 절정을 이루다가 15세기 후반부터 쇠퇴하기 시작했다. 그러나 이 시기에 분청사기의 한 종류로써 백토분장 후 철분이 함유된 안료로 문양을 그리는 철화분청은 계룡산 지역을중심으로 성행했다. 분청사기 철화기법은 충남 공주군 반포면 학봉리 계룡산 기슭에서 주로 제작되었기 때문에‘계룡산 분청사기’라고 하며, 15세기 후반부터 16세기에 걸쳐서 많이 제작되었다. 철화기법은 산화된 철분이 포함된 철사안료를 주로 사용하는데 이 안료는 물에 닿으면 빨리 퍼지기때문에 아주 빠른 필치로 그려야하므로 백토 위에 그림을 자유롭게 그려 표현할 수 있었다. 특히 계룡산 학봉리 철화분청사기는 간소하고 강렬한 몇 개의 선으로 물고기를 비롯해 연꽃, 모란 등 다양한 문양을 표현했다. 본 연구에서는 분청사기의 여러 문양 중 계룡산 분청사기의 물고기 문양과 비슷한 시기의그려진 어해도(魚蟹圖)를 비교 연구함으로서 물고기 문양을 통해 나타난 계룡산 철화분청사기이어지는본인의 연구에서 도자기를 회화적 관점으로 확장하는 도자작품 창출에 활용하고자 한다.",
       "authors": [
-        "Joseph J. Kerekes",
-        "Peter Hope"
+        "박현주"
       ],
-      "year": 2022,
-      "journal": "Proceedings of the Nova Scotian Institute of Science",
+      "year": 2018,
+      "journal": "한국도자학연구",
       "cited_by_count": 0,
-      "doi": "https://doi.org/10.15273/pnsis.v52i2.11494",
-      "is_oa": true,
-      "oa_url": "https://ojs.library.dal.ca/nsis/article/download/nsis52-2kerekes%2Chope/10295",
-      "concepts": [
-        "Nova scotia",
-        "Citizen science",
-        "National park",
-        "Nova (rocket)",
-        "Geography",
-        "Archaeology"
-      ],
-      "openalex_url": "https://openalex.org/W4307883151",
-      "ai_analysis": null
-    },
-    {
-      "id": "W2497830590",
-      "source": "openalex",
-      "title": "TRAINING AIDS FOR STEM EDUCATION AT PRIMARY AND MIDDLE SCHOOL LEVEL",
-      "abstract": "The 21th globalized job market requires specific skills provided through a balanced funded STEM (science, technology, engineering, and mathematics) education, along with entrepreneurial and innovation capabilities of the future employee. The concern on the shortage of STEM related workforce is present not only in Europe, but also in the United States, for quite a long time. Within this context and in the frame of national curriculum, the Center for Science Education and Training at the National Institute for Laser, Plasma and Radiation Physics is running a research project to promote STEM education through inquiry at primary and middle school levels. The project targets science teachers’ training through: (i) science teaching classes, (ii) e-learning and (iii) practical hands-on sessions. The last approach implies practical science lessons run by participating teachers in their respective schools. In order to support these activities we developed several training kits along with the associated teachers’ booklet and students’ worksheets. They refer to subjects such as: light, color and optics; sound and noise pollution, UV radiation hazards; application of solar energy; measurement science; electronic circuits and sensors. In some cases (e.g. noise pollution, UV radiation effects, water quality) school students who perform the investigations in their surrounding environments (school, town, national parks) can upload periodically their measurement results on a collaborative platform where their class is registered. In this way, teachers, students, parents, local communities can access the data over a school year. The presentation will describe some of these kits and will highlight our major achievements within the project “Inquiry-Based Education in Science and Technology” – IBEST (http://education.inflpr.ro /ro/IBEST.htm ) through which we coordinate all these educational activities. The authors acknowledge the financial support of the Romanian Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), under research grant 223/2012.",
-      "authors": [
-        "Adelina Sporea",
-        "Dan G. Sporea",
-        "Cristian Iacob"
-      ],
-      "year": 2016,
-      "journal": "EDULEARN proceedings",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.21125/edulearn.2016.1855",
+      "doi": "https://doi.org/10.22991/ksca.2018.15.2.71",
       "is_oa": false,
       "oa_url": "",
       "concepts": [
-        "Mathematics education",
-        "Computer aided instruction",
-        "School teachers",
-        "Power (physics)",
-        "Middle level",
-        "Physics"
+        "Focus (optics)",
+        "Fish <Actinopterygii>",
+        "Iron oxide",
+        "Ceramic",
+        "Geology",
+        "Geography"
       ],
-      "openalex_url": "https://openalex.org/W2497830590",
+      "openalex_url": "https://openalex.org/W2915483633",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7247560385",
+      "source": "openalex",
+      "title": "The Investigation of Damaged Sites in the Mt. Deogyusan Section of Baekdudaegan for Establishment Restoration Foundation",
+      "abstract": "The Baekdudaegan range, which includes eight national parks, forms the ecological axis of the Korean Peninsula and has been designated and protected as the Baekdudaegan Protected Area to preserve its ecological significance. Despite these conservation efforts, restoration projects targeting the damaged sites of the Baekdudaegan range are inefficient due to the lack of diagnostic evaluation and reference ecosystem information. This study conducted a survey of damaged sites in the Mt. Deogyusan section, in line with the Korea Forest Service’s 2nd Baekdudaegan Protection Basic Plan. As a result of orthophoto analysis, 1,240 patches of damaged sites were identified, covering 326.9 ha. Based on this analysis, a total of 86 surveys were conducted on 29 patches of damaged sites and reference ecosystems. The surveyed damaged sites were categorized into eight types: bare land, arable land, mountaineering trail, burial ground, cutover, project area, forest trail, and grasslands, and analyzed the actual conditions of each type. Furthermore, we compared community similarities between damaged sites and reference ecosystems for each damage type, and tree species with high coverage values in the reference ecosystems were proposed as restoration species. This study’s findings are expected to provide fundamental data for setting goals and directions for the ecological restoration of damaged sites in the Mt. Deogyusan section of the Baekdudaegan range.",
+      "authors": [
+        "Young-Soo Kim",
+        "Min Woo Lee",
+        "Gyu-Il Han",
+        "Tae‐Im Heo",
+        "Chan Yong Sung",
+        "제상훈"
+      ],
+      "year": 2024,
+      "journal": "Journal of Forest and Environmental Science",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.7747/jfes.2024.40.4.297",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.7747/jfes.2024.40.4.297",
+      "concepts": [
+        "Geography",
+        "Restoration ecology",
+        "Ecosystem",
+        "Environmental resource management",
+        "Section (typography)",
+        "Peninsula"
+      ],
+      "openalex_url": "https://openalex.org/W7247560385",
       "ai_analysis": null
     }
   ]
