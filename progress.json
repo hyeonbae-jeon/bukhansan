@@ -76,12 +76,12 @@
     "Gyeryongsan": 6,
     "Naejangsan": 6,
     "Deogyusan": 6,
-    "Mudeungsan": 5,
-    "Bukhansan": 5,
-    "Seoraksan": 5,
-    "Sobaeksan": 5,
-    "Songnisan": 5,
-    "Odaesan": 5,
+    "Mudeungsan": 6,
+    "Bukhansan": 6,
+    "Seoraksan": 6,
+    "Sobaeksan": 6,
+    "Songnisan": 6,
+    "Odaesan": 6,
     "Woraksan": 5,
     "Juwangsan": 5,
     "Jirisan": 5,
@@ -122,5 +122,5 @@
     "Dadohaehaesang": 6,
     "Chiaksan": 5
   },
-  "updated_at": "2026-12-10T17:45:05.866782"
+  "updated_at": "2026-12-11T19:06:59.593156"
 }

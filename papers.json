@@ -1,16 +1,16 @@
 {
   "meta": {
-    "total": 5935,
-    "analyzed": 5881,
+    "total": 5938,
+    "analyzed": 5887,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3682,
+    "high_applicability_count": 3687,
     "score_distribution": {
       "1": 91,
-      "2": 401,
+      "2": 402,
       "3": 1706,
-      "4": 2395,
-      "5": 1287
+      "4": 2397,
+      "5": 1290
     },
     "year_distribution": {
       "1895": 1,
@@ -74,21 +74,21 @@
       "2017": 237,
       "2018": 230,
       "2019": 281,
-      "2020": 326,
+      "2020": 327,
       "2021": 300,
       "2022": 245,
-      "2023": 258,
+      "2023": 259,
       "2024": 292,
       "2025": 352,
-      "2026": 361
+      "2026": 362
     },
-    "updated_at": "2026-12-10T17:47:46.852538"
+    "updated_at": "2026-12-11T19:08:29.387317"
   },
   "tag_index": {
     "국립공원관리": 317,
     "탐방객관리": 238,
     "생태관광": 219,
-    "생물다양성": 203,
+    "생물다양성": 204,
     "기후변화": 197,
     "지역사회참여": 166,
     "생태계모니터링": 161,
@@ -98,7 +98,7 @@
     "주민참여": 137,
     "생태모니터링": 135,
     "시민과학": 131,
-    "탐방로관리": 117,
+    "탐방로관리": 119,
     "기후변화적응": 108,
     "수질모니터링": 107,
     "원격탐사": 102,
@@ -134,8 +134,8 @@
     "탐방로 관리": 53,
     "보호지역": 53,
     "산불관리": 52,
+    "토양침식": 51,
     "지질유산": 51,
-    "토양침식": 50,
     "환경모니터링": 49,
     "재난관리": 49,
     "야생동물관리": 48,
@@ -147,22 +147,22 @@
     "모니터링": 46
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2909,
-    "탐방로·탐방객 관리": 2695,
-    "자원보전·복원": 1983,
-    "지역사회·거버넌스": 1615,
+    "생태계 모니터링·조사": 2912,
+    "탐방로·탐방객 관리": 2699,
+    "자원보전·복원": 1986,
+    "지역사회·거버넌스": 1616,
     "공원계획·구역관리": 1348,
-    "야생생물·서식지 관리": 1297,
-    "탐방객 서비스·안전": 705,
+    "야생생물·서식지 관리": 1298,
+    "탐방객 서비스·안전": 706,
     "환경 모니터링": 641,
-    "기후변화 대응": 631,
+    "기후변화 대응": 633,
     "시설·인프라 관리": 564,
     "재난·안전 관리": 561,
     "관광·경제 정책": 548
   },
   "location_index": {
-    "해외": 4593,
-    "국내": 1288
+    "해외": 4595,
+    "국내": 1292
   },
   "papers": [
     {
@@ -17673,6 +17673,92 @@
           "생태계 음향학 적용"
         ],
         "analyzed_at": "2026-12-04T03:59:51Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2559948404",
+      "source": "openalex",
+      "title": "Classification and Stand Characteristics of Subalpine Forest Vegetation at Hyangjeukbong and Jungbong in Mt. Deogyusan",
+      "abstract": "본 연구는 덕유산국립공원 향적봉 및 중봉 아고산대를 대상으로 총 48개소의 고정방형구를 설치하여 Z-M 식물사회학적 방법으로 군락유형분류와 임분 구조를 분석하였던 바, 신갈나무군락군에서 군락단위로 가문비나무군락, 까치박달군락, 피나무군락으로 분류되었으며 가문비나무군락은 물참대군, 백당나무군으로 세분되었다. 군단위로 물참대군은 복장나무소군과 까치밥나무소군으로 세분되었으며, 백당나무군은 각시원추리소군과 귀룽나무소군으로 세분되었다. 중요치를 분석한 결과, 교목층을 구성하는 주요 종으로는 신갈나무(23.9%), 구상나무(14.7%), 주목(10.2%), 가문나무(8.2%), 사스래나무(7.4%)로 나타났으며, 아교목층은 시닥나무(18.6%), 당단풍나무(18.4%), 신갈나무(8.9%)로 나타났으며, 관목층은 철쭉(20.7%), 당단풍나무(17.4%), 노린재나무(8.5%)로 나타났다. 식생단위 1의 지표종은 산수국, 들메나무, 물참대와 같은 아고산의 적습한 계곡부 또는 전석지 환경을 선호하는 종들이 나타났다. 종다양도는 식생단위 1, 4, 5는 생육환경이 이질적이고 복잡하거나 국소적인 교란이 있었을 것으로 사료된다. 가문비나무군락의 하위단위인 복장나무아군, 까치밥나무아군, 각시원추리아군, 귀룽나무아군의 식생단위 1, 2, 3, 4는 유사도 지수가 0.5 이상으로 식생단위 간 유사도가 높은 경향으로 나타나, 식생단위 간 구성종의 차이가 크지 않은 것으로 판단된다.",
+      "authors": [
+        "Chung-Weon Yun"
+      ],
+      "year": 2016,
+      "journal": "한국산림과학회지(구 한국임학회지)",
+      "cited_by_count": 8,
+      "doi": "https://doi.org/10.14578/jkfs.2016.105.1.48",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Montane ecology",
+        "Vegetation (pathology)",
+        "Subalpine forest",
+        "Forestry",
+        "Geography",
+        "Environmental science"
+      ],
+      "openalex_url": "https://openalex.org/W2559948404",
+      "ai_analysis": {
+        "title_ko": "덕유산국립공원 향적봉 및 중봉 아고산대 삼림식생의 분류 및 임분 구조",
+        "abstract_ko": "본 연구는 덕유산국립공원 향적봉 및 중봉 아고산대를 대상으로 총 48개소의 고정방형구를 설치하여 Z-M 식물사회학적 방법으로 군락유형분류와 임분 구조를 분석하였다. 그 결과 신갈나무군락군 아래에 가문비나무군락, 까치박달군락, 피나무군락이 분류되었으며, 가문비나무군락은 다시 물참대군과 백당나무군으로 세분되었다. 군단위에서 물참대군은 복장나무소군과 까치밥나무소군으로, 백당나무군은 각시원추리소군과 귀룽나무소군으로 각각 세분되었다. 중요치 분석 결과 교목층은 신갈나무(23.9%), 구상나무(14.7%), 주목(10.2%), 가문비나무(8.2%), 사스래나무(7.4%) 순이었고, 아교목층은 시닥나무(18.6%), 당단풍나무(18.4%), 신갈나무(8.9%) 순이었으며, 관목층은 철쭉(20.7%), 당단풍나무(17.4%), 노린재나무(8.5%) 순으로 나타났다. 식생단위 1의 지표종은 산수국, 들메나무, 물참대 등 아고산의 적습한 계곡부 또는 전석지 환경을 선호하는 종들이었다. 종다양도는 식생단위 1, 4, 5에서 생육환경이 이질적이고 복잡하거나 국소적인 교란이 있었던 것으로 추정된다. 가문비나무군락의 하위단위인 복장나무아군, 까치밥나무아군, 각시원추리아군, 귀룽나무아군의 식생단위 1, 2, 3, 4는 유사도 지수가 0.5 이상으로 식생단위 간 구성종의 차이가 크지 않은 것으로 판단된다.",
+        "summary_3lines": [
+          "덕유산국립공원 아고산대 지역의 식생 군락 분류와 임분 구조를 파악하기 위해 식물사회학적 조사를 수행하였다.",
+          "조사 결과 신갈나무군락군을 중심으로 가문비나무, 까치박달, 피나무 등의 군락이 세분화되었으며 층위별 주요 우점종과 종다양도 특성이 밝혀졌다.",
+          "본 연구 결과는 아고산대 침엽수 및 활엽수 혼효림의 생태계 모니터링과 맞춤형 식생 복원 계획 수립의 기초자료로 활용될 수 있다."
+        ],
+        "research_purpose": "덕유산국립공원 향적봉 및 중봉 일대의 아고산대 삼림식생에 대한 정확한 군락 유형을 분류하고, 각 층위별 임분 구조와 종조성 특성을 분석하여 기후변화 취약 지역인 아고산대 생태계 보전 및 관리의 기초자료를 제공하고자 한다.",
+        "key_findings": [
+          "신갈나무군락군 하위에 가문비나무군락, 까치박달군락, 피나무군락이 확인되었으며 환경에 따라 세부 군단위로 분화됨",
+          "교목층은 신갈나무, 구상나무, 주목, 가문비나무, 사스래나무가 주요 우점종으로 나타남",
+          "일부 식생단위는 복잡한 생육환경과 국소적 교란으로 인해 이질적인 종다양도 특성을 보임"
+        ],
+        "practical_applications": [
+          "아고산대 고정방형구 모니터링 데이터를 활용하여 구상나무 및 가문비나무 등 주요 침엽수종의 쇠퇴 양상 추적",
+          "계곡부 및 전석지 등 적습 환경에 서식하는 지표종 분포지를 고려한 아고산대 탐방로 주변 식생 보호 대책 수립",
+          "훼손된 아고산대 지역 복원 시 주변 식생단위의 유사도와 종조성을 반영한 자생 수종 선정 기준 마련"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원 중 대표적인 아고산대 생태계인 덕유산국립공원을 직접 조사한 연구로, 현장 공원관리청의 아고산대 자원 보전 및 모니터링 업무에 직접적으로 활용할 수 있음",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "자원보전·복원",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "야생생물 보호 및 관리에 관한 법률 제16조"
+        ],
+        "field_checklist": [
+          "아고산대 고정방형구 내 교목층 및 아교목층의 수종별 중요치와 밀도 변화 확인",
+          "구상나무, 가문비나무 등 주요 침엽수종의 고사 및 갱신 상태 모니터링",
+          "계곡부 및 전석지 주변의 적습성 지표종(산수국, 들메나무 등) 생육 상태 점검",
+          "탐방로 주변 국소적 교란으로 인한 식생 훼손 및 종다양성 변동 여부 확인",
+          "하위 식생단위 간 유사도 분석을 통한 식생 복원 대상지의 자생종 구성 적합성 검토"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "아고산대 식생은 기후변화에 매우 민감하므로 단기 조사 결과뿐만 아니라 장기 모니터링 자료와 함께 해석해야 함",
+          "식생 군락 분류 결과를 바탕으로 탐방로 통제나 복원 사업을 추진할 때는 탐방객 수용즈 및 민원 요소를 함께 고려해야 함"
+        ],
+        "tags": [
+          "아고산대식생",
+          "덕유산국립공원",
+          "식물사회학",
+          "임분구조",
+          "구상나무"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 덕유산 아고산대 침엽수림의 시계열적 면적 변화 및 갱신 실태 연구",
+          "아고산대 교란지와 자연림 간의 토양 환경 및 식생 구조 비교 분석"
+        ],
+        "ai_recommended_topics": [
+          "아고산대 식생 구조",
+          "Z-M 식물사회학",
+          "국립공원 구상나무림"
+        ],
+        "analyzed_at": "2026-12-11T19:08:22Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -83880,6 +83966,91 @@
       }
     },
     {
+      "id": "W3108687440",
+      "source": "openalex",
+      "title": "Encounters and Acceptable Number of Encounters at the Seoseokdae Trail Section of Mudeungsan National Park",
+      "abstract": "This study measured the present number of encounters and established the evaluation criterion for the allowable number of encounters in the Seoseokdae summit area (SSA) of Mudeungsan National Park to examine managerial conditions of the number of visitors to the Seoseokdae trail section (STS). Data were obtained from a questionnaire survey of 263 visitors to STS selected through convenient sampling during June 2019. The average number of encounters in SSA was 18.7. Most of the respondents (95.4%) encountered fewer than 30 other visitors. The average maximum number of simultaneous users (AMNSU, measured at 15-minute intervals) in SSA was 13.4 persons (range: 3~31 persons). The AMNSU by the hour was the highest with 21.0 persons at 13-14, followed by 19.8 persons at 11-12, 15.5 persons at 14-15, 15.3 persons at 12-13, 12.3 persons at 10-11, and 10.8 persons at 8-9. Acceptable encounter number (AEN) developed by long-question format (LQF) was 59.2 persons, and that by short-question format (SQF) was 55.1 persons. AEN of the respondents who preferred “near-nature experience” at 27.5 persons was fewer than those who preferred “resort/tourism area like experience” at 46.6 persons. The present number of encounters and AMNUS (range: 3~31 persons) in SSA were fewer than AENs derived from LQF (59.2 persons) and SQF (55.1 persons). Eighty-three percent of the respondents preferred “near-nature experience,” while only 10.5% of the respondents preferred “resort/tourism area like experience.” 78.4% of the respondents did not perceive that SSA was crowded. The absolute majority of the respondents (92.3%) answered higher personal AEN than the perceived encounter numbers (PEN). The gaps between the personal AEN and the PEN were negatively correlated with perceived crowding.",
+      "authors": [
+        "Sang-Mi Kim",
+        "Sang‐Oh Kim"
+      ],
+      "year": 2020,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.13047/kjee.2020.34.5.454",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Section (typography)",
+        "National park",
+        "Geography",
+        "Archaeology",
+        "Advertising",
+        "Business"
+      ],
+      "openalex_url": "https://openalex.org/W3108687440",
+      "ai_analysis": {
+        "title_ko": "무등산국립공원 서석대 탐방로 구간의 탐방객 마주침 현황과 수용가능한 마주침 횟수",
+        "abstract_ko": "본 연구는 무등산국립공원 서석대 정상부 일원의 탐방객 관리 실태를 파악하기 위하여 현재의 마주침 횟수를 측정하고 허용 가능한 마주침 횟수에 대한 평가 기준을 마련하고자 수행되었다. 2019년 6월 편의추출법을 통해 선정된 탐방객 263명을 대상으로 설문조사를 실시하여 데이터를 수집하였다. 조사 결과, 서석대 정상부에서 탐방객이 평균적으로 마주친 사람 수는 18.7명이었으며, 응답자의 대다수인 95.4%가 30명 미만과 마주쳤다고 응답했다. 15분 간격으로 측정한 정상부 동시 체류 인원의 평균 최대값은 13.4명(범위: 3~31명)이었다. 시간대별 동시 체류 인원은 13~14시가 21.0명으로 가장 많았고, 그 뒤를 이어 11~12시(19.8명), 14~15시(15.5명) 순이었다. 긴 문항 형식으로 산출한 수용가능 마주침 횟수는 59.2명, 짧은 문항 형식은 55.1명이었다. '자연친화적 체험'을 선호하는 탐방객의 수용가능 마주침 횟수는 27.5명으로, '휴양 및 관광지형 체험'을 선호하는 탐방객(46.6명)보다 적었다. 현재 마주침 횟수와 동시 체류 인원은 산출된 수용가능 마주침 횟수보다 적은 수준이었다. 응답자의 83%는 자연친화적 체험을 선호한 반면, 휴양 및 관광지형 체험을 선호하는 비율은 10.5%에 불과했다. 탐방객의 78.4%는 정상부가 혼잡하다고 느끼지 않았으며, 대다수(92.3%)가 실제 인지한 마주침 횟수보다 자신이 수용할 수 있는 마주침 횟수를 더 높게 응답했다. 개인별 수용가능 마주침 횟수와 인지된 마주침 횟수의 격차는 지각된 혼잡도와 부(-)의 상관관계를 보였다.",
+        "summary_3lines": [
+          "무등산국립공원 서석대 탐방로의 탐방객 밀집 현황과 수용가능한 마주침 횟수를 과학적으로 측정하여 적정 탐방객 관리 기준을 마련하고자 함",
+          "현장 설문조사 및 동시 체류 인원 측정 결과, 실제 마주침 인원이 탐방객이 수용 가능한 한계치보다 낮고 대부분 혼잡을 느끼지 않는 것으로 나타남",
+          "탐방객의 대다수가 자연친화적 체험을 선호하므로, 향후 탐방로 총량제 및 시간대별 예약제 운영 시 이러한 수용력 지표를 현장 관리 실무에 활용할 수 있음"
+        ],
+        "research_purpose": "본 연구는 무등산국립공원 서석대 정상부 탐방로의 탐방객 이용 실태를 파악하고, 탐방객이 심리적으로 수용할 수 있는 마주침 횟수와 실제 마주침 횟수를 비교하여 현장 관리 지표를 도출하는 것을 목적으로 한다. 이를 통해 탐방객의 만족도를 높이고 자연자원 훼손을 방지하기 위한 적정 탐방인원 관리 방안의 기초 자료를 제공하고자 한다.",
+        "key_findings": [
+          "서석대 정상부의 평균 탐방객 마주침 횟수는 18.7명이었으며, 15분 간격 동시 체류 인원 평균 최대값은 13.4명으로 나타남",
+          "시간대별 동시 체류 인원은 13시~14시 사이에 가장 집중되는 경향을 보임",
+          "탐방객이 수용 가능한 마주침 횟수(55.1~59.2명)가 실제 마주침 횟수보다 높아 현재의 이용 압력은 수용 가능 범위 내에 있음"
+        ],
+        "practical_applications": [
+          "탐방객 집중 시간대(11시~15시)에 주요 병목 구간 및 정상부 주변의 안내원 순찰을 강화하여 질서 유지",
+          "탐방객의 자연친화적 체험 성향을 고려한 정숙 탐방 및 흔적 남기지 않기(LNT) 캠페인 집중 전개",
+          "주말 및 성수기 특정 시간대 쏠림 현상을 완화하기 위한 탐방예약제나 분산 유도 홍보 정책 수립에 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원인 무등산국립공원을 직접 조사 대상으로 삼았으며, 국내 국립공원 탐방로 관리, 수용력 산정, 탐방객 밀집도 조절 등 현업 실무에 직접적으로 적용할 수 있는 방법론과 결과임",
+        "study_location": "국내",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "생태계 모니터링·조사"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "자연공원법 제37조"
+        ],
+        "field_checklist": [
+          "탐방로 주요 정상부 및 병목 구간의 15분 단위 동시 체류 인원 모니터링 실시 여부",
+          "시간대별 탐방객 유입 집중 구간 파악 및 현장 안내판 설치 상태 점검",
+          "탐방객 대상 설문조사를 통한 주관적 혼잡도 및 수용 가능 마주침 횟수 정기 조사",
+          "자연친화적 탐방 성향을 유도하기 위한 저소음 탐방 및 정숙 구역 지정 운영",
+          "성수기 및 주말 특정 시간대 탐방객 분산을 위한 사전 예고제 및 우회로 안내 점검"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "탐방객의 수용 가능 인원은 계절, 기상 상황, 탐방로 난이도에 따라 유동적이므로 일률적용 시 주의 필요",
+          "설문조사 시점(6월) 외에 단풍철 등 성수기 시기의 추가 조사를 통한 보완이 권장됨"
+        ],
+        "tags": [
+          "탐방객수용력",
+          "마주침횟수",
+          "무등산국립공원",
+          "서석대",
+          "탐방로관리"
+        ],
+        "recommended_followup_research": [
+          "계절별 성수기(가을 단풍철 등)를 포함한 연중 탐방객 수용력 변동 추이 분석",
+          "탐방로 구간별 특성(숲길 대 암석지 등)에 따른 탐방객의 심리적 혼잡 임계점 비교 연구"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 탐방객 수용력(Social Carrying Capacity)",
+          "탐방로 마주침 횟수와 혼잡도 평가"
+        ],
+        "analyzed_at": "2026-12-11T19:07:59Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2080685132",
       "source": "openalex",
       "title": "Place attachment and pro-environmental behaviour in national parks: the development of a conceptual framework",
@@ -114466,6 +114637,94 @@
           "TESB AESB water quality aquatic ecosystem"
         ],
         "analyzed_at": "2026-12-01T20:26:07Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7247640578",
+      "source": "openalex",
+      "title": "Six New Recorded Boletes from Mudeungsan National Park in Korea",
+      "abstract": "The indigenous fungi in Mudeungsan National Park were investigated between 2020and 2022. All collected specimens were identified to the species level based on theirmorphological characteristics and rDNA sequences. Species belonging to the familyBoletaceae were analyzed in depth. Six species, Aureoboletus sinobadius, Hourangiadensisquamata, H. nigropunctata, Tengioboletus glutinosus, Tylopilus himalayanus , andXerocomus subparvus were newly recorded as macromycota in Korea.",
+      "authors": [
+        "Jae Young Park",
+        "Jin Sung Lee",
+        "Minkyeong Kim",
+        "Changmu Kim",
+        "Nam Kyu Kim"
+      ],
+      "year": 2023,
+      "journal": "The Korean Journal of Mycology",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.4489/kjm.20230047",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.4489/kjm.20230047",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Indigenous",
+        "Environmental protection",
+        "Forestry",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W7247640578",
+      "ai_analysis": {
+        "title_ko": "한국 무등산국립공원에서 새로 기록된 그물버섯과 6종",
+        "abstract_ko": "2020년부터 2022년까지 무등산국립공원의 자생 진균을 조사하였다. 채집된 모든 표본은 형태적 특징과 rDNA 서열을 바탕으로 종 수준까지 동정되었다. 특히 그물버섯과(Boletaceae)에 속하는 종들을 심층적으로 분석하였다. 그 결과 아우레오보레투스 시노바디우스(Aureoboletus sinobadius), 호우란기아 아덴스키쿠아마타(Hourangia densisquamata), 호우란기아 니그로푼크타타(H. nigropunctata), 텡기오보레투스 글루티노수스(Tengioboletus glutinosus), 틸로필루스 히말라야누스(Tylopilus himalayanus), 크세로코무스 수브파르부스(Xerocomus subparvus) 등 6종이 한국의 대형진균으로 새로 기록되었다.",
+        "summary_3lines": [
+          "무등산국립공원의 자생 진균 생물다양성을 파악하고 미기록 그물버섯과 종을 발굴하기 위해 조사를 수행했다.",
+          "형태적 특징과 유전자(rDNA) 분석을 통해 한국 미기록 대형진균 6종을 새롭게 확인했다.",
+          "공원 내 생물다양성 기초자료를 확충하고 체계적인 균류 자원 보전의 기반을 마련했다."
+        ],
+        "research_purpose": "본 연구는 무등산국립공원에 서식하는 자생 진균의 실태를 파악하고, 특히 그물버섯과(Boletaceae) 균류의 종 다양성을 심층적으로 조사하기 위해 수행되었습니다. 이를 통해 한국 미기록 대형진균을 발굴하고 공원 내 균류 자원의 정확한 분류학적 기초자료를 확보하는 것을 목적으로 합니다.",
+        "key_findings": [
+          "무등산국립공원 내 2020년부터 2022년까지의 조사를 통해 그물버섯과 표본 확보 및 동정 완료",
+          "Aureoboletus sinobadius 등 그물버섯속 및 근원속의 한국 미기록 대형진균 6종 발굴",
+          "형태적 특징과 rDNA 시서 분석을 결합한 정확한 종 동정 수행"
+        ],
+        "practical_applications": [
+          "국립공원 생물다양성 정밀조사 시 대형진균류(버섯류) 조사 범위 확대 및 전문가 협력 체계 구축",
+          "발굴된 미기록종의 서식지 환경 정보를 공원 자원관리 시스템(GIS)에 등록하여 보호구역 관리 활용",
+          "탐방로 주변 버섯류에 대한 안내판 제작 및 무단 채취 금지 홍보 자료로 활용"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "대한민국 국립공원(무등산)의 실제 현장을 대상으로 한 연구이며, 전국의 국립공원 생물자원 조사 및 종 다양성 관리에 직접 적용할 수 있는 핵심 기초정보를 제공합니다.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제8조"
+        ],
+        "field_checklist": [
+          "공원 내 미기록종 및 희귀 버섯류 서식지 식생 환경 확인",
+          "채집 및 조사 시 자연공원법에 따른 허가 여부 확인",
+          "탐방객 밀집 지역 내 버섯 무단 채취 및 훼손 행위 순찰",
+          "균류 서식지의 토양 및 기상 환경 변화 모니터링",
+          "확보된 버섯 표본의 형태학적·유전자 분석용 보관 상태 점검"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "균류 조사는 계절적 특성(주로 여름~가을)과 강수량에 크게 좌우되므로 조사 시기 설정에 주의 필요",
+          "독버섯 오인에 따른 탐방객 안전사고 예방을 위한 주의 안내 병행 필요"
+        ],
+        "tags": [
+          "무등산국립공원",
+          "그물버섯과",
+          "미기록종",
+          "대형진균",
+          "생물다양성"
+        ],
+        "recommended_followup_research": [
+          "타 국립공원과의 그물버섯과 균류 군집 비교 생태 연구",
+          "기후변화에 따른 산림 내 대형진균 분포 변화 장기 모니터링"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 대형진균 생물다양성",
+          "그물버섯과 분포 특성"
+        ],
+        "analyzed_at": "2026-12-11T19:07:42Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -323794,6 +324053,93 @@
       }
     },
     {
+      "id": "W7247338136",
+      "source": "openalex",
+      "title": "Understanding Environmental Drivers in Order to Control Soil Erosion by Water: The Case of Sierra De Las Nieves National Park (Spain)",
+      "abstract": "Soil erosion by water is a significant threat to the sustainability of natural ecosystems. To manage this problem, the specific factors of erodibility for the area in question must be identified. The present study has the following objectives: (i) to analyze the erosive response of representative plant formations in Sierra de las Nieves National Park (grasslands, scrublands, pine, oak and Spanish fir forests); (ii) to analyze the influence of slope gradient, soil characteristics and vegetation cover on water-driven soil erosion, in order to determine the major erodibility factors in this context. The results indicated that grasslands and scattered scrubland had the highest erosion rates, with 71.0 and 50.8 t ha−1 yr−1, affecting 13.7% and 11.4% of the soil surface, respectively. In contrast, erosion was lowest in dense scrubland and forests, with 0.0 and 8.0 t ha−1 yr−1, affecting 0.0% and 2.2% of the soil surface. The most important erodibility factor was litter cover (p < .001). The relationship was non-linear, and at least 60% litter cover is required to stabilize soil erosion. These findings identify the most effective soil conservation measures for the study area, thereby facilitating the application of appropriate strategies to protect the soil against climate variability.",
+      "authors": [
+        "J. Nicolás Oliveros-Ramírez",
+        "Rafael Blanco-Sepúlveda",
+        "Francisco Lima"
+      ],
+      "year": 2026,
+      "journal": "Figshare",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.6084/m9.figshare.35233781",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.6084/m9.figshare.35233781",
+      "concepts": [
+        "Shrubland",
+        "Environmental science",
+        "Soil conservation",
+        "Erosion",
+        "Vegetation (pathology)",
+        "National park"
+      ],
+      "openalex_url": "https://openalex.org/W7247338136",
+      "ai_analysis": {
+        "title_ko": "물에 의한 토양 침식을 제어하기 위한 환경적 요인 이해: 스페인 시에라 데 라스 니에베스 국립공원의 사례",
+        "abstract_ko": "물에 의한 토양 침식은 자연 생태계의 지속 가능성에 큰 위협이 됩니다. 이 문제를 관리하려면 해당 지역의 구체적인 침식 취약성 요인을 파악해야 합니다. 본 연구의 목적은 다음과 같습니다. (i) 시에라 데 라스 니에베스 국립공원의 대표적인 식생 군락(초지, 관목지, 소나무, 참나무, 스페인 전나무숲)의 침식 반응을 분석하고, (ii) 경사도, 토양 특성, 식생 피복이 수력에 의한 토양 침식에 미치는 영향을 분석하여 이 맥락에서 주요 침식 취약성 요인을 파악하는 것입니다. 연구 결과, 초지와 드문 관목지의 침식률이 각각 71.0 및 50.8 t ha⁻¹ yr⁻¹로 가장 높았으며, 전체 토양 표면의 13.7%와 11.4%에 영향을 미치는 것으로 나타났습니다. 대조적으로, 촘촘한 관목지와 숲에서는 침식이 각각 0.0 및 8.0 t ha⁻¹ yr⁻¹로 가장 낮았으며, 토양 표면의 0.0%와 2.2%에만 영향을 미쳤습니다. 가장 중요한 침식 취약성 요인은 낙엽(유기물) 피복이었습니다(p < 0.001). 이 관계는 비선형적이었으며, 토양 침식을 안정시키려면 최소 60% 이상의 낙엽 피복이 필요한 것으로 나타났습니다. 이러한 연구 결과는 연구 지역에서 가장 효과적인 토양 보전 조치를 식별하며, 기후 변동성으로부터 토양을 보호하기 위한 적절한 전략의 적용을 용이하게 합니다.",
+        "summary_3lines": [
+          "국립공원 내 주요 식생 군락별 수력에 의한 토양 침식 특성을 분석하여 침식 취약 요인을 파악하고자 하였다.",
+          "초지 및 드문 관목지의 토양 침식률이 가장 높은 반면, 촘촘한 관목지와 숲은 침식률이 낮았으며 낙엽 피복도가 가장 중요한 침식 제어 요인으로 확인되었다.",
+          "토양 침식을 안정적으로 억제하기 위해서는 최소 60% 이상의 낙엽(유기물) 피복 유지가 필수적임을 확인했다."
+        ],
+        "research_purpose": "본 연구는 국립공원 내 대표적인 식생 군락별 수력 침식 반응을 분석하고, 경사도와 토양 특성 및 식생 피복이 토양 침식에 미치는 영향을 평가하여 주요 침식 요인을 규명하는 것을 목적으로 합니다. 특히 기후 변동성에 대응하여 토양을 효과적으로 보호할 수 있는 구체적인 보전 기준을 마련하고자 하였습니다.",
+        "key_findings": [
+          "초지와 드문 관목지 지역이 각각 71.0 t ha⁻¹ yr⁻¹과 50.8 t ha⁻¹ yr⁻¹로 가장 높은 토양 침식률을 보였다.",
+          "촘촘한 관목지와 밀도가 높은 숲 지역은 토양 침식이 거의 발생하지 않거나 매우 낮았다.",
+          "낙엽(유기물) 피복도가 토양 침식을 좌우하는 가장 중요한 요인이었으며, 침식을 억제하기 위해서는 최소 60% 이상의 낙엽 피복이 필요하다."
+        ],
+        "practical_applications": [
+          "탐방로 주변이나 훼손된 사면 복원 시 낙엽 및 잔가지 등 유기물 피복재를 최소 60% 이상 살포하여 토양 침식을 방지한다.",
+          "식생 밀도가 낮은 초지나 나지화된 사면 지역에 대한 우선적인 식생 복원 및 사면 안정화 사업을 실시한다.",
+          "기후변화로 인한 집중호우에 대비하여 공원 내 취약한 토양 표면의 유기물 층을 주기적으로 모니터링한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 집중호우 시 탐방로 주변 및 훼손된 사면에서 토양 유실 문제가 빈발하므로, 낙엽 피복 60% 기준과 식생 군락별 침식 특성은 국내 사면 복원 및 탐방로 관리 현장에 직접 적용하기에 매우 유용합니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "자원보전·복원",
+          "탐방로·탐방객 관리",
+          "기후변화 대응"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "산림자원의 조성 및 관리에 관한 법률 제19조"
+        ],
+        "field_checklist": [
+          "사면 복원지 및 탐방로 주변의 낙엽 및 유기물 피복률이 60% 이상 유지되고 있는지 확인",
+          "초지나 희소 관목지 등 토양 침식 취약 지역의 지표면 유실 여부 육안 점검",
+          "집중호우 대비 사면 하부 배수 시설 및 토사 유출 방지막 설치 상태 점검",
+          "식생 군락별(소나무숲, 활엽수숲 등) 하부 낙엽층 두께 및 피복 면적 조사",
+          "나지화가 진행 중인 훼손지의 면적 및 침식 구溝(Rill) 발생 여부 모니터링"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국내 국립공원의 토양 및 기후 조건(몬순 기후의 집중호우 특성 등)에 따라 낙엽 피복 60% 기준의 현장 적용성을 검증해야 합니다.",
+          "과도한 유기물 수거 작업이나 숲 가꾸기 사업 시 지표면 낙엽층이 소실되지 않도록 주의해야 합니다."
+        ],
+        "tags": [
+          "토양침식",
+          "낙엽피복",
+          "사면복원",
+          "식생군락",
+          "탐방로관리"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원의 주요 지질 및 강우 특성을 고려한 낙엽 피복률별 토양 유실량 실측 연구",
+          "탐방로 훼손 구간 내 유기물 피복 공법 적용에 따른 침식 저감 효과 분석"
+        ],
+        "ai_recommended_topics": [
+          "Soil erosion by water forest floor litter cover",
+          "Sierra de las Nieves National Park soil conservation"
+        ],
+        "analyzed_at": "2026-12-11T19:07:07Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W7163339382",
       "source": "openalex",
       "title": "National parks as urban ecological infrastructure: evidence from landscape change in Qianjiangyuan national park",
@@ -323966,6 +324312,94 @@
           "Transportation corridors in protected areas"
         ],
         "analyzed_at": "2026-12-10T17:47:39Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7241585070",
+      "source": "openalex",
+      "title": "Accessible Nature-Based Tourism in China’s National Parks: A Governance Analysis of the Barriers to Sustainable and Inclusive Outdoor Recreation for People with Disabilities",
+      "abstract": "Nature-based tourism in national parks serves the Sustainable Development Goals only when every visitor, including persons with disabilities, takes part on equal terms. China has been expanding its national park system since 2015; yet, access for its more than 85 million registered persons with disabilities remains uneven, and most research still treats barriers as separate deficiencies rather than one coupled system. This study asks which systemic factors shape accessible nature-based recreation, how driving power and dependence order them, and which sit most upstream. Policy text analysis of central-government documents is combined with a 24-member expert panel, applying Interpretive Structural Modelling, MICMAC, and DEMATEL to seventeen factors. These prove strongly interdependent, but their diagnostic value lies in how sharply their positions differ. Cross-departmental coordination (F9) is the dominant net cause (R − C = 1.393), upstream of funding and standards, whereas public awareness (F7) carries the lowest driving power of any factor and sits on the outcome side, while digital provisions act as transmission channels. The ordering holds across thresholds and intensity rules. Durable improvement depends first on a standing coordination mechanism and only secondarily on isolated investment in funding, standards, or awareness. The social pillar of sustainable nature-based tourism is thus tied to conservation, since people cut off from nature are also a shrinking base for conservation.",
+      "authors": [
+        "Lin Du",
+        "Wenquan Wang",
+        "Liang Zhuohui"
+      ],
+      "year": 2026,
+      "journal": "Sustainability",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.3390/su182312194",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.3390/su182312194",
+      "concepts": [
+        "Tourism",
+        "Corporate governance",
+        "Pillar",
+        "Recreation",
+        "Business",
+        "Sustainability"
+      ],
+      "openalex_url": "https://openalex.org/W7241585070",
+      "ai_analysis": {
+        "title_ko": "중국 국립공원의 접근 가능한 자연 기반 관광: 장애인을 위한 지속 가능하고 포용적인 야외 레크리에이션 장벽에 관한 거버넌스 분석",
+        "abstract_ko": "국립공원의 자연 기반 관광은 장애인을 포함한 모든 방문객이 동등한 조건으로 참여할 때 비로소 지속가능발전목표를 달성할 수 있습니다. 중국은 2015년 이후 국립공원 시스템을 확장해 왔으나, 8,500만 명이 넘는 등록 장애인들의 접근성은 여전히 불균형하며, 대부분의 연구는 장벽을 하나의 결합된 시스템이 아닌 개별적인 결함으로 다루고 있습니다. 본 연구는 어떤 시스템적 요인이 접근 가능한 자연 기반 레크리에이션을 형성하는지, 추진력과 의존성이 이들을 어떻게 서열화하는지, 그리고 어떤 요인이 가장 상류에 위치하는지 분석했습니다. 중앙정부 문서에 대한 정책 텍스트 분석과 24명의 전문가 패널을 결합하여 17개 요인에 해석적 구조 모델링(ISM), MICMAC, DEMATEL 기법을 적용했습니다. 이 요인들은 강하게 상호 의존적이지만, 진단적 가치는 그 위치의 차이가 얼마나 명확한가에 있습니다. 부서간 협조(F9)는 재정 및 기준보다 상류에 위치하며 지배적인 순 원인(R - C = 1.393)인 반면, 대중 인식(F7)은 모든 요인 중 가장 낮은 추진력을 가지며 결과 측면에 위치하고, 디지털 조항은 전달 채널 역할을 합니다. 이러한 서열은 임계값과 강도 규칙 전반에 걸쳐 유지됩니다. 지속 가능한 개선은 우선적으로 상설 협조 메커니즘에 달려 있으며, 자금, 기준, 인식에 대한 고립된 투자는 그 다음 문제입니다. 따라서 지속 가능한 자연 기반 관광의 사회적 축은 보전과 연결되어 있는데, 자연에서 소외된 사람들은 결국 보전을 위한 지지 기반도 줄어들기 때문입니다.",
+        "summary_3lines": [
+          "장애인의 국립공원 탐방 접근성 향상을 저해하는 시스템적 요인들의 상호관계와 구조를 분석하여 효과적인 거버넌스 개선 방안을 도출하고자 함",
+          "전문가 패널 분석과 구조 모델링 기법을 활용한 결과, 부서간 협조 체계 구축이 재정이나 시설 기준보다 가장 근본적인 상류 요인임을 규명함",
+          "장애인 탐방 복지 증진은 개별 시설 투보다 범부처 상설 협력 거버넌스 구축이 선행될 때 비로소 지속 가능한 성과로 이어질 수 있음"
+        ],
+        "research_purpose": "본 연구는 중국 국립공원 내 장애인의 자연 기반 관광 접근성을 제약하는 다양한 시스템적 요인들의 인과관계와 위계를 분석하여, 지속 가능하고 포용적인 탐방 환경 조성을 위한 핵심 거버넌스 과제를 도출하는 것을 목적으로 합니다. 특히 개별적인 장벽 해소 방식에서 벗어나, 요인 간의 상호 작용과 상류 요인(근본 원인)을 파악하여 실효성 있는 정책적 우선순위를 제시하고자 합니다.",
+        "key_findings": [
+          "부서 간 협조 체계(F9)가 모든 접근성 제약 요인 중 가장 근본적인 상류에 위치한 지배적 원인으로 나타남",
+          "대중의 인식 개선(F7)은 중요하지만 결과 측면에 위치하며, 단독으로는 구조적 변화를 이끌어내는 힘이 부족함",
+          "디지털 기반 서비스는 정책과 현장을 연결하는 주요 전달 채널 역할을 담당함"
+        ],
+        "practical_applications": [
+          "무장애 탐방 환경 조성을 위해 개별 부서의 단독 예산 집행보다는 관련 부처 간 상설 협의체 및 통합 거버넌스 체계를 우선 구축함",
+          "시설 설치 기준 강화나 예산 투입에 앞서, 부처 간 업무 조정과 법·제도적 연계성을 강화하는 정책을 최우선으로 추진함",
+          "장애인 탐방객을 위한 물리적 인프라와 함께 디지털 탐방 안내 시스템을 연계하여 정보 접근성을 동시에 개선함"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 '무장애 탐방로(나누리길)' 등 취약계층 탐방 서비스 확대 정책을 추진하고 있으며, 시설 개선뿐만 아니라 부서 간 협업과 통합적 관리체계 정비가 필수적이므로 본 연구의 거버넌스 분석 방법론과 시사점을 현장 정책에 직접 응용할 수 있음",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "국립공원공단법 제7조"
+        ],
+        "field_checklist": [
+          "국립공원 내 무장애 탐방 시설 및 서비스 현황 전수 조사 완료 여부",
+          "장애인 탐방 환경 개선을 위한 유관 부서(지자체, 시설관리 등) 간 협의체 운영 여부",
+          "무장애 탐방 정보 제공을 위한 디지털 안내체계(모바일 앱, 웹사이트 등) 구축 상태",
+          "탐방 약자의 접근성 향상 관련 예산 집행의 효율성 및 연계성 검토 여부",
+          "현장 모니터링 시 장애 당사자 및 전문가의 참여 절차 마련 여부"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국가별 행정 체계와 법적 근거의 차이가 있으므로 한국의 국립공원 관리 현실에 맞추어 부서 간 협조 모델을 재구성해야 함",
+          "물리적 시설 확충 중심의 단기적 접근에서 벗어나 장기적인 거버넌스 구축 예산과 인력을 확보해야 함"
+        ],
+        "tags": [
+          "무장애관광",
+          "국립공원거버넌스",
+          "탐방접근성",
+          "해석적구조모델링",
+          "포용적국립공원"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 내 무장애 탐방 거버넌스의 주요 제약 요인에 대한 실증 분석",
+          "부처 간 협업 체계가 국립공원 탐방 복지 만족도에 미치는 영향 연구"
+        ],
+        "ai_recommended_topics": [
+          "Accessible nature-based tourism",
+          "Protected area governance",
+          "Interpretive Structural Modelling in park management"
+        ],
+        "analyzed_at": "2026-12-11T19:07:18Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -513408,6 +513842,91 @@
       }
     },
     {
+      "id": "W2915483633",
+      "source": "openalex",
+      "title": "A Study researching on Surface Effects in Korean Buncheong Ceramics - Focus on Buncheong Fish motifs using Iron Oxide of Gyeryongsan Mountain -",
+      "abstract": "분청사기는 고려 후기에서 조선 전기에 걸쳐 제작된 자기의 일종으로 세종 연간(1419~1450) 을 전후해 절정을 이루다가 15세기 후반부터 쇠퇴하기 시작했다. 그러나 이 시기에 분청사기의 한 종류로써 백토분장 후 철분이 함유된 안료로 문양을 그리는 철화분청은 계룡산 지역을중심으로 성행했다. 분청사기 철화기법은 충남 공주군 반포면 학봉리 계룡산 기슭에서 주로 제작되었기 때문에‘계룡산 분청사기’라고 하며, 15세기 후반부터 16세기에 걸쳐서 많이 제작되었다. 철화기법은 산화된 철분이 포함된 철사안료를 주로 사용하는데 이 안료는 물에 닿으면 빨리 퍼지기때문에 아주 빠른 필치로 그려야하므로 백토 위에 그림을 자유롭게 그려 표현할 수 있었다. 특히 계룡산 학봉리 철화분청사기는 간소하고 강렬한 몇 개의 선으로 물고기를 비롯해 연꽃, 모란 등 다양한 문양을 표현했다. 본 연구에서는 분청사기의 여러 문양 중 계룡산 분청사기의 물고기 문양과 비슷한 시기의그려진 어해도(魚蟹圖)를 비교 연구함으로서 물고기 문양을 통해 나타난 계룡산 철화분청사기이어지는본인의 연구에서 도자기를 회화적 관점으로 확장하는 도자작품 창출에 활용하고자 한다.",
+      "authors": [
+        "박현주"
+      ],
+      "year": 2018,
+      "journal": "한국도자학연구",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.22991/ksca.2018.15.2.71",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Focus (optics)",
+        "Fish <Actinopterygii>",
+        "Iron oxide",
+        "Ceramic",
+        "Geology",
+        "Geography"
+      ],
+      "openalex_url": "https://openalex.org/W2915483633",
+      "ai_analysis": {
+        "title_ko": "한국 분청사기의 표면 효과에 관한 연구 - 계룡산 산화철을 이용한 분청 물고기 문양을 중심으로 -",
+        "abstract_ko": "분청사기는 고려 후기에서 조선 전기에 걸쳐 제작된 자기의 일종으로 세종 연간(1419~1450) 을 전후해 절정을 이루다가 15세기 후반부터 쇠퇴하기 시작했다. 그러나 이 시기에 분청사기의 한 종류로써 백토분장 후 철분이 함유된 안료로 문양을 그리는 철화분청은 계룡산 지역을 중심으로 성행했다. 분청사기 철화기법은 충남 공주군 반포면 학봉리 계룡산 기슭에서 주로 제작되었기 때문에 ‘계룡산 분청사기’라고 하며, 15세기 후반부터 16세기에 걸쳐서 많이 제작되었다. 철화기법은 산화된 철분이 포함된 철사안료를 주로 사용하는데 이 안료는 물에 닿으면 빨리 퍼지기 때문에 아주 빠른 필치로 그려야 하므로 백토 위에 그림을 자유롭게 그려 표현할 수 있었다. 특히 계룡산 학봉리 철화분청사기는 간소하고 강렬한 몇 개의 선으로 물고기를 비롯해 연꽃, 모란 등 다양한 문양을 표현했다. 본 연구에서는 분청사기의 여러 문양 중 계룡산 분청사기의 물고기 문양과 비슷한 시기에 그려진 어해도(魚蟹圖)를 비교 연구함으로서 물고기 문양을 통해 나타난 계룡산 철화분청사기의 특징을 파악하고, 이를 바탕으로 이어지는 본인의 연구에서 도자기를 회화적 관점으로 확장하는 도자작품 창출에 활용하고자 한다.",
+        "summary_3lines": [
+          "계룡산 지역의 철화분청사기 물고기 문양과 당시 어해도를 비교하여 회화적 표현 특징을 분석하고자 한다.",
+          "산화철 안료의 특성을 살린 빠른 필치와 간소하면서도 강렬한 선으로 표현된 물고기 문양의 조형적 특성을 도출했다.",
+          "전통 도예 기법의 예술적 특징을 현대적 공예품 및 공원 문화상품 디자인에 응용할 수 있는 기초 자료를 제공한다."
+        ],
+        "research_purpose": "본 연구는 조선시대 계룡산 학봉리에서 제작된 철화분청사기의 물고기 문양을 당시의 어해도와 비교 분석하여 그 예술적 특징을 밝히고, 이를 바탕으로 현대 도자 예술 창작으로 확장하는 것을 목적으로 한다. 역사적 전통 자원의 조형적 가치를 재조명하고 문화상품 개발을 위한 기초 자료를 제공하고자 한다.",
+        "key_findings": [
+          "계룡산 철화분청사기는 산화철 안료의 번짐 특성을 활용한 속도감 있는 필치가 특징이다.",
+          "물고기, 연꽃 등의 문양이 간소하고 강렬한 몇 개의 선으로 대담하게 표현되었다.",
+          "동시대 회화인 어해도와의 비교를 통해 도자기에 반영된 회화적 표현 양식을 확인하였다."
+        ],
+        "practical_applications": [
+          "국립공원 지역 역사문화 자원(계룡산 등)을 활용한 기념품 및 탐방객 체험 프로그램 디자인에 적용",
+          "전통 도예 기법의 미적 요소를 공원 내 안내판, 이표지판 등 시설물 디자인에 응용",
+          "지역 문화유산과 연계한 탐방 프로그램 스토리텔링 개발"
+        ],
+        "korea_np_applicability_score": 2,
+        "korea_np_applicability_reason": "계룡산국립공원 등 특정 공원의 역사문화 자원 및 전통 도예와 밀접하나, 직접적인 생태·탐방 관리보다는 문화자원 활용 및 디자인 분야에 국한됨.",
+        "study_location": "국내",
+        "related_work_areas": [
+          "자원보전·복원",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "문화재보호법 제00조",
+          "자연공원법 제00조"
+        ],
+        "field_checklist": [
+          "공원 내 역사문화 자원(가마터 등) 현황 파악 여부",
+          "지역 전통 공예 및 문화상품 연계 가능성 검토 여부",
+          "탐방객 대상 문화 체험 프로그램 운영 현황 점검 여부",
+          "공원 경관 및 시설물 디자인에 전통 문양 활용 여부",
+          "지역사회 문화예술 협력 네트워크 구축 여부"
+        ],
+        "practical_utility_score": 2,
+        "cautions": [
+          "문화재 보호구역 내에서 관련 현장 조사 및 답사 시 관련 법령 준수 필요",
+          "현대 디자인이나 상품화 적용 시 저작권 및 전통 양식의 고증에 주의"
+        ],
+        "tags": [
+          "분청사기",
+          "철화분청",
+          "계룡산",
+          "물고기문양",
+          "문화자원"
+        ],
+        "recommended_followup_research": [
+          "계룡산 철화분청사기 문양을 활용한 국립공원 문화상품 디자인 개발 연구",
+          "역사문화 탐방로와 연계한 전통 가마터 스토리텔링 프로그램 구축 연구"
+        ],
+        "ai_recommended_topics": [
+          "계룡산 학봉리 가마터",
+          "전통 도예 문양 디자인",
+          "국립공원 문화자원 활용"
+        ],
+        "analyzed_at": "2026-12-11T19:08:10Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W809704",
       "source": "openalex",
       "title": "PHOTOMETRIC STUDY OF A W UMa TYPE CONTACT BINARY AH CNC",
@@ -521546,31 +522065,6 @@
       "ai_analysis": null
     },
     {
-      "id": "W2559948404",
-      "source": "openalex",
-      "title": "Classification and Stand Characteristics of Subalpine Forest Vegetation at Hyangjeukbong and Jungbong in Mt. Deogyusan",
-      "abstract": "본 연구는 덕유산국립공원 향적봉 및 중봉 아고산대를 대상으로 총 48개소의 고정방형구를 설치하여 Z-M 식물사회학적 방법으로 군락유형분류와 임분 구조를 분석하였던 바, 신갈나무군락군에서 군락단위로 가문비나무군락, 까치박달군락, 피나무군락으로 분류되었으며 가문비나무군락은 물참대군, 백당나무군으로 세분되었다. 군단위로 물참대군은 복장나무소군과 까치밥나무소군으로 세분되었으며, 백당나무군은 각시원추리소군과 귀룽나무소군으로 세분되었다. 중요치를 분석한 결과, 교목층을 구성하는 주요 종으로는 신갈나무(23.9%), 구상나무(14.7%), 주목(10.2%), 가문나무(8.2%), 사스래나무(7.4%)로 나타났으며, 아교목층은 시닥나무(18.6%), 당단풍나무(18.4%), 신갈나무(8.9%)로 나타났으며, 관목층은 철쭉(20.7%), 당단풍나무(17.4%), 노린재나무(8.5%)로 나타났다. 식생단위 1의 지표종은 산수국, 들메나무, 물참대와 같은 아고산의 적습한 계곡부 또는 전석지 환경을 선호하는 종들이 나타났다. 종다양도는 식생단위 1, 4, 5는 생육환경이 이질적이고 복잡하거나 국소적인 교란이 있었을 것으로 사료된다. 가문비나무군락의 하위단위인 복장나무아군, 까치밥나무아군, 각시원추리아군, 귀룽나무아군의 식생단위 1, 2, 3, 4는 유사도 지수가 0.5 이상으로 식생단위 간 유사도가 높은 경향으로 나타나, 식생단위 간 구성종의 차이가 크지 않은 것으로 판단된다.",
-      "authors": [
-        "Chung-Weon Yun"
-      ],
-      "year": 2016,
-      "journal": "한국산림과학회지(구 한국임학회지)",
-      "cited_by_count": 8,
-      "doi": "https://doi.org/10.14578/jkfs.2016.105.1.48",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Montane ecology",
-        "Vegetation (pathology)",
-        "Subalpine forest",
-        "Forestry",
-        "Geography",
-        "Environmental science"
-      ],
-      "openalex_url": "https://openalex.org/W2559948404",
-      "ai_analysis": null
-    },
-    {
       "id": "W3157672412",
       "source": "openalex",
       "title": "Practice of disaster risk management in global national parks and its enlightenment to China",
@@ -522740,60 +523234,6 @@
       "ai_analysis": null
     },
     {
-      "id": "W7247338136",
-      "source": "openalex",
-      "title": "Understanding Environmental Drivers in Order to Control Soil Erosion by Water: The Case of Sierra De Las Nieves National Park (Spain)",
-      "abstract": "Soil erosion by water is a significant threat to the sustainability of natural ecosystems. To manage this problem, the specific factors of erodibility for the area in question must be identified. The present study has the following objectives: (i) to analyze the erosive response of representative plant formations in Sierra de las Nieves National Park (grasslands, scrublands, pine, oak and Spanish fir forests); (ii) to analyze the influence of slope gradient, soil characteristics and vegetation cover on water-driven soil erosion, in order to determine the major erodibility factors in this context. The results indicated that grasslands and scattered scrubland had the highest erosion rates, with 71.0 and 50.8 t ha−1 yr−1, affecting 13.7% and 11.4% of the soil surface, respectively. In contrast, erosion was lowest in dense scrubland and forests, with 0.0 and 8.0 t ha−1 yr−1, affecting 0.0% and 2.2% of the soil surface. The most important erodibility factor was litter cover (p < .001). The relationship was non-linear, and at least 60% litter cover is required to stabilize soil erosion. These findings identify the most effective soil conservation measures for the study area, thereby facilitating the application of appropriate strategies to protect the soil against climate variability.",
-      "authors": [
-        "J. Nicolás Oliveros-Ramírez",
-        "Rafael Blanco-Sepúlveda",
-        "Francisco Lima"
-      ],
-      "year": 2026,
-      "journal": "Figshare",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.6084/m9.figshare.35233781",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.6084/m9.figshare.35233781",
-      "concepts": [
-        "Shrubland",
-        "Environmental science",
-        "Soil conservation",
-        "Erosion",
-        "Vegetation (pathology)",
-        "National park"
-      ],
-      "openalex_url": "https://openalex.org/W7247338136",
-      "ai_analysis": null
-    },
-    {
-      "id": "W7241585070",
-      "source": "openalex",
-      "title": "Accessible Nature-Based Tourism in China’s National Parks: A Governance Analysis of the Barriers to Sustainable and Inclusive Outdoor Recreation for People with Disabilities",
-      "abstract": "Nature-based tourism in national parks serves the Sustainable Development Goals only when every visitor, including persons with disabilities, takes part on equal terms. China has been expanding its national park system since 2015; yet, access for its more than 85 million registered persons with disabilities remains uneven, and most research still treats barriers as separate deficiencies rather than one coupled system. This study asks which systemic factors shape accessible nature-based recreation, how driving power and dependence order them, and which sit most upstream. Policy text analysis of central-government documents is combined with a 24-member expert panel, applying Interpretive Structural Modelling, MICMAC, and DEMATEL to seventeen factors. These prove strongly interdependent, but their diagnostic value lies in how sharply their positions differ. Cross-departmental coordination (F9) is the dominant net cause (R − C = 1.393), upstream of funding and standards, whereas public awareness (F7) carries the lowest driving power of any factor and sits on the outcome side, while digital provisions act as transmission channels. The ordering holds across thresholds and intensity rules. Durable improvement depends first on a standing coordination mechanism and only secondarily on isolated investment in funding, standards, or awareness. The social pillar of sustainable nature-based tourism is thus tied to conservation, since people cut off from nature are also a shrinking base for conservation.",
-      "authors": [
-        "Lin Du",
-        "Wenquan Wang",
-        "Liang Zhuohui"
-      ],
-      "year": 2026,
-      "journal": "Sustainability",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.3390/su182312194",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.3390/su182312194",
-      "concepts": [
-        "Tourism",
-        "Corporate governance",
-        "Pillar",
-        "Recreation",
-        "Business",
-        "Sustainability"
-      ],
-      "openalex_url": "https://openalex.org/W7241585070",
-      "ai_analysis": null
-    },
-    {
       "id": "W7245764347",
       "source": "openalex",
       "title": "Accessible tourism in the national parks of the Republic of Croatia",
@@ -522818,31 +523258,6 @@
         "The Republic"
       ],
       "openalex_url": "https://openalex.org/W7245764347",
-      "ai_analysis": null
-    },
-    {
-      "id": "W2915483633",
-      "source": "openalex",
-      "title": "A Study researching on Surface Effects in Korean Buncheong Ceramics - Focus on Buncheong Fish motifs using Iron Oxide of Gyeryongsan Mountain -",
-      "abstract": "분청사기는 고려 후기에서 조선 전기에 걸쳐 제작된 자기의 일종으로 세종 연간(1419~1450) 을 전후해 절정을 이루다가 15세기 후반부터 쇠퇴하기 시작했다. 그러나 이 시기에 분청사기의 한 종류로써 백토분장 후 철분이 함유된 안료로 문양을 그리는 철화분청은 계룡산 지역을중심으로 성행했다. 분청사기 철화기법은 충남 공주군 반포면 학봉리 계룡산 기슭에서 주로 제작되었기 때문에‘계룡산 분청사기’라고 하며, 15세기 후반부터 16세기에 걸쳐서 많이 제작되었다. 철화기법은 산화된 철분이 포함된 철사안료를 주로 사용하는데 이 안료는 물에 닿으면 빨리 퍼지기때문에 아주 빠른 필치로 그려야하므로 백토 위에 그림을 자유롭게 그려 표현할 수 있었다. 특히 계룡산 학봉리 철화분청사기는 간소하고 강렬한 몇 개의 선으로 물고기를 비롯해 연꽃, 모란 등 다양한 문양을 표현했다. 본 연구에서는 분청사기의 여러 문양 중 계룡산 분청사기의 물고기 문양과 비슷한 시기의그려진 어해도(魚蟹圖)를 비교 연구함으로서 물고기 문양을 통해 나타난 계룡산 철화분청사기이어지는본인의 연구에서 도자기를 회화적 관점으로 확장하는 도자작품 창출에 활용하고자 한다.",
-      "authors": [
-        "박현주"
-      ],
-      "year": 2018,
-      "journal": "한국도자학연구",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.22991/ksca.2018.15.2.71",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Focus (optics)",
-        "Fish <Actinopterygii>",
-        "Iron oxide",
-        "Ceramic",
-        "Geology",
-        "Geography"
-      ],
-      "openalex_url": "https://openalex.org/W2915483633",
       "ai_analysis": null
     },
     {
@@ -522873,6 +523288,39 @@
         "Peninsula"
       ],
       "openalex_url": "https://openalex.org/W7247560385",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7247614712",
+      "source": "openalex",
+      "title": "The vascular flora of the Bamtijae-Munjangdae closed trail of the Baekdudaegan ridge in Songnisan National Park",
+      "abstract": "This study presents the vascular flora of the Bamtijae-Munjangdae closed trail, a 4.5 km section of the Baekdudaegan ridge in Songnisan National Park where public access is restricted. Field surveys were conducted 12 times from 2023 to 2026, three times each year in May, July, and September. A total of 345 taxa comprising 88 families, 208 genera, 310 species, 5 subspecies, 28 varieties, and 2 forms were recorded, with 232 taxa in 2023, 231 in 2024, 218 in 2025, and 223 in 2026. Among them were five red list plants, 15 Korean endemic plants, 46 floristic target species (3 of grade IV, 13 of grade III, 18 of grade II, and 12 of grade I), and 137 biological resources subject to approval for export; no endangered wild plants were found. Two large populations of Ajuga spectabilis occurred on steep slopes. Twenty-two alien taxa were recorded (naturalization rate 6.4%, urbanization index 2.7%), and Humulus japonicus was the only ecosystem-disturbing plant. Excluding planted taxa, all were restricted to Bamtijae, where a paved road adjoins the trail. We suggest stricter access control, monitoring of the A. spectabilis populations, and early control of alien plants around Bamtijae. Year-to-year differences in the number of taxa recorded indicate that multi-year surveys are needed.",
+      "authors": [
+        "Jaeyun Jo",
+        "Halam Kang",
+        "Yoo-Jung Park",
+        "Hyeyeon KIM",
+        "Ji-Eun Park",
+        "Jae-Eun Choi",
+        "Yong-Ho Kwon",
+        "Hyeon-Seon Ryu",
+        "Kyeong‐Sik Cheon"
+      ],
+      "year": 2026,
+      "journal": "Korea National Park Research Institute",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.54406/jnpr.2026.17.2.534",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Floristics",
+        "Geography",
+        "Ridge",
+        "Taxon",
+        "Flora (microbiology)"
+      ],
+      "openalex_url": "https://openalex.org/W7247614712",
       "ai_analysis": null
     }
   ]
