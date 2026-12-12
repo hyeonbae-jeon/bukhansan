@@ -522230,7 +522230,67 @@
       "The Republic"
     ],
     "openalex_url": "https://openalex.org/W7245764347",
-    "ai_analysis": null
+    "ai_analysis": {
+      "title_ko": "크로아티아 공화국 국립공원의 무장애 관광",
+      "abstract_ko": "오늘날의 관광은 젊은 세대, 실버 관광객부터 취약계층에 이르기까지 모든 유형의 관광객 수요에 맞춰 점점 더 사회적으로 책임감 있고 접근하기 쉬워지고 있습니다. 모든 거대 트렌드는 이러한 사실을 가리키고 있습니다. 무장애 관광 형태의 사회적 책임은 특정 관광 목적지 및 지역의 발전에 극도로 중요합니다. 관광 상품은 관광 수요의 일부인 장애인을 위해 조정되어야 합니다. 접근 가능한 인프라, 게스트에 대한 다학제적 접근, 관광 내 모든 이해관계자의 취약계층에 대한 이해는 구체적인 관광 상품을 만드는 데 중요한 요소입니다. 관광 커뮤니케이션이 게스트에 대한 직접적인 접근을 기반으로 한다는 점을 고려할 때, 장애인에게 다가가기 위해 다양한 방법과 도구를 사용하는 것이 필요합니다. 장애인을 위해 관광 콘텐츠를 필수적으로 조정한다는 측면에서, 본 논문의 목적은 크로아티아 공화국 내 국립공원 내에서 콘텐츠를 더 쉽게 해석하기 위한 도구가 어느 정도 존재하는지 보여주는 것입니다. 실증적 연구는 다음의 존재 여부를 식별하고 분석하는 데 초점을 맞췄습니다: 시각 장애인을 위한 맞춤형 웹사이트, 장애인 주차 공간, 쉬운 방향 조정을 위한 유도선, 촉각 디지털 센서, 맞춤형 모바일 애플리케이션, 현장 오디오 설명, 맞춤형 위생 시설 등. 연구 도구는 심층 면접이었으며, 연구는 크로아티아 국립공원 소장들로 구성된 편의 표본을 대상으로 수행되었습니다. 이 연구의 기여는 무장애 관광 개발의 필요성에 따른 국립공원의 현재 장비 상태를 제시하는 데 반영되어 있습니다.",
+      "summary_3lines": [
+        "크로아티아 국립공원을 대상으로 무장애 관광을 위한 시설 및 디지털 콘텐츠의 현황을 파악하고자 함",
+        "국립공원 관리자 대상 심층 면접을 통해 웹사이트, 주차장, 유도선, 오디오 설명 등의 도입 실태를 분석함",
+        "취약계층을 위한 물리적 인프라뿐만 아니라 맞춤형 디지털 해석 도구의 도입 확대가 시급함을 시사함"
+      ],
+      "research_purpose": "본 연구는 크로아티아 국립공원을 대상으로 장애인 및 취약계층을 위한 무장애 관광 인프라와 해석 도구의 도입 현황을 파악하는 것을 목적으로 합니다. 웹사이트 접근성, 주차장, 유도선, 오디오 설명, 디지털 센서 등 다각적인 요소의 구비 정도를 분석하여 국립공원 무장애 관광의 발전 방향을 제시하고자 합니다.",
+      "key_findings": [
+        "시각 장애인을 위한 웹사이트 접근성 및 모바일 애플리케이션 등 디지털 무장애 서비스의 도입이 미흡함",
+        "장애인 주차장, 무장애 화장실 등 기본적인 물리적 편의시설은 공원별로 편차가 존재함",
+        "현장 안내를 위한 오디오 설명 및 촉각 센서 등 공원 탐방 해석 서비스의 다각화가 필요함"
+      ],
+      "practical_applications": [
+        "국립공원 공식 홈페이지 및 모바일 앱에 시각·청각 장애인 편의 기능(스크린 리더 호환, 수어 영상 등)을 즉시 보완",
+        "탐방로 입구부터 주요 거점까지 연속성 있는 유도선 및 촉각 안내판 정비",
+        "탐방 안내소 및 주요 경관 지점에 오디오 설명 서비스와 장애인 맞춤형 탐방 프로그램 도입"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "한국 국립공원 역시 '누구나 누리는 공원 복지'를 실현하기 위해 무장애 탐방로와 배리어 프리(Barrier-Free) 서비스를 확대하고 있으므로, 본 연구의 시설 및 디지털 접근성 평가 항목을 현장에 즉시 적용할 수 있음",
+      "study_location": "해외",
+      "related_work_areas": [
+        "탐방로·탐방객 관리",
+        "탐방객 서비스·안전",
+        "시설·인프라 관리"
+      ],
+      "related_laws": [
+        "자연공원법 제2조",
+        "장애인·노인·임산부 등의 편의증진 보장에 관한 법률 제8조"
+      ],
+      "field_checklist": [
+        "국립공원 공식 웹사이트 및 앱이 시각장애인용 스크린 리더와 호환되는지 확인",
+        "탐방로 입구 주차장에 장애인 전용 주차구역이 규격에 맞게 설치되어 있는지 확인",
+        "주요 탐방로에 휠체어 통행이 가능한 경사도 및 폭이 확보되었는지 점검",
+        "시각·청각 탐방객을 위한 오디오 가이드 및 수어 해설 서비스가 제공되는지 확인",
+        "탐방 안내소 및 화장실 등 편의시설에 휠체어 진입 경사로와 손잡이가 설치되어 있는지 점검"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "자연공원 내 무장애 시설 설치 시 과도한 인공 구조물 도입으로 인한 자연경관 훼손 방지 필요",
+        "디지털 접근성 개선 시 고령층 등 디지털 취약계층이 소외되지 않도록 아날로그적 안내 방식 병행"
+      ],
+      "tags": [
+        "무장애관광",
+        "배리어프리",
+        "국립공원탐방",
+        "장애인편의시설",
+        "디지털접근성"
+      ],
+      "recommended_followup_research": [
+        "한국 국립공원 무장애 탐방로 이용객의 만족도 및 접근성 장벽 조사",
+        "디지털 탐방 콘텐츠(앱, 오디오 가이드)의 취약계층 이용 실태 및 개선 방안 연구"
+      ],
+      "ai_recommended_topics": [
+        "Accessible tourism national parks",
+        "Barrier-free protected areas"
+      ],
+      "analyzed_at": "2026-12-12T17:48:46Z",
+      "model": "gemini-flash-lite-latest"
+    }
   },
   {
     "id": "W4411519997",
@@ -522863,7 +522923,68 @@
       "Peninsula"
     ],
     "openalex_url": "https://openalex.org/W7247560385",
-    "ai_analysis": null
+    "ai_analysis": {
+      "title_ko": "복원 기반 조성을 위한 백두대간 덕유산권 훼손지 실태 조사",
+      "abstract_ko": "8개의 국립공원을 포함하는 백두대간 산줄기는 한반도의 생태적 축을 이루며, 그 생태적 중요성을 보전하기 위해 백두대간 보호지역으로 지정되어 보호받고 있습니다. 이러한 보전 노력에도 불구하고, 백두대간 내 훼손지를 대상으로 하는 복원 사업은 진단 평가와 기준 생태계 정보의 부족으로 인해 비효율적으로 이루어지고 있습니다. 본 연구는 산림청의 제2차 백두대간 보호 기본계획에 따라 덕유산권의 훼손지 조사를 수행했습니다. 정사영상 분석 결과, 326.9 헥타르에 달하는 1,240개의 훼손지 패치가 확인되었습니다. 이를 바탕으로 29개 훼손지 패치와 기준 생태계를 대상으로 총 86회의 조사를 실시했습니다. 조사된 훼손지는 나지, 농경지, 등산로, 묘지, 벌채지, 사업지, 숲길, 초지의 8가지 유형으로 분류되었으며, 각 유형별 실제 상태를 분석했습니다. 나아가 훼손지와 유형별 기준 생태계 간의 군집 유사도를 비교하고, 기준 생태계에서 피도가 높은 수종을 복원 수종으로 제안했습니다. 본 연구의 결과는 백두대간 덕유산권 훼손지의 생태복원 목표와 방향 설정을 위한 기초 자료를 제공할 것으로 기대됩니다.",
+      "summary_3lines": [
+        "백두대간 덕유산권의 효율적인 생태복원을 위해 드론 정사영상과 현장 조사를 활용한 훼손지 실태 분석을 수행했습니다.",
+        "정사영상 분석으로 326.9ha 규모의 1,240개 훼손지 패치를 확인하고, 8개 유형별 현황 분석 및 기준 생태계와의 군집 유사도를 비교하여 복원 수종을 도출했습니다.",
+        "본 연구 결과는 향후 국립공원 내 훼손지 복원 사업 시 명확한 식생 목표 설정과 진단 평가의 기초 자료로 즉시 활용할 수 있습니다."
+      ],
+      "research_purpose": "본 연구는 백두대간 보호지역 내 훼손지에 대한 체계적인 진단 평가와 기준 생태계 정보가 부족하여 복원 사업이 비효율적으로 이루어지는 문제를 해결하고자 수행되었습니다. 산림청의 제2차 백두대간 보호 기본계획과 연계하여 덕유산권의 훼손지 현황을 정확히 파악하고, 유형별 생태적 특성을 분석하여 과학적인 복원 목표와 방향 및 맞춤형 복원 수종을 제시하는 것을 목적으로 합니다.",
+      "key_findings": [
+        "덕유산권 내 총 326.9 ha 면적에 걸쳐 1,240개의 훼손지 패치가 분포하고 있음을 확인했습니다.",
+        "훼손지는 나지, 농경지, 등산로, 묘지, 벌채지, 사업지, 숲길, 초지의 8가지 유형으로 세분화되어 각각 다른 환경 특성을 보였습니다.",
+        "훼손지 유형별 주변 기준 생태계의 식생 군집 유사도 분석을 통해, 복원 시 우선적으로 식재해야 할 우점 수종을 과학적으로 도출했습니다."
+      ],
+      "practical_applications": [
+        "국립공원 내 훼손지 복원 사업 기획 시 정사영상 분석을 통한 정량적 면적 산정 및 훼손 유형 분류 기법을 현장에 적용합니다.",
+        "훼손지 주변의 기준 생태계 조사를 의무화하여, 주변 식생과 유사한 자생 수종을 복원 설계에 반영하는 가이드라인으로 활용합니다.",
+        "등산로, 나지, 훼손된 초지 등 유형별 특성에 맞춘 맞춤형 식생 복원 공법 및 수종 선정 프로세스를 구축합니다."
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "대한민국의 핵심 보호지역인 백두대간 및 국립공원을 직접적인 연구 대상지로 삼았으며, 국내 국립공원사무소가 수행하는 훼손지 생태복원 사업의 현장 실무와 직접적으로 맞닿아 있습니다.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "자원보전·복원",
+        "생태계 모니터링·조사",
+        "탐방로·탐방객 관리"
+      ],
+      "related_laws": [
+        "자연공원법 제18조",
+        "백두대간 보호에 관한 법률 제7조",
+        "야생생물 보호 및 관리에 관한 법률 제21조"
+      ],
+      "field_checklist": [
+        "대상지의 훼손지 면적 및 패치 개수를 정사영상 등을 통해 정확히 산정했는가",
+        "훼손 유형(나지, 등산로, 훼손 초지 등)을 8가지 기준에 따라 분류했는가",
+        "훼손지 인근에 교란되지 않은 건강한 기준 생태계(비교 군락)를 선정했는가",
+        "기준 생태계의 주요 수종 피도 및 군집 유사도를 분석하여 복원 수종을 도출했는가",
+        "토양 유실 방지 및 자생 식물 정착을 위한 현장 여건을 사전 점검했는가"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "현장 적용 시 해당 지역의 해발고도, 사면 방향, 토양 조건 등 미기후 특성을 반드시 고려해야 합니다.",
+        "외래종 유입 우려가 있는 지역은 복원 수종 식재 전 철저한 외래식물 제거 작업이 선행되어야 합니다."
+      ],
+      "tags": [
+        "백두대간",
+        "덕유산",
+        "생태복원",
+        "훼손지조사",
+        "기준생태계"
+      ],
+      "recommended_followup_research": [
+        "복원 수종 식재 이후 시간에 따른 식생 정착 과정 및 토양 생태계 회복 모니터링 연구",
+        "기후변화에 대응한 백두대간 아고산대 훼손지 복원 수종의 적응성 평가 연구"
+      ],
+      "ai_recommended_topics": [
+        "국립공원 훼손지 생태복원 평가",
+        "백두대간 식생 군집 유사도 분석"
+      ],
+      "analyzed_at": "2026-12-12T17:48:25Z",
+      "model": "gemini-flash-lite-latest"
+    }
   },
   {
     "id": "W2559948404",
@@ -523155,6 +523276,430 @@
       "Flora (microbiology)"
     ],
     "openalex_url": "https://openalex.org/W7247614712",
-    "ai_analysis": null
+    "ai_analysis": {
+      "title_ko": "속리산국립공원 백두대간 능선 밤티재~문장대 특별보호구역(폐쇄 탐방로)의 관과식물상",
+      "abstract_ko": "본 연구는 탐방객 출입이 통제된 속리산국립공원 백두대간 능선의 4.5km 구간인 밤티재~문장대 폐쇄 탐방로의 관과식물상을 조사했다. 현장 조사는 2023년부터 2026년까지 매년 5월, 7월, 9월에 각 3회씩 총 12회 수행되었다. 총 88과 208속 310종 5아종 28변종 2품종을 포함하여 345분류군이 기록되었으며, 연도별로는 2023년 232분류군, 2024년 231분류군, 2025년 218분류군, 2026년 223분류군이 확인되었다. 이 중 적색목록 식물 5분류군, 한국 특산식물 15분류군, 식물계구적 고유종 46분류군(IV등급 3, III등급 13, II등급 18, I등급 12), 국외반출 승인 대상 생물자원 137분류군이 포함되었으나 멸종위기 야생식물은 발견되지 않았다. 급경사지에는 조개나물(Ajuga spectabilis)의 대규모 군락 2곳이 확인되었다. 외래식물은 22분류군이 기록되었고(귀화율 6.4%, 도시화지수 2.7%), 생태계교란 생물은 환삼덩굴(Humulus japonicus)이 유일했다. 식재된 분류군을 제외하면 모든 외래식물은 포장도로와 인접한 밤티재 주변에 국한되었다. 본 연구는 엄격한 출입 통제, 조개나물 군락 모니터링, 그리고 밤티재 주변 외래식물의 조기 방제를 제안한다. 연도별 기록된 분류군의 차이는 다년간의 조사가 필요함을 시사한다.",
+      "summary_3lines": [
+        "탐방객 출입이 통제된 속리산국립공원 백두대간 능선 밤티재~문장대 폐쇄 탐방로의 식물상을 파악하여 보전 관리 대책을 수립하고자 함",
+        "4년 동안 총 12회의 현장 조사를 통해 345분류군의 관과식물상을 확인하고 특산식물, 외래식물, 대규모 자생지를 파악함",
+        "철저한 출입 통제 유지, 주요 자생지 모니터링, 그리고 도로 인접 지역의 외래식물 조기 방제 실시가 필요함"
+      ],
+      "research_purpose": "본 연구는 탐방객 출입이 통제된 속리산국립공원 백두대간 능선 밤티재~문장대 구간의 식물상 현황을 정확히 파악하고, 다년도 조사를 통해 식물 다양성 변화를 분석하여 공원 자원 보전 및 관리 방안을 마련하는 것을 목적으로 한다. 이를 통해 출입 통제 구역의 생태계 회복 상황을 진단하고 효율적인 관리 전략을 세우고자 한다.",
+      "key_findings": [
+        "총 345분류군의 관과식물상이 확인되었으며, 한국 특산식물 15분류군과 적색목록 식물 5분류군이 서식하고 있음",
+        "급경사지 지역에 조개나물(Ajuga spectabilis)의 대규모 군락이 안정적으로 유지되고 있음",
+        "외래식물 22분류군이 확인되었으나, 식재된 종을 제외하면 모두 포장도로와 인접한 밤티재 주변에 집중되어 있음"
+      ],
+      "practical_applications": [
+        "탐방로 폐쇄 및 출입 통제 조치를 지속적으로 유지하여 백두대간 능선부의 훼손된 식생을 보호함",
+        "포장도로와 접한 밤티재 주변에 외래식물 유입 차단을 위한 모니터링 및 조기 제거 작업을 집중 실시함",
+        "조개나물 등 주요 식물 군락의 훼손을 막기 위해 정기적인 현장 순찰과 생태계 모니터링을 병행함"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "대한민국 국립공원 내 백두대간 특별보호구역 및 탐방로 폐쇄 구간의 식물상 조사 방법과 외래식물 방제, 자원 관리 전략에 직접적으로 활용할 수 있는 현장 밀착형 연구임",
+      "study_location": "국내",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "야생생물·서식지 관리",
+        "탐방로·탐방객 관리"
+      ],
+      "related_laws": [
+        "자연공원법 제28조",
+        "야생생물 보호 및 관리에 관한 법률 제2조",
+        "백두대간 보호에 관한 법률 제7조"
+      ],
+      "field_checklist": [
+        "폐쇄 탐방로 및 특별보호구역 내 무단 출입자 단속 여부 확인",
+        "도로 인접 구역(밤티재 등)의 외래식물 유입 및 확산 상태 점검",
+        "특산식물 및 주요 자생 군락(조개나물 등)의 훼손 여부 확인",
+        "다년도 식물상 조사를 위한 연도별 계절별(5월, 7월, 9월) 현장 조사 일정 수립",
+        "생태계교란 생물(환삼덩굴 등) 발견 시 즉시 제거 계획 수립"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "식물상 조사는 계절별 특성을 반영하기 위해 반드시 연 3회 이상 다년도로 수행해야 정확한 결과를 얻을 수 있음",
+        "도로 인접부의 외래식물은 확산 속도가 빠르므로 초기 유입 단계에서 신속하게 방제해야 함"
+      ],
+      "tags": [
+        "백두대간",
+        "속리산국립공원",
+        "식물상",
+        "특별보호구역",
+        "외래식물"
+      ],
+      "recommended_followup_research": [
+        "기후변화에 따른 백두대간 고산지대 식물상의 장기 생태 변화 모니터링 연구",
+        "폐쇄 탐방로 출입 통제에 따른 식생 복원 효과 정량화 연구"
+      ],
+      "ai_recommended_topics": [
+        "백두대간 식물상",
+        "국립공원 특별보호구역 모니터링",
+        "폐쇄 탐방로 식생 회복",
+        "국립공원 외래식물 관리"
+      ],
+      "analyzed_at": "2026-12-12T17:47:54Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W2940782159",
+    "source": "openalex",
+    "title": "The Study on the Improvement of the Economic Impacts of Festival through the Expense Analysis of Visitor: The Case of Juwangsan Sudalrae Festival",
+    "abstract": "본 연구는 주왕산 국립공원 수달래축제를 사례로 방문객의 직접지출비용을 항목별로 분석하여, 청송군 지역의 경제적 효과 증진에 기여할 수 있도록 수달래축제의 개선방안을 모색하고자 시도되었다. 설문조사는 2012년 5월12~13일 축제장을 방문한 방문객 중 267명의 방문객을 편의추출하여 실시하였다. 분석결과 축제 방문객의 1인·1일지출비용은 평균 43,199원으로 나타났으며, 1인·1일 지출비용에 축제기간동안의 방문객 수를 곱하여 총 여행지출비용을 추정한 결과 주왕산국립공원 사무소에서 집계한 방문객수 8,907명을 곱하면 약 3억8,480만원, 청송군 문화관광과에서 집계한 방문객수 26,027명을 곱하면 약 11억2,434만원인 것으로 나타났다. 방문객의 여행지출비용을 항목별로 분석한 결과 교통비, 식음료 및 잡화 구입비가 대부분을 차지하는 것으로 나타났으며, 지역의 경제적 효과를 증진시킬 수 있는 농·특산물 구입비는 축제가 실시되지 않았을 때보다 약 4배가량 높은 것으로 나타났다. 따라서 농·특산물 판매수익을 더욱 효과적으로 늘리기 위해, 적극적인 홍보와 농산물의 시식 등의 방안을 강구해야 할 것이다. 또, 수달래축제만의 특색 있는 축제 프로그램으로 개선하여 방문객을 늘리면 경제적 효과 증진을 꾀할 수 있으며, 방문객의숙박을 유도하기 위해 야간 프로그램 등 체류형 축제 프로그램의 개발 또한 필요하다. 향후 본 연구의 결과와 국립공원이 지역경제에 미치는 파급효과에서 도출된 연구결과의 비교를 통한 주왕산국립공원 방문객의 지출비용 분석을 실시한다면, 청송군의 경제적 활성화 방안에 대한 보다 직접적이며 명확한 대안을 제시할 수 있을 것으로 판단되어 진다.",
+    "authors": [
+      "이호승",
+      "구동연",
+      "SangYoel Han",
+      "이숙향",
+      "이수호",
+      "하재옥",
+      "김미혜",
+      "오유미"
+    ],
+    "year": 2012,
+    "journal": "The Journal of Korean institute of Forest Recreation",
+    "cited_by_count": 1,
+    "doi": "https://doi.org/10.34272/forest.2012.16.3.009",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.34272/forest.2012.16.3.009",
+    "concepts": [
+      "Visitor pattern",
+      "Advertising",
+      "Business",
+      "Marketing",
+      "Computer science",
+      "Programming language"
+    ],
+    "openalex_url": "https://openalex.org/W2940782159",
+    "ai_analysis": {
+      "title_ko": "방문객 지출 비용 분석을 통한 축제의 경제적 파급효과 개선 연구: 주왕산 수달래축제 사례",
+      "abstract_ko": "본 연구는 주왕산 국립공원 수달래축제를 사례로 방문객의 직접지출비용을 항목별로 분석하여, 청송군 지역의 경제적 효과 증진에 기여할 수 있도록 수달래축제의 개선방안을 모색하고자 시도되었다. 설문조사는 2012년 5월 12~13일 축제장을 방문한 방문객 중 267명을 편의추출하여 실시하였다. 분석 결과 축제 방문객의 1인·1일 지출비용은 평균 43,199원으로 나타났으며, 1인·1일 지출비용에 축제 기간 동안의 방문객 수를 곱하여 총 여행지출비용을 추정한 결과 주왕산국립공원 사무소 집계 방문객 수(8,907명) 적용 시 약 3억 8,480만 원, 청송군 문화관광과 집계 방문객 수(26,027명) 적용 시 약 11억 2,434만 원인 것으로 나타났다. 방문객의 여행지출비용을 항목별로 분석한 결과 교통비, 식음료 및 잡화 구입비가 대부분을 차지하는 것으로 나타났으며, 지역 경제적 효과를 증진시키는 농·특산물 구입비는 평상시보다 약 4배가량 높은 것으로 나타났다. 따라서 농·특산물 판매수익을 더욱 효과적으로 늘리기 위해 적극적인 홍보와 시식 등의 방안을 강구해야 할 것이다. 또한 수달래축제만의 특색 있는 프로그램을 개발하고 야간 프로그램 등 체류형 축제 프로그램을 도입하여 숙박을 유도함으로써 경제적 효과 증진을 꾀할 수 있다. 향후 국립공원이 지역경제에 미치는 파급효과 연구 결과와의 비교를 통해 방문객 지출비용을 정밀 분석한다면 지역 활성화에 대한 보다 직접적이고 명확한 대안을 제시할 수 있을 것이다.",
+      "summary_3lines": [
+        "주왕산 국립공원 수달래축제 방문객의 직접 지출 비용을 분석하여 지역 경제적 파급효과를 높이기 위한 개선 방안을 도출하고자 하였다.",
+        "방문객 1인당 평균 일일 지출 비용은 43,199원이며, 교통비와 식음료비 비중이 높고 농·특산물 구입비는 평상시 대비 4배 높게 나타났다.",
+        "지역 경제 활성화를 위해 농·특산물 시식 및 홍보를 강화하고 체류형 야간 프로그램을 개발하여 숙박을 유도해야 한다."
+      ],
+      "research_purpose": "국립공원 내 지역 축제를 방문하는 탐방객의 소비 실태를 파악하고, 지출 항목별 분석을 통해 지자체와 공원 사무소가 상생할 수 있는 지역 경제 활성화 및 축제 프로그램 개선 방안을 도출하기 위함이다.",
+      "key_findings": [
+        "방문객의 1인·1일 평균 지출 비용은 43,199원으로 산정됨",
+        "지출 항목 중 교통비, 식음료 및 잡화 구입비가 가장 큰 비중을 차지함",
+        "축제 기간 중 농·특산물 구입비 지출은 평상시 대비 약 4배 높게 나타남"
+      ],
+      "practical_applications": [
+        "지역 농·특산물 판매 증대를 위해 현장 시식 코너 운영 및 적극적인 홍보 부스 설치",
+        "탐방객의 체류 시간 연장을 위한 야간 탐방 프로그램 및 특색 있는 문화 행사 개발",
+        "지자체와의 협력을 통한 정확한 탐방객 통계 산정 및 경제 파급효과 지속 모니터링"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "대한민국 국립공원 내에서 개최되는 지역 축제와 탐방객의 소비 패턴을 직접 다룬 연구로, 공원 탐방객 관리 및 지역 사회 상생 정책 수립에 즉시 활용 가능함",
+      "study_location": "국내",
+      "related_work_areas": [
+        "탐방로·탐방객 관리",
+        "지역사회·거버넌스",
+        "관광·경제 정책"
+      ],
+      "related_laws": [
+        "자연공원법 제37조",
+        "국립공원공단법 제7조"
+      ],
+      "field_checklist": [
+        "축제 기간 방문객의 1인당 일일 지출 비용 설문 조사 실시 여부",
+        "교통비, 식음료비, 농·특산물 구입비 등 지출 항목별 비율 파악 여부",
+        "지역 농·특산물 판매 증대를 위한 시식 및 홍보 부스 운영 계획 수립 여부",
+        "체류형 탐방객 유도를 위한 야간 프로그램 및 숙박 연계 방안 마련 여부",
+        "지자체와 협조하여 축제 방문객 수 집계 및 경제적 파급효과 산정 여부"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "지자체별 집계 방식에 따라 방문객 수 추정치에 큰 편차가 발생할 수 있으므로 객관적인 산정 기준 적용 필요",
+        "공원 내 과도한 상업행위나 축제 확대로 인한 자연훼손 및 탐방객 밀집 부작용에 대한 관리 병행 필요"
+      ],
+      "tags": [
+        "국립공원 축제",
+        "방문객 지출 비용",
+        "지역 경제 파급효과",
+        "주왕산 수달래축제",
+        "탐방객 소비 패턴"
+      ],
+      "recommended_followup_research": [
+        "국립공원 내 다양한 생태·문화 축제 유형별 경제적 파급효과 비교 연구",
+        "체류형 축제 프로그램 도입 전후의 탐방객 지출 비용 변화 종단 연구"
+      ],
+      "ai_recommended_topics": [
+        "국립공원 지역 축제 경제적 효과",
+        "탐방객 지출 비용 분석",
+        "국립공원과 지역사회 상생 발전"
+      ],
+      "analyzed_at": "2026-12-12T17:48:56Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W7247749607",
+    "source": "openalex",
+    "title": "Newly Recorded Macrofungi from Taebaeksan National Park in Korea",
+    "abstract": "Mt. Taebaeksan extends from Gangwon-do Province (Taebaek-si, Youngwon-gu, andJeongseon-gun) to Gyeongsangbuk-do Province (Bongwha-gun), South Korea. Indigenousfungi present in the park were investigated between 2019 and 2022. All collected specimenswere identified to the species level based on their morphological characteristics andmolecular phylogenetic analysis using sequences from the internal transcribed spacer(ITS) and large subunit (LSU) of ribosomal DNA. Among them, 17 species—Cyanosporusbifarius , Dacryobolus angiospermarum , Entoloma sericeum , Flammulina rossica ,Fuscopostia leucomallella, Homophron helvolescens, Hygrophorus queletii, Hymenochaetehuangshanensis , Inocybe albodiscoides , Lactarius fulvihirtipes , Lepiota ignivolvata ,Physisporinus eminens, Ramaria gracilis, Russula albolutea, Russula cremicolor, Stropharialignicola, and Tengioboletus subglutinosus—were newly recorded macromycota in Korea.",
+    "authors": [
+      "Jae Young Park",
+      "Jin Sung Lee",
+      "Minkyeong Kim",
+      "Hyun Lee",
+      "Changmu Kim",
+      "Nam Kyu Kim"
+    ],
+    "year": 2023,
+    "journal": "The Korean Journal of Mycology",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.4489/kjm.20230033",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.4489/kjm.20230033",
+    "concepts": [
+      "Russula",
+      "Lactarius",
+      "Marchantiophyta",
+      "National park",
+      "Biology",
+      "Internal transcribed spacer"
+    ],
+    "openalex_url": "https://openalex.org/W7247749607",
+    "ai_analysis": {
+      "title_ko": "한국 태백산국립공원의 신종 대형진균 기록",
+      "abstract_ko": "태백산국립공원은 강원도(태백시, 영월군, 정선군)에서 경상북도 봉화군에 걸쳐 위치하고 있습니다. 2019년부터 2022년까지 공원 내 자생하는 진균류에 대한 조사가 수행되었습니다. 채집된 모든 표본은 형태학적 특징과 리보핵산(rDNA)의 내발사체간격(ITS) 및 대단위서브유닛(LSU) 서열을 이용한 분자계통학적 분석을 바탕으로 종 수준에서 동정되었습니다. 그 결과 Cyanosporus bifarius, Dacryobolus angiospermarum, Entoloma sericeum, Flammulina rossica, Fuscopostia leucomallella, Homophron helvolescens, Hygrophorus queletii, Hymenochaete huangshanensis, Inocybe albodiscoides, Lactarius fulvihirtipes, Lepiota ignivolvata, Physisporinus eminens, Ramaria gracilis, Russula albolutea, Russula cremicolor, Stropharia lignicola, Tengioboletus subglutinosus 등 17종이 한국의 새로운 대형진균류로 기록되었습니다.",
+      "summary_3lines": [
+        "태백산국립공원 내 자생하는 대형진균의 종 다양성을 파악하기 위해 2019년부터 2022년까지 조사가 수행되었습니다.",
+        "형태학적 특징 분석과 리보솜 DNA(ITS, LSU) 분자계통학적 분석을 통해 미기록 대형진균 17종을 새롭게 발굴하고 동정했습니다.",
+        "본 연구 결과는 국립공원 내 생물다양성 기초 자료를 확충하고, 체계적인 자생 진균류 보전 관리의 기반을 제공합니다."
+      ],
+      "research_purpose": "본 연구는 태백산국립공원에 서식하는 대형진균의 실제 분포 현황을 정확히 파악하고, 국내 미기록종을 발굴하여 생물다양성 목록을 갱신하는 것을 목적으로 합니다. 특히 형태학적 분석과 분자계통학적 검증을 병행하여 종 동정의 정확도를 높이고자 했습니다.",
+      "key_findings": [
+        "태백산국립공원 일대에서 2019년부터 2022년까지 다수의 진균 표본을 채집하고 조사 완료",
+        "형태학적 분석 및 ITS, LSU 유전자 서열 분석을 통한 정확한 종 동정 수행",
+        "Cyanosporus bifarius 및 Flammulina rossica 등 17종의 국내 미기록 대형진균 발견 및 보고"
+      ],
+      "practical_applications": [
+        "국립공원 생물자원 시스탬(FEMS 등)에 신규 발굴된 진균 17종의 분포 정보 즉시 등록 및 반영",
+        "탐방로 주변 및 핵심 보호지역 내 버섯류 등 대형진균 모니터링 매뉴얼에 본 조사 방법론(분자분석 병행) 적용",
+        "공원 내 미기록종 서식지에 대한 서식환경 보호 및 채취 금지 구역 설정 등의 관리 대책 마련"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "대한민국 국립공원(태백산국립공원)을 직접 대상으로 수행된 현장 조사 연구이며, 국립공원 생물자원 보전 및 관리 실무에 즉시 활용할 수 있는 미기록종 목록을 제공하기 때문입니다.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "야생생물·서식지 관리",
+        "자원보전·복원"
+      ],
+      "related_laws": [
+        "자연공원법 제23조",
+        "야생생물 보호 및 관리에 관한 법률 제19조"
+      ],
+      "field_checklist": [
+        "조사 구역 내 대형진균(버섯류) 채집 시 자생지 환경 및 기주식물 정보 기록 여부 확인",
+        "정확한 종 동정을 위한 형태학적 특징 촬영 및 표본 건조 상태 유지 여부 확인",
+        "유전자 분석(ITS, LSU)을 위한 생체 조직 시료 채취 및 보관 지침 준수 여부 확인",
+        "국립공원 특별보호구역 및 탐방로 주변 불법 채취 행위 단속 실시 여부 확인",
+        "신규 발굴된 미기록종의 생태적 특성 및 서식지 위협 요인 모니터링 수행 여부 확인"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "버섯류 채집 시 자연공원법에 따른 허가받지 않은 야생식물(균류 포함) 채취 행위 위반 단속에 유의",
+        "유전자 분석을 위한 전문 장비와 인력이 필요하므로 현장 단독 수행보다는 전문 연구기관과의 협력 체계 구축 필요"
+      ],
+      "tags": [
+        "대형진균",
+        "미기록종",
+        "태백산국립공원",
+        "분자계통학",
+        "생물다양성"
+      ],
+      "recommended_followup_research": [
+        "태백산국립공원 내 계절별·고도별 진균류 군집 구조 변화에 관한 장기 모니터링 연구",
+        "신규 발굴된 17종 미기록 진균의 생태적 역할 및 기주 특이성에 관한 정밀 연구"
+      ],
+      "ai_recommended_topics": [
+        "국립공원 대형진균 종 다양성",
+        "진균 ITS LSU 분자계통",
+        "한국 미기록 버섯류 조사"
+      ],
+      "analyzed_at": "2026-12-12T17:48:35Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W7247616876",
+    "source": "openalex",
+    "title": "Geoheritage Assessment and Utilization Strategies in Palgongsan National Park",
+    "abstract": "This study applies the evaluation framework introduced in 2021 to investigate and assess the geomorphological and geological resources of Palgongsan National Park and to propose strategies for their utilization. A total of 102 resources were identified, of which 85 sites composed of Cretaceous biotite granite and 17 of metamorphosed sedimentary rocks. Based on intrinsic value, no resources were classified as Grade I, while three resources—Gongsan Waterfall, Janggun Rock of Mt. Myeongma, and the Saw-blade Ridge—were classified as Grade II. In addition, 26 resources were classified as Grade III. High-value resources are relatively concentrated in the Gyeongsan-Yeongcheon and Gunwi districts. However, despite their high intrinsic value, many sites received relatively low scores in conservation and management due to limited accessibility and a lack of facilities. Palgongsan exhibits distinctive topographic relief and diverse geomorphological and geological features resulting from the coexistence of Cretaceous granite and surrounding metamorphosed sedimentary rocks, which distinguishes it from other national parks. Accordingly, this study proposes the utilization of key resources, the development of geotrails, and the establishment of a geo-brand as primary strategies for effective management and sustainable use.",
+    "authors": [
+      "Muyeol Jung",
+      "Byeongcheon Ko"
+    ],
+    "year": 2026,
+    "journal": "Korea National Park Research Institute",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.54406/jnpr.2026.17.2.463",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "National park",
+      "Environmental resource management",
+      "Geology",
+      "Sedimentary rock",
+      "Sustainable management",
+      "Cretaceous"
+    ],
+    "openalex_url": "https://openalex.org/W7247616876",
+    "ai_analysis": {
+      "title_ko": "팔공산국립공원 지질유산 평가 및 활용 전략",
+      "abstract_ko": "본 연구는 2021년에 도입된 평가 프레임워크를 적용하여 팔공산국립공원의 지형 및 지질 자원을 조사·평가하고 이들의 활용 전략을 제안하였다. 총 102개의 자원이 확인되었으며, 이 중 85개소는 백악기흑운모 화강암, 17개소는 변성퇴적암으로 구성되어 있었다. 고유 가치에 기반할 때 1등급으로 분류된 자원은 없었으며, 공산폭포, 명마산 장군바위, 톱날능선 등 3개 자원이 2등급으로 분류되었다. 또한 26개의 자원이 3등급으로 분류되었다. 가치가 높은 자원들은 경산·영천 및 군위 지구에 비교적 집중되어 있었다. 그러나 높은 고유 가치에도 불구하고, 많은 지점들이 접근성 제한과 시설 부족으로 인해 보전 및 관리 부문에서relatively 낮은 점수를 받았다. 팔공산은 백악기 화강암과 주변 변성퇴적암의 공존으로 인해 다른 국립공원과 차별화되는 독특한 지형적 기복과 다양한 지형·지질학적 특징을 보여준다. 이에 따라 본 연구는 효과적인 관리와 지속 가능한 이용을 위한 주요 자원 활용, 지오트레일 개발, 지오브랜드 구축을 핵심 전략으로 제안한다.",
+      "summary_3lines": [
+        "팔공산국립공원의 지형·지질 자원을 조사하고 가치를 평가하여 체계적인 활용 전략을 수립하고자 함",
+        "총 102개의 지질 자원을 발굴하여 등급화하였으며, 특히 우수한 자원들이 특정 지역에 집중되어 있음을 확인",
+        "접근성과 시설이 부족한 고가치 지질 자원을 대상으로 지오트레일 개발 및 지오브랜드 구축 등의 관리 전략을 제안"
+      ],
+      "research_purpose": "본 연구는 최근 국립공원으로 승격된 팔공산국립공원의 지형 및 지질 자원을 객관적으로 평가하고, 그 결과를 바탕으로 현장 실무에서 활용할 수 있는 보전 및 탐방 활성화 전략을 도출하는 것을 목적으로 한다. 이를 통해 신규 지정 공원의 지질유산 가치 발굴과 지속 가능한 탐방 인프라 구축의 기틀을 마련하고자 한다.",
+      "key_findings": [
+        "총 102개의 지질·지형 자원이 확인되었으며, 백악기 화강암과 변성퇴적암의 지질학적 다양성이 입증됨",
+        "공산폭포, 명마산 장군바위, 톱날능선 등 3개소가 2등급 자원으로 평가되었으며 1등급 자원은 없음",
+        "자원의 고유 가치는 높으나, 탐방객 접근성과 편의·보전 시설 부족으로 인해 관리 점수가 낮게 나타남"
+      ],
+      "practical_applications": [
+        "접근성이 양호하고 가치가 높은 핵심 지질 자원을 중심으로 맞춤형 탐방(지오트레일) 노선을 개발한다.",
+        "우수 지질 자원 주변에 최소한의 안전 및 안내 시설을 확충하여 탐방객 편의와 자원 보호를 도모한다.",
+        "팔공산만의 독특한 지질학적 특징을 반영한 고유 지오브랜드를 구축하여 지역 연계 관광 및 탐방 프로그램을 활성화한다."
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "한국의 국립공원 제도가 적용되는 팔공산의 실제 지형·지질 데이터를 활용한 연구로, 신규 지정 공원이나 지질명소가 포함된 국립공원의 자원 관리 및 탐방로 기획 업무에 즉시 대입할 수 있음.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "자원보전·복원",
+        "탐방로·탐방객 관리",
+        "공원계획·구역관리"
+      ],
+      "related_laws": [
+        "자연공원법 제18조",
+        "자연공원법 제23조",
+        "문화재보호법 제2조"
+      ],
+      "field_checklist": [
+        "공원 내 지형·지질 자원(암석, 폭포, 능선 등)의 위치 및 상태가 최신화되어 있는가",
+        "고가치 지질 자원의 접근성 및 현재 설치된 안내·보전 시설의 파손 여부를 점검했는가",
+        "탐방로 노선 중 지질유산 가치를 설명할 수 있는 교육적 요소가 반영되어 있는가",
+        "접근성이 취약한 지질 자원 주변의 훼손 및 안전사고 위험 요소를 확인했는가",
+        "지오트레일 등 신규 탐방 프로그램 운영 시 생태계 및 지형 훼손 최소화 대책이 수립되었는가"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "지질 자원 주변에 탐방로 및 편의시설을 과도하게 설치할 경우 지형 경관 및 생태계 훼손이 발생할 수 있으므로 주의",
+        "사유지나 타 부처 소관 토지와 겹치는 지질 자원의 경우 사전 협의와 법적 규제 검토가 선행되어야 함"
+      ],
+      "tags": [
+        "팔공산국립공원",
+        "지질유산",
+        "지형자원평가",
+        "지오트레일",
+        "공원관리"
+      ],
+      "recommended_followup_research": [
+        "지질유산 탐방객의 만족도 및 교육 효과성에 관한 실증적 연구",
+        "지오트레일 조성에 따른 지형 훼손 모니터링 및 복원 방안 연구"
+      ],
+      "ai_recommended_topics": [
+        "국립공원 지질유산 평가",
+        "지오투어리즘 활성화 방안"
+      ],
+      "analyzed_at": "2026-12-12T17:48:04Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W7247587144",
+    "source": "openalex",
+    "title": "Floristic characteristics of vascular plants in the Eastern Region of Palgongsan National Park: Focusing on Daegu Metropolitan City",
+    "abstract": "This study was conducted to precisely assess the distribution of vascular plants in the eastern region of Palgongsan National Park. Based on 18 field surveys, a total of 802 taxa were observed, including 119 families, 394 genera, 728 species, 13 sub- species, 59 varieties, and 2 forms. Endangered plants designated by The Ministry of Climate, Energy and Environment(MCEE) of Korea were not observed. A total of 33 taxa were identified as endemic plants of the Korean Peninsula, including Cimicifuga her- acleifolia var. bifida, Hosta minor, and Salvia chanryoenica. Regarding floristic target species(FT species), one taxon of Grade V(Panax ginseng) 13 taxa of Grade IV(including Aconogonon microcarpum, Deutzia paniculata, Scnecio koreanus), and 44 taxa of Grade Ⅲ were investigated. According to the national Red list assessment, two taxa were classified as Vulnerable(VU) (Cephalanthera erecta for. subaphylla, Deutzia paniculata), one taxon as Near Threatened(NT) (Scnecio koreanus), and nine taxa as Least Concern(LC). A total of 43 taxa of naturalized plants were identified and four invasive alien species, Humulus japonicus, Ambrosia artemisiifolia, Aster pilosus, Rumex acetosella, were found to be distributed in the study area. Among the investigated plants, Deutzia paniculata and Hosta minor were determined to have high conservation value for core distribution areas, as the eastern office of Palgongsan National Park represents their largest distribution habitat in Korea, characterized by wide distribution ranges and large populations. Considering population size, rarity, conservation necessity, and academic value, the following seven taxa were evaluated as plants with the highest conservation priority: Goodyera schlechtendaliana, Vaccinium oldhamii, Cynanchum volubile, Ajuga spectabilis, Iris odaesanensis, Euphrasia maximowiczii, and Scnecio koreanus. Based on the evaluation results, conservation and management plans were proposed for each species.",
+    "authors": [
+      "Hyun-Hee Chae",
+      "Young-Chul Kim",
+      "Seong-Rok Lee",
+      "Minji Lee"
+    ],
+    "year": 2026,
+    "journal": "Korea National Park Research Institute",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.54406/jnpr.2026.17.2.227",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Taxon",
+      "Floristics",
+      "Geography",
+      "National park",
+      "Endangered species",
+      "Vascular plant"
+    ],
+    "openalex_url": "https://openalex.org/W7247587144",
+    "ai_analysis": {
+      "title_ko": "팔공산국립공원 동부 지역 관다감식물의 식물상적 특성: 대구광역시를 중심으로",
+      "abstract_ko": "본 연구는 팔공산국립공원 동부 지역의 관다감식물 분포를 정밀하게 파악하기 위해 수행되었다. 총 18회의 현장 조사를 바탕으로 119과, 394속, 728종, 13아종, 59변종, 2품종을 포함하여 총 802분류군이 확인되었다. 대한민국 기후에너지환경부에서 지정한 멸종위기 야생생물은 관찰되지 않았다. 세잎승마, 둥글둥글비비추, 산들깨 등을 포함하여 총 33개 분류군이 한반도 특산식물로 확인되었다. 식물구계학적 특정식물(FT species)과 관련하여, V등급 1개 분류군(산삼), IV등급 13개 분류군(나도개미자리, 말나리, 병꽃나무 등 포함), 그리고 III등급 44개 분류군이 조사되었다. 국가 적색목록 평가에 따르면, 2개 분류군은 취약(VU)종(자란초, 말나리 등), 1개 분류군은 준위협(NT)종(병꽃나무), 9개 분류군은 관심대상(LC)으로 분류되었다. 총 43개 분류군의 귀화식물이 확인되었으며, 환삼덩굴, 단풍잎돼지풀, 미국쑥부쟁이, 애기수영 등 4종의 생태계교화식물이 조사 지역 내에 분포하고 있는 것으로 나타났다. 조사된 식물 중 말나리와 둥글둥글비비추는 팔공산국립공원 동부 사무소가 넓은 분포 범위와 큰 개체군을 특징으로 하는 국내 최대의 분포 서식지를 대표하므로 핵심 분포 지역에 대한 보전 가치가 높은 것으로 판단되었다. 개체군 크기, 희귀성, 보전 필요성, 학술적 가치를 고려하여 으람사초, 산들깨, 백양더덕, 개구리매, 한라꿩의다리, 눈개승마, 병꽃나무 등 7개 분류군을 최우선 보전 가치 식물로 평가하였다. 평가 결과를 바탕으로 종별 보전 및 관리 방안을 제안하였다.",
+      "summary_3lines": [
+        "팔공산국립공원 동부 지역의 식물상과 관다감식물 분포 현황을 정밀 조사하여 보전 우선순위를 도출하고자 하였다.",
+        "총 18회의 현장을 조사한 결과 802분류군의 관다감식물이 확인되었으며, 특산식물과 식물구계학적 특정식물 등의 분포가 파악되었다.",
+        "핵심 서식지 내 자생하는 주요 식물에 대한 구체적인 보전 및 관리 방안을 마련하여 현장 공원 관리의 기초자료로 활용할 수 있다."
+      ],
+      "research_purpose": "본 연구는 팔공산국립공원 동부 지역에 자생하는 관다감식물의 분포 현황을 정확히 파악하고, 희귀식물, 특산식물, 식물구계학적 특정식물 및 귀화식물의 서식 실태를 분석하여 효과적인 공원 자원 보전 및 관리 계획을 수립하는 것을 목적으로 한다.",
+      "key_findings": [
+        "총 119과 394속 728종 등 총 802분류군의 관다감식물 서식 확인",
+        "한반도 특산식물 33개 분류군 및 식물구계학적 특정식물 다수(V등급 1개, IV등급 13개 등) 확인",
+        "환삼덩굴, 단풍잎돼지풀 등 생태계교란 야생식물 4종의 분포 확인 및 보전 우선순위 7개 분류군 도출"
+      ],
+      "practical_applications": [
+        "보전 우선순위로 도출된 7개 주요 분류군(말나리, 둥글둥글비비추 등)의 자생지에 대한 특별 보호구역 관리 강화",
+        "조사 지역 내 확인된 생태계교란 야생식물(환삼덩굴, 단풍잎돼지풀 등)에 대한 정기적인 모니터링 및 제거 작업 실시",
+        "탐방로 주변 식생 훼손 지역을 대상으로 자생 특산식물을 활용한 친환경 식생 복원 추진"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "대한민국 국립공원인 팔공산국립공원을 직접 조사 대상으로 하여 도출된 결과이므로, 국내 국립공원의 생태계 조사, 자원 보전 및 훼손지 복원 실무에 즉시 적용할 수 있다.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "자원보전·복원",
+        "야생생물·서식지 관리"
+      ],
+      "related_laws": [
+        "자연공원법 제23조(허가사항)",
+        "야생생물 보호 및 관리에 관한 법률 제14조(멸종위기 야생생물의 보호)"
+      ],
+      "field_checklist": [
+        "조사 대상 구역 내 법정보호종 및 특산식물 생육 현황 확인",
+        "식물구계학적 특정식물(III~V등급) 출현 여부 및 개체군 규모 파악",
+        "생태계교란 야생식물(환삼덩굴, 단풍잎돼지풀 등)의 유입 및 확산 상태 점검",
+        "탐방객 밀집 지역 및 샛길로 인한 자생식물 훼손 여부 조사",
+        "핵심 분포 지역 내 대규모 군락지의 생육 환경 변화 모니터링"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "식물 조사 시 계절적 특성을 고려하여 현장 조사의 시기를 적절히 안배해야 함",
+        "희귀식물 및 특산식물 자생지 위치 정보 노출로 인한 불법 채취 방지 대책 강구 필요"
+      ],
+      "tags": [
+        "관다감식물",
+        "식물상",
+        "팔공산국립공원",
+        "특산식물",
+        "보전우선순위"
+      ],
+      "recommended_followup_research": [
+        "기후변화에 따른 팔공산 주요 자생식물 및 특산식물의 분포 변화 추이 연구",
+        "생태계교란식물 확산이 자생 식물군락에 미치는 영향 분석 및 저감 방안 연구"
+      ],
+      "ai_recommended_topics": [
+        "국립공원 식물상 조사",
+        "특산식물 서식지 보전",
+        "식물구계학적 특정식물",
+        "생태계교란 야생식물 관리"
+      ],
+      "analyzed_at": "2026-12-12T17:48:15Z",
+      "model": "gemini-flash-lite-latest"
+    }
   }
 ]
