@@ -1,12 +1,12 @@
 {
   "completed_keywords": {
     "Bukhansan": "2026-10-01",
-    "Byeonsanbando": "2026-11-29",
+    "Byeonsanbando": "2026-12-13",
     "Chiaksan": "2026-11-20",
     "Dadohaehaesang": "2026-11-15",
     "Deogyusan": "2026-10-01",
     "Gayasan": "2026-10-01",
-    "Geumjeongsan": "2026-11-29",
+    "Geumjeongsan": "2026-12-13",
     "Gyeongju": "2026-10-01",
     "Gyeryongsan": "2026-10-01",
     "Hallasan": "2026-10-01",
@@ -20,9 +20,9 @@
     "Seoraksan": "2026-10-01",
     "Sobaeksan": "2026-10-01",
     "Songnisan": "2026-10-01",
-    "Taeanhaean": "2026-11-29",
+    "Taeanhaean": "2026-12-13",
     "Taebaeksan": "2026-10-01",
-    "Wolchulsan": "2026-11-29",
+    "Wolchulsan": "2026-12-13",
     "Woraksan": "2026-10-01",
     "bukhansan": "2026-08-03",
     "national park accessibility disability": "2026-10-01",
@@ -64,9 +64,9 @@
     "national park zoning planning": "2026-10-14"
   },
   "fail_counts": {
-    "national park trail management": 6,
-    "national park visitor management": 6,
-    "national park ecosystem monitoring": 6,
+    "national park trail management": 7,
+    "national park visitor management": 7,
+    "national park ecosystem monitoring": 7,
     "national park carrying capacity": 6,
     "national park accessibility disability": 6,
     "national park volunteer program": 6,
@@ -87,9 +87,9 @@
     "Jirisan": 6,
     "Taebaeksan": 6,
     "Palgongsan": 6,
-    "Hallyeohaesang": 5,
-    "Hallasan": 5,
-    "national park biodiversity conservation": 6,
+    "Hallyeohaesang": 6,
+    "Hallasan": 6,
+    "national park biodiversity conservation": 7,
     "national park trail erosion": 6,
     "national park wildlife management": 6,
     "national park climate change adaptation": 6,
@@ -122,5 +122,5 @@
     "Dadohaehaesang": 6,
     "Chiaksan": 6
   },
-  "updated_at": "2026-12-12T17:47:46.715038"
+  "updated_at": "2026-12-13T17:06:44.814603"
 }

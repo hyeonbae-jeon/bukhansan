@@ -523701,5 +523701,531 @@
       "analyzed_at": "2026-12-12T17:48:15Z",
       "model": "gemini-flash-lite-latest"
     }
+  },
+  {
+    "id": "W7247639578",
+    "source": "openalex",
+    "title": "A Classification Technique for the Macrobenthic Communities and its Application for the Conservation of Taeanhaean National Park in Korea",
+    "abstract": "We examined classification methods for benthic macrofaunal communities to propose an ecological tool for managing the subtidal ecosystem of Taeanhaean National Park. From 2022 to 2024, we conducted 12 seasonal surveys at 15 sites (totaling 180 samples), collecting macrofauna and measuring environmental factors. Using 2022~2023 environmental and biological data, we derived discriminant functions to predict communities and built a library database for community assignment through analogue matching. Cluster analysis over two-year samples identified 11 communities, predominated by the stable community A in the south (90 samples). Weather-related sediment instability affected northern and ephemeral communities B and C-K (11 and 19 samples). Discriminant function (accuracy=86%) and the matching method were applied to 2024 samples. The similarity of community composition and correspondence of representative communities between 2022~2023 and 2024 samples were 86%/ 85% for the discriminant functions and 88%/ 100% for the matching method. This study demonstrated that an analogue approach is more effective than an analytical one for community classification. It is expected to facilitate the identification and conservation of key communities with different biodiversity and ecological functions. This method serves as a practical tool for analyzing the characteristics of existing and emerging communities and understanding their temporal shifts based on reference data.",
+    "authors": [
+      "Jae-Won Yoo",
+      "Taehyun Lee",
+      "Chae-Lin Lee",
+      "Seonggeon Jang",
+      "Byungkwan Jeong"
+    ],
+    "year": 2026,
+    "journal": "Korea National Park Research Institute",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.54406/jnpr.2026.17.2.439",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Geography",
+      "Biodiversity",
+      "National park",
+      "Benthic zone",
+      "Ecology",
+      "Environmental resource management"
+    ],
+    "openalex_url": "https://openalex.org/W7247639578",
+    "ai_analysis": {
+      "title_ko": "저서동물 군집 분류 기법 및 태안해안국립공원 보전을 위한 적용",
+      "abstract_ko": "우리는 태안해안국립공원 해저 생태계를 관리하기 위한 생태학적 도구를 제안하고자 저서성 대형무척추동물 군집의 분류 방법을 조사했다. 2022년부터 2024년까지 15개 정점에서 12회의 계절별 조사를 실시하여(총 180개 시료) 대형무척추동물을 채집하고 환경 요인을 측정했다. 2022~2023년의 환경 및 생물학적 데이터를 활용하여 군집을 예측하기 위한 판별 함수를 도출하고, 유사성 매칭을 통한 군집 배정용 라이브러리 데이터베이스를 구축했다. 2년간의 시료에 대한 군집 분석 결과 11개의 군집이 확인되었으며, 남부 지역은 안정적인 A 군집이 우세했다(90개 시료). 기상과 관련된 퇴적물 불안정성은 북부 및 일시적 군집인 B 및 C-K에 영향을 미쳤다(각각 11개, 19개 시료). 판별 함수(정확도 86%)와 매칭 기법을 2024년 시료에 적용했다. 2022~2023년 시료와 2024년 시료 간의 군집 구성 유사성과 대표 군집 일치도는 판별 함수의 경우 각각 86%/85%, 매칭 기법의 경우 각각 88%/100였다. 본 연구는 유사성 매칭 접근법이 군집 분류에 있어 분석적 접근법보다 더 효과적임을 입증했다. 이는 서로 다른 생물다양성과 생태적 기능을 가진 핵심 군집의 식별과 보전을 용이하게 할 것으로 기대된다. 이 방법론은 기존 및 새로 유입되는 군집의 특성을 분석하고 기준 데이터에 기반한 시간적 변화를 이해하기 위한 실무적 도구로 활용된다.",
+      "summary_3lines": [
+        "태안해안국립공원 해저 생태계의 체계적 관리를 위해 저서성 대형무척추동물 군집을 분류하고 예측하는 생태학적 관리 도구를 개발하고자 했다.",
+        "2022년부터 2024년까지의 현장 조사 데이터를 바탕으로 군집 예측 판별 함수와 유사성 매칭 라이브러리를 구축하여 검증한 결과 높은 정확도를 보였다.",
+        "유사성 매칭 접근법은 해양 국립공원의 핵심 저서생물 군집 변화를 모니터링하고 보전 대책을 수립하는 실무적 도구로 즉시 활용할 수 있다."
+      ],
+      "research_purpose": "본 연구는 태안해안국립공원의 해저 생태계 관리를 위해 저서성 대형무척추동물 군집을 효과적으로 분류하고 예측하는 생태학적 도구를 개발하는 것을 목적으로 합니다. 3년간의 계절별 현장 조사를 통해 수집한 생물 및 환경 데이터를 기반으로, 기존 군집의 상태를 진단하고 향후 변화를 예측할 수 있는 판별 함수와 유사성 매칭 데이터베이스를 구축하고자 했습니다.",
+      "key_findings": [
+        "2년간 총 180개의 시료를 분석한 결과 태안해안국립공원 해역에서 11개의 저서동물 군집이 식별되었음",
+        "남부 지역은 안정적인 A 군집이 우세한 반면, 북부 지역은 기상 요인에 따른 퇴적물 불안정성으로 인해 일시적인 군집(B, C-K 등)이 나타남",
+        "유사성 매칭 기법을 2024년 데이터에 적용한 결과 대표 군집 일치도가 100%에 달해 분석적 기법보다 생태계 변화 추적에 더 우수한 성능을 보임"
+      ],
+      "practical_applications": [
+        "해양 국립공원 내 수중 생태계 정밀 조사 시 저서동물 군집 판별 함수 및 유사성 매칭 DB를 활용하여 현장 생태계 건강성 신속 진단",
+        "기상 악화나 퇴적 환경 변화에 취약한 북부 해역 등 변동성이 큰 구역에 대한 맞춤형 해양 생태계 보전·복원 대책 수립",
+        "과거 기준 데이터와 비교하여 해양 저서생물 군집의 시계열적 변화 양상을 파악하는 정기 모니터링 매뉴얼로 도입"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "대한민국 국립공원(태안해안국립공원)의 실제 해역을 대상으로 수행된 연구이며, 해양 국립공원의 생태계 조사 및 자원관리 업무에 즉시 적용할 수 있는 구체적인 방법론을 제시하고 있으므로 직접 관련성이 매우 높음",
+      "study_location": "국내",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "자원보전·복원"
+      ],
+      "related_laws": [
+        "자연공원법 제18조",
+        "야생생물 보호 및 관리에 관한 법률 제4조"
+      ],
+      "field_checklist": [
+        "조사 정점별 저서성 대형무척추동물 채집 및 개체수·종구성비 조사 완료 여부",
+        "퇴적물 입도 등 환경 요인 측정이 정기 조사 일정에 맞춰 수행되었는지 확인",
+        "구축된 유사성 매칭 라이브러리 DB를 활용해 신규 채집 시료의 군집 유형 자동 분류",
+        "남부 안정형 군집과 북부 퇴적물 불안정 지역의 군집 변동성 비교 분석",
+        "연도별 시계열 데이터 비교를 통한 해저 생태계 이상 징후 파악"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "계절별 및 기상 악화에 따른 퇴적물 변화가 조사 결과에 큰 영향을 미치므로 정밀한 현장 조사 일정 조율이 필요함",
+        "군집 분류 모델의 정확도를 유지하기 위해 주기적인 기준 데이터(Reference data) 업데이트가 수반되어야 함"
+      ],
+      "tags": [
+        "태안해안국립공원",
+        "저서동물군집",
+        "생태계모니터링",
+        "유사성매칭",
+        "해양생태계관리"
+      ],
+      "recommended_followup_research": [
+        "기후변화에 따른 태안해안국립공원 해저 퇴적환경 변화와 저서동물 군집 이동에 관한 장기 추적 연구",
+        "타 해양 국립공원(다도해해상, 한려해상 등)으로의 본 군집 분류 및 매칭 기법 확산 적용 가능성 평가"
+      ],
+      "ai_recommended_topics": [
+        "benthic macrofauna community classification",
+        "marine national park ecosystem monitoring"
+      ],
+      "analyzed_at": "2026-12-13T17:06:52Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W7247663155",
+    "source": "openalex",
+    "title": "Geotourism Strategies Based on the Assessment of Geoheritage Value in the Eastern Hallyeohaesang National Park, Korea",
+    "abstract": "This study proposes geotourism strategies to balance conservation and utilization of geoheritage in the Geoje-Tongyeong area of eastern Hallyeohaesang National Park, based on a comprehensive evaluation of its distribution and value. Utilizing data from the 5th National Park Resource Survey, we identified 72 geoheritage sites and classified them into four value categories: 4 Class II sites, 37 Class III sites, 28 Class IV sites, and 3 Class V sites. Due to the characteristics of a marine national park, similar coastal landforms are widely distributed; consequently, these sites exhibit high representativeness and typicality but relatively low rarity and uniqueness. To date, geoheritage within the park has primarily served as scenic tourist attractions rather than being recognized for its individual geological traits, resulting in limited scientific and educational applications. To address this, this study suggests three key strategies: (1) revising and enhancing information boards with scientific data, (2) developing community-engaged geotourism programs, and (3) establishing a regular monitoring system. This approach will help transition the geoheritage of eastern Hallyeohaesang National Park from mere scenic landscapes into science- and education-oriented assets, while providing a framework for balancing geoheritage conservation and visitor activities and for promoting the systematic management and sustainable utilization of national park resources.",
+    "authors": [
+      "Gayeon Kim",
+      "Young Joo Park",
+      "Hyoun Soo Lim",
+      "Sujin Ha",
+      "Yong‐Un Chae",
+      "Jong-Sun Kim"
+    ],
+    "year": 2026,
+    "journal": "Korea National Park Research Institute",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.54406/jnpr.2026.17.2.337",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Geotourism",
+      "National park",
+      "Visitor pattern",
+      "Tourism",
+      "Geography",
+      "Environmental resource management"
+    ],
+    "openalex_url": "https://openalex.org/W7247663155",
+    "ai_analysis": {
+      "title_ko": "한국 한려해상국립공원 동부 지역의 지질유산 가치 평가를 기반으로 한 지오투어리즘 전략",
+      "abstract_ko": "본 연구는 동부 한려해상국립공원 거제-통영 지역의 지질유산 분포와 가치에 대한 종합적인 평가를 바탕으로, 지질유산의 보전과 이용의 균형을 맞추기 위한 지오투어리즘 전략을 제안합니다. 제5차 국립공원 자연자원 조사 데이터를 활용하여 72개의 지질유산 지점을 식별하였으며, 이를 4가지 가치 등급으로 분류했습니다(II등급 4개, III등급 37개, IV등급 28개, V등급 3개). 해상국립공원의 특성상 유사한 해안 지형이 넓게 분포하고 있어, 이들 지점은 대표성과 전형성은 높으나 희귀성과 고유성은 상대적으로 낮았습니다. 지금까지 공원 내 지질유산은 개별 지질학적 특성보다는 단순한 경관적 관광 명소로 주로 활용되어 과학적 및 교육적 활용에는 한계가 있었습니다. 이를 해결하기 위해 본 연구는 세 가지 핵심 전략을 제안합니다. 첫째, 과학적 데이터를 반영한 안내판 정비 및 고도화, 둘째, 지역 주민이 참여하는 지오투어리즘 프로그램 개발, 셋째, 정기적인 모니터링 체계 구축입니다. 이러한 접근 방식은 동부 한려해상국립공원의 지질유산을 단순한 경관 자원에서 과학 및 교육 중심 자산으로 전환하는 데 도움을 주며, 지질유산 보전과 탐방객 활동의 균형을 맞추고 국립공원 자원의 체계적인 관리와 지속 가능한 이용을 위한 틀을 제공할 것입니다.",
+      "summary_3lines": [
+        "한려해상국립공원 동부 지역의 지질유산 가치를 평가하고 보전과 이용의 균형을 위한 지오투어리즘 전략을 수립하고자 함",
+        "제5차 국립공원 자연자원 조사 데이터를 활용해 72개 지질유산 지점을 발굴하고 가치 등급을 분류한 결과 경관적 가치는 높으나 희귀성과 교육적 활용도가 부족한 것으로 나타남",
+        "지질유산 안내판의 과학적 내용 보강, 지역주민 참여형 프로그램 개발, 정기 모니터링 체계 구축을 현장에 적용할 것을 제안함"
+      ],
+      "research_purpose": "본 연구는 한려해상국립공원 동부(거제-통영) 지역에 분포하는 지질유산의 가치를 종합적으로 평가하여, 단순한 경관 관람 위주의 탐방에서 벗어나 과학적·교육적 가치를 살린 지속 가능한 지오투어리즘 활성화 전략을 마련하는 것을 목적으로 합니다.",
+      "key_findings": [
+        "총 72개의 지질유산 지점을 발굴하여 II등급 4개, III등급 37개, IV등급 28개, V등급 3개로 분류함",
+        "해안 지형의 특성상 대표성과 전형성은 높으나 희귀성과 고유성은 상대적으로 낮음",
+        "지질유산이 개별 지질학적 특성보다는 단순 경관 위주로 활용되어 과학·교육적 연계가 미흡함"
+      ],
+      "practical_applications": [
+        "탐방로 주변 지질유산 안내판 및 해설판에 전문적이고 과학적인 지질 정보를 보완하여 설치",
+        "지역 주민이 참여하는 지오투어리즘 해설 프로그램 및 체험 콘텐츠 개발",
+        "지질유산의 훼손 방지와 체계적 관리를 위한 정기적인 현장 모니터링 시스템 구축"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "한국의 국립공원(특히 해상·해안 국립공원)은 유사한 해안 지형과 지질 자원을 다수 보유하고 있어, 본 연구의 지질유산 가치 평가 방법론과 지오투어리즘 전략을 현장 탐방 프로그램 및 안내 체계 개선에 직접 적용할 수 있기 때문입니다.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "자원보전·복원",
+        "탐방로·탐방객 관리",
+        "지역사회·거버넌스"
+      ],
+      "related_laws": [
+        "자연공원법 제2조",
+        "자연공원법 제23조"
+      ],
+      "field_checklist": [
+        "공원 내 지질유산(해안 지형, 암석 등) 분포 현황이 최신 자원조사 자료와 일치하는지 확인",
+        "기존 지질유산 안내판에 기재된 학술적 내용의 정확성과 오류 여부 점검",
+        "탐방객 밀집 지역의 지질유산 훼손 및 인위적 교란 상태 모니터링",
+        "지역 주민이 참여할 수 있는 지오투어리즘 프로그램 운영 여건 검토",
+        "지질유산 보호와 탐방객 이용을 조화시키기 위한 구역별 관리 방안 마련"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "지질유산 안내판 정비 시 과도한 시설물 설치로 인한 자연경관 훼손에 유의해야 함",
+        "지역 주민 참여 프로그램을 운영할 때 지속 가능한 운영 예산과 주민 역량 강화 방안을 사전 확보해야 함"
+      ],
+      "tags": [
+        "지질유산",
+        "지오투어리즘",
+        "한려해상국립공원",
+        "자원조사",
+        "탐방 프로그램"
+      ],
+      "recommended_followup_research": [
+        "해상국립공원 지질유산 탐방객의 교육적 만족도 및 인식 변화 분석 연구",
+        "지오투어리즘 활성화가 지역 경제 및 주민 소득 증대에 미치는 영향 평가"
+      ],
+      "ai_recommended_topics": [
+        "국립공원 지질유산 가치 평가",
+        "지오투어리즘 프로그램 개발",
+        "해안 지형 보전 및 이용 관리"
+      ],
+      "analyzed_at": "2026-12-13T17:07:02Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W3118584255",
+    "source": "openalex",
+    "title": "Biodiversity research of mushrooms in hallasan mountain natural reserve",
+    "abstract": "This study surveyed mushrooms as part of the Hallasan Natural Reserve Basic Academic Survey, which was conducted for the purposes of securing basic data on the Hallasan Mountain Natural Reserve; our study targeted the area between Seongpanak Trail and Donnaeko Trail from April to October 2018. A total of 392 species from 184 genera in 65 families were investigated. Among them, 187 mushrooms were wood-decaying species. The greatest diversity in mushroom species was recorded in July (206 species) at an altitude of 600-800 m above sea level. Among the mushrooms investigated, five were climate-sensitive biological indicator species and two were potential candidates for that classification. Of these, 163 species were biological resources that require approval for overseas export.",
+    "authors": [
+      "Seung-Hak Lee",
+      "Ki-Beom Koh",
+      "Pyungyul Ko"
+    ],
+    "year": 2020,
+    "journal": "Journal of Mushrooms",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.14480/jm.2020.18.4.292",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.14480/jm.2020.18.4.292",
+    "concepts": [
+      "Biodiversity",
+      "Nature reserve",
+      "Natural (archaeology)",
+      "Geography",
+      "Ecology",
+      "Biology"
+    ],
+    "openalex_url": "https://openalex.org/W3118584255",
+    "ai_analysis": {
+      "title_ko": "한라산천연보호구 버섯류 생물다양성 연구",
+      "abstract_ko": "본 연구는 한라산천연보호구 기초학술조사의 일환으로 버섯류의 기초 데이터를 확보하기 위해 수행되었으며, 2018년 4월부터 10월까지 성판악 탐방로와 돈내코 탐방로 사이의 구역을 대상으로 조사가 진행되었습니다. 조사 결과 총 65과 184속 392종의 버섯이 확인되었으며, 이 중 187종은 목재부후균이었습니다. 버섯 종 다양성이 가장 높게 나타난 시기는 7월(206종)이었으며, 해발 600~800m 구간에서 가장 많은 종이 기록되었습니다. 조사된 버섯 중 5종은 기후변화에 민감한 생물지표종이었고 2종은 후보종으로 분류되었습니다. 또한, 163종은 해외 반출 승인이 필요한 생물자원에 해당합니다.",
+      "summary_3lines": [
+        "한라산천연보호구의 생물다양성 기초 자료를 확보하기 위해 주요 탐방로 구간을 대상으로 버섯류 분포 현황을 조사함.",
+        "조사 결과 총 392종의 버섯이 확인되었으며, 특히 7월과 해발 600~800m 구간에서 종 다양성이 가장 높게 나타남.",
+        "기후변화 지표종 및 해외 반출 승인 대상 생물자원이 확인됨에 따라, 체계적인 자원 관리와 모니터링 체계 구축이 필요함."
+      ],
+      "research_purpose": "본 연구는 한라산 천연보호구 내 버섯류의 종 다양성과 분포 특성을 파악하여 기초 생태 데이터를 구축하기 위해 수행되었습니다. 특히 특정 고도와 시기에 따른 버섯의 출현 양상을 분석하고, 기후변화 지표종 및 국가 생물자원 현황을 파악하는 데 목적이 있습니다.",
+      "key_findings": [
+        "총 65과 184속 392종의 버섯류 서식 확인 (목재부후균 187종 포함)",
+        "7월(206종) 및 해발 600~800m 구간에서 가장 높은 종 다양성 기록",
+        "기후변화 생물지표종 5종(후보 2종 포함) 및 해외 반출 승인 대상 생물자원 163종 확인"
+      ],
+      "practical_applications": [
+        "탐방객 밀집 지역 및 저지대(해발 600~800m) 7월 집중 모니터링 실시",
+        "기후변화 지표종 서식지에 대한 주기적인 현장 정밀 조사 수행",
+        "해외 반출 승인 대상 생물자원 보호를 위한 불법 채취 단속 강화"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "대한민국 대표 국립공원인 한라산을 직접 조사한 연구로, 전국의 국립공원 생태계 조사 및 자원 관리 실무에 즉시 적용 가능함.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "야생생물·서식지 관리",
+        "기후변화 대응"
+      ],
+      "related_laws": [
+        "자연공원법 제23조",
+        "야생생물 보호 및 관리에 관한 법률 제18조"
+      ],
+      "field_checklist": [
+        "탐방로 주변 버섯류 불법 채취 및 훼손 여부 확인",
+        "주요 고도별(해발 600~800m 구간 등) 계절별 버섯 생육 상태 점검",
+        "기후변화 지표종 서식 환경의 인위적 교란 여부 모니터링",
+        "목재부후균 서식을 위한 고사목 및 썩은 나무 보존 상태 확인",
+        "여름철(7월 등) 다습기 주요 서식지 탐방객 출입 관리 실태 점검"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "독버섯 오인에 따른 탐방객 안전사고 발생 우려가 있으므로 채취 금지 홍보 강화 필요",
+        "버섯류는 계절 및 기상 조건에 따라 변동성이 크므로 장기 모니터링 병행 필요"
+      ],
+      "tags": [
+        "한라산",
+        "버섯",
+        "생물다양성",
+        "기후변화지표종",
+        "생물자원"
+      ],
+      "recommended_followup_research": [
+        "기후변화에 따른 고도별 버섯류 분포 변화 장기 모니터링",
+        "국립공원 내 균류(Fungi) 생태계 건강성 평가 지표 개발"
+      ],
+      "ai_recommended_topics": [
+        "국립공원 균류 생물다양성",
+        "기후변화 생물지표종 버섯 조사"
+      ],
+      "analyzed_at": "2026-12-13T17:07:23Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W2973108744",
+    "source": "openalex",
+    "title": "‘The Sanctum of Hallasan Mountain God in Jeju’ and Jeju Buddhism",
+    "abstract": "근대 제주불교의 관음사는 관할 사찰 소림사에 ‘제주한라산신제단법당’이라는 현판을 달아놓고 제주도민을 위로하는 활동을 거행하였다. 이는 종교적인 범위의 활동이기도 했으나 제주사회 현안에도 참여하여 활동하고자 하였던 제주불교의 활동 양상 중의 하나로 생각되었다. 이에 한라산신제를 거행하는 제주불교의 활동이 제주불교의 제주사회 참여활동의 일환임을 여타 근대 제주불교 활동 속에서 비교하여 살폈다. 제주도 관음사는 조선시대 국가 의례였으나 1908년 일제가 폐지한 이후 방치되고 있는 한라산신제를 복원하여 제주도민을 위로하고자 하였다. 소림사를 1933년부터 한라산신제를 봉행하는 ‘제주한라산신제단법당’으로 활용하였다. 특별히 제주한라산신제단법당이라는 현판을 내걸어 사찰의 삼성각의 기능을 제주도의 한라산신제단의 역할로 의도적으로 드러낸 것으로 파악하였다. 왜냐하면 근대 제주불교는 꾸준히 종교 활동의 범위를 넘어 제주사회의 현안에 적극 참여하는 활동을 보이기 때문에 이 또한 제주사회를 이해한 활동 중 하나라 보았다. 제주불교의 제주사회 참여활동은 1918년 제주 법정사항일운동으로 그 위세를 떨치기도 하였다. 제주불교협회는 제주도 사회단체들과 함께 제주기근구제회 활동에 같이 참여하고 관음사의 안봉려관은 집행위원으로 참여한다. 또한 만주의 동포가 중국으로부터 학대를 받는 것에 대응하기 위해 제주도의 사회단체들이 만든 재만동포옹호동맹 활동에는 관음사 주지 안도월이 선전부 구성원으로 참여 활동하기도 한다. 제주불교협회 포교당은 제주사람들의 제주사회 참여활동 장소로 제공되기도 하였다. 재만동포옹호동맹의 사무소로 제공되거나 제주청년회, 제주여자청년회의 회의 장소로도 제공된다. 이와 같이 여러 가지 모습으로 드러나는 제주불교의 사회참여 활동을 보건데, 소림사의 ‘제주한라산신제단법당’이라는 현판은 제주불교가 종교 활동을 제주사회 현안에 참여하는 활동으로 부각시키려 의도했던 활동이라 보았다.",
+    "authors": [
+      "한금순"
+    ],
+    "year": 2018,
+    "journal": "대각사상",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.35768/taegak.2018..29.009",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.35768/taegak.2018..29.009",
+    "concepts": [
+      "Buddhism",
+      "Geography",
+      "Archaeology"
+    ],
+    "openalex_url": "https://openalex.org/W2973108744",
+    "ai_analysis": {
+      "title_ko": "‘제주한라산신제단법당’과 제주불교",
+      "abstract_ko": "근대 제주불교의 관음사는 관할 사찰 소림사에 ‘제주한라산신제단법당’이라는 현판을 걸고 제주도민을 위로하는 활동을 펼쳤습니다. 이는 단순한 종교 활동을 넘어 지역 사회의 현안에 적극적으로 참여하려는 제주불교의 의도적인 행보였습니다. 조선시대에 국가 의례였으나 일제에 의해 폐지된 한라산신제를 복원하여 도민을 위로하고자 하였으며, 소림사를 산신제 봉행 장소로 활용하였습니다. 또한 법정사항일운동 참여, 제주기근구제회 활동, 재만동포옹호동맹 참여 등 지역 사회단체와 연대하여 다양한 사회 참여 활동을 전개했습니다. 결국 소림사의 현판 부착은 제주불교가 종교적 역량을 바탕으로 지역 사회와 소통하고 현안 해결에 동참하 였음을 보여주는 역사적 사례입니다.",
+      "summary_3lines": [
+        "근대 제주불교가 일제강점기 폐지된 한라산신제를 복원하고 지역 사회 현안에 적극 참여한 역사적 배경을 분석했습니다.",
+        "관음사와 소림사를 거점로 삼아 도민 위로 활동 및 지역 사회단체와의 연대 활동을 전개한 양상을 고증했습니다.",
+        "국립공원 내 역사·문화자원의 복원과 지역 사회 연계 프로그램 운영 시 역사적 전통의 현대적 활용 방안을 시사합니다."
+      ],
+      "research_purpose": "본 연구는 근대 제주불교가 수행한 한라산신제 복원 및 사회 참여 활동을 분석하여, 종교계가 지역 사회 현안과 역사적 전통 계승에 어떻게 기여했는지 그 역사적 의미와 현대적 시사점을 도출하는 것을 목적으로 합니다.",
+      "key_findings": [
+        "근대 제주불교 관음사는 일제에 의해 폐지된 국가 의례인 한라산신제를 복원하여 소림사를 ‘제주한라산신제단법당’으로 활용했습니다.",
+        "제주불교는 사찰의 종교적 기능을 넘어 법정사항일운동, 기근 구제, 재만동포 옹호 등 다양한 지역 사회 현안에 적극 참여했습니다.",
+        "소림사의 현판 부착은 종교 활동과 지역 사회 참여를 결합하여 도민을 위로하고 연대감을 형성하려는 의도적인 행보였습니다."
+      ],
+      "practical_applications": [
+        "국립공원 내 역사·문화자원(산신제, 전통 의례 등) 발굴 및 복원 사업 시 지역 주민 및 사찰과의 협력 거버넌스 구축",
+        "공원 내 전통 사찰의 역사적 가치를 재조명하고, 이를 활용한 탐방객 역사·문화 해설 프로그램 기획",
+        "국립공원 보전 및 지역 사회 상생 협력을 위한 역사·문화 기반의 지역 연계 탐방 콘텐츠 개발"
+      ],
+      "korea_np_applicability_score": 4,
+      "korea_np_applicability_reason": "한라산국립공원을 직접적인 배경으로 하며, 공원 내 위치한 사찰 및 전통 문화자원의 역사적 의미를 탐방 서비스와 지역사회 협력에 활용할 수 있는 직접적인 근거를 제공합니다.",
+      "study_location": "국내",
+      "related_work_areas": [
+        "탐방로·탐방객 관리",
+        "지역사회·거버넌스"
+      ],
+      "related_laws": [
+        "자연공원법 제2조",
+        "문화재보호법 제2조"
+      ],
+      "field_checklist": [
+        "한라산국립공원 내 역사·문화자원(산신제 터, 사찰 등) 현황 조사 완료 여부",
+        "공원 내 전통 사찰과의 우호적 협력 체계 및 소통 채널 구축 여부",
+        "탐방객 대상 공원 내 역사·문화 해설 프로그램 운영 현황 점검",
+        "지역 사회(주민, 지자체, 종교계)와 연계한 공원 관리 거버넌스 참여 여부",
+        "전통 의례 및 역사적 사건 관련 안내판 및 스토리텔링 콘텐츠 정비 여부"
+      ],
+      "practical_utility_score": 4,
+      "cautions": [
+        "종교적 사안과 관련된 문화재 활용 시 종교계 및 지역 주민과의 충분한 사전 협의 필요",
+        "역사적 의례 복원 시 지자체 및 관련 전문가의 고증을 거쳐 객관성 확보 필요"
+      ],
+      "tags": [
+        "한라산",
+        "제주불교",
+        "한라산신제",
+        "관음사",
+        "지역사회참여"
+      ],
+      "recommended_followup_research": [
+        "한라산신제의 역사적 변천과 국립공원 내 문화자원 활용 방안 연구",
+        "근대 국립공원 구역 내 사찰의 지역 사회 공헌 활동과 탐방 프로그램 연계 방안 연구"
+      ],
+      "ai_recommended_topics": [
+        "한라산신제 복원",
+        "근대 제주불교 사회참여",
+        "국립공원 역사문화자원 활용",
+        "사찰림 생태와 문화"
+      ],
+      "analyzed_at": "2026-12-13T17:07:33Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W2790140594",
+    "source": "openalex",
+    "title": "Changes of Spatial Distribution of Korean fir Forest in Mt. Hallasan for the Past 10 Years(2006, 2015)",
+    "abstract": "The purpose of this study was to investigate the change of spatial distribution of Korean fir (Abies koreana E. H. Wilson) in Mt. Hallasan for the past 10 years. We examined the distribution and crown density between 2006 and 2015 and analyzed the elevation, direction, and regional characteristics. The total area of Korean fir was 626.0ha in 2015, which declined by 112.3ha accounting for 15.2% for the past 10 years compared to 738.3ha in 2006. For the past 10 years, the area of moderately dense Korean fir with the crown density of 41% to 70% decreased by 72.6ha while the area of dense Korean fir with the crown density of 71% or more deceased by 21.3ha. The area with an elevation between 1,510m and 1,600m showed the largest change, accounting for 32.6% of the total declining area. Regarding the distribution by the direction, the area in the southeastern direction decreased by 23.4ha while the area in the southeast and northeast centered on the eastern direction decreased by 62.3ha, which accounted for 55.5% of the total area. Regarding the change of the distribution of Korean fir forest area by the region, the decrease of the area from the Jindallaebat to the top of the mountain was the largest at 84.6ha, or 71.8% of the total decreased area. The Yeongshil Trail area decreased by 25.3ha or 21.5% of the total while the Keundurewat area decreased by 8.0ha or 6.8%. On the contrary, the Bangaeoreum area increased by 5.6ha. The results indicate the large decrease of area of Korean fir forest centered on a particular location of Mt. Hallasan. Considering the changes according to the elevation, direction, and regional characteristics, it can be attributed to increasing frequency of abnormal climates such as typhoons and droughts.",
+    "authors": [
+      "Jong-Kab Kim",
+      "Jung-Goon Koh",
+      "Hyeong-Taek Yim",
+      "Dong‐Soon Kim"
+    ],
+    "year": 2017,
+    "journal": "Korean Journal of Environment and Ecology",
+    "cited_by_count": 25,
+    "doi": "https://doi.org/10.13047/kjee.2017.31.6.549",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Douglas fir",
+      "Geography",
+      "Distribution (mathematics)",
+      "Spatial distribution",
+      "Forestry",
+      "Physical geography"
+    ],
+    "openalex_url": "https://openalex.org/W2790140594",
+    "ai_analysis": {
+      "title_ko": "지난 10년간(2006~2015) 한라산 구상나무 군락의 공간적 분포 변화",
+      "abstract_ko": "본 연구의 목적은 지난 10년간 한라산 구상나무(Abies koreana E. H. Wilson)의 공간적 분포 변화를 조사하는 것이다. 우리는 2006년과 2015년 사이의 분포와 수관밀도를 조사하였고, 고도, 사면 방향, 지역별 특성을 분석하였다. 2015년 한라산 구상나무의 총 면적은 626.0ha로, 2006년 738.3ha에 비해 지난 10년 동안 112.3ha(15.2%) 감소했다. 지난 10년 동안 수관밀도 41%에서 70% 사이의 중밀도 구상나무 면적은 72.6ha 감소한 반면, 수관밀도 71% 이상의 고밀도 구상나무 면적은 21.3ha 감소했다. 해발 1,510m에서 1,600m 사이의 고도 구간에서 가장 큰 변화가 나타났으며, 이는 전체 감소 면적의 32.6%를 차지했다. 사면 방향별 분포를 보면, 남동쪽 지역이 23.4ha 감소했고, 동쪽을 중심으로 남동쪽과 북동쪽 지역이 62.3ha 감소하여 전체 면적의 55.5%를 차지했다. 지역별 구상나무 숲 면적 변화의 경우 진달래밭에서 정상부까지의 구역에서 84.6ha(전체 감소 면적의 71.8%)로 가장 크게 감소했다. 영실 탐방로 주변 지역은 25.3ha(21.5%), 큰두레왓 지역은 8.0ha(6.8%) 감소했다. 반면, 방애오름 지역은 5.6ha 증가했다. 이 결과는 한라산의 특정 지역을 중심으로 구상나무 숲 면적이 크게 감소했음을 보여준다. 고도, 사면 방향, 지역별 특성에 따른 변화를 고려할 때, 이는 태풍 및 가뭄과 같은 이상 기후의 빈도 증가에 기인한 것으로 볼 수 있다.",
+      "summary_3lines": [
+        "한라산 구상나무 군락의 지난 10년간(2006~2015) 공간적 분포와 수관밀도 변화를 분석하여 기후변화에 따른 쇠퇴 양상을 파악하고자 했다.",
+        "정밀 현장 조사를 통해 총면적이 15.2% 감소했으며, 특히 해발 1,510~1,600m 구간과 진달래밭~정상부 구간에서 쇠퇴가 심각한 것으로 나타났다.",
+        "이상기후(태풍, 가뭄 등)로 인한 구상나무 군락의 국소적 쇠퇴가 확인됨에 따라, 고지대 아고산대 생태계에 대한 정밀 모니터링과 맞춤형 복원 대책 마련이 시급하다."
+      ],
+      "research_purpose": "본 연구는 한라산 구상나무 군락의 10년간(2006~2015년) 공간 분포 및 수관밀도 변화를 고도, 향, 지역별로 분석하여 기후변화가 아고산대 침엽수림에 미치는 영향을 파악하고 보전 대책의 기초 자료를 제공하는 것을 목적으로 한다.",
+      "key_findings": [
+        "한라산 구상나무 총면적이 2006년 738.3ha에서 2015년 626.0ha로 10년간 15.2%(112.3ha) 감소함",
+        "해발 1,510~1,600m 고도 구간과 진달래밭~정상부 능선 지역에서 쇠퇴 현상이 가장 두드러지게 나타남",
+        "중밀도 및 고밀도 수관을 가진 숲이 주로 감소하였으며, 이는 태풍 및 가뭄 등 이상기후 현상의 빈도 증가와 밀접한 관련이 있음"
+      ],
+      "practical_applications": [
+        "한라산 및 주요 아고산대 국립공원의 구상나무 쇠퇴 지역에 대한 드론 및 GIS 기반 정기적 공간 분포 모니터링 체계 구축",
+        "해발 1,500m 이상 및 주요 쇠퇴 집중 구역(진달래밭~정상부 등)을 특별보호구역으로 지정하거나 탐방객 출입 관리 강화",
+        "기후변화에 취약한 동·남동사면 아고산대 생태계 회복을 위한 자생종 식생 복원 및 토양 유실 방지 시설 설치"
+      ],
+      "korea_np_applicability_score": 5,
+      "korea_np_applicability_reason": "본 연구의 대상지가 대한민국 대표 국립공원인 한라산이며, 국내 아고산대 침엽수림(구상나무)의 기후변화에 따른 쇠퇴 실태를 직접 다루고 있어 지리산, 덕유산 등 타 국립공원 현장 관리에 즉시 응용 가능함",
+      "study_location": "국내",
+      "related_work_areas": [
+        "생태계 모니터링·조사",
+        "자원보전·복원",
+        "기후변화 대응"
+      ],
+      "related_laws": [
+        "자연공원법 제23조",
+        "야생생물 보호 및 관리에 관한 법률 제16조"
+      ],
+      "field_checklist": [
+        "주요 아고산대 구상나무 군락의 5년 단위 수관밀도 변화 모니터링 실시 여부",
+        "해발 1,500m 이상 취약 지역(등산로 주변 및 특정 사면)의 고사목 발생 현황 조사 여부",
+        "탐방로 주변 답압 및 토양 유실로 인한 구상나무 뿌리 노출 구간 파악 여부",
+        "이상기후(가뭄, 태풍 등) 발생 후 아고산대 식생 피해 규모 신속 조사 체계 구축 여부",
+        "구상나무 치수(어린나무) 생장 및 고사 비율에 대한 추적 조사 실시 여부"
+      ],
+      "practical_utility_score": 5,
+      "cautions": [
+        "아고산대 식생 복원 시 묘목 생존율을 높이기 위해 현지 기후 조건 및 토양 특성을 면밀히 사전 검토해야 함",
+        "탐방로 통제나 출입 제한 조치 시행 시 탐방객 마찰을 최소화하기 위한 사전 안내 및 대국민 홍보 병행 필요"
+      ],
+      "tags": [
+        "구상나무",
+        "한라산국립공원",
+        "기후변화",
+        "아고산대생태계",
+        "공간분포변화"
+      ],
+      "recommended_followup_research": [
+        "기후 요소(기온 상승, 강수량 변동)와 구상나무 쇠퇴 속도 간의 상관관계 정밀 분석 연구",
+        "아고산대 구상나무 치수 생존에 미치는 미기후 및 토양 수분의 영향 평가"
+      ],
+      "ai_recommended_topics": [
+        "Abies koreana climate change vulnerability",
+        "Subalpine forest dieback monitoring"
+      ],
+      "analyzed_at": "2026-12-13T17:07:44Z",
+      "model": "gemini-flash-lite-latest"
+    }
+  },
+  {
+    "id": "W4312220923",
+    "source": "openalex",
+    "title": "Public awareness on biodiversity conservation and well-being: case of Gunung Mulu National Park, Sarawak",
+    "abstract": "Lack of public awareness of biodiversity conservation is the leading cause of biodiversity loss. This needs to be emphasized by stakeholders in the conservation effort, particularly in some major conservation areas, including the UNESCO World Heritage sites of Gunung Mulu National Park (GMNP). As a result of threats such as natural catastrophes, pollution, poaching, and uncontrolled urbanization or human development, GMNP is at risk of being inscribed on the List of World Heritage in Danger. The UNESCO status is possible to be drawn if its criteria are not maintained or degraded due to a lack of emphasis on awareness of the importance of the site. However, it is still limited information on to what extent is the public aware of the importance of biodiversity conservation in GMNP and its relationship to their well-being. Thus, the study aims to examine the level of awareness (knowledge, attitude, and experience) among local community and visitors in GMNP towards biodiversity conservation; and determine their well-being, specifically on environmental, economic, and social factors concerning conservation awareness. A validated questionnaire was distributed to the visitors (n=87) and local community (n=99) through an online and face-to-face survey. Based on the awareness constructs, their level of knowledge and experience is high, while attitude portrays a moderate level. The visitors have a higher level of knowledge, attitude, and experience than the local community. The level of education and number of dependents had influenced their awareness of conservation. In terms of well-being, the economic and social factors had significantly predicted awareness accordingly. It shows that the dimensions of the neighborhood, life and social relations, services and facilities, education, culture, and monthly income influence their current level of awareness of biodiversity conservation. The empirical study provides insights into developing a biodiversity conservation framework for GMNP that emphasizes community psychology as part of the social movement toward holistic management in the park.",
+    "authors": [
+      "Mohamad Syahrul Nizam Ibrahim",
+      "Mohd Ibrani Shahrimin Adam Assim",
+      "Shazali Johari",
+      "Syarifah Kamariah Wan Mohammad",
+      "Syamsul Herman Mohammad Afandi",
+      "Suziana Hassan"
+    ],
+    "year": 2022,
+    "journal": "GeoJournal",
+    "cited_by_count": 56,
+    "doi": "https://doi.org/10.1007/s10708-022-10818-x",
+    "is_oa": true,
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795449/",
+    "concepts": [
+      "Urbanization",
+      "National park",
+      "Conservation psychology",
+      "Biodiversity",
+      "Geography",
+      "Environmental resource management"
+    ],
+    "openalex_url": "https://openalex.org/W4312220923",
+    "ai_analysis": {
+      "title_ko": "생물다양성 보전과 웰빙에 대한 대중의 인식: 말레이시아 사바주 구눙 물루 국립공원 사례",
+      "abstract_ko": "대중의 생물다양성 보전 인식 부족은 생물다양성 손실의 주요 원인이다. 이는 유네스코 세계유산인 구눙 물루 국립공원(GMNP)을 비롯한 주요 보전 지역에서 이해관계자들이 역점을 두어야 할 부분이다. 자연재해, 오염, 밀렵, 무분별한 도시화 및 개발 등의 위협으로 인해 GMNP는 위험에 처한 세계유산 목록에 등재될 위험에 처해 있다. 이 유산의 중요성에 대한 인식 부족으로 기준이 유지되지 않거나 저하될 경우 유네스코 지위가 박탈될 수도 있다. 그러나 GMNP에서 생물다양성 보전의 중요성과 그것이 웰빙에 미치는 영향에 대해 대중이 어느 정도 인식을 갖고 있는지에 대한 정보는 여전히 제한적이다. 따라서 본 연구의 목적은 GMNP의 지역사회와 방문객을 대상으로 생물다양성 보전 인식 수준(지식, 태도, 경험)을 조사하고, 보전 인식과 관련된 환경, 경제, 사회적 요인을 중심으로 그들의 웰빙을 파악하는 것이다. 타당성이 검증된 설문지를 온라인 및 대면 조사를 통해 방문객(87명)과 지역사회(99명)에게 배포했다. 인식 구성 요소 측면에서 지식과 경험 수준은 높았지만, 태도는 보통 수준을 보였다. 방문객이 지역사회보다 지식, 태도, 경험 수준이 더 높았다. 교육 수준과 부양가족 수는 보전 인식에 영향을 미치는 것으로 나타났다. 웰빙 측면에서는 경제적 및 사회적 요인이 인식을 유의미하게 예측했다. 이는 주거환경, 삶과 사회적 관계, 서비스 및 시설, 교육, 문화, 월소득 등의 차원이 현재의 생물다양성 보전 인식 수준에 영향을 미친다는 것을 보여준다. 이 실증 연구는 공원 관리의 전체론적 접근을 위한 사회 운동의 일환으로 지역사회 심리학을 강조하는 GMNP 생물다양성 보전 프레임워크 개발에 대한 시사점을 제공한다.",
+      "summary_3lines": [
+        "구눙 물루 국립공원의 지역사회와 탐방객을 대상으로 생물다양성 보전 인식과 웰빙의 관계를 파악하고자 하였다.",
+        "설문조사 결과, 지식과 경험 수준은 높았으나 태도는 보통이었으며 방문객이 지역사회보다 인식이 높았다.",
+        "지역사회의 경제·사회적 요인이 보전 인식에 큰 영향을 미치므로, 지역사회 중심의 통합적 보전 관리 체계 구축이 필요하다."
+      ],
+      "research_purpose": "본 연구는 말레이시아 구눙 물루 국립공원의 지역사회와 탐방객을 대상으로 생물다양성 보전의 중요성에 대한 인식(지식, 태도, 경험) 수준을 파악하고, 이것이 환경·경제·사회적 웰빙에 미치는 영향을 분석하여 통합적인 공원 관리 프레임워크를 수립하기 위한 기초 자료를 제공하는 것을 목적으로 한다.",
+      "key_findings": [
+        "방문객과 지역사회 모두 생물다양성 보전에 대한 지식과 경험 수준은 높았으나, 태도는 상대적으로 보통 수준이었다.",
+        "탐방객이 지역사회 주민보다 보전 지식, 태도, 경험 전반에서 더 높은 점수를 기록했다.",
+        "교육 수준, 월소득, 주거환경 및 사회적 관계 등 경제·사회적 요인들이 보전 인식을 결정하는 주요 예측 변인으로 나타났다."
+      ],
+      "practical_applications": [
+        "국립공원 내 탐방객과 지역주민을 대상으로 차별화된 환경교육 및 해설 프로그램을 운영하여 보전 태도를 개선한다.",
+        "지역주민의 소득 및 사회적 복지와 연계된 생태관광 프로그램을 활성화하여 보전 인식과 삶의 질을 동시에 높인다.",
+        "공원 관리 계획 수립 시 지역사회의 심리적·사회적 요인을 반영한 거버넌스 체계를 구축한다."
+      ],
+      "korea_np_applicability_score": 4,
+      "korea_np_applicability_reason": "한국 국립공원 역시 지역사회와의 상생 및 탐방객 인식 증진이 핵심 과제이므로, 주민의 경제·사회적 웰빙을 고려한 보전 관리 접근법을 현장 정책에 직접 적용할 수 있다.",
+      "study_location": "해외",
+      "related_work_areas": [
+        "탐방로·탐방객 관리",
+        "지역사회·거버넌스"
+      ],
+      "related_laws": [
+        "자연공원법 제37조",
+        "야생생물 보호 및 관리에 관한 법률 제4조"
+      ],
+      "field_checklist": [
+        "탐방객 및 지역주민 대상 생물다양성 보전 인식(지식·태도·경험) 정기 설문조사 실시 여부",
+        "국립공원 주변 지역주민의 소득 및 복지 증진을 위한 상생 사업 현황 파악",
+        "탐방객 특성(교육 수준, 연령 등)을 고려한 맞춤형 환경해설 프로그램 운영 여부",
+        "공원 관리 정책 수립 시 지역사회 의견 수렴 및 거버넌스 참여 채널 구축 여부",
+        "세계유산 또는 생물권보전지역 등 보호지역 브랜드 가치에 대한 대중 인지도 모니터링"
+      ],
+      "practical_utility_score": 4,
+      "cautions": [
+        "해외 열대우림 지역의 사회·경제적 맥락과 한국 국립공원의 여건 차이를 고려하여 적용해야 한다.",
+        "설문조사 대상 표본 수가 상대적으로 적어 일반화할 때 지역별 특성을 면밀히 검토해야 한다."
+      ],
+      "tags": [
+        "생물다양성보전",
+        "주민인식",
+        "지역사회웰빙",
+        "탐방객관리",
+        "세계유산관리"
+      ],
+      "recommended_followup_research": [
+        "한국 국립공원 지역주민의 경제적 혜택과 생물다양성 보전 태도 간의 인과관계 분석 연구",
+        "탐방객의 환경 인식 수준이 실제 공원 내 친환경 행동에 미치는 영향 평가 연구"
+      ],
+      "ai_recommended_topics": [
+        "Protected area public awareness",
+        "Community-based conservation well-being"
+      ],
+      "analyzed_at": "2026-12-13T17:07:13Z",
+      "model": "gemini-flash-lite-latest"
+    }
   }
 ]
