@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 5948,
+    "total": 5949,
     "analyzed": 5900,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
@@ -80,9 +80,9 @@
       "2023": 260,
       "2024": 292,
       "2025": 352,
-      "2026": 366
+      "2026": 367
     },
-    "updated_at": "2026-12-13T17:07:52.083789"
+    "updated_at": "2026-12-14T18:29:38.967352"
   },
   "tag_index": {
     "국립공원관리": 317,
@@ -524392,6 +524392,32 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7247589628",
+      "source": "openalex",
+      "title": "Distribution of Invasive Alien Plants and Park-Type–Specific Management Strategies in National Parks of Korea",
+      "abstract": "Invasion by alien species is a major driver of global biodiversity loss and ecosystem degradation, posing significant threats to protected areas. Despite the importance of national parks as core conservation areas in Korea, nationwide analyses of invasive alien plant distributions and management strategies remain limited. This study analyzed the distribution patterns of invasive alien plants across 23 national parks in Korea using the National Park Species List (2023) and proposed park-type–specific management strategies. Among 3,636 vascular plant taxa, 14 of the 18 designated invasive alien plant species were recorded in at least one national park. Although the number of invasive taxa varied among parks, no significant differences were found among park types (Kruskal–Wallis test, P=0.141). Ambrosia artemisiifolia and Humulus japonicus occurred in all parks, mainly in disturbed habitats such as trails and roadsides. National parks were classified into three types—mountainous, coastal–marine, and urban-adjacent-based on their characteristics. Distinct invasion patterns were identified among park types. Mountainous parks showed relatively high resistance but vulnerability at localized disturbance sites. Coastal–marine parks were characterized by habitat-specialist species requiring long-term habitat-based management. Urban-adjacent parks acted as invasion gateways due to continuous propagule input, highlighting the need for ongoing monitoring and cooperative management. This study provides the first nationwide assessment of invasive alien plants in Korean national parks and suggests practical, park-type–specific management strategies.",
+      "authors": [
+        "Ki Hyun Park",
+        "Daeun Kim"
+      ],
+      "year": 2026,
+      "journal": "Proceedings of the National Institute of Ecology of the Republic of Korea",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.22920/pnie.2026.7.2.46",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.22920/pnie.2026.7.2.46",
+      "concepts": [
+        "Alien",
+        "National park",
+        "Invasive species",
+        "Geography",
+        "Habitat",
+        "Biodiversity"
+      ],
+      "openalex_url": "https://openalex.org/W7247589628",
       "ai_analysis": null
     }
   ]
