@@ -1,16 +1,16 @@
 {
   "meta": {
-    "total": 5949,
-    "analyzed": 5900,
+    "total": 5951,
+    "analyzed": 5902,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3700,
+    "high_applicability_count": 3702,
     "score_distribution": {
       "1": 91,
       "2": 402,
       "3": 1706,
-      "4": 2399,
-      "5": 1301
+      "4": 2400,
+      "5": 1302
     },
     "year_distribution": {
       "1895": 1,
@@ -67,8 +67,8 @@
       "2010": 168,
       "2011": 194,
       "2012": 211,
-      "2013": 256,
-      "2014": 255,
+      "2013": 257,
+      "2014": 256,
       "2015": 233,
       "2016": 261,
       "2017": 238,
@@ -82,7 +82,7 @@
       "2025": 352,
       "2026": 367
     },
-    "updated_at": "2026-12-14T18:29:38.967352"
+    "updated_at": "2026-12-15T22:41:08.267871"
   },
   "tag_index": {
     "국립공원관리": 317,
@@ -92,13 +92,13 @@
     "기후변화": 198,
     "지역사회참여": 167,
     "생태계모니터링": 162,
-    "국립공원": 160,
+    "국립공원": 161,
     "거버넌스": 155,
     "보호지역관리": 140,
     "주민참여": 137,
     "생태모니터링": 135,
     "시민과학": 131,
-    "탐방로관리": 119,
+    "탐방로관리": 120,
     "기후변화적응": 108,
     "수질모니터링": 107,
     "생물다양성보전": 102,
@@ -147,22 +147,22 @@
     "모니터링": 46
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2919,
-    "탐방로·탐방객 관리": 2707,
+    "생태계 모니터링·조사": 2920,
+    "탐방로·탐방객 관리": 2709,
     "자원보전·복원": 1993,
     "지역사회·거버넌스": 1620,
     "공원계획·구역관리": 1349,
-    "야생생물·서식지 관리": 1302,
-    "탐방객 서비스·안전": 707,
+    "야생생물·서식지 관리": 1303,
+    "탐방객 서비스·안전": 708,
     "환경 모니터링": 641,
     "기후변화 대응": 635,
     "시설·인프라 관리": 565,
     "재난·안전 관리": 561,
-    "관광·경제 정책": 549
+    "관광·경제 정책": 550
   },
   "location_index": {
-    "해외": 4597,
-    "국내": 1303
+    "해외": 4598,
+    "국내": 1304
   },
   "papers": [
     {
@@ -85036,6 +85036,93 @@
           "기후변화 생물지표종 버섯 조사"
         ],
         "analyzed_at": "2026-12-13T17:07:23Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7247589628",
+      "source": "openalex",
+      "title": "Distribution of Invasive Alien Plants and Park-Type–Specific Management Strategies in National Parks of Korea",
+      "abstract": "Invasion by alien species is a major driver of global biodiversity loss and ecosystem degradation, posing significant threats to protected areas. Despite the importance of national parks as core conservation areas in Korea, nationwide analyses of invasive alien plant distributions and management strategies remain limited. This study analyzed the distribution patterns of invasive alien plants across 23 national parks in Korea using the National Park Species List (2023) and proposed park-type–specific management strategies. Among 3,636 vascular plant taxa, 14 of the 18 designated invasive alien plant species were recorded in at least one national park. Although the number of invasive taxa varied among parks, no significant differences were found among park types (Kruskal–Wallis test, P=0.141). Ambrosia artemisiifolia and Humulus japonicus occurred in all parks, mainly in disturbed habitats such as trails and roadsides. National parks were classified into three types—mountainous, coastal–marine, and urban-adjacent-based on their characteristics. Distinct invasion patterns were identified among park types. Mountainous parks showed relatively high resistance but vulnerability at localized disturbance sites. Coastal–marine parks were characterized by habitat-specialist species requiring long-term habitat-based management. Urban-adjacent parks acted as invasion gateways due to continuous propagule input, highlighting the need for ongoing monitoring and cooperative management. This study provides the first nationwide assessment of invasive alien plants in Korean national parks and suggests practical, park-type–specific management strategies.",
+      "authors": [
+        "Ki Hyun Park",
+        "Daeun Kim"
+      ],
+      "year": 2026,
+      "journal": "Proceedings of the National Institute of Ecology of the Republic of Korea",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.22920/pnie.2026.7.2.46",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.22920/pnie.2026.7.2.46",
+      "concepts": [
+        "Alien",
+        "National park",
+        "Invasive species",
+        "Geography",
+        "Habitat",
+        "Biodiversity"
+      ],
+      "openalex_url": "https://openalex.org/W7247589628",
+      "ai_analysis": {
+        "title_ko": "한국 국립공원의 외래식물 분포 현황 및 공원 유형별 관리 전략",
+        "abstract_ko": "외래종 침입은 전 세계적인 생물다양성 손실과 생태계 파괴의 주요 원인이며, 보호지역에 심각한 위협이 됩니다. 한국에서 국립공원이 핵심 보전지역으로서 중요함에도 불구하고, 침입 외래식물의 분포와 관리 전략에 대한 전국 단위의 분석은 여전히 부족합니다. 본 연구는 2023년 국립공원종목록을 바탕으로 한국 내 23개 국립공원의 외래식물 분포 패턴을 분석하고 공원 유형별 관리 전략을 제안했습니다. 3,636종의 관과식물 중 지정된 18종의 침입 외래식물 중 14종이 최소 한 곳 이상의 국립공원에서 기록되었습니다. 공원별로 외래식물 종 수는 차이가 있었으나 공원 유형 간 통계적으로 유의미한 차이는 발견되지 않았습니다. 돼풀과 환삼덩굴은 모든 공원에서 발견되었으며, 주로 탐방로 및 도로변과 같은 교란된 서식지에 집중되었습니다. 국립공원은 특성에 따라 산악형, 해상·해안형, 도심 인접형의 세 가지 유형으로 분류되었으며 유형별로 뚜렷한 침입 양상이 식별되었습니다. 산악형 공원은 비교적 높은 저항성을 보였으나 국지적 교란 구역에서 취약성을 나타냈습니다. 해상·해안형 공원은 장기적인 서식지 중심 관리가 필요한 서식지 특화종들이 특징적이었습니다. 도심 인접형 공원은 지속적인 종자 유입으로 인해 침입 통로 역할을 하였으며 지속적인 모니터링과 협력적 관리의 필요성이 강조되었습니다. 본 연구는 한국 국립공원의 침입 외래식물에 대한 최초의 전국 단위 평가를 제공하며 실용적인 공원 유형별 관리 전략을 제안합니다.",
+        "summary_3lines": [
+          "전국 23개 국립공원의 외래식물 분포 패턴을 분석하고 공원 특성에 맞는 실무적 관리 전략을 수립하고자 함",
+          "전국 국립공원에서 14종의 침입 외래식물이 확인되었으며 탐방로와 도로변 등 교란 구역에서 돼풀과 환삼덩굴 등이 광범위하게 분포함",
+          "산악형, 해상·해안형, 도심 인접형 등 공원 유형별 특성에 맞춘 차별화된 모니터링과 맞춤형 제거 전략의 현장 도입이 시급함"
+        ],
+        "research_purpose": "본 연구는 한국의 23개 국립공원을 대상으로 지정된 침입 외래식물의 전국적인 분포 현황과 서식 특성을 파악하는 것을 목적으로 합니다. 아울러 공원의 지형 및 입지 특성을 바탕으로 공원 유형을 분류하고, 각 유형에 적합한 실효성 있는 외래식물 관리 전략을 도출하고자 합니다.",
+        "key_findings": [
+          "전국 23개 국립공원에서 총 14종의 침입 외래식물이 확인되었으며 공원 유형별 전체 종 수의 유의미한 차이는 없음",
+          "돼풀과 환삼덩굴은 모든 국립공원의 탐방로 및 도로변 등 인위적 교란지에서 공통적으로 발견됨",
+          "공원 유형(산악형, 해상·해안형, 도심 인접형)에 따라 외래식물의 유입 경로와 확산 양상이 뚜렷하게 다르게 나타남"
+        ],
+        "practical_applications": [
+          "도심 인접형 공원의 경우 외부로부터의 지속적인 종자 유입을 차단하기 위해 유입 통로 중심의 상시 모니터링 체계를 구축함",
+          "산악형 공원은 탐방로 주변 등 국지적 교란지를 중심으로 외래식물 조기 발견 및 집중 제거 작업을 실시함",
+          "해상·해안형 공원은 해당 지역의 서식지 특성을 고려한 장기적인 생태계 복원 및 맞춤형 관리 계획을 수립함"
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "실제 한국의 23개 국립공원 전수 데이터를 활용하여 분석을 수행하였으므로, 현장 공원사무소의 외래식물 방제 및 탐방로 관리 업무에 즉시 적용할 수 있음",
+        "study_location": "국내",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "야생생물·서식지 관리",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "야생생물 보호 및 관리에 관한 법률 제24조"
+        ],
+        "field_checklist": [
+          "탐방로 및 도로변 주변에 돼풀, 환삼덩굴 등 주요 외래식물이 자생하는지 확인했는가",
+          "도심 인접 구역이나 탐방객 유입 거점에 외래식물 유입 차단 대책이 마련되어 있는가",
+          "공원 내 국지적 교란지(나지, 공사 현장 등)에 대한 외래식물 모니터링을 정기적으로 실시하는가",
+          "해상·해안형 공원의 특수 서식지에 적합한 외래식물 제거 및 자생종 복원 계획이 수립되어 있는가",
+          "외래식물 제거 작업 시 생태계 교란을 최소화하는 친환경적 방제 방법(인력 중심 제거 등)을 적용하는가"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "외래식물 제거 시 주변 자생식물이 훼손되지 않도록 작업자 교육을 철저히 실시해야 함",
+          "도심 인접형이나 탐방객이 많은 구역은 일회성 제거에 그치지 않고 지속적인 반복 방제가 필요함"
+        ],
+        "tags": [
+          "침입외래식물",
+          "국립공원",
+          "생태계교란생물",
+          "공원유형별관리",
+          "탐방로관리"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 국립공원 내 외래식물 분포 확산 예측 모델링 연구",
+          "공원 유형별 맞춤형 외래식물 제거 공법의 경제성 및 생태적 효율성 평가"
+        ],
+        "ai_recommended_topics": [
+          "국립공원 외래식물 모니터링",
+          "생태계교란종 방제 전략",
+          "탐방로 외래식물 확산"
+        ],
+        "analyzed_at": "2026-12-15T22:40:39Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -212501,6 +212588,91 @@
           "accessible tourism adaptive equipment"
         ],
         "analyzed_at": "2026-12-10T17:46:19Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W1893128877",
+      "source": "openalex",
+      "title": "NATURE BASED TOURISM AND VISITOR EXPERIENCES IN CHITWAN NATIONAL PARK.",
+      "abstract": "The aim of this study was to explore the visitor experiences about Chitwan National Park as tourism product and meaningful experience at an individual level. This study also highlighted on nature based tourism and national park in Nepal. This study was based on Chitwan National Park, Nepal. The quantitative research method was used for this study. A web based questionnaire survey was conducted and analysed using the Webropol program. Potential respondents were searched by using social media like Facebook and Trip Adviser. A total of one hundred and two respondents participated in this study and the survey questionnaires were distributed from November 2013 to January 2014. This study analysed visitor experiences based on Pine and Gilmore's four realms of experience and the experience pyramid by Tarssanen and Kylänen. The theory also included nature based tourism. The results of the study show that Chitwan National Park is a unique product and the satisfaction level of the visitors was good. The visitors had good experiences in all components of experience realms and meaningful experience, but they had mixed levels of overall satisfaction on different product components. Jungle safari, animal wildlife and adventure are the important factor of Chitwan National Park. Chitwan National Park also holds the potential to be a cultural and heritage site.",
+      "authors": [
+        "Nabin Kafle"
+      ],
+      "year": 2014,
+      "journal": "Theseus (Ammattikorkeakoulujen)",
+      "cited_by_count": 6,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Visitor pattern",
+        "National park",
+        "Tourism",
+        "Geography",
+        "Environmental planning",
+        "Environmental resource management"
+      ],
+      "openalex_url": "https://openalex.org/W1893128877",
+      "ai_analysis": {
+        "title_ko": "치트완 국립공원에서의 자연기반 관광과 탐방객 체험",
+        "abstract_ko": "이 연구의 목적은 관광 상품이자 개인적 차원의 의미 있는 체험으로서 치트완 국립공원에 대한 탐방객의 체험을 탐색하는 것이다. 또한 이 연구는 네팔의 자연기반 관광과 국립공원을 조명하였다. 연구 대상지는 네팔의 치트완 국립공원이며, 양적 연구 방법을 사용하였다. 웹 기반 설문조사를 실시하여 Webropol 프로그램을 통해 분석하였다. 잠재 응답자는 페이스북, 트립어드바이저 등 소셜 미디어를 통해 모집하였다. 총 102명이 설문에 참여했으며, 설문조사는 2013년 11월부터 2014년 1월까지 배포되었다. 본 연구는 파인과 길모어의 4가지 체험 영역과 타르사넨과 킬라넨의 체험 피라미드를 바탕으로 탐방객 체험을 분석하였다. 또한 자연기반 관광 이론도 포함되었다. 연구 결과, 치트완 국립공원은 독창적인 상품이며 탐방객의 만족도는 양호한 것으로 나타났다. 탐방객들은 모든 체험 영역과 의미 있는 체험 구성요소에서 좋은 경험을 했으나, 개별 상품 구성요소에 대해서는 전반적인 만족도가 엇갈렸다. 정글 사파리, 야생동물, 모험은 치트완 국립공원의 중요한 요인이었다. 또한 치트완 국립공원은 문화 및 유산 지역으로서의 잠재력도 보유하고 있다.",
+        "summary_3lines": [
+          "네팔 치트완 국립공원을 방문한 탐방객의 자연기반 관광 체험과 만족도를 분석하여 상품 가치를 평가하는 것을 목적으로 한다.",
+          "소셜 미디어를 활용한 설문조사 결과, 정글 사파리와 야생동물 관찰이 핵심 매력 요소이나 세부 시설에 대한 만족도는 엇갈렸다.",
+          "국립공원의 생태적 매력뿐만 아니라 문화·역사적 자원을 결합한 복합 탐방 프로그램 개발이 현장 운영에 필요하다."
+        ],
+        "research_purpose": "본 연구는 네팔 치트완 국립공원을 방문한 탐방객들이 느끼는 자연기반 관광 체험의 구조를 파악하고, 이것이 개인에게 주는 의미와 전반적인 만족도에 미치는 영향을 분석하는 것을 목적으로 한다. 이를 통해 국립공원 자원의 관광 상품화 가능성을 검토하고 현장 관리 시 고려해야 할 시사점을 도출하고자 하였다.",
+        "key_findings": [
+          "치트완 국립공원은 정글 사파리, 야생동물, 모험 요소를 갖춘 독창적인 자연기반 관광 상품으로 평가됨",
+          "탐방객들은 전반적인 체험 영역에서 긍정적인 만족도를 보였으나 개별 상품 구성요소별 만족도는 혼재되어 나타남",
+          "순수 생태 관광뿐만 아니라 문화 및 역사 유산 자원으로서의 발전 잠재력을 동시에 보유하고 있음"
+        ],
+        "practical_applications": [
+          "탐방객의 체험 만족도 향상을 위해 정글 사파리 및 야생동물 관찰 프로그램의 품질을 주기적으로 모니터링한다.",
+          "자연 생태 중심의 탐방 프로그램에 지역 고유의 문화 및 역사적 요소를 결합한 복합 탐방 코스를 개발한다.",
+          "소셜 미디어를 활용한 온라인 설문 등 디지털 매체를 탐방객 만족도 조 및 피드백 수집에 적극 도입한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 역시 생태탐방 프로그램과 야생동물 서식지 관리가 핵심이며, 탐방객 만족도 조사와 프로그램 다각화 기법을 현장에 직접 적용할 수 있기 때문이다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "야생생물 보호 및 관리에 관한 법률 제4조"
+        ],
+        "field_checklist": [
+          "야생동물 관찰 및 정글(숲) 탐방 프로그램 운영 시 안전 관리 수칙 준수 여부 확인",
+          "탐방객 대상 프로그램 만족도 설문조사(온라인·오프라인) 정기 실시 여부 확인",
+          "생태 자원 외에 연계 가능한 지역 문화·역사 자원 발굴 상태 확인",
+          "탐방객 체험 영역별(교육, 심미, 일탈, 현실도피 등) 프로그램 구성 적절성 점검",
+          "개별 탐방 시설 및 서비스 구성요소별 불만 사항 피드백 체계 구축 여부 확인"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "해외 국립공원(네팔)의 사례이므로 한국의 고유한 지형 및 법적 규제에 맞게 수정 적용해야 함",
+          "소셜 미디어 기반 설문조사는 응답자의 연령대나 성향 편향이 발생할 수 있어 현장 오프라인 조사와의 병행이 필요함"
+        ],
+        "tags": [
+          "자연기반관광",
+          "탐방객체험",
+          "국립공원만족도",
+          "생태탐방",
+          "치트완국립공원"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 탐방객의 체험 영역별(파인과 길모어 모델 등) 만족도 요인 분석",
+          "생태탐방 프로그램이 지역사회 문화유산 연계에 미치는 영향 연구"
+        ],
+        "ai_recommended_topics": [
+          "Nature based tourism visitor experience",
+          "National park tourism product satisfaction"
+        ],
+        "analyzed_at": "2026-12-15T22:40:52Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -523256,6 +523428,31 @@
       "ai_analysis": null
     },
     {
+      "id": "W1497832756",
+      "source": "openalex",
+      "title": "Assessing ecological restoration potential in Enrique Olaya Herrera National Park.",
+      "abstract": "The Enrique Olaya Herrera National Park (c.a. 237 ha) is a protected area located in the eastern hills of Bogotá in a strategic ecological location. It forms part of the city’s Main Ecological Structure that maintains valuable landscapes in the region. However, the area is subject to a variety of ecological pressures and constraints that have contributed to its degradation. Based on landscape ecology theories, this study zoned the park according to its restoration potential with the objective of setting base-lines for the planning of restoration projects. Firstly, we characterized the physical, biotic and socio-dynamic components of the territory. Secondly, we selected the variables necessary for the evaluation and spacing of the restoration potential of each of these components. Finally, following the evaluation and weighting of the obtained potentials, and using GIS analysis, we determined which areas have high, medium or low ecological restoration potential, generating a 1:5000-scale cartography for the whole study area. The spacing of these landscape units is one of the main concepts of landscape ecology that allows the identification of priorities in projects that need rigorous planning and investment of technical and human resources. By doing this, it will likely contribute to the success of ecosystem restoration projects.",
+      "authors": [
+        "Diana Carolina Bohórquez"
+      ],
+      "year": 2013,
+      "journal": "Colombia Forestal",
+      "cited_by_count": 7,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://revistas.udistrital.edu.co/index.php/colfor/article/download/3876/6986",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Environmental protection",
+        "Forestry",
+        "Ecology",
+        "Environmental science"
+      ],
+      "openalex_url": "https://openalex.org/W1497832756",
+      "ai_analysis": null
+    },
+    {
       "id": "W2793900124",
       "source": "openalex",
       "title": "Gyeongju: the capital of Golden Silla",
@@ -524392,32 +524589,6 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
-      "ai_analysis": null
-    },
-    {
-      "id": "W7247589628",
-      "source": "openalex",
-      "title": "Distribution of Invasive Alien Plants and Park-Type–Specific Management Strategies in National Parks of Korea",
-      "abstract": "Invasion by alien species is a major driver of global biodiversity loss and ecosystem degradation, posing significant threats to protected areas. Despite the importance of national parks as core conservation areas in Korea, nationwide analyses of invasive alien plant distributions and management strategies remain limited. This study analyzed the distribution patterns of invasive alien plants across 23 national parks in Korea using the National Park Species List (2023) and proposed park-type–specific management strategies. Among 3,636 vascular plant taxa, 14 of the 18 designated invasive alien plant species were recorded in at least one national park. Although the number of invasive taxa varied among parks, no significant differences were found among park types (Kruskal–Wallis test, P=0.141). Ambrosia artemisiifolia and Humulus japonicus occurred in all parks, mainly in disturbed habitats such as trails and roadsides. National parks were classified into three types—mountainous, coastal–marine, and urban-adjacent-based on their characteristics. Distinct invasion patterns were identified among park types. Mountainous parks showed relatively high resistance but vulnerability at localized disturbance sites. Coastal–marine parks were characterized by habitat-specialist species requiring long-term habitat-based management. Urban-adjacent parks acted as invasion gateways due to continuous propagule input, highlighting the need for ongoing monitoring and cooperative management. This study provides the first nationwide assessment of invasive alien plants in Korean national parks and suggests practical, park-type–specific management strategies.",
-      "authors": [
-        "Ki Hyun Park",
-        "Daeun Kim"
-      ],
-      "year": 2026,
-      "journal": "Proceedings of the National Institute of Ecology of the Republic of Korea",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.22920/pnie.2026.7.2.46",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.22920/pnie.2026.7.2.46",
-      "concepts": [
-        "Alien",
-        "National park",
-        "Invasive species",
-        "Geography",
-        "Habitat",
-        "Biodiversity"
-      ],
-      "openalex_url": "https://openalex.org/W7247589628",
       "ai_analysis": null
     }
   ]
