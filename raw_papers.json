@@ -524424,5 +524424,53 @@
       "analyzed_at": "2026-12-15T22:40:52Z",
       "model": "gemini-flash-lite-latest"
     }
+  },
+  {
+    "id": "W14259297",
+    "source": "openalex",
+    "title": "The impact of tourism on sustainable development in the functional region of the Krka National Park",
+    "abstract": "Sažetak: U radu je istražen turizam kao element i čimbenik održivog razvoja na širem području Nacionalnog parka Krka. U okviru toga defi niran je prostorni okvir istraživanja i izložen prikaz turističke valorizacije Parka s utjecajem turizma na gospodarsku, društvenu i ekološku održivost naselja upravnih gradova i općina u njegovu užem okruženju. Pritom su primijenjene sljedeće istraživačke metode: analiza i obrada statističkih podataka, anketno istraživanje sezonalnosti uslužnih djelatnosti, istraživački razgovor (interview) s predstavnicima različitih socijalnih skupina, kartografska analiza pokazatelja demografskog i gospodarskog razvoja te SWOT-analiza održivog razvoja funkcionalne regije Parka. Rezultati istraživanja pokazuju da se broj posjetitelja u Parku gotovo udvostručio u odnosu na predratno razdoblje, što se odražava u problemu preopterećenosti pojedinih užih dijelova zaštićenog područja s jedne i izrazitoj sezonalnosti uslužnih djelatnosti u središnjim naseljima njegova vanjskog pojasa s druge strane. Unatoč takvom rastu turističkog prometa, Park ima ograničen utjecaj na funkcionalnu usmjerenost i socio-ekonomsku preobrazbu stanovništva svoje okolice, a povezano s tim i neznatan utjecaj na stabilizaciju naseljenosti u depopulacijom zahvaćenoj Regiji.",
+    "authors": [
+      "Petra Radeljak Kaufmann",
+      "Dane Pejnović"
+    ],
+    "year": 2008,
+    "journal": "Hrčak Portal of scientific journals of Croatia (University Computing Centre)",
+    "cited_by_count": 16,
+    "doi": "",
+    "is_oa": true,
+    "oa_url": "https://hrcak.srce.hr/file/165106",
+    "concepts": [
+      "Humanities",
+      "Physics",
+      "Art"
+    ],
+    "openalex_url": "https://openalex.org/W14259297",
+    "ai_analysis": null
+  },
+  {
+    "id": "W7245328776",
+    "source": "openalex",
+    "title": "Heritage Interpretation. Case Study: Brijuni National Park (MA in Cultural Policy and Management (Interculturalism and Mediation in the Balkans))",
+    "abstract": "Brijuni National Park has long been one of Croatia’s most visited tourist destinations and remains so today. In this lecture, we critically examined the Brijuni Islands through the interconnected questions of overtourism, commodification, storytelling, and the contemporary representation of the past. Particular attention was given to Tito’s legacy on the Brijuni Islands and to how the Yugoslav period and its political heritage have been represented within contemporary tourism and public discourse. We considered what has been remembered, what has been marginalized, and what has been transformed into a consumable tourist experience. The lecture also questioned the increasingly pervasive role of storytelling in heritage interpretation: can storytelling encourage a critical engagement with the past, or does it contribute to its simplification and commodification?",
+    "authors": [
+      "Maja Jović"
+    ],
+    "year": 2025,
+    "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+    "cited_by_count": 0,
+    "doi": "",
+    "is_oa": false,
+    "oa_url": "",
+    "concepts": [
+      "Tourism",
+      "Cultural heritage management",
+      "Cultural heritage",
+      "National park",
+      "Politics",
+      "Storytelling"
+    ],
+    "openalex_url": "https://openalex.org/W7245328776",
+    "ai_analysis": null
   }
 ]
