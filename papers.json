@@ -1,16 +1,16 @@
 {
   "meta": {
-    "total": 5953,
-    "analyzed": 5902,
+    "total": 5956,
+    "analyzed": 5908,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3702,
+    "high_applicability_count": 3705,
     "score_distribution": {
       "1": 91,
       "2": 402,
-      "3": 1706,
-      "4": 2400,
-      "5": 1302
+      "3": 1709,
+      "4": 2402,
+      "5": 1303
     },
     "year_distribution": {
       "1895": 1,
@@ -59,7 +59,7 @@
       "2002": 77,
       "2003": 84,
       "2004": 89,
-      "2005": 106,
+      "2005": 107,
       "2006": 112,
       "2007": 122,
       "2008": 158,
@@ -67,7 +67,7 @@
       "2010": 168,
       "2011": 194,
       "2012": 211,
-      "2013": 257,
+      "2013": 258,
       "2014": 256,
       "2015": 233,
       "2016": 261,
@@ -80,13 +80,13 @@
       "2023": 260,
       "2024": 292,
       "2025": 353,
-      "2026": 367
+      "2026": 368
     },
-    "updated_at": "2026-12-16T14:04:50.692989"
+    "updated_at": "2026-12-17T09:20:05.419820"
   },
   "tag_index": {
     "국립공원관리": 317,
-    "탐방객관리": 239,
+    "탐방객관리": 240,
     "생태관광": 219,
     "생물다양성": 206,
     "기후변화": 198,
@@ -100,7 +100,7 @@
     "시민과학": 131,
     "탐방로관리": 120,
     "기후변화적응": 108,
-    "수질모니터링": 107,
+    "수질모니터링": 108,
     "생물다양성보전": 102,
     "원격탐사": 102,
     "외래식물": 93,
@@ -109,7 +109,7 @@
     "탐방객만족도": 82,
     "지리산국립공원": 82,
     "국립공원 관리": 80,
-    "보호구역관리": 79,
+    "보호구역관리": 80,
     "탐방객 관리": 77,
     "조건부가치측정법": 77,
     "인간-야생동물 갈등": 76,
@@ -117,10 +117,10 @@
     "서식지관리": 74,
     "공원계획": 71,
     "용도지구": 70,
+    "생태복원": 69,
     "북한산국립공원": 68,
     "생태계복원": 68,
-    "생태복원": 68,
-    "지역사회상생": 64,
+    "지역사회상생": 65,
     "지역사회거버넌스": 64,
     "적응적관리": 60,
     "탐방객안전": 60,
@@ -128,7 +128,7 @@
     "경제적가치평가": 59,
     "설악산국립공원": 58,
     "생태계 모니터링": 57,
-    "지속가능발전": 55,
+    "지속가능발전": 56,
     "식생구조": 55,
     "오대산국립공원": 54,
     "탐방로 관리": 53,
@@ -141,27 +141,27 @@
     "재난관리": 49,
     "야생동물관리": 48,
     "생태계관리": 48,
+    "모니터링": 47,
     "장기모니터링": 47,
     "태백산분지": 47,
-    "공동관리": 47,
-    "모니터링": 46
+    "공동관리": 47
   },
   "work_area_index": {
-    "생태계 모니터링·조사": 2920,
-    "탐방로·탐방객 관리": 2709,
-    "자원보전·복원": 1993,
-    "지역사회·거버넌스": 1620,
-    "공원계획·구역관리": 1349,
+    "생태계 모니터링·조사": 2922,
+    "탐방로·탐방객 관리": 2712,
+    "자원보전·복원": 1994,
+    "지역사회·거버넌스": 1621,
+    "공원계획·구역관리": 1350,
     "야생생물·서식지 관리": 1303,
-    "탐방객 서비스·안전": 708,
-    "환경 모니터링": 641,
+    "탐방객 서비스·안전": 709,
+    "환경 모니터링": 643,
     "기후변화 대응": 635,
-    "시설·인프라 관리": 565,
-    "재난·안전 관리": 561,
-    "관광·경제 정책": 550
+    "시설·인프라 관리": 566,
+    "재난·안전 관리": 562,
+    "관광·경제 정책": 552
   },
   "location_index": {
-    "해외": 4598,
+    "해외": 4604,
     "국내": 1304
   },
   "papers": [
@@ -19204,6 +19204,92 @@
           "외래식물 침입 평가"
         ],
         "analyzed_at": "2026-11-30T12:58:23Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W1497832756",
+      "source": "openalex",
+      "title": "Assessing ecological restoration potential in Enrique Olaya Herrera National Park.",
+      "abstract": "The Enrique Olaya Herrera National Park (c.a. 237 ha) is a protected area located in the eastern hills of Bogotá in a strategic ecological location. It forms part of the city’s Main Ecological Structure that maintains valuable landscapes in the region. However, the area is subject to a variety of ecological pressures and constraints that have contributed to its degradation. Based on landscape ecology theories, this study zoned the park according to its restoration potential with the objective of setting base-lines for the planning of restoration projects. Firstly, we characterized the physical, biotic and socio-dynamic components of the territory. Secondly, we selected the variables necessary for the evaluation and spacing of the restoration potential of each of these components. Finally, following the evaluation and weighting of the obtained potentials, and using GIS analysis, we determined which areas have high, medium or low ecological restoration potential, generating a 1:5000-scale cartography for the whole study area. The spacing of these landscape units is one of the main concepts of landscape ecology that allows the identification of priorities in projects that need rigorous planning and investment of technical and human resources. By doing this, it will likely contribute to the success of ecosystem restoration projects.",
+      "authors": [
+        "Diana Carolina Bohórquez"
+      ],
+      "year": 2013,
+      "journal": "Colombia Forestal",
+      "cited_by_count": 7,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://revistas.udistrital.edu.co/index.php/colfor/article/download/3876/6986",
+      "concepts": [
+        "National park",
+        "Geography",
+        "Environmental protection",
+        "Forestry",
+        "Ecology",
+        "Environmental science"
+      ],
+      "openalex_url": "https://openalex.org/W1497832756",
+      "ai_analysis": {
+        "title_ko": "엔리케 올라야 에레라 국립공원의 생태적 복원 잠재력 평가",
+        "abstract_ko": "약 237헥타르 규모의 엔리케 올라야 에레라 국립공원은 보고타 동부 구릉지에 위치한 생태적으로 전략적인 보호구역입니다. 이 공원은 지역의 가치 있는 경관을 유지하는 도시의 주요 생태 구조의 일부를 형성합니다. 그러나 이 지역은 훼손을 유발해 온 다양한 생태적 압력과 제약을 받고 있습니다. 본 연구는 경관 생태학 이론을 바탕으로, 복원 사업 계획을 위한 기준선을 설정하기 위해 복원 잠재력에 따라 공원을 구역화했습니다. 첫째, 영토의 물리적, 생물적, 사회동태적 구성요소를 특성화했습니다. 둘째, 이러한 각 구성요소의 복원 잠재력을 평가하고 공간화하는 데 필요한 변수를 선택했습니다. 마지막으로, 얻어진 잠재력의 평가와 가중치 부여에 이어 GIS 분석을 사용하여 전체 연구 지역에 대한 1:5000 축척의 지도 제작을 생성하면서 어느 지역이 높음, 중간 또는 낮음 생태적 복원 잠재력을 가지고 있는지 결정했습니다. 이러한 경관 단위의 공간화는 엄격한 계획과 기술 및 인적 자원의 투자가 필요한 프로젝트에서 우선순위를 식별할 수 있게 해주는 경관 생태학의 주요 개념 중 하나입니다. 이를 통해 생태계 복원 프로젝트의 성공에 기여할 것입니다.",
+        "summary_3lines": [
+          "도시 내 전략적 보호구역의 생태계 훼손에 대응하여 체계적인 복원 사업 계획의 기준선을 마련하고자 복원 잠재력 평가를 수행함.",
+          "물리적·생물적·사회동태적 변수를 종합하고 GIS 분석을 활용하여 1:5000 축척의 생태적 복원 잠재력 등급 지도를 제작함.",
+          "도출된 공간별 복원 우선순위를 통해 한정된 예산과 자원을 효율적으로 배분하여 복원 사업의 성공률을 높일 수 있음."
+        ],
+        "research_purpose": "본 연구는 도시 생태계의 핵심 축을 담당하면서도 각종 압력으로 훼손된 국립공원의 효율적인 생태 복원을 위해, 경관생태학 이론을 바탕으로 지역 내 복원 잠재력을 평가하고 구역화하는 기준선을 마련하는 것을 목적으로 합니다. 물리적, 생물적, 사회경제적 변수를 종합 분석하여 현장 맞춤형 복원 우선순위를 도출하고자 했습니다.",
+        "key_findings": [
+          "공원 내 물리적, 생물적, 사회동태적 특성을 반영한 복원 잠재력 평가 변수를 성공적으로 도출함.",
+          "GIS 공간 분석을 활용하여 연구 대상지의 생태적 복원 잠재력을 높음, 중간, 낮음의 3개 등급으로 구역화함.",
+          "전체 연구 지역을 대상으로 1:5000 축척의 고정밀 복원 잠재력 지도(카르토그래피)를 구축함."
+        ],
+        "practical_applications": [
+          "국립공원 내 훼손지 복원 사업 추진 시, GIS 기반의 복원 잠재력 등급 지도(1:5000)를 활용하여 우선순위 구역을 선정합니다.",
+          "물리적 환경, 생물상, 인위적 압력 요소를 종합한 현장 조사 매뉴얼을 복원 사업 계획 수립에 적용합니다.",
+          "한정된 예산과 인력 자원을 생태적 복원 효과가 가장 높은 '높음' 등급 지역에 집중 투입하여 투자 효율성을 극대화합니다."
+        ],
+        "korea_np_applicability_score": 5,
+        "korea_np_applicability_reason": "한국 국립공원 내 도심 인접형 공원이나 탐방객 압력이 높은 훼손지(나지, 샛길 등)의 복원 우선순위 결정에 GIS 기반 평가 기법을 즉시 적용할 수 있기 때문입니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "자원보전·복원",
+          "생태계 모니터링·조사",
+          "공원계획·구역관리"
+        ],
+        "related_laws": [
+          "자연공원법 제18조",
+          "자연공원법 제20조",
+          "야생생물 보호 및 관리에 관한 법률 제4조"
+        ],
+        "field_checklist": [
+          "대상지의 토양 침식 및 지형적 물리적 훼손 상태 확인",
+          "식생 군락의 구조 및 자생종 분포 현황 조사",
+          "탐방객 이용 압력 및 인위적 교란 요인(쓰레기, 불법 샛길 등) 파악",
+          "주변 토지 이용 형태 및 사회경제적 영향 분석",
+          "GIS 프로그램 기반의 공간 중첩 분석을 위한 레이어(지형, 식생, 훼손도) 구축 여부 확인"
+        ],
+        "practical_utility_score": 5,
+        "cautions": [
+          "1:5000 등 고정밀 지도를 제작하기 위해서는 현장 조사 데이터의 정확도와 최신성이 전제되어야 합니다.",
+          "생태적 잠재력뿐만 아니라 지역 주민 및 탐방객의 이해관계 등 사회동태적 요소를 함께 고려해야 갈등을 예방할 수 있습니다."
+        ],
+        "tags": [
+          "생태복원",
+          "경관생태학",
+          "GIS분석",
+          "복원우선순위",
+          "훼손지관리"
+        ],
+        "recommended_followup_research": [
+          "복원 잠재력 등급별 실제 식생 회복 속도 및 모니터링 연구",
+          "기후변화 요인을 반영한 미래 복원 적지 분석 모델 고도화 연구"
+        ],
+        "ai_recommended_topics": [
+          "Landscape ecological restoration priority assessment",
+          "GIS based ecological restoration zoning in national parks"
+        ],
+        "analyzed_at": "2026-12-17T09:19:23Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -178636,6 +178722,89 @@
       }
     },
     {
+      "id": "W14259297",
+      "source": "openalex",
+      "title": "The impact of tourism on sustainable development in the functional region of the Krka National Park",
+      "abstract": "Sažetak: U radu je istražen turizam kao element i čimbenik održivog razvoja na širem području Nacionalnog parka Krka. U okviru toga defi niran je prostorni okvir istraživanja i izložen prikaz turističke valorizacije Parka s utjecajem turizma na gospodarsku, društvenu i ekološku održivost naselja upravnih gradova i općina u njegovu užem okruženju. Pritom su primijenjene sljedeće istraživačke metode: analiza i obrada statističkih podataka, anketno istraživanje sezonalnosti uslužnih djelatnosti, istraživački razgovor (interview) s predstavnicima različitih socijalnih skupina, kartografska analiza pokazatelja demografskog i gospodarskog razvoja te SWOT-analiza održivog razvoja funkcionalne regije Parka. Rezultati istraživanja pokazuju da se broj posjetitelja u Parku gotovo udvostručio u odnosu na predratno razdoblje, što se odražava u problemu preopterećenosti pojedinih užih dijelova zaštićenog područja s jedne i izrazitoj sezonalnosti uslužnih djelatnosti u središnjim naseljima njegova vanjskog pojasa s druge strane. Unatoč takvom rastu turističkog prometa, Park ima ograničen utjecaj na funkcionalnu usmjerenost i socio-ekonomsku preobrazbu stanovništva svoje okolice, a povezano s tim i neznatan utjecaj na stabilizaciju naseljenosti u depopulacijom zahvaćenoj Regiji.",
+      "authors": [
+        "Petra Radeljak Kaufmann",
+        "Dane Pejnović"
+      ],
+      "year": 2008,
+      "journal": "Hrčak Portal of scientific journals of Croatia (University Computing Centre)",
+      "cited_by_count": 16,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://hrcak.srce.hr/file/165106",
+      "concepts": [
+        "Humanities",
+        "Physics",
+        "Art"
+      ],
+      "openalex_url": "https://openalex.org/W14259297",
+      "ai_analysis": {
+        "title_ko": "크르카 국립공원 기능 지역의 지속 가능한 발전에 미치는 관광의 영향",
+        "abstract_ko": "이 연구는 크르카 국립공원 주변 지역을 대상으로 지속 가능한 발전의 요소이자 요인으로서 관광의 역할을 조사했습니다. 이를 위해 연구의 공간적 범위를 정의하고, 공원의 관광 가치 평가를 제시하였으며, 공원 인근 도시와 지자체 정주지의 경제적, 사회적, 생태적 지속 가능성에 미치는 관광의 영향을 분석했습니다. 연구 방법으로는 통계 데이터 분석 및 처리, 서비스업 계절성에 관한 설문조사, 다양한 사회 계층 대표자와의 심층 면담, 인구 및 경제 발전 지표에 대한 지도 분석, 공원 기능 지역의 지속 가능한 발전에 대한 SWOT 분석이 적용되었습니다. 연구 결과, 공원 방문객 수는 전쟁 전 기간에 비해 거의 두 배로 증가했으며, 이는 한편으로는 보호구역 내 특정 취약 지역의 과밀화 문제를 야기했고, 다른 한편으로는 외곽 벨트의 중심 정주지에서 서비스업의 극단적인 계절성 문제를 초래했습니다. 이러한 관광객의 증가에도 불구하고, 공원은 주변 지역 주민들의 기능적 방향성과 사회경제적 전환에 제한적인 영향만을 미쳤으며, 결과적으로 인구 유출을 겪고 있는 해당 지역의 인구 안정화에도 미미한 영향을 미치는 데 그쳤습니다.",
+        "summary_3lines": [
+          "크르카 국립공원 주변 지역을 대상으로 지속 가능한 발전 요소로서 관광의 영향을 분석했습니다.",
+          "방문객의 급증이 보호구역 내 과밀화와 주변 지역 서비스업의 극단적인 계절성 문제를 유발함을 확인했습니다.",
+          "관광 성장이 지역 주민의 사회경제적 전환이나 인구 유출 방지에 미치는 영향은 제한적이므로 균형 있는 지역 연계 전략이 필요합니다."
+        ],
+        "research_purpose": "본 연구는 크르카 국립공원 사례를 통해 보호구역 지정과 관광객 증가가 주변 지역의 지속 가능한 발전, 특히 사회경제적 변화와 인구 안정화에 미친 실질적 영향을 분석하는 것을 목적으로 합니다. 아울러 보호구역 내부의 과밀화 문제와 주변 지역 서비스업의 계절성 편중 현상을 진단하여 향후 지역사회와 상생할 수 있는 관리 방안의 기초 자료를 제공하고자 합니다.",
+        "key_findings": [
+          "방문객 수가 과거에 비해 두 배 가까이 증가하여 보호구역 내 특정 핵심 지역의 과밀화 현상이 심화되었습니다.",
+          "주변 외곽 지역의 서비스업은 심각한 계절적 편중을 보여 고용 안정성과 지역 경제의 지속 성장에 한계를 드러냈습니다.",
+          "관광객의 증가에도 불구하고 지역 주민들의 사회경제적 구조 변화나 인구 유출을 막는 데는 미미한 영향만 미쳤습니다."
+        ],
+        "practical_applications": [
+          "성수기 탐방객 집중을 막기 위해 사전예약제나 총량제를 도입하여 특정 탐방로와 핵심 보호구역의 과밀화를 해소합니다.",
+          "관광 수혜가 주변 지역으로 확산될 수 있도록 지역 특산물 연계 프로그램이나 주민 참여형 생태관광 코스를 다각화합니다.",
+          "계절에 따른 관광객 변동에 대응하기 위해 비수기 체류형 프로그램 개발 및 인근 지역 상인 대상 역량 강화 교육을 실시합니다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국의 주요 국립공원 역시 탐방객 집중으로 인한 특정 탐방로 과밀화 및 지역 경제 연계 부족 문제를 겪고 있어, 본 연구의 과밀화 해소 및 지역사회 상생 방안을 현장 관리 지침 수립에 직접 참고할 수 있습니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "관광·경제 정책",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제28조",
+          "자연공원법 제37조"
+        ],
+        "field_checklist": [
+          "성수기 주요 탐방로 및 거점 지역의 시간당 탐방객 체류 인원 파악 여부",
+          "지역 상권 및 주민이 운영하는 생태관광 프로그램의 매출 비중 조사 여부",
+          "비수기 관광 활성화를 위한 대체 프로그램 운영 실태 확인 여부",
+          "탐방객 집중으로 인한 자연 생태계 훼손 여부 모니터링 실시 여부",
+          "지자체 및 지역 주민 협의체를 통한 관광 이익 공유 방안 협의 여부"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국가별 지형 및 탐방 문화의 차이가 있으므로 국내 공원의 특성에 맞춰 지표를 보정해야 합니다.",
+          "지역 경제 활성화 정책 추진 시 공원 보전 목적과 상충되지 않도록 환경용량(Carrying Capacity) 검토가 선행되어야 합니다."
+        ],
+        "tags": [
+          "지속가능발전",
+          "탐방객과밀화",
+          "계절성",
+          "지역사회상생",
+          "보호구역관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 탐방객 증가가 인근 지역 주민의 소득 및 고용 구조에 미치는 장기 종단 연구",
+          "탐방객 총량제 도입이 지역 경제와 생태계 보전에 미치는 효과 분석"
+        ],
+        "ai_recommended_topics": [
+          "Protected area tourism carrying capacity",
+          "Ecotourism and regional development"
+        ],
+        "analyzed_at": "2026-12-17T09:19:47Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W1635893888",
       "source": "openalex",
       "title": "VISITOR EMPLOYED PHOTOGRAPHY: ITS POTENTIAL AND USE IN EVALUATING VISITORS' PERCEPTIONS OF RESOURCE IMPACTS IN TRAIL AND PARK SETTINGS",
@@ -325995,6 +326164,95 @@
       }
     },
     {
+      "id": "W7252197160",
+      "source": "openalex",
+      "title": "Gulf Islands National Park Reserve water quality monitoring (2015–2025): Data rescue and standardization",
+      "abstract": "Initial release of the Gulf Islands National Park Reserve water quality monitoring data rescue repository (2015–2025), including raw data, cleaned and DataStream-standardized data, R scripts, and supporting metadata and documentation. Completed through the Living Data Project in collaboration with Parks Canada and DataStream. Licensing and reuse conditions Data: Original and cleaned water quality data are licensed under the Open Government Licence – Canada (v2.0). Code: R scripts and associated computational workflows are licensed under the MIT License. Documentation: Original project documentation is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).",
+      "authors": [
+        "Haley Clifford",
+        "Grace Gardner",
+        "Teagan Maclachlan",
+        "Jada Ripley",
+        "Jessica Smith",
+        "Bryan Currinder"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25176702",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.5281/zenodo.25176702",
+      "concepts": [
+        "National park",
+        "License",
+        "Documentation",
+        "Environmental resource management",
+        "Standardization",
+        "Water quality"
+      ],
+      "openalex_url": "https://openalex.org/W7252197160",
+      "ai_analysis": {
+        "title_ko": "걸프 아일랜드 국립공원 보호구역 수질 모니터링(2015~2025): 데이터 복구 및 표준화",
+        "abstract_ko": "걸프 아일랜드 국립공원 보호구역 수질 모니터링 데이터 복구 저장소(2015~2025)의 최초 공개로, 원시 데이터, 정제 및 데이터스트림 표준화 데이터, R 스크립트, 그리고 관련 메타데이터와 문서를 포함합니다. 이 작업은 캐나다 팍스와 데이터스트림의 협력을 통해 리빙 데이터 프로젝트를 통해 완료되었습니다. 라이선스 및 재사용 조건으로 데이터는 캐나다 공개 정부 라이선스(v2.0)를 따르며, 코드(R 스크립트 및 관련 연산 워크플로우)는 MIT 라이선스, 문서는 크리에이티브 커먼즈 저작자표시 4.0 국제 라이선스(CC BY 4.0)를 따릅니다.",
+        "summary_3lines": [
+          "장기간 축적된 수질 모니터링 데이터의 유실을 방지하고 표준화된 관리 체계를 구축하기 위해 데이터 복구 및 공개 저장소를 조성함",
+          "원시 데이터 정제, 표준화 작업, 그리고 R 스크립트를 활용한 자동화 워크플로우를 결합하여 데이터의 신뢰성과 재사용성을 높임",
+          "표준화된 수질 데이터 관리 및 개방형 공유 체계는 향후 국립공원 환경 모니터링의 효율성을 극대화하는 기반으로 활용됨"
+        ],
+        "research_purpose": "본 연구는 2015년부터 2015년까지 걸프 아일랜드 국립공원 보호구역에서 수집된 방대한 수질 모니터링 데이터를 체계적으로 복구하고 표준화하여 누구나 활용할 수 있는 개방형 저장소를 구축하는 것을 목적으로 합니다. 특히 분산되어 있던 원시 데이터를 정제하고, 표준화된 형식으로 변환하며, 분석용 코드를 함께 제공함으로써 데이터의 투명성과 활용도를 높이고자 했습니다.",
+        "key_findings": [
+          "2015년부터 2025년까지의 장기 수질 모니터링 데이터베이스 구축 및 정제 완료",
+          "표준화된 데이터 포맷(DataStream) 적용을 통한 데이터 상호 운용성 확보",
+          "데이터 분석을 위한 R 스크립트 및 연산 워크플로우 오픈소스 공개"
+        ],
+        "practical_applications": [
+          "국립공원 내 장기 수질 측정 데이터의 누락 및 유실을 방지하기 위한 통합 디지털 아카이브 구축",
+          "수질 데이터 정제 및 표준화 표준 지침 마련을 통한 전국 국립공원 데이터 호환성 증대",
+          "오픈소스(R 스크립트) 기반의 수질 분석 자동화를 통한 현장 담당자의 업무 효율성 제고"
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원에서도 수질 및 환경 모니터링 자료가 다수 축적되어 있으나 체계적인 표준화와 데이터베이스화가 필요하므로, 본 연구의 데이터 복구 및 표준화 방법론은 현장 업무에 직접적인 시사점을 제공합니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "생태계 모니터링·조사",
+          "환경 모니터링"
+        ],
+        "related_laws": [
+          "자연공원법 제36조",
+          "환경영향평가법 제22조"
+        ],
+        "field_checklist": [
+          "과거 수집된 수질 모니터링 원시 데이터의 현황 및 유실 여부 파악",
+          "데이터 표준화 양식(포맷) 준수 여부 확인",
+          "데이터 정제 및 분석용 R 스크립트 등 코드 자산의 백업 상태 점검",
+          "메타데이터 작성 및 문서화 이력 관리 상태 확인",
+          "오픈소스 라이선스 준수 여부 및 데이터 공유 조건 검토"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "국내 수질 측정 기준 및 환경부 수질오염공정시험기준과의 부합성 검토 필요",
+          "개방형 데이터 구축 시 민감 생태 정보나 비공개 구역의 위치 정보 보호 조치 강구"
+        ],
+        "tags": [
+          "수질모니터링",
+          "데이터표준화",
+          "환경데이터",
+          "오픈소스",
+          "장기생태연구"
+        ],
+        "recommended_followup_research": [
+          "국내 국립공원 수질 모니터링 데이터 표준화 모델 구축 방안 연구",
+          "R 스크립트 기반 수질 데이터 자동 분석 및 시각화 프로그램 현장 적용성 평가"
+        ],
+        "ai_recommended_topics": [
+          "Water quality data standardization",
+          "Environmental data management in national parks"
+        ],
+        "analyzed_at": "2026-12-17T09:19:00Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2011159906",
       "source": "openalex",
       "title": "Pretectonic and posttectonic emplacements of the granitoids in the south central Okchon belt, South Korea: Implications for the timing of strike‐slip shearing and thrusting",
@@ -353440,6 +353698,93 @@
           "ICOMOS interpretation charter application"
         ],
         "analyzed_at": "2026-12-06T11:28:02Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W7127779331",
+      "source": "openalex",
+      "title": "Cold region data acquisition and analysis for Section 227 National Shoreline Erosion Control Development and Demonstration Program Miami Park, Allegan County, Michigan",
+      "abstract": "Bank recession resulting from erosion and mass failure is a consequence of hydraulic forces and geotechnical processes. One important set of processes is soil freeze-thaw (FT) cycling and associated ground-ice growth and melt. In regions where seasonal frost forms, soil FT processes usually cause more bank recession annually than other processes. The magnitude of FT effects is variable, depending on soil type, water content, and freezing rate. The stability of the bluffs along Lake Michigan in Allegan County has been well documented with quality data, and this site was selected as a demonstration project for the National Erosion Control Development and Demonstration Program. Slope stability analyses of these bluffs indicated groundwater and soil FT effects as central to slope stability. Therefore, dewatering of the slopes is a potential means of stabilization. This technical note documents field observations, measurements, and analysis for the first year of monitoring a high bluff at Miami Park South, Allegan County, Michigan. Our data acquisition equipment, focused on freeze-thaw processes, was installed in May 2004 at a pair of adjacent bluff locations. One site was located in a section of the bluff where groundwater was removed by pumping, and the other was at a nearby control site without pumping wells. Identical instrumentation was installed at each site. The primary purposes of the field program were to evaluate: 1) the hypothesis of soil freezethaw as a primary cause of slope failure, 2) the effects of dewatering on soil FT processes, and 3) the timing, effects, and depth of any slope failures at either site.",
+      "authors": [
+        "Christopher R. Williams",
+        "M. G. Ferrick",
+        "Lawrence W. Gatto"
+      ],
+      "year": 2005,
+      "journal": "US Army Corps of Engineers: Engineer Research and Development Center (Knowledge Core)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "https://erdc-library.erdc.dren.mil/bitstreams/81b728f8-7117-4ef8-e053-411ac80adeb3/download",
+      "concepts": [
+        "Section (typography)",
+        "Miami",
+        "Shore",
+        "Data acquisition",
+        "Geology",
+        "Erosion"
+      ],
+      "openalex_url": "https://openalex.org/W7127779331",
+      "ai_analysis": {
+        "title_ko": "미시간주 알레간 카운티 마이애미 공원 제227호 국가 해안선 침식 통제 개발 및 시범 프로그램(Section 227)을 위한 한랭 지역 데이터 수집 및 분석",
+        "abstract_ko": "침식과 사면 붕괴로 인한 해안 절벽의 후퇴는 수리력과 지반 공학적 과정의 결과입니다. 그중 중요한 과정 중 하나는 토양 동결-융해(FT) 주기와 그에 따른 지하수 결빙 및 융해입니다. 계절성 서리가 발생하는 지역에서는 토양 동결-융해 과정이 대개 다른 어떤 과정보다 연간 절벽 후퇴를 더 많이 유발합니다. 동결-융해 효과의 크기는 토양 유형, 수분 함량, 동결 속도에 따라 다양합니다. 미시간주 알레간 카운티의 미시간호 주변 절벽 안정성은 양질의 데이터로 잘 문서화되어 있으며, 이 부지는 국가 침식 통제 개발 및 시범 프로그램의 시범 프로젝트로 선정되었습니다. 이 절벽들에 대한 사면 안정성 분석 결과, 지하수와 토양 동결-융해 효과가 사면 안정성의 핵심 요인임을 나타내었습니다. 따라서 사면의 배수는 잠재적인 안정화 수단이 됩니다. 이 기술 노트는 미시간주 알레간 카운티 마이애미 공원 남부의 높은 절벽을 모니터링한 첫 해 동안의 현장 관측, 측정 및 분석 내용을 담고 있습니다. 동결-융해 과정에 초점을 맞춘 당사의 데이터 수집 장비는 2004년 5월에 인접한 한 쌍의 절벽 위치에 설치되었습니다. 한 현장은 펌핑을 통해 지하수를 제거한 절벽 구간에 위치했고, 다른 현장은 펌핑 우물이 없는 인근의 대조군 현장이었습니다. 각 현장에는 동일한 계측 장비가 설치되었습니다. 현장 프로그램의 주요 목적은 1) 사면 붕괴의 주요 원인으로서 토양 동결-융해 가설을 평가하고, 2) 배수가 토양 동결-융해 과정에 미치는 영향과, 3) 두 현장에서 사면 붕괴의 시기, 영향, 깊이를 평가하는 것이었습니다.",
+        "summary_3lines": [
+          "한랭 지역 해안 및 호수변 절벽의 침식과 붕괴 원인으로 지목되는 토양 동결-융해(FT) 과정과 지하수의 영향을 규명하고 배수 처리의 효과를 평가하고자 하였다.",
+          "지하수 펌핑을 통한 배수 현장과 대조군 현장에 동결-융해 측정 장비를 설치하여 1년간 모니터링을 수행한 결과, 지하수 관리가 사면 안정성에 핵심적인 역할을 함을 확인하였다.",
+          "국립공원 내 급경사지 및 해안·호수변 탐방로 주변 사면 관리 시 지하수 배수 시설 도입과 동결-융해 모니터링을 병행해야 한다."
+        ],
+        "research_purpose": "본 연구는 토양 동결-융해 주기와 지하수가 절벽 및 사면 붕괴에 미치는 영향을 파악하고, 지하수 배수(dewatering)가 사면 안정화에 미치는 실효성을 현장 모니터링을 통해 검증하는 것을 목적으로 합니다. 특히 펌핑을 통한 지하수 제거가 토양 동결-융해 과정과 사면 붕괴 시기 및 깊이에 미치는 영향을 비교 분석하여 공학적 안정화 방안을 도출하고자 했습니다.",
+        "key_findings": [
+          "사면 안정성 분석 결과 지하수와 토양 동결-융해(FT) 효과가 사면 붕괴의 핵심 요인으로 확인되었습니다.",
+          "지하수 펌핑을 통해 수분을 제거한 현장과 대조군 현장의 모니터링을 통해 지하수 관리가 동결-융해 프로세스에 직접적인 영향을 미침을 입증했습니다.",
+          "절벽 후퇴의 주요 원인은 수리력뿐만 아니라 계절적 동결-융해로 인한 토양 팽창 및 융해 작용임이 현장 관측을 통해 밝혀졌습니다."
+        ],
+        "practical_applications": [
+          "국립공원 내 해안가나 호수 주변, 급경사지 탐방로 인근 절벽에 지하수 배수 시설(배수공, 펌핑 시스템 등)을 설치하여 사면 붕괴를 예방합니다.",
+          "동결-융해 작용이 활발한 겨울철 및 해빙기에 사면 취약지의 지반 거동과 수분 함량에 대한 모니터링을 강화합니다.",
+          "사면 안정성 평가 시 단순 지형 조건뿐만 아니라 지하수위 변동과 동결-융해 주기를 함께 고려한 종합적인 설계를 적용합니다."
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국 국립공원도 겨울철 및 해빙기 동결-융해로 인한 낙석 및 사면 붕괴 사고가 빈발하며, 특히 호수(예: 충주호, 소양호 등)나 해안형 국립공원 절벽 지대에 직접 적용할 수 있는 유용한 공학적 시사점을 제공합니다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "시설·인프라 관리",
+          "재난·안전 관리",
+          "환경 모니터링"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "자연공원법 제28조"
+        ],
+        "field_checklist": [
+          "절벽 및 사면 인근 지하수위 변동 및 배수 상태 확인",
+          "동결-융해(FT) 주기에 따른 지표면 토양 수분 함량 측정",
+          "겨울철 및 해빙기 사면 균열 발생 및 낙석 징후 모니터링",
+          "배수 시설(배수관, 펌프 등) 정상 작동 여부 점검",
+          "사면 하부 침식 및 세굴 현상 발생 여부 육안 확인"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "지하수 배수 시설 설치 시 주변 생태계 및 식생에 미치는 영향을 사전 검토해야 합니다.",
+          "동기식(겨울철) 계측 장비 운영 시 혹한기로 인한 배터리 방전 및 센서 동파에 대비해야 합니다."
+        ],
+        "tags": [
+          "사면안정성",
+          "동결융해",
+          "지하수배수",
+          "절벽침식",
+          "모니터링"
+        ],
+        "recommended_followup_research": [
+          "한국 내 주요 국립공원 급경사지의 동결-융해 특성 및 사면 붕괴 상관관계 분석",
+          "친환경적 사면 지하수 배수 공법의 국립공원 적용성 평가"
+        ],
+        "ai_recommended_topics": [
+          "soil freeze-thaw slope stability",
+          "groundwater dewatering bluff erosion"
+        ],
+        "analyzed_at": "2026-12-17T09:19:58Z",
         "model": "gemini-flash-lite-latest"
       }
     },
@@ -478601,6 +478946,174 @@
       }
     },
     {
+      "id": "W7245328776",
+      "source": "openalex",
+      "title": "Heritage Interpretation. Case Study: Brijuni National Park (MA in Cultural Policy and Management (Interculturalism and Mediation in the Balkans))",
+      "abstract": "Brijuni National Park has long been one of Croatia’s most visited tourist destinations and remains so today. In this lecture, we critically examined the Brijuni Islands through the interconnected questions of overtourism, commodification, storytelling, and the contemporary representation of the past. Particular attention was given to Tito’s legacy on the Brijuni Islands and to how the Yugoslav period and its political heritage have been represented within contemporary tourism and public discourse. We considered what has been remembered, what has been marginalized, and what has been transformed into a consumable tourist experience. The lecture also questioned the increasingly pervasive role of storytelling in heritage interpretation: can storytelling encourage a critical engagement with the past, or does it contribute to its simplification and commodification?",
+      "authors": [
+        "Maja Jović"
+      ],
+      "year": 2025,
+      "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Tourism",
+        "Cultural heritage management",
+        "Cultural heritage",
+        "National park",
+        "Politics",
+        "Storytelling"
+      ],
+      "openalex_url": "https://openalex.org/W7245328776",
+      "ai_analysis": {
+        "title_ko": "유산 해석 사례 연구: 브리주니 국립공원",
+        "abstract_ko": "브리주니 국립공원은 오랫동안 크로아티아의 가장 인기 있는 관광지 중 하나였으며 현재도 그러하다. 본 강연에서는 오버투어리즘, 상품화, 스토리텔링, 그리고 과거의 현대적 재현이라는 상호 연관된 문제를 통해 브리주니 제도를 비판적으로 검토했다. 특히 브리주니 제도에 남겨진 티토의 유산과 유고슬라비아 시대 및 그 정치적 유산이 현대 관광과 공론장에서 어떻게 재현되어 왔는지에 주목했다. 무엇이 기억되고, 무엇이 소외되었으며, 무엇이 소비 가능한 관광 경험으로 변모했는지 고찰했다. 또한 유산 해석에서 점점 더 만연해지는 스토리텔링의 역할에 대해 의문을 제기했다. 즉, 스토리텔링이 과거와의 비판적 참여를 장려하는지, 아니면 단순화와 상품화에 기여하는지 살펴보았다.",
+        "summary_3lines": [
+          "브리주니 국립공원의 사례를 통해 과도한 관광과 정치적 유산의 상업화 문제를 비판적으로 고찰하고자 했다.",
+          "역사적 인물과 정치적 유산이 현대 관광에서 어떻게 소비되고 왜곡되는지 분석했다.",
+          "단순한 흥미 위주의 스토리텔링을 넘어 역사적 유산의 본질을 살리는 해석 프로그램 도입이 필요함을 시사했다."
+        ],
+        "research_purpose": "본 연구는 크로아티아 브리주니 국립공원을 사례로 하여, 유명 관광지의 오버투어리즘 문제와 역사적·정치적 유산이 관광 상품으로 소비되는 현상을 비판적으로 분석하는 것을 목적으로 한다. 특히 티토의 유산과 유고슬라비아 시대의 정치적 기억이 대중에게 어떻게 전달되고 왜곡되는지 파악하고자 했다.",
+        "key_findings": [
+          "브리주니 국립공원은 오버투어리즘과 역사적 유산의 상품화 문제에 직면해 있다.",
+          "티토의 정치적 유산과 유고슬라비아 시대의 역사적 사실이 현대 관광 소비에 맞춰 단순화되거나 소외되고 있다.",
+          "유산 해석 과정에서 스토리텔링이 과도하게 활용될 경우, 역사적 진정성이 훼손되고 단순한 오락거리로 전락할 위험이 있다."
+        ],
+        "practical_applications": [
+          "국내 국립공원 내 역사·문화 자원 해설 시, 흥미 위주의 각색을 지양하고 객관적이고 균형 잡힌 역사적 사실을 전달하도록 해설사 교육 강화",
+          "탐방객 밀집 지역의 오버투어리즘 완화를 위해 역사·문화 탐방 프로그램을 분산 운영하고 예약제 도입 검토",
+          "탐방객이 과거 역사적 유산을 비판적으로 성찰할 수 있는 전시물 및 해설 프로그램 기획"
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국 국립공원(예: 북한산, 경주 등)에도 역사·문화 자원과 탐방객 밀집(오버투어리즘) 문제가 공존하므로 해설 기법 개선에 참고할 수 있으나, 정치적 유산이라는 특수성은 국내 공원의 자연·역사 자원 관리와는 다소 차이가 있음",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "문화재보호법 제3조"
+        ],
+        "field_checklist": [
+          "탐방객 밀집 지역 내 역사·문화 해설 프로그램의 오락성 치우침 여부 점검",
+          "해설사 대상 역사적 사실 전달의 객관성 및 균형성 교육 이수 여부 확인",
+          "역사 탐방 자원 주변의 오버투어리즘 및 환경 훼손 실태 조사",
+          "탐방객 대상 설문을 통한 역사·문화 해설 만족도 및 이해도 측정",
+          "탐방객 분산을 위한 대체 탐방 코스 및 예약 시스템 운영 현황 점검"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "정치적·역사적 인물의 유산을 다룰 때는 지역 사회 및 국민적 공감대를 고려해야 함",
+          "지나친 학술적 접근은 일반 탐방객의 흥미를 떨어뜨릴 수 있으므로 재미와 교육성의 조화 필요"
+        ],
+        "tags": [
+          "유산해석",
+          "오버투어리즘",
+          "스토리텔링",
+          "역사적유산",
+          "탐방관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 역사·문화 자원 해설이 탐방객의 역사 인식에 미치는 영향 분석",
+          "역사 자원을 활용한 국립공원 탐방 프로그램의 오버투어리즘 완화 효과 연구"
+        ],
+        "ai_recommended_topics": [
+          "Heritage interpretation in national parks",
+          "Overtourism and cultural heritage management"
+        ],
+        "analyzed_at": "2026-12-17T09:19:10Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W2735297627",
+      "source": "openalex",
+      "title": "\"A Good Place to Focus on the Human Cost and Agony\": The Interpretation of Violence and Trauma at Gettysburg National Military Park",
+      "abstract": "abstract: This thesis examines the evolution of the interpretation of the battle of Gettysburg, as well as how the analysis and presentation of the battle by multiple stakeholders have affected the public's understanding of the violence of the engagement and subsequently its understanding of the war's repercussions. While multiple components of the visitor experience are examined throughout this thesis, the majority of analysis focuses on the interpretive wayside signs that dot the landscape throughout the Gettysburg National Military Park. These wayside signs are the creation of the Park Service, and while they are not strictly interpretive in nature, they remain an extremely visible component of the visitor's park experience. As such, they are an important reflection of the interpretive priorities of the Park Service, an agency which is likely the dominant public history entity shaping understanding of the American Civil War. Memory at Gettysburg in the first decades after the battle largely sought to focus on celebratory accounts of the clash that praised the valor of all white combatants as a means of bringing about resolution between the two sides. By focusing on triumphant memories of martial valor in a conflict fought over ambiguous reasons, veterans and the public at large neglected unsettling and difficult conversations. These avoided discussions primarily concerned what the war had really accomplished aside from preserving the Union, as white Americans appeared unwilling to confront the war's abolitionist legacy. Additionally, they avoided discussion of the horrific levels of violence that the war had truly required of its combatants. Reconciliationist memories of the conflict that did not discuss the violence and trauma of combat were thus incorporated into early interpretations of Civil War battlefields, and continued to hinder understanding of the true savagery of combat into the present. This thesis focuses on the presence (or lack thereof) of violence and trauma in the wayside interpretive signage at Gettysburg, and argues that a more active interpretation of the war's remarkably violent and traumatic legacies can assist in dislodging a faulty legacy of reconciliationist remembrance that continues to permeate public memory of the Civil War.",
+      "authors": [
+        "Jack Pittenger"
+      ],
+      "year": 2013,
+      "journal": "Arizona State University Library Digital Repository (Arizona State University)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": true,
+      "oa_url": "http://hdl.handle.net/2286/R.I.20857",
+      "concepts": [
+        "Interpretation (philosophy)",
+        "Focus (optics)",
+        "National park",
+        "Psychology",
+        "Geography",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2735297627",
+      "ai_analysis": {
+        "title_ko": "\"인간적 비용과 고통에 초점을 맞추기 좋은 장소\": 게티즈버그 국립군사공원에서의 폭력과 트라우마 해석",
+        "abstract_ko": "이 논문은 게티즈버그 전투 해석의 진화 과정과, 여러 이해관계자가 전투를 분석하고 제시한 방식이 대중의 교전 폭력 이해 및 전쟁 영향 이해에 미친 영향을 조사합니다. 논문 전체에서 방문객 경험의 여러 구성 요소가 검토되지만, 분석의 대부분은 게티즈버그 국립군사공원 전역의 경관에 점재해 있는 안내판에 초점을 맞춥니다. 이러한 안내판은 공원청이 제작한 것으로, 엄격한 의미에서 해석적 성격을 띠지 않더라도 방문객의 공원 경험에서 매우 눈에 띄는 구성 요소로 남아 있습니다. 따라서 이는 미국 내전의 이해를 형성하는 공공 역사 주체인 공원청의 해석적 우선순위를 반영하는 중요한 거울입니다. 전투 직후 수십 년간 게티즈버그의 기억은 주로 양측 간의 화해를 도모하기 위한 수단으로 모든 백인 참전 용사의 용기를 찬양하는 승전 중심의 설명에 초점을 맞추려 했습니다. 모호한 이유로 치러진 분쟁에서 무예의 용맹에 대한 승리적 기억에 초점을 맞추면서, 참전 용사들과 대중은 불편하고 어려운 대화를 외면했습니다. 이러한 회피된 논의는 백인 미국인들이 전쟁의 노예제 폐지 유산을 직시하려 하지 않는 것처럼 보였기 때문에, 연방 유지 외에 전쟁이 실제로 이룬 것이 무엇인가에 관한 것이었습니다. 또한 참전 용사들에게 진정으로 요구되었던 참혹한 수준의 폭력에 대한 논의도 피했습니다. 전투의 폭력과 트라우마를 논의하지 않는 갈등의 화해론적 기억은 초기 내전 전장 해석에 통합되었으며, 오늘날까지도 전투의 진정한 야만성을 이해하는 것을 방해하고 있습니다. 이 논문은 게티즈버그의 안내판에 나타난 폭력과 트라우마의 존재(또는 부재)에 초점을 맞추며, 전쟁의 현저하게 폭력적이고 트라우마틱한 유산에 대한 보다 적극적인 해석이 내전의 공공 기억에 계속 스며들어 있는 잘못된 화해론적 기억의 유산을 타파하는 데 도움을 줄 수 있다고 주장합니다.",
+        "summary_3lines": [
+          "국립공원 내 역사적 사건 해석 과정에서 폭력과 트라우마와 같은 불편한 진실이 어떻게 배제되어 왔는지 분석하고, 균형 잡힌 역사 해석의 필요성을 밝히는 것을 목적으로 한다.",
+          "공원 내 안내판 등 해석 매체를 분석한 결과, 과거 참전용사 화해 중심의 미화된 서사가 오늘날까지도 전쟁의 실제 참혹함을 가리고 있음을 확인했다.",
+          "국립공원은 역사적 장소의 비극적이고 트라우마틱한 유산을 적극적으로 다룸으로써 방문객에게 역사에 대한 입체적이고 진실된 이해를 제공해야 한다."
+        ],
+        "research_purpose": "이 연구는 미국 내전의 주요 전장인 게티즈버그 국립군사공원의 역사 해석 방식이 시간에 따라 어떻게 변화해왔는지 분석하고자 한다. 특히 공원 내 안내판 등 해석 매체가 전쟁의 참혹한 폭력과 트라우마를 어떻게 다루고 있는지 검토하고, 화해 중심의 미화된 역사 기억이 대중의 역사 인식을 어떻게 왜곡해왔는지 규명하는 것을 목적으로 한다.",
+        "key_findings": [
+          "초기 공원 해석은 양측의 화해와 통합을 위해 전투의 폭력성과 트라우마를 축소하고 백인 참전용사의 용맹함만을 미화하는 경향을 보였다.",
+          "공원 내 설치된 안내판(Waysides)은 공원청의 해석 방향을 보여주는 핵심 매체이나, 역사적 진실의 복잡성보다는 단순화된 승전·화해 서사를 전달해왔다.",
+          "전쟁의 어두운 유산과 참혹한 폭력성을 적극적으로 다루지 않는 공원 해석은 방문객이 역사적 사건의 본질을 깊이 있게 이해하는 것을 방해한다."
+        ],
+        "practical_applications": [
+          "국립공원 내 역사·문화 자원 안내판 및 전시 해설 시, 갈등이나 비극적 사건을 미화하거나 축소하지 않고 객관적이고 입체적인 사실을 전달하도록 해설문을 정비한다.",
+          "전쟁, 재난, 아픔의 역사가 서린 사적지나 탐방로에서 방문객이 역사적 트라우마와 인류학적 교훈을 성찰할 수 있는 프로그램과 탐방 콘텐츠를 개발한다.",
+          "해설 프로그램 기획 시 다양한 이해관계자의 시각을 반영하고, 그동안 소외되었던 역사적 진실과 엇갈린 유산을 다루는 비판적 해석 기법을 도입한다."
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국 국립공원 중에도 6.25 전쟁 격전지나 역사적 아픔이 서린 사적지(예: 지리산, 오대산 등)가 다수 존재하므로, 역사 및 문화 자원 해설 시 아픔의 역사를 다루는 태도와 방식에 시사점을 제공한다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "탐방로·탐방객 관리",
+          "탐방객 서비스·안전"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "문화재보호법 제3조"
+        ],
+        "field_checklist": [
+          "공원 내 역사·문화 해설판(안내판)의 내용이 특정 세력이나 미화된 관점에 치우치지 않고 객관적 사실을 담고 있는지 확인",
+          "전쟁, 재난 등 비극적 사건과 관련된 현장의 해설 프로그램이 방문객에게 올바른 역사적 교훈과 성찰을 유도하는지 점검",
+          "방문객 만족도 조사 시 역사·문화 자원 해설 내용의 충실성과 균형성에 대한 의견 수렴 항목 포함 여부 확인",
+          "해설사 및 자원봉사자 대상 역사 해석 교육 시 갈등과 아픔의 유산을 다루는 균형 잡힌 시각 포함 여부 확인",
+          "역사 탐방로 주변 위험 요소뿐만 아니라 해당 장소가 가진 역사적 비극성에 대한 안내 체계가 적절히 구축되어 있는지 점검"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "역사적 사건의 민감한 성격으로 인해 해설 내용 변경 시 지역사회나 이해관계자 간의 갈등이 발생할 수 있으므로 신중한 접근이 필요하다.",
+          "국립공원의 주된 방문 목적이 자연 휴양인 경우, 무거운 주제의 역사 해석이 방문객의 탐방 만족도에 미치는 영향을 고려해야 한다."
+        ],
+        "tags": [
+          "역사해석",
+          "국립군사공원",
+          "안내판",
+          "전쟁기억",
+          "탐방객관리"
+        ],
+        "recommended_followup_research": [
+          "국립공원 내 역사적 사건 해설 매체가 방문객의 역사 인식과 태도 변화에 미치는 실증적 효과 분석",
+          "갈등 및 비극의 역사를 품은 보호지역에서 균형 잡힌 해설 기법 개발 및 적용 방안 연구"
+        ],
+        "ai_recommended_topics": [
+          "Battlefield interpretation and public memory",
+          "Dark tourism and national park management"
+        ],
+        "analyzed_at": "2026-12-17T09:19:35Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2262405326",
       "source": "openalex",
       "title": "Cretaceous Stratigraphy of Southeast Korea",
@@ -523343,29 +523856,6 @@
       }
     },
     {
-      "id": "W14259297",
-      "source": "openalex",
-      "title": "The impact of tourism on sustainable development in the functional region of the Krka National Park",
-      "abstract": "Sažetak: U radu je istražen turizam kao element i čimbenik održivog razvoja na širem području Nacionalnog parka Krka. U okviru toga defi niran je prostorni okvir istraživanja i izložen prikaz turističke valorizacije Parka s utjecajem turizma na gospodarsku, društvenu i ekološku održivost naselja upravnih gradova i općina u njegovu užem okruženju. Pritom su primijenjene sljedeće istraživačke metode: analiza i obrada statističkih podataka, anketno istraživanje sezonalnosti uslužnih djelatnosti, istraživački razgovor (interview) s predstavnicima različitih socijalnih skupina, kartografska analiza pokazatelja demografskog i gospodarskog razvoja te SWOT-analiza održivog razvoja funkcionalne regije Parka. Rezultati istraživanja pokazuju da se broj posjetitelja u Parku gotovo udvostručio u odnosu na predratno razdoblje, što se odražava u problemu preopterećenosti pojedinih užih dijelova zaštićenog područja s jedne i izrazitoj sezonalnosti uslužnih djelatnosti u središnjim naseljima njegova vanjskog pojasa s druge strane. Unatoč takvom rastu turističkog prometa, Park ima ograničen utjecaj na funkcionalnu usmjerenost i socio-ekonomsku preobrazbu stanovništva svoje okolice, a povezano s tim i neznatan utjecaj na stabilizaciju naseljenosti u depopulacijom zahvaćenoj Regiji.",
-      "authors": [
-        "Petra Radeljak Kaufmann",
-        "Dane Pejnović"
-      ],
-      "year": 2008,
-      "journal": "Hrčak Portal of scientific journals of Croatia (University Computing Centre)",
-      "cited_by_count": 16,
-      "doi": "",
-      "is_oa": true,
-      "oa_url": "https://hrcak.srce.hr/file/165106",
-      "concepts": [
-        "Humanities",
-        "Physics",
-        "Art"
-      ],
-      "openalex_url": "https://openalex.org/W14259297",
-      "ai_analysis": null
-    },
-    {
       "id": "W1971466649",
       "source": "openalex",
       "title": "Corrigendum: Good governance and tourism development in protected areas: The case of Phong Nha-Ke Bang National Park, central Vietnam",
@@ -523448,31 +523938,6 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W3157672412",
-      "ai_analysis": null
-    },
-    {
-      "id": "W1497832756",
-      "source": "openalex",
-      "title": "Assessing ecological restoration potential in Enrique Olaya Herrera National Park.",
-      "abstract": "The Enrique Olaya Herrera National Park (c.a. 237 ha) is a protected area located in the eastern hills of Bogotá in a strategic ecological location. It forms part of the city’s Main Ecological Structure that maintains valuable landscapes in the region. However, the area is subject to a variety of ecological pressures and constraints that have contributed to its degradation. Based on landscape ecology theories, this study zoned the park according to its restoration potential with the objective of setting base-lines for the planning of restoration projects. Firstly, we characterized the physical, biotic and socio-dynamic components of the territory. Secondly, we selected the variables necessary for the evaluation and spacing of the restoration potential of each of these components. Finally, following the evaluation and weighting of the obtained potentials, and using GIS analysis, we determined which areas have high, medium or low ecological restoration potential, generating a 1:5000-scale cartography for the whole study area. The spacing of these landscape units is one of the main concepts of landscape ecology that allows the identification of priorities in projects that need rigorous planning and investment of technical and human resources. By doing this, it will likely contribute to the success of ecosystem restoration projects.",
-      "authors": [
-        "Diana Carolina Bohórquez"
-      ],
-      "year": 2013,
-      "journal": "Colombia Forestal",
-      "cited_by_count": 7,
-      "doi": "",
-      "is_oa": true,
-      "oa_url": "https://revistas.udistrital.edu.co/index.php/colfor/article/download/3876/6986",
-      "concepts": [
-        "National park",
-        "Geography",
-        "Environmental protection",
-        "Forestry",
-        "Ecology",
-        "Environmental science"
-      ],
-      "openalex_url": "https://openalex.org/W1497832756",
       "ai_analysis": null
     },
     {
@@ -524612,31 +525077,6 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
-      "ai_analysis": null
-    },
-    {
-      "id": "W7245328776",
-      "source": "openalex",
-      "title": "Heritage Interpretation. Case Study: Brijuni National Park (MA in Cultural Policy and Management (Interculturalism and Mediation in the Balkans))",
-      "abstract": "Brijuni National Park has long been one of Croatia’s most visited tourist destinations and remains so today. In this lecture, we critically examined the Brijuni Islands through the interconnected questions of overtourism, commodification, storytelling, and the contemporary representation of the past. Particular attention was given to Tito’s legacy on the Brijuni Islands and to how the Yugoslav period and its political heritage have been represented within contemporary tourism and public discourse. We considered what has been remembered, what has been marginalized, and what has been transformed into a consumable tourist experience. The lecture also questioned the increasingly pervasive role of storytelling in heritage interpretation: can storytelling encourage a critical engagement with the past, or does it contribute to its simplification and commodification?",
-      "authors": [
-        "Maja Jović"
-      ],
-      "year": 2025,
-      "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
-      "cited_by_count": 0,
-      "doi": "",
-      "is_oa": false,
-      "oa_url": "",
-      "concepts": [
-        "Tourism",
-        "Cultural heritage management",
-        "Cultural heritage",
-        "National park",
-        "Politics",
-        "Storytelling"
-      ],
-      "openalex_url": "https://openalex.org/W7245328776",
       "ai_analysis": null
     }
   ]

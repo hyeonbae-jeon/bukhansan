@@ -107,11 +107,11 @@
     "national park zoning planning": 7,
     "national park cultural heritage management": 7,
     "national park entrance fee policy": 7,
-    "national park signage interpretation": 6,
-    "national park camping impact": 6,
-    "national park air quality monitoring": 6,
-    "national park water quality monitoring": 6,
-    "national park soil erosion control": 6,
+    "national park signage interpretation": 7,
+    "national park camping impact": 7,
+    "national park air quality monitoring": 7,
+    "national park water quality monitoring": 7,
+    "national park soil erosion control": 7,
     "national park economic valuation": 6,
     "national park community engagement": 6,
     "national park drone remote sensing": 6,
@@ -122,5 +122,5 @@
     "Dadohaehaesang": 6,
     "Chiaksan": 6
   },
-  "updated_at": "2026-12-16T14:04:26.854458"
+  "updated_at": "2026-12-17T09:18:53.582127"
 }
