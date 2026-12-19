@@ -1,15 +1,15 @@
 {
   "meta": {
-    "total": 5956,
-    "analyzed": 5908,
+    "total": 5958,
+    "analyzed": 5909,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
-    "high_applicability_count": 3705,
+    "high_applicability_count": 3706,
     "score_distribution": {
       "1": 91,
       "2": 402,
       "3": 1709,
-      "4": 2402,
+      "4": 2403,
       "5": 1303
     },
     "year_distribution": {
@@ -78,18 +78,18 @@
       "2021": 300,
       "2022": 246,
       "2023": 260,
-      "2024": 292,
+      "2024": 293,
       "2025": 353,
-      "2026": 368
+      "2026": 369
     },
-    "updated_at": "2026-12-18T09:13:31.051444"
+    "updated_at": "2026-12-19T09:01:41.597004"
   },
   "tag_index": {
     "국립공원관리": 317,
     "탐방객관리": 240,
     "생태관광": 219,
     "생물다양성": 206,
-    "기후변화": 198,
+    "기후변화": 199,
     "지역사회참여": 167,
     "생태계모니터링": 162,
     "국립공원": 161,
@@ -136,9 +136,9 @@
     "보호지역": 53,
     "산불관리": 52,
     "토양침식": 51,
+    "재난관리": 50,
     "환경모니터링": 49,
     "공원관리": 49,
-    "재난관리": 49,
     "야생동물관리": 48,
     "생태계관리": 48,
     "모니터링": 47,
@@ -148,7 +148,7 @@
   },
   "work_area_index": {
     "생태계 모니터링·조사": 2922,
-    "탐방로·탐방객 관리": 2712,
+    "탐방로·탐방객 관리": 2713,
     "자원보전·복원": 1994,
     "지역사회·거버넌스": 1621,
     "공원계획·구역관리": 1350,
@@ -156,12 +156,12 @@
     "탐방객 서비스·안전": 709,
     "환경 모니터링": 643,
     "기후변화 대응": 635,
-    "시설·인프라 관리": 566,
-    "재난·안전 관리": 562,
+    "시설·인프라 관리": 567,
+    "재난·안전 관리": 563,
     "관광·경제 정책": 552
   },
   "location_index": {
-    "해외": 4604,
+    "해외": 4605,
     "국내": 1304
   },
   "papers": [
@@ -326253,6 +326253,93 @@
       }
     },
     {
+      "id": "W7250397935",
+      "source": "openalex",
+      "title": "Disaster Resilient Heritage: Post Erosion Monitoring at the Archaeological Heritage of Niah National Park’s Caves Complex a Unesco World Heritage Site",
+      "abstract": "In 2025, the Archaeological Heritage of Niah National Park’s Caves Complex, recently inscribed as a United Nations Educational, Scientific, and Cultural Organization (UNESCO) World Heritage Site, had been hit by two natural disasters. Prolonged days of raining caused a flood event, subsequently followed by erosion. The flood event damaged infrastructure that comprised the customer service centre, accommodations, walkways and trail that played an important role in safety and mitigating tourism impact. The core archaeological zones such as Traders’ Cave, Great Cave and Painted Cave remained unaffected by the flood event. However, the erosion is putting the archaeological site and its fencing at risk. Thus, this event increased the risks towards the integrity of the archaeological site and indicated that the current condition of infrastructure is vulnerable to impact from natural disaster. This article serves to share the implementation of a disaster risk management plan by Sarawak Forestry Corporation, Sarawak Museum Department and relevant agencies. It describes the preparedness immediate response and post-disaster recovery strategies.",
+      "authors": [
+        "Mohd. Sherman bin Sauffi",
+        "Januarie Kulis"
+      ],
+      "year": 2026,
+      "journal": "The Sarawak Museum Journal",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.61507/smj22-2026-x4s2-02",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Archaeology",
+        "Cave",
+        "Preparedness",
+        "Geography",
+        "Flood myth",
+        "Natural (archaeology)"
+      ],
+      "openalex_url": "https://openalex.org/W7250397935",
+      "ai_analysis": {
+        "title_ko": "재난 회복력 있는 유산: 유네스코 세계문화유산 니아 국립공원 동굴 유적지의 침식 이후 모니터링",
+        "abstract_ko": "2025년, 최근 유네스코 세계문화유산으로 지정된 니아 국립공원 동굴 유적지가 두 차례의 자연재해를 겪었습니다. 장기간 이어진 폭우로 홍수가 발생한 뒤 토양 침식이 뒤따랐습니다. 홍수로 인해 고객 서비스 센터, 숙박시설, 탐방로 등 탐방객 안전과 관광 영향 저감에 중요한 역할을 하던 시설들이 파손되었습니다. 트레이더스 동굴, 그레이트 동굴, 페인티드 동굴 등 핵심 고고학 구역은 홍수 피해를 입지 않았으나, 침식으로 인해 유적지와 울타리가 위험에 처해 있습니다. 이에 따라 이번 재난은 고고학 유적지의 진정성에 대한 위험을 높였으며, 현재의 시설 상태가 자연재해의 영향에 취약함을 보여주었습니다. 본 논문은 사라도바 삼림공사, 사라도바 박물관 및 관련 기관들이 재난 위험 관리 계획을 어떻게 실행했는지 공유하며, 재난 발생 시의 대비, 즉각적인 대응, 그리고 재난 후 복구 전략을 설명합니다.",
+        "summary_3lines": [
+          "니아 국립공원 동굴 유적지에서 발생한 폭우와 홍수 및 침식 피해에 대응하기 위한 재난 위험 관리 계획의 실행 과정을 공유하고자 한다.",
+          "사라왁 산림공사 등 유관기관들이 협력하여 재난 발생 전의 대비부터 즉각적인 현장 대응, 그리고 재난 후 복구에 이르는 단계별 전략을 분석하였다.",
+          "기후변화로 인한 자연재해에 대비하여 국립공원 내 문화유산과 탐방 인프라의 취약성을 보완하고 체계적인 재난 관리 매뉴얼을 구축해야 한다."
+        ],
+        "research_purpose": "본 연구는 최근 유네스코 세계문화유산으로 지정된 니아 국립공원 동굴 유적지가 2025년 겪은 홍수와 침식 피해 사례를 바탕으로, 유관기관들이 실행한 재난 위험 관리 계획의 전 과정을 공유하는 것을 목적으로 한다. 이를 통해 재난 대비, 즉각적인 대응, 사후 복구 전략을 점검하고 문화유산 및 탐방 인프라의 재난 회복력을 높이고자 한다.",
+        "key_findings": [
+          "장기간의 폭우로 인해 탐방객 안내센터, 숙박시설, 탐방로 등 핵심 탐방 인프라가 파손되었다.",
+          "핵심 고고학 구역인 동굴 내부 자체는 홍수 피해를 면했으나, 후속 침식으로 인해 유적지와 보호 울타리가 직접적인 위험에 노출되었다.",
+          "사라왁 산림공사와 박물관 부서 등 유관기관 간의 협력을 통해 재난 대비, 즉각적 대응, 사후 복구에 이르는 단계별 관리 계획이 실행되었다."
+        ],
+        "practical_applications": [
+          "국립공원 내 문화유산 및 고고학 자원 주변의 지형 침식 위험에 대한 상시 모니터링 체계를 구축한다.",
+          "홍수 및 침식 등 자연재해 발생 시 탐방객 안전을 위한 탐방로와 편의시설의 긴급 통제 및 복구 매뉴얼을 정비한다.",
+          "공원 내 유관기관(지자체, 문화재 관리 부서 등)과의 실시간 비상 대응 협력 체계를 강화한다."
+        ],
+        "korea_np_applicability_score": 4,
+        "korea_np_applicability_reason": "한국 국립공원 내에도 다수의 역사문화자원과 동굴, 탐방로가 위치하고 있으며, 최근 집중호우와 태풍 등 기후변화로 인한 재난 및 침식 피해가 증가하고 있어 본 논문의 재난 대응 및 복구 전략을 현장에 직접 적용하기에 매우 적합하다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "재난·안전 관리",
+          "시설·인프라 관리",
+          "탐방로·탐방객 관리"
+        ],
+        "related_laws": [
+          "자연공원법 제23조",
+          "문화재보호법 제34조"
+        ],
+        "field_checklist": [
+          "집중호우 및 홍수 취약 지역 내 탐방 인프라(탐방로, 대피소 등)의 구조적 안전성 점검 여부",
+          "문화유산 및 고고학 자원 주변 사면의 침식 및 토사 유출 징후 모니터링 여부",
+          "재난 발생 시 탐방객 신속 대피 및 시설 통제를 위한 비상 연락망 작동 여부",
+          "유관기관 간 실시간 재난 정보 공유 및 합동 대응 체계 구축 여부",
+          "재난 피해 발생 후 신속한 현장 복구 및 2차 피해 방지 조치 계획 수립 여부"
+        ],
+        "practical_utility_score": 4,
+        "cautions": [
+          "문화유산 구역 내 복구 공사 시 원형 훼손을 방지하기 위해 관련 법령 및 전문가 검토가 선행되어야 한다.",
+          "지형적 특성과 기후 여건의 차이를 고려하여 현장 실무에 맞는 맞춤형 재난 대응 계획을 수립해야 한다."
+        ],
+        "tags": [
+          "재난관리",
+          "기후변화",
+          "문화유산",
+          "탐방인프라",
+          "침식모니터링"
+        ],
+        "recommended_followup_research": [
+          "기후변화에 따른 국립공원 내 문화유산 지역의 장기 침식 예측 모델 연구",
+          "자연재해 발생 시 국립공원 탐방 인프라의 취약성 평가 및 회복력 지표 개발"
+        ],
+        "ai_recommended_topics": [
+          "heritage disaster risk management",
+          "post disaster monitoring national park",
+          "erosion control archaeological site"
+        ],
+        "analyzed_at": "2026-12-19T09:01:24Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2011159906",
       "source": "openalex",
       "title": "Pretectonic and posttectonic emplacements of the granitoids in the south central Okchon belt, South Korea: Implications for the timing of strike‐slip shearing and thrusting",
@@ -525077,6 +525164,31 @@
         "Environmental resource management"
       ],
       "openalex_url": "https://openalex.org/W7205583410",
+      "ai_analysis": null
+    },
+    {
+      "id": "W4403079765",
+      "source": "openalex",
+      "title": "The implementation and Meaning of the Gyeongju Hyangeumjurye in 1699",
+      "abstract": "This article examines the background, procedure, and meaning of Hyangeumjurye(鄕飮酒禮) in the government office area in Gyeongju(慶州) in October 1699, focusing on the historical records of 『Dongdohyangeumrye(東都鄕飮禮)』. This Hyangeumjurye event was held under the leadership of Lee Hyung-Sang(李衡祥), the Minister of Gyeongju. It was an event that concluded projects to correct customs such as abolishing unauthorized ritual(淫祀) and preserving Gija(箕子)'s well-field system within Gyeongju. Most of the 79 people who attended the event were Sajok(士族), who was leading the community in Gyeongju at the time. The Sajok of Gyeongju built and operated a Seowon(書院) with the support of Lee Hyung-Sang. At the same time, the Minister of Gyeongju tried to achieve the purpose of governing the region and correcting customs by utilizing Doyakso(都約所), which was composed mainly of Sajok. The Doyakso is an organization that oversees Yakso(約所) set up in myeon(面), a small administrative unit in the region. The organization held a meeting of Sajok, Hyang-hoe(鄕會), to select people to attend Hyangeumjurye. The selection was based on the public opinion of the region, based on government office, age, study, and virtue. In addition, according to the assigned role, seats, order, and clothing were distinguished and arranged. Participants in the event were mainly executives of organizations leading the local community, such as Seowon, Hyanggyo(鄕校), Yakso, and leaping station. In particular, through historical records 『Doyakan(都約案)』, the fact that aristocrats who were active in the region, centered on the seowon, participated was identified. Held in Gyeongju in 1699, Hyangeumjurye maximized the effect of correcting customs by visualizing abstract Confucian virtues such as loyalty, harmony, and humility using rituals. The procedure is similar to that of 『Gukjo Oryeeui(國朝五禮儀)』, but seems to have changed the order and content according to regional characteristics or the tendency of the organizer. Those who attended the event remembered by writing a poem that the edification of Three Dynasties(三代), which is referred to as the utopia in Confucianism, was realized in Gyeongju due to the implementation of Hyangeumjurye.",
+      "authors": [
+        "Joo-yeop Shin"
+      ],
+      "year": 2024,
+      "journal": "대구사학",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.17751/dhr.156.85",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Meaning (existential)",
+        "Computer science",
+        "Sociology",
+        "Psychology",
+        "Epistemology",
+        "Philosophy"
+      ],
+      "openalex_url": "https://openalex.org/W4403079765",
       "ai_analysis": null
     }
   ]
