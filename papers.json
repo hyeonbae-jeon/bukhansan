@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 5958,
+    "total": 5959,
     "analyzed": 5910,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
@@ -68,7 +68,7 @@
       "2011": 194,
       "2012": 211,
       "2013": 258,
-      "2014": 256,
+      "2014": 257,
       "2015": 233,
       "2016": 261,
       "2017": 238,
@@ -82,7 +82,7 @@
       "2025": 353,
       "2026": 369
     },
-    "updated_at": "2026-12-20T09:07:29.631348"
+    "updated_at": "2026-12-21T10:09:43.704076"
   },
   "tag_index": {
     "국립공원관리": 317,
@@ -524211,6 +524211,31 @@
         "Environmental protection"
       ],
       "openalex_url": "https://openalex.org/W2790040354",
+      "ai_analysis": null
+    },
+    {
+      "id": "W2331444770",
+      "source": "openalex",
+      "title": "A Study on the Differences in Environmental Perceptions of the Interest Groups in the Protected Areas: Focused on Seoraksan National Park 1a",
+      "abstract": "This study, as a case where the environmental conflict and dispute arose between the use and the conservation as in the other protected areas in Korea, took the first step to build ecological citizenship to solve various and complicated issues in a fundamental level by providing a basic information on differentiated environmental perceptions of the locality and the visitors of Seoraksan National Park. The questionnaire survey was employed on September 6th and 7th with 150 residents of the park area and 200 visitors of Osaek-Daechungbong trail. Total number of 13 survey questions was introduced using Dunlap and Liere’s NEP index. The result shows that the perception of ‘balance of nature’ was more dominant to the perception of ‘humans over nature’ and the perception to the ‘limits to growth’ was also somewhat positive in both groups. The differences in environmental perceptions between the groups exist; the visitor group tended to have more positive level of acceptance of NEP views. Such differences in perceptions suggest that a different normative approach should be taken to the residents of the national park with less pro-environment in their perceptions when policy making. It thus seemed possible that ecological citizenship could be realized since the younger and the higher education level are, the more pro-environment. The findings of the research may cause some concerns however, because the study has been confined as a case study with basic understanding of environmental perceptions and its differences between the interest groups. More extensive research is required to confirm if this is generalized.",
+      "authors": [
+        "Jeongmin Kim"
+      ],
+      "year": 2014,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 2,
+      "doi": "https://doi.org/10.13047/kjee.2014.28.6.779",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Perception",
+        "Psychology",
+        "Geography",
+        "Archaeology",
+        "Neuroscience"
+      ],
+      "openalex_url": "https://openalex.org/W2331444770",
       "ai_analysis": null
     },
     {
