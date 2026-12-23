@@ -64,9 +64,9 @@
     "national park zoning planning": "2026-10-14"
   },
   "fail_counts": {
-    "national park trail management": 7,
-    "national park visitor management": 7,
-    "national park ecosystem monitoring": 7,
+    "national park trail management": 8,
+    "national park visitor management": 8,
+    "national park ecosystem monitoring": 8,
     "national park carrying capacity": 7,
     "national park accessibility disability": 7,
     "national park volunteer program": 7,
@@ -88,8 +88,8 @@
     "Taebaeksan": 7,
     "Palgongsan": 7,
     "Hallyeohaesang": 7,
-    "Hallasan": 6,
-    "national park biodiversity conservation": 7,
+    "Hallasan": 7,
+    "national park biodiversity conservation": 8,
     "national park trail erosion": 7,
     "national park wildlife management": 7,
     "national park climate change adaptation": 7,
@@ -122,5 +122,5 @@
     "Dadohaehaesang": 7,
     "Chiaksan": 7
   },
-  "updated_at": "2026-12-22T09:56:34.624810"
+  "updated_at": "2026-12-23T09:37:54.784424"
 }
