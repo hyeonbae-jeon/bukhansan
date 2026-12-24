@@ -1,14 +1,14 @@
 {
   "meta": {
-    "total": 5959,
-    "analyzed": 5911,
+    "total": 5960,
+    "analyzed": 5912,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
     "high_applicability_count": 3707,
     "score_distribution": {
       "1": 91,
       "2": 403,
-      "3": 1709,
+      "3": 1710,
       "4": 2403,
       "5": 1304
     },
@@ -67,7 +67,7 @@
       "2010": 168,
       "2011": 194,
       "2012": 211,
-      "2013": 258,
+      "2013": 259,
       "2014": 257,
       "2015": 233,
       "2016": 261,
@@ -82,10 +82,10 @@
       "2025": 353,
       "2026": 369
     },
-    "updated_at": "2026-12-23T09:38:08.897960"
+    "updated_at": "2026-12-24T09:54:51.864360"
   },
   "tag_index": {
-    "국립공원관리": 317,
+    "국립공원관리": 318,
     "탐방객관리": 240,
     "생태관광": 219,
     "생물다양성": 206,
@@ -150,8 +150,8 @@
     "생태계 모니터링·조사": 2922,
     "탐방로·탐방객 관리": 2715,
     "자원보전·복원": 1994,
-    "지역사회·거버넌스": 1623,
-    "공원계획·구역관리": 1350,
+    "지역사회·거버넌스": 1624,
+    "공원계획·구역관리": 1351,
     "야생생물·서식지 관리": 1303,
     "탐방객 서비스·안전": 709,
     "환경 모니터링": 643,
@@ -161,7 +161,7 @@
     "관광·경제 정책": 552
   },
   "location_index": {
-    "해외": 4605,
+    "해외": 4606,
     "국내": 1306
   },
   "papers": [
@@ -405589,6 +405589,92 @@
           "Protected area valuation and benefit distribution analysis"
         ],
         "analyzed_at": "2026-08-23T04:03:02Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "W1864894917",
+      "source": "openalex",
+      "title": "Institutional challenges to the effectiveness of management of Bunaken National Park, North Sulawesi, Indonesia",
+      "abstract": "Marine protected areas are recognised as an important marine management strategy to deal with a range of user conflicts and over‐exploitation of marine resources. This article explores the experiences of establishing a marine protected area as part of Bunaken National Park in the north of Indonesia's Sulawesi Province. The challenges faced in relation to institutional issues are examined. A literature review, key informant interviews and analysis of official documentation provide evidence regarding issues around government conflicts and the legal and structural issues of the management advisory board. The analysis identifies key issues regarding the conflict between the government and the management board that are influencing the success of managing this National Park.",
+      "authors": [
+        "Marmelda Yostted Sidangoli",
+        "David John Lloyd",
+        "William Edgar Boyd"
+      ],
+      "year": 2013,
+      "journal": "Asia Pacific Viewpoint",
+      "cited_by_count": 9,
+      "doi": "https://doi.org/10.1111/apv.12031",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Government (linguistics)",
+        "Documentation",
+        "Marine protected area",
+        "Conflict management",
+        "Business"
+      ],
+      "openalex_url": "https://openalex.org/W1864894917",
+      "ai_analysis": {
+        "title_ko": "인도네시아 북술라웨시 부나켄 국립공원 관리 효율성의 제도적 과제",
+        "abstract_ko": "해양보호구역은 다양한 이용자 간의 갈등과 해양 자원의 과도한 채굴 문제를 해결하기 위한 중요한 해양 관리 전략으로 인정받고 있습니다. 이 논문은 인도네시아 술라웨시주 북부에 위치한 부나켄 국립공원의 일부로서 해양보호구역을 조성한 경험을 탐구합니다. 이 과정에서 제도적 문제와 관련하여 직면한 과제들을 조사하였습니다. 문헌 검토, 핵심 이해관계자 인터뷰, 공식 문서 분석을 통해 정부 간 갈등 및 관리 자문위원회의 법적·구조적 문제에 관한 증거를 확보하였습니다. 분석 결과, 이 국립공원의 관리 성공 여부에 영향을 미치는 정부와 관리 위원회 간의 갈등과 관련된 핵심적인 문제들이 확인되었습니다.",
+        "summary_3lines": [
+          "인도네시아 부나켄 국립공원의 해양보호구역 조성 과정에서 발생한 제도적 관리 과제와 이해관계자 간 갈등을 분석하였다.",
+          "문헌 검토와 인터뷰, 공식 문서 분석을 통해 정부와 관리 자문위원회 간의 법적·구조적 갈등 요인을 도출하였다.",
+          "국립공원의 성공적 운영을 위해서는 정부 부처 간 권한 조정과 거버넌스 구조의 명확화가 필수적임을 시사한다."
+        ],
+        "research_purpose": "본 연구는 인도네시아 부나켄 국립공원의 해양보호구역 지정 과정에서 나타난 제도적 과제를 분석하는 것을 목적으로 합니다. 특히 정부 기관과 관리 자문위원회 간의 법적, 구조적 갈등 요인이 공원 관리 효율성에 미치는 영향을 다각도로 검토하고자 하였습니다.",
+        "key_findings": [
+          "정부 기관과 관리 자문위원회 간의 권한 중첩과 의견 충돌이 공원 관리의 효율성을 저해하는 주요 원인으로 작용함",
+          "해양보호구역 관리 운영에 있어 법적 및 제도적 구조의 불명확성이 이해관계자 간 갈등을 심화시킴",
+          "공식 문서 분석과 현장 인터뷰를 통해 거버넌스 내 의사결정 체계의 한계가 명확히 드러남"
+        ],
+        "practical_applications": [
+          "국립공원 내 유관기관 및 위원회 간 역할과 책임을 명확히 규정하는 업무 매뉴얼 마련",
+          "지역사회 및 이해관계자 참여형 거버넌스 구축 시 갈등 관리 절차 선제적 도입",
+          "공원 관리 자문기구와 집행부서 간 정기적인 소통 채널 및 공식 협의체 운영"
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국 국립공원은 공단 중심의 일원화된 관리 체계를 갖추고 있으나, 지자체 및 지역 주민과의 협력 거버넌스 운영 시 발생하는 제도적 갈등 관리와 유사한 시사점을 제공함",
+        "study_location": "해외",
+        "related_work_areas": [
+          "공원계획·구역관리",
+          "지역사회·거버넌스"
+        ],
+        "related_laws": [
+          "자연공원법 제2조",
+          "국립공원공단법 제7조"
+        ],
+        "field_checklist": [
+          "국립공원 내 유관기관 간 협력 체계 및 역할 분담이 명문화되어 있는가",
+          "관리 자문위원회나 협의체의 법적 지위와 권한이 명확히 설정되어 있는가",
+          "지역 주민 및 이해관계자 간의 갈등을 조정하기 위한 상시 협의 창구가 운영되는가",
+          "공원 관리 계획 수립 시 이해관계자의 의견 수렴 절차가 실효성 있게 작동하는가",
+          "기관 간 갈등 발생 시 이를 해결하기 위한 분쟁 조정 절차가 마련되어 있는가"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "인도네시아의 특수한 중앙-지방 정부 간 법적 구조를 바탕으로 한 연구이므로 국내 법제 환경에 맞춰 해석 필요",
+          "해양 국립공원 및 도서 지역의 특수성을 고려하여 육상 국립공원 적용 시 유연한 접근 필요"
+        ],
+        "tags": [
+          "해양보호구역",
+          "국립공원관리",
+          "거버넌스갈등",
+          "제도적과제",
+          "이해관계자참여"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 거버넌스 운영 과정에서의 기관 간 갈등 요인 및 해결 방안 연구",
+          "국립공원 자문위원회 및 지역 협력 위원회의 운영 실태와 실효성 분석"
+        ],
+        "ai_recommended_topics": [
+          "Protected Area Governance",
+          "Marine Park Management Conflicts"
+        ],
+        "analyzed_at": "2026-12-24T09:54:44Z",
         "model": "gemini-flash-lite-latest"
       }
     },
