@@ -525254,5 +525254,38 @@
       "analyzed_at": "2026-12-24T09:54:44Z",
       "model": "gemini-flash-lite-latest"
     }
+  },
+  {
+    "id": "W7252583145",
+    "source": "openalex",
+    "title": "Replication package for: Is forest landscape restoration socially desirable? A discrete choice experiment applied to the Scandinavian transboundary Fulufjället National Park Area",
+    "abstract": "Data and code for Sviataslau Valasiuk, Mikołaj Czajkowski, Marek Giergiczny, Tomasz Żylicz, Knut Veisten, Iratxe Landa Mata, Askill H. Halse, Marine Elbakidze, Per Angelstam (2018), Is forest landscape restoration socially desirable? A discrete choice experiment applied to the Scandinavian transboundary Fulufjället National Park Area, Restoration Ecology 26, 370-380. https://doi.org/10.1111/rec.12563 Discrete choice experiment on extending passive protection (forest landscape restoration) around the adjacent Fulufjället National Parks on the Norwegian-Swedish border, carried out online in Norway and Sweden in 2015 (pilot and main survey). Each respondent made 16 choices between the status quo and up to three programmes extending the protected area by 20, 40 or 60 km² on the Norwegian and on the Swedish side, at an annual tax cost. The package estimates the country-specific mixed logit models in WTP space (Table 1) and simulates the WTP for the 15 possible extension programmes (Table 2). The README describes the files, the software needed and the order in which to run the code. Changes compared with the version first published at czaj.org: Removed the respondents' postal codes (MAILC; a few respondents entered a telephone number instead) from mainNO_5.mat, mainSE_5.mat and from the copies of the data in results_NO_re_02.mat and results_SE_re_02.mat; the code does not use them. Replaced the respondent identifier lp in mainNO_5.mat and mainSE_5.mat (record numbers of the survey) with consecutive numbers (1–1,174 and 1–1,347) and removed it from the copies of the data in the result files; the code does not use it. Removed the example files of the bundled toolbox copies (DCE/DCE_demo/): demonstration data and outputs from other surveys, not needed to reproduce the results. Current versions of the toolboxes, with their examples, are archived on Zenodo (see Software). Removed the git repository folders of the bundled toolbox copies (DCE/.git/): version-control metadata and history, not needed to run the code. Disabled the e-mail notifications to the author (sendmail) at the end of NO_estimation.m, SE_estimation.m.",
+    "authors": [
+      "Sviataslau Valasiuk",
+      "Mikołaj Czajkowski",
+      "Marek Giergiczny",
+      "Tomasz Żylicz",
+      "Knut Veisten",
+      "Iratxe Landa Mata",
+      "Askill Harkjerr Halse",
+      "Marine Elbakidze",
+      "Per K. Angelstam"
+    ],
+    "year": 2026,
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.5281/zenodo.25309716",
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.5281/zenodo.25309716",
+    "concepts": [
+      "Respondent",
+      "Geography",
+      "National forest",
+      "National park",
+      "Environmental resource management",
+      "Code (set theory)"
+    ],
+    "openalex_url": "https://openalex.org/W7252583145",
+    "ai_analysis": null
   }
 ]

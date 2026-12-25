@@ -95,10 +95,10 @@
     "national park climate change adaptation": 8,
     "national park management effectiveness": 8,
     "national park invasive species management": 8,
-    "national park fire management": 7,
-    "national park recreation ecology": 7,
-    "national park governance": 7,
-    "national park restoration ecology": 7,
+    "national park fire management": 8,
+    "national park recreation ecology": 8,
+    "national park governance": 8,
+    "national park restoration ecology": 8,
     "national park human wildlife conflict": 7,
     "national park visitor experience": 7,
     "national park ranger management": 7,
@@ -122,5 +122,5 @@
     "Dadohaehaesang": 7,
     "Chiaksan": 7
   },
-  "updated_at": "2026-12-24T09:54:37.623039"
+  "updated_at": "2026-12-25T09:57:00.101219"
 }
