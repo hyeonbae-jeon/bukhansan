@@ -1,12 +1,12 @@
 {
   "completed_keywords": {
     "Bukhansan": "2026-10-01",
-    "Byeonsanbando": "2026-12-13",
+    "Byeonsanbando": "2026-12-27",
     "Chiaksan": "2026-11-20",
     "Dadohaehaesang": "2026-11-15",
     "Deogyusan": "2026-10-01",
     "Gayasan": "2026-10-01",
-    "Geumjeongsan": "2026-12-13",
+    "Geumjeongsan": "2026-12-27",
     "Gyeongju": "2026-10-01",
     "Gyeryongsan": "2026-10-01",
     "Hallasan": "2026-10-01",
@@ -20,9 +20,9 @@
     "Seoraksan": "2026-10-01",
     "Sobaeksan": "2026-10-01",
     "Songnisan": "2026-10-01",
-    "Taeanhaean": "2026-12-13",
+    "Taeanhaean": "2026-12-27",
     "Taebaeksan": "2026-10-01",
-    "Wolchulsan": "2026-12-13",
+    "Wolchulsan": "2026-12-27",
     "Woraksan": "2026-10-01",
     "bukhansan": "2026-08-03",
     "national park accessibility disability": "2026-10-01",
@@ -105,12 +105,12 @@
     "national park tourism impact": 8,
     "national park boundary encroachment": 8,
     "national park zoning planning": 8,
-    "national park cultural heritage management": 7,
-    "national park entrance fee policy": 7,
-    "national park signage interpretation": 7,
-    "national park camping impact": 7,
-    "national park air quality monitoring": 7,
-    "national park water quality monitoring": 7,
+    "national park cultural heritage management": 8,
+    "national park entrance fee policy": 8,
+    "national park signage interpretation": 8,
+    "national park camping impact": 8,
+    "national park air quality monitoring": 8,
+    "national park water quality monitoring": 8,
     "national park soil erosion control": 7,
     "national park economic valuation": 7,
     "national park community engagement": 7,
@@ -122,5 +122,5 @@
     "Dadohaehaesang": 7,
     "Chiaksan": 7
   },
-  "updated_at": "2026-12-26T09:29:30.145382"
+  "updated_at": "2026-12-27T09:54:30.089067"
 }
