@@ -525287,5 +525287,88 @@
     ],
     "openalex_url": "https://openalex.org/W7252583145",
     "ai_analysis": null
+  },
+  {
+    "id": "W7253981737",
+    "source": "openalex",
+    "title": "Ecological Ethics and Community Engagement Approach to Ecosystems Conservation: A Case Study of Volcanoes National Park in Rwanda",
+    "abstract": "research article",
+    "authors": [
+      "Francis WANYERA",
+      "Chira Robert Mutugi",
+      "Dharani Najma",
+      "Nathaniel Gichuki"
+    ],
+    "year": 2022,
+    "journal": "Kenyatta University Institutional Repository (Kenyatta University)",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.11648/j.ijepp.20221004.14",
+    "is_oa": true,
+    "oa_url": "https://ir-library.ku.ac.ke/bitstreams/968e7d26-cda0-44da-b71e-a466c6827b94/download",
+    "concepts": [
+      "National park",
+      "Geography",
+      "Environmental resource management",
+      "Community engagement",
+      "Environmental planning",
+      "Ecosystem"
+    ],
+    "openalex_url": "https://openalex.org/W7253981737",
+    "ai_analysis": null
+  },
+  {
+    "id": "W7254271302",
+    "source": "openalex",
+    "title": "Corporate Social Responsibility, Community Engagement, and Sustainable Tourism Development in Protected Areas: Evidence from a National Park",
+    "abstract": "Protected areas play a vital role in supporting surrounding communities, particularly in economically challenged regions like Knysna, where unemployment rates are among the highest in the District. However, tensions often arise due to historical land dispossession and inadequate compensation, leading to strained relationships between communities and governing bodies. This study addresses these issues by examining how ecotourism and corporate social responsibility (CSR) can enhance sustainable tourism practices and foster community engagement. The aim of this reseearch is to evaluate how protected areas can simultaneously address socio-economic challenges and promote environmental preservation. By linking tourism development to local empowerment and sustainability, this study offers insights into creating mutually beneficial relationships between protected areas and their neighbouring communities, contributing to improved livelihoods and ecological balance. The study adopted quantitative research methodology, following a positivist philosophy, a survey design approach, and a random sampling strategy. The Sustainable Tourism Attitude Scale (SUS-TAS) served as the primary instrument to assess attitudes toward sustainable tourism. Data was analysed using SPSS version 24 for descriptive and inferential statistical analyses, ensuring robust insights. Results indicate a positive attitude among employees, highlighting environmental sustainability as a key driver of community participation and economic benefits. The study found broad support for biodiversity conservation, local sourcing, and inclusive planning. CSR initiatives were shown to foster environmental preservation, enhance economic resilience, and strengthen community trust, with significant positive impacts on long-term planning and visitor satisfaction. This research contributes to the body of knowledge by emphasising the interconnectedness of sustainability, economic inclusivity, and community engagement in ecotourism and tourism development, offering actionable strategies for balanced growth in protected areas.",
+    "authors": [
+      "Nthabiseng Patricia Bopape",
+      "Sugandren Naidoo"
+    ],
+    "year": 2026,
+    "journal": "International Journal of Business Ecosystem and Strategy (2687-2293)",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.36096/ijbes.v8i8.1638",
+    "is_oa": true,
+    "oa_url": "https://www.bussecon.com/ojs/index.php/ijbes/article/download/1638/1182",
+    "concepts": [
+      "Ecotourism",
+      "Tourism",
+      "Sustainability",
+      "Sustainable tourism",
+      "Visitor pattern",
+      "National park"
+    ],
+    "openalex_url": "https://openalex.org/W7254271302",
+    "ai_analysis": null
+  },
+  {
+    "id": "W7253998438",
+    "source": "openalex",
+    "title": "Large-scale soil mapping of the educational-scientific field station of Karkaraly national park based on the integration of remote sensing data of different spatial resolutions and field survey results",
+    "abstract": "The article presents a methodology for digital soil cover mapping of the Karkaraly field station (Karkaraly educational-scientific base of Karaganda State University named after Academician E.A. Buketov within Karkaraly National Nature Park, used as an educational-scientific field station by students of the Kazakhstani Branch of Lomonosov Moscow State University) based on the integration of field data, results of drone aerial photography (UAV) DJI Phantom 4 Advanced, ground-based studies including soil descriptions, phytocenotic characteristics, projective cover, salinization manifestations, and anthropogenic impacts, as well as Sentinel-2A images for periods of maximum vegetation and snowmelt and the MERIT DEM digital elevation model with vertical accuracy of 4–5 m. Within the main landscapes of the study area, seven key representative sites were selected, where 102 soil profiles were established for validation of soil mapping results. Plant associations were identified using training samples composed of field geobotanical descriptions and UAV data, followed by supervised classification and expert image interpretation considering relief, spectral characteristics, and morphological features of vegetation. Soil maps were compiled by indicator image interpretation based on control profiles, using spectral indices SAVI, BSI, SI1–SI6, and iterative raster merging. Unified legends were developed for plant communities and soil complexes, considering profile thickness, degree of stoniness, solonetzic properties, carbonate content, and other diagnostic features. The obtained large-scale maps (1:4 000–1:7 500 for key sites and 1:25 000 for the educational-scientific field station of Karkaraly National Park) provide a basis for soil-landscape zoning, land-use optimization, and environmental monitoring of the territory.",
+    "authors": [
+      "Alisa Prostomolotova",
+      "Nadezhda Igorevna Tulskaya",
+      "Anna V. Sharapova",
+      "Pavel Kretchetov",
+      "Natalya Kalutskova"
+    ],
+    "year": 2026,
+    "journal": "InterCarto InterGIS",
+    "cited_by_count": 0,
+    "doi": "https://doi.org/10.35595/2414-9179-2026-2-32-271-286",
+    "is_oa": true,
+    "oa_url": "http://intercarto.msu.ru/jour/data/t4/article1474.pdf",
+    "concepts": [
+      "Remote sensing",
+      "Aerial photography",
+      "Soil map",
+      "Vegetation (pathology)",
+      "Field (mathematics)",
+      "Digital elevation model"
+    ],
+    "openalex_url": "https://openalex.org/W7253998438",
+    "ai_analysis": null
   }
 ]
