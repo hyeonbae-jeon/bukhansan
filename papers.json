@@ -1,14 +1,14 @@
 {
   "meta": {
-    "total": 5964,
-    "analyzed": 5912,
+    "total": 5971,
+    "analyzed": 5913,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
     "high_applicability_count": 3707,
     "score_distribution": {
       "1": 91,
       "2": 403,
-      "3": 1710,
+      "3": 1711,
       "4": 2403,
       "5": 1304
     },
@@ -55,7 +55,7 @@
       "1998": 39,
       "1999": 57,
       "2000": 52,
-      "2001": 64,
+      "2001": 65,
       "2002": 77,
       "2003": 84,
       "2004": 89,
@@ -71,18 +71,18 @@
       "2014": 257,
       "2015": 233,
       "2016": 261,
-      "2017": 238,
-      "2018": 231,
+      "2017": 239,
+      "2018": 232,
       "2019": 281,
-      "2020": 328,
+      "2020": 329,
       "2021": 300,
-      "2022": 247,
-      "2023": 260,
+      "2022": 248,
+      "2023": 261,
       "2024": 293,
       "2025": 353,
-      "2026": 372
+      "2026": 373
     },
-    "updated_at": "2026-12-28T10:54:20.284208"
+    "updated_at": "2026-12-29T10:30:46.915311"
   },
   "tag_index": {
     "국립공원관리": 318,
@@ -149,19 +149,19 @@
   "work_area_index": {
     "생태계 모니터링·조사": 2922,
     "탐방로·탐방객 관리": 2715,
-    "자원보전·복원": 1994,
+    "자원보전·복원": 1995,
     "지역사회·거버넌스": 1624,
-    "공원계획·구역관리": 1351,
+    "공원계획·구역관리": 1352,
     "야생생물·서식지 관리": 1303,
     "탐방객 서비스·안전": 709,
     "환경 모니터링": 643,
     "기후변화 대응": 635,
     "시설·인프라 관리": 567,
     "재난·안전 관리": 563,
-    "관광·경제 정책": 552
+    "관광·경제 정책": 553
   },
   "location_index": {
-    "해외": 4606,
+    "해외": 4607,
     "국내": 1306
   },
   "papers": [
@@ -479371,6 +479371,99 @@
       }
     },
     {
+      "id": "W7252583145",
+      "source": "openalex",
+      "title": "Replication package for: Is forest landscape restoration socially desirable? A discrete choice experiment applied to the Scandinavian transboundary Fulufjället National Park Area",
+      "abstract": "Data and code for Sviataslau Valasiuk, Mikołaj Czajkowski, Marek Giergiczny, Tomasz Żylicz, Knut Veisten, Iratxe Landa Mata, Askill H. Halse, Marine Elbakidze, Per Angelstam (2018), Is forest landscape restoration socially desirable? A discrete choice experiment applied to the Scandinavian transboundary Fulufjället National Park Area, Restoration Ecology 26, 370-380. https://doi.org/10.1111/rec.12563 Discrete choice experiment on extending passive protection (forest landscape restoration) around the adjacent Fulufjället National Parks on the Norwegian-Swedish border, carried out online in Norway and Sweden in 2015 (pilot and main survey). Each respondent made 16 choices between the status quo and up to three programmes extending the protected area by 20, 40 or 60 km² on the Norwegian and on the Swedish side, at an annual tax cost. The package estimates the country-specific mixed logit models in WTP space (Table 1) and simulates the WTP for the 15 possible extension programmes (Table 2). The README describes the files, the software needed and the order in which to run the code. Changes compared with the version first published at czaj.org: Removed the respondents' postal codes (MAILC; a few respondents entered a telephone number instead) from mainNO_5.mat, mainSE_5.mat and from the copies of the data in results_NO_re_02.mat and results_SE_re_02.mat; the code does not use them. Replaced the respondent identifier lp in mainNO_5.mat and mainSE_5.mat (record numbers of the survey) with consecutive numbers (1–1,174 and 1–1,347) and removed it from the copies of the data in the result files; the code does not use it. Removed the example files of the bundled toolbox copies (DCE/DCE_demo/): demonstration data and outputs from other surveys, not needed to reproduce the results. Current versions of the toolboxes, with their examples, are archived on Zenodo (see Software). Removed the git repository folders of the bundled toolbox copies (DCE/.git/): version-control metadata and history, not needed to run the code. Disabled the e-mail notifications to the author (sendmail) at the end of NO_estimation.m, SE_estimation.m.",
+      "authors": [
+        "Sviataslau Valasiuk",
+        "Mikołaj Czajkowski",
+        "Marek Giergiczny",
+        "Tomasz Żylicz",
+        "Knut Veisten",
+        "Iratxe Landa Mata",
+        "Askill Harkjerr Halse",
+        "Marine Elbakidze",
+        "Per K. Angelstam"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25309716",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.5281/zenodo.25309716",
+      "concepts": [
+        "Respondent",
+        "Geography",
+        "National forest",
+        "National park",
+        "Environmental resource management",
+        "Code (set theory)"
+      ],
+      "openalex_url": "https://openalex.org/W7252583145",
+      "ai_analysis": {
+        "title_ko": "복원 패키지 데이터: 산림경관 복원은 사회적으로 바람직한가? 스칸디나비아 접경지역 풀루피엘레트(Fulufjället) 국립공원에 적용된 이산선택 실험",
+        "abstract_ko": "본 연구는 노르웨이와 스웨덴 국경에 위치한 풀루피엘레트 국립공원 인근 지역의 수동적 보호(산림경관 복원) 확대를 주제로 2015년에 노르웨이와 스웨덴에서 온라인으로 수행된 이산선택 실험(DCE)의 데이터 및 코드 패키지를 제공한다. 각 응답자는 현상 유지와 노르웨이 및 스웨덴 측의 보호구역을 20km², 40km², 60km² 확장하는 최대 3가지 프로그램 중 하나를 선택하며, 연간 세금 비용을 지불하는 16가지 선택 문항에 응답했다. 이 패키지는 WTP(지불의사액) 공간에서 국가별 혼합 로짓 모델을 추정하고, 15가지 가능한 확장 프로그램에 대한 WTP를 시뮬레이션한다. 제공된 자료는 향후 보호구역 확대 정책 수립 및 경제적 가치 평가를 위한 기초 자료로 활용된다.",
+        "summary_3lines": [
+          "노르웨이와 스웨덴 국경의 국립공원 주변 산림경관 복원(보호구역 확대)에 대한 사회적 선호와 경제적 가치를 평가하기 위해 이산선택 실험 데이터와 코드를 제공한다.",
+          "응답자들이 세금 부담을 전제로 보호구역을 20~60km² 확장하는 프로그램들을 선택하도록 하여 국가별 지불의사액(WTP)을 추정하고 시뮬레이션하였다.",
+          "보호구역 확대 정책의 사회적 수용성과 경제적 편익을 정량화하여 향후 접경지역 생태계 복원 및 정책 의사결정에 활용할 수 있는 실무적 모델을 제시한다."
+        ],
+        "research_purpose": "본 연구의 목적은 스칸디나비아 접경지역의 국립공원 주변 산림경관 복원(보호구역 확대)에 대한 대중의 선호도를 파악하고, 이에 대한 경제적 지불의사액(WTP)을 추정하는 것이다. 이를 통해 생태계 복원 정책이 사회적으로 바람직한지 평가하고, 정책 결정자가 최적의 보호구역 확장 규모를 결정할 수 있는 정량적 근거를 제공하고자 한다.",
+        "key_findings": [
+          "노르웨이와 스웨덴 국민 모두 국립공원 주변의 산림경관 복원 및 보호구역 확대를 지지하는 경향을 보였다.",
+          "보호구역 면적이 넓어질수록(20km², 40km², 60km²) 응답자들의 지불의사액(WTP)에 차이가 나타났다.",
+          "국가별 혼합 로짓 모델 분석 결과, 생태적 복원 정책에 대한 수용성과 경제적 가치 평가는 국가별로 특성을 반영하여 다르게 나타났다."
+        ],
+        "practical_applications": [
+          "국립공원 주변 보호구역 확대 또는 생태축 복원 사업 추진 시, 국민 및 지역 주민의 수용성과 지불의사액을 사전 조사하는 방법론으로 활용한다.",
+          "대규모 생태계 복원 사업의 사회경제적 편익을 화폐 가치로 환산하여 예산 타당성 평가 및 정책 설득 논리로 활용한다.",
+          "국경 인접 지역이나 지자체 간 경계 지역의 공동 생태계 관리 및 복원 프로젝트 기획 시 주민 설문조사 모델로 응용한다."
+        ],
+        "korea_np_applicability_score": 3,
+        "korea_np_applicability_reason": "한국 국립공원에서도 보호구역 확대 및 훼손지 복원 사업이 지속적으로 추진되고 있으나, 직접적인 세금 부과 방식의 지불의사액 평가는 국내 정서와 제도적 차이가 있어 방법론적 참고 수준으로 적용 가능하다.",
+        "study_location": "해외",
+        "related_work_areas": [
+          "자원보전·복원",
+          "공원계획·구역관리",
+          "관광·경제 정책"
+        ],
+        "related_laws": [
+          "자연공원법 제18조(공원구역의 변경)",
+          "야생생물 보호 및 관리에 관한 법률 제4조(국가의 책무)"
+        ],
+        "field_checklist": [
+          "생태계 복원 사업 대상지의 생태적 가치 및 면적 산정 여부 확인",
+          "복원 사업에 대한 지역 주민 및 탐방객의 인식 조사 계획 수립",
+          "사업 추진에 따른 경제적 비용과 편익(사회적 가치) 항목 설정",
+          "국가 또는 지자체 예산 투입에 대한 국민 수용성 분석 검토",
+          "유사 보호구역 확대 정책의 선행 연구 및 데이터 수집 여부 확인"
+        ],
+        "practical_utility_score": 3,
+        "cautions": [
+          "국내 조세 구조와 해외의 세금 기반 지불의사액(WTP) 설문 방식 간의 제도적 차이를 고려해야 한다.",
+          "설문 기반의 가상 가치 평가 결과는 응답자의 주관성에 영향을 받으므로 실제 예산 배정 시 신중한 해석이 필요하다."
+        ],
+        "tags": [
+          "산림경관복원",
+          "이산선택실험",
+          "지불의사액",
+          "보호구역확대",
+          "사회적가치평가"
+        ],
+        "recommended_followup_research": [
+          "한국 국립공원 훼손지 복원 사업에 대한 탐방객 및 국민의 지불의사액 추정 연구",
+          "보호구역 확대에 따른 생태계 서비스 경제적 가치 평가 모델 개발"
+        ],
+        "ai_recommended_topics": [
+          "Discrete Choice Experiment national park restoration",
+          "Forest landscape restoration WTP"
+        ],
+        "analyzed_at": "2026-12-29T10:30:26Z",
+        "model": "gemini-flash-lite-latest"
+      }
+    },
+    {
       "id": "W2262405326",
       "source": "openalex",
       "title": "Cretaceous Stratigraphy of Southeast Korea",
@@ -524384,6 +524477,35 @@
       "ai_analysis": null
     },
     {
+      "id": "W2884263927",
+      "source": "openalex",
+      "title": "Distribution of Functional Feeding and Habitat Trait Groups of Benthic Macroinvertebrates and Biological Evaluation of Water Quality in Gayasan National Park",
+      "abstract": "In the present study, the community distribution, functional feeding groups, and habitat groups of the benthic macroinvertebrates from Gayasan National Park were investigated at eight different sites from 2015 to 2016. The correlation between habitat altitude and each group type was analyzed statistically. Biodiversity indices, including dominance, diversity, richness, and evenness indices, were calculated. The results showed a total of 4,216 individual benthic macroinvertebrates were collected, including 4 phyla, 6 classes, 16 orders, 40 families, and 100 species. Gammarus sobaegensis was dominant with 0.141% dominance, and the subdominant species was Epeorus nipponicus with 0.088% dominance. The EPT group(Ephemeroptera, Plecoptera and Tricoptera) accounted for 71.00% of the total species and 67.69% of the total individuals. The number of scraper species was highest, and the number of gathering collector individuals was highest among functional feeding groups. The individual number of scrapers(r=-0.358, p < 0.05) and gathering collectors(r=-0.343, p < 0.05) decreased with increasing altitude. The numbers of species and individuals of clingers and sprawlers were highest among the habitat groups. The individual number of clingers(r=-0.547, p < 0.01) and burrowers(r=-0.331, p < 0.05) significantly decreased with increasing altitude. The diversity and richness indices were higher in St. 3 than in the other sites. The dominance index was highest in St. 2, and the evenness index was highest in St. 7. We evaluated the biological water quality with several known methods, and concluded that ESB(Ecological score of benthic macrovertebrates community) and GPI(Group polution index) were more suitable than KSI(Korean saprobic index) and BMI (Benthic macrovertebrate index) to assess the biological water quality of Gayasan mountain stream water.",
+      "authors": [
+        "Tae Young Moon",
+        "Mi Soon An",
+        "Hyoung Gon Kim",
+        "Chun‐Sik Yoon",
+        "Seon‐Woo Cheong"
+      ],
+      "year": 2018,
+      "journal": "Journal of Environmental Science International",
+      "cited_by_count": 3,
+      "doi": "https://doi.org/10.5322/jesi.2018.27.6.383",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Benthic zone",
+        "National park",
+        "Habitat",
+        "Invertebrate",
+        "Trait",
+        "Ecology"
+      ],
+      "openalex_url": "https://openalex.org/W2884263927",
+      "ai_analysis": null
+    },
+    {
       "id": "W4248812053",
       "source": "openalex",
       "title": "Supplemental Material: U-Pb detrital zircon ages of Cambrian–Ordovician sandstones from the Taebaeksan Basin, Korea: Provenance variability in platform shelf sequences and paleogeographic implications",
@@ -524488,6 +524610,31 @@
         "Physical geography"
       ],
       "openalex_url": "https://openalex.org/W2415741337",
+      "ai_analysis": null
+    },
+    {
+      "id": "W2732891901",
+      "source": "openalex",
+      "title": "Tourist-Centric Citizen Science in Denali National Park and Preserve",
+      "abstract": "Citizen Science programs create a bi-directional flow of knowledge between scientists and citizen volunteers; this flow democratizes science in order to create an informed public (Bonney et al. 2014; Brown, Kelly, and Whitall 2014). This democratization is a fundamental part of creating a science that can address today's pressing environmental, economic, and social justice problems (Lubchenco 1998). While citizen science programs create an avenue for sharing knowledge between the public and scientists, the exact program details and dynamics leading to different outcomes have not been studied in detail. The current shortcomings in the literature fall into three categories. First, the concept of \"volunteer\" is used as a catch-all without considering how different demographics (e.g. young, old, wealthy, poor, differently abled, local inhabitants, and visitors) affect both volunteer and scientific outcomes of citizen science. The second shortcoming: there are no standards to assess the quality of citizen science datasets. The third shortcoming: the volunteer and scientific outcomes of these programs are not routinely, or strategically, measured, or integrated into policy and planning (Brossard, Lewenstein, and Bonney 2005). This research advances the understanding of tourist volunteers in citizen science by examining these three shortcomings through a case study in Denali National Park and Preserve. This case study included the development of the Map of Life-Denali citizen science program is a \"tourist-friendly\" program. Volunteers of the program use the Map of Life-Denali mobile application to record wildlife observations in the park. Research conducted on this program shows that tourists can be successful citizen science volunteers, and when compared to resident volunteers produce similar data, and have positive volunteer outcomes. The development of a fitness for use assessment, called STAAq is also a part of this research. This assessment is shown to be an effective method for assessing citizen science data quality. Throughout the development and launch of the program, stakeholders (the Park Service, and Aramark) were consulted. The Map of Life-Denali program will be integrated into the park's shuttle and tour bus systems as an educational tool, however, the scientific merits of the program are still disputed. [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com/en-US/products/dissertations/individuals.shtml.]",
+      "authors": [
+        "Heather A. Fischer"
+      ],
+      "year": 2017,
+      "journal": "ERIC (Education Resources Information Center)",
+      "cited_by_count": 1,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Tourism",
+        "Citizen science",
+        "Geography",
+        "Political science",
+        "Archaeology"
+      ],
+      "openalex_url": "https://openalex.org/W2732891901",
       "ai_analysis": null
     },
     {
@@ -525422,39 +525569,6 @@
       "ai_analysis": null
     },
     {
-      "id": "W7252583145",
-      "source": "openalex",
-      "title": "Replication package for: Is forest landscape restoration socially desirable? A discrete choice experiment applied to the Scandinavian transboundary Fulufjället National Park Area",
-      "abstract": "Data and code for Sviataslau Valasiuk, Mikołaj Czajkowski, Marek Giergiczny, Tomasz Żylicz, Knut Veisten, Iratxe Landa Mata, Askill H. Halse, Marine Elbakidze, Per Angelstam (2018), Is forest landscape restoration socially desirable? A discrete choice experiment applied to the Scandinavian transboundary Fulufjället National Park Area, Restoration Ecology 26, 370-380. https://doi.org/10.1111/rec.12563 Discrete choice experiment on extending passive protection (forest landscape restoration) around the adjacent Fulufjället National Parks on the Norwegian-Swedish border, carried out online in Norway and Sweden in 2015 (pilot and main survey). Each respondent made 16 choices between the status quo and up to three programmes extending the protected area by 20, 40 or 60 km² on the Norwegian and on the Swedish side, at an annual tax cost. The package estimates the country-specific mixed logit models in WTP space (Table 1) and simulates the WTP for the 15 possible extension programmes (Table 2). The README describes the files, the software needed and the order in which to run the code. Changes compared with the version first published at czaj.org: Removed the respondents' postal codes (MAILC; a few respondents entered a telephone number instead) from mainNO_5.mat, mainSE_5.mat and from the copies of the data in results_NO_re_02.mat and results_SE_re_02.mat; the code does not use them. Replaced the respondent identifier lp in mainNO_5.mat and mainSE_5.mat (record numbers of the survey) with consecutive numbers (1–1,174 and 1–1,347) and removed it from the copies of the data in the result files; the code does not use it. Removed the example files of the bundled toolbox copies (DCE/DCE_demo/): demonstration data and outputs from other surveys, not needed to reproduce the results. Current versions of the toolboxes, with their examples, are archived on Zenodo (see Software). Removed the git repository folders of the bundled toolbox copies (DCE/.git/): version-control metadata and history, not needed to run the code. Disabled the e-mail notifications to the author (sendmail) at the end of NO_estimation.m, SE_estimation.m.",
-      "authors": [
-        "Sviataslau Valasiuk",
-        "Mikołaj Czajkowski",
-        "Marek Giergiczny",
-        "Tomasz Żylicz",
-        "Knut Veisten",
-        "Iratxe Landa Mata",
-        "Askill Harkjerr Halse",
-        "Marine Elbakidze",
-        "Per K. Angelstam"
-      ],
-      "year": 2026,
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "cited_by_count": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25309716",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.5281/zenodo.25309716",
-      "concepts": [
-        "Respondent",
-        "Geography",
-        "National forest",
-        "National park",
-        "Environmental resource management",
-        "Code (set theory)"
-      ],
-      "openalex_url": "https://openalex.org/W7252583145",
-      "ai_analysis": null
-    },
-    {
       "id": "W7253981737",
       "source": "openalex",
       "title": "Ecological Ethics and Community Engagement Approach to Ecosystems Conservation: A Case Study of Volcanoes National Park in Rwanda",
@@ -525535,6 +525649,143 @@
         "Digital elevation model"
       ],
       "openalex_url": "https://openalex.org/W7253998438",
+      "ai_analysis": null
+    },
+    {
+      "id": "W4320012374",
+      "source": "openalex",
+      "title": "Type Classification Considering Location Characteristics of Long-Term Unexecuted Parks in National Forests",
+      "abstract": "The National Assembly amended the 「Parks and Green Areas Act」 to prevent large-scale loss of parks and green spaces for implementing the Urban Park Sunset Provision in 2020. The long-term unexecution parks cancellation deadline of 20 years has been revised. The government made it invalid if the park project is not implemented until 30 years from the date of the decision to be selected as an urban park only for public land. As a result, 6,142ha of long-term unexecuted parks among national forests belonging to the Korea Forest Service were scheduled to lose their effect, but the enforcement was postponed. National forests in the city center perform urban ecosystem maintenance, environmental improvement, rest, and emotional cultivation of urban residents. However, each lot ‘s environmental characteristics, such as location and scale, conditions are different, so it is necessary to identify the actual situation and classify the types for systematic management. Therefore, this study selected long-term unexecuted parks corresponding to 6,142ha in national forests. Three types of Physical characteristics, Ecological characteristics, and accessibility were evaluated. In this study, nine indicators were superimposed and analyzed. Physical characteristics were their legal regulation strength, slope, disaster risk. Ecological characteristics were forest age class, Ecological Map, forest function classification. Finally Accessibility was road accessibility, public transport accessibility, and population density. According to the research results, national forests in Korea are classified in the order of conservation type 3,157ha (51.4%), management type 2,383ha (38.8%), and usability type 601ha (9.8%). Conservation and management types are distributed over a large area of 5ha or more around downtown national parks and large-scale conservation mountain areas. In contrast, usability type is distributed over small plots. This study, it can be used as basic data for establishing long-term unexecuted park management plans for national forests and implementing public forestry projects.",
+      "authors": [
+        "SuHu Min",
+        "JungEun Song",
+        "Hye Rim Lee",
+        "SeongYeop Jung"
+      ],
+      "year": 2022,
+      "journal": "The Journal of Korea Landscape Council",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.36466/klc.14.2.1",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Term (time)",
+        "Forestry",
+        "Geography",
+        "Environmental science",
+        "Physics",
+        "Quantum mechanics"
+      ],
+      "openalex_url": "https://openalex.org/W4320012374",
+      "ai_analysis": null
+    },
+    {
+      "id": "W1890184797",
+      "source": "openalex",
+      "title": "National Center on Accessibility: Putting Research into Practice.",
+      "abstract": "A collaborative program of Indiana University and the National Park Service, the National Center on Accessibility provides research, training, and technical assistance to link the needs and preferences of people with disabilities to practitioners designing facilities and planning programs in parks and recreation. Research and recommendations related to surfaces of trails, trail information, picnic areas, and beaches are discussed.",
+      "authors": [
+        "Jennifer K. Bowerman",
+        "Gary M. Robb"
+      ],
+      "year": 2001,
+      "journal": "ERIC (Education Resources Information Center)",
+      "cited_by_count": 0,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Center (category theory)",
+        "Crystallography",
+        "Chemistry"
+      ],
+      "openalex_url": "https://openalex.org/W1890184797",
+      "ai_analysis": null
+    },
+    {
+      "id": "W3094770917",
+      "source": "openalex",
+      "title": "PROTECTORS OF THE PLEISTOCENE: VOLUNTEER STEWARDSHIP OF TULE SPRINGS FOSSIL BEDS NATIONAL MONUMENT (TUSK) FOSSIL LOCALITIES",
+      "abstract": "Tule Springs Fossil Beds National Monument (TUSK) was established in 2014 to preserve and interpret the highly fossiliferous Pleistocene Las Vegas Formation. TUSK is one of few urban national monuments protecting paleontological resources. Balancing public education, fossil awareness, and resource conservation proves to be difficult, as urban development encroaches on park boundaries and the surrounding community adjusts to changes in land management practices. Over 600 fossil localities at TUSK are located within the Upper Las Vegas Wash, which dissects groundwater discharge deposits of the Las Vegas Formation. High rates of erosion frequently expose fragile fossils, which are threatened by sun bleaching, wind, erosion, and illegal collection from park visitors. As a new park, TUSK does not yet have on-site facilities to support large-scale excavation and long-term storage of fossil collections. As a result, TUSK staff, Geoscientists-in-the-Park (GIP) and volunteers monitor fossil sites regularly to protect and preserve in-situ fossils. The Protectors of Tule Springs (POTS) are a corps of community volunteers that were instrumental in establishing TUSK and continue to support conservation and interpretation efforts at the monument. POTS volunteer efforts help preserve the in-situ fossil resources of TUSK, as well as patrol the park boundary and report disturbances and illegal activity to TUSK law enforcement. Continuing protection is important, as fossils are often fragile and exposed to the elements and can be disturbed by well-meaning guests who unknowingly trample fossils. The volunteer’s field work efforts through TUSK’s paleontology monitoring program will aid TUSK staff in future projects and preserve a baseline record of disturbances to TUSK resources. The well-studied chronology and stratigraphy of the Las Vegas Formation makes TUSK an ideal locality for Pleistocene paleontological research. Protection of TUSK, especially with the help of volunteers, can potentially lead to great scientific discoveries for the region. By leveraging the enthusiasm and willingness of community citizen scientists, TUSK has been able to develop a successful volunteer program, increase fossil awareness to the general public, and protect fossil sites within the park within its first years of establishment.",
+      "authors": [
+        "Tule Springs Fossil Beds National Monument",
+        "Esmeralda Elsrouji",
+        "Lauren E. Parry",
+        "Erin Eichenberg"
+      ],
+      "year": 2020,
+      "journal": "Abstracts with programs - Geological Society of America",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.1130/abs/2020am-358518",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Archaeology",
+        "National monument",
+        "Pleistocene",
+        "Geography",
+        "Geology"
+      ],
+      "openalex_url": "https://openalex.org/W3094770917",
+      "ai_analysis": null
+    },
+    {
+      "id": "W4382892891",
+      "source": "openalex",
+      "title": "From Rambling to Elevated Walkways: Piecemeal Planning Histories in National Parks",
+      "abstract": "From the late nineteenth century, ramblers, trampers and bushwalkers have been instrumental in the creation of national parks. Their advocacy combined interests in nature conservation with recreational pursuits, heralding the two competing and often contradictory purposes of national park estates. In Australia, protected wilderness areas were invariably repositories of sacred sites linked by networks of walking pads across landscapes shaped by millennia of Indigenous occupation. From the mid-twentieth century, new infrastructure was required in national parks to cater for the growth in tourism. In Australia, the state-based system of “national” parks resulted in an uneven approach to both the creation of protected areas and the design of infrastructure for the hosts and guests. This approach was in marked contrast to the United States, where the Mission 66 program – approved by Congress in 1955 – resulted in a decade-long programme of expenditure on infrastructure that established the reputation of their national park system, and ensured a systematic national approach. This paper examines the piecemeal history of planning for bushwalkers in Australian national parks through a comparison of competing interests – the minimal needs of the self-sufficient rambler with infrastructure that caters for diverse tourism experiences. Australian case studies illustrate a contested but changing approach to planning for pedestrians in protected areas, from the making of tracks by volunteers and depression-era work gangs to elevated walks through forest canopies. A historical analysis highlights the changing attitudes to tourism and conservation challenges, now informed by greater knowledge of ecology and the belated recognition of Indigenous ownership and pre-colonial land management regimes. Threats to the biodiversity in protected areas suggest that a planning approach, which combines multiple disciplines and interests, will increasingly elevate both the bushwalker and tourist in their experience of nature.",
+      "authors": [
+        "Timothy O’Rourke",
+        "Nicole Sully",
+        "Steve Chaddock"
+      ],
+      "year": 2023,
+      "journal": "Proceedings of the Society of Architectural Historians, Australia and New Zealand.",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.55939/a5034pmvqv",
+      "is_oa": true,
+      "oa_url": "https://www.sahanz.net/wp-content/uploads/ORourke_2022_SAHANZ.pdf",
+      "concepts": [
+        "National park",
+        "Indigenous",
+        "Recreation",
+        "Wilderness",
+        "Tourism",
+        "Work (physics)"
+      ],
+      "openalex_url": "https://openalex.org/W4382892891",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7154446985",
+      "source": "openalex",
+      "title": "Vegetation Structure and Ecological Characteristics of Japanese Larch (Larix kaempferi) Plantations in Gayasan National Park, Korea1a",
+      "abstract": "This study was conducted to provide fundamental ecological information necessary for establishing ecological management strategies to restore naturalness and enhance biodiversity in Larix kaempferi plantations located within Gayasan National Park. A total of 129 forest stands were surveyed, and vegetation types were classified using Two-Way Indicator Species Analysis (TWINSPAN). While species composition patterns were further analyzed with Detrended Correspondence Analysis (DCA) to examine their relationships with environmental gradients. In addition, the ecological characteristics of each vegetation type (including total percent cover (per 100 m²), importance value, species diversity index, and composition of indicator species) were compared and analyzed. The analysis identified six distinct vegetation types: Styrax japonicus–Lindera glauca type, Smilax sieboldii-S. nipponica type, Hydrangea serrata-Persicaria filiformis type, Fraxinus sieboldiana-Rhododendron mucronulatum type, Quercus aliena-Carex fusanensis type, and Acer pseudosieboldianum type. The differentiation of these vegetation types was interpreted as the result of complex interactions among ecological and historical factors, including elevation, hydrological conditions, disturbance history, and plantation age. Mean relative Importance Value (MIV) analysis showed that Larix kaempferi had the highest dominance at 40.4%, followed by various deciduous broadleaf tree species such as Q. serrata and Q. mongolica, suggesting potential successional trajectory. These findings provide baseline data for understanding the vegetation structure and biodiversity characteristics of L. kaempferi plantations in Gayasan National Park and are expected to contribute to the scientific foundation for ecological conservation and sustainable forest management in the future.",
+      "authors": [
+        "Ah-Ran Jo",
+        "Seung-Jae Lee",
+        "Dong-Bin Shin",
+        "Ah-Rim Lee",
+        "Yeong-Eun Kim",
+        "Wang- Yuqi",
+        "Seung-Hwan Oh"
+      ],
+      "year": 2026,
+      "journal": "Korean Journal of Environment and Ecology",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.13047/kjee.2026.40.1.1",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Larch",
+        "Vegetation (pathology)",
+        "Ecology",
+        "Forestry",
+        "Environmental science",
+        "Geography"
+      ],
+      "openalex_url": "https://openalex.org/W7154446985",
       "ai_analysis": null
     }
   ]

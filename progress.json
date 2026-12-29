@@ -46,7 +46,7 @@
     "national park invasive species management": "2026-10-14",
     "national park landscape connectivity corridor": "2026-10-14",
     "national park management effectiveness": "2026-10-14",
-    "national park noise light pollution": "2026-10-01",
+    "national park noise light pollution": "2026-12-29",
     "national park ranger management": "2026-10-14",
     "national park recreation ecology": "2026-10-14",
     "national park restoration ecology": "2026-10-14",
@@ -68,11 +68,10 @@
     "national park visitor management": 8,
     "national park ecosystem monitoring": 8,
     "national park carrying capacity": 8,
-    "national park accessibility disability": 7,
-    "national park volunteer program": 7,
-    "national park noise light pollution": 7,
-    "Gayasan": 7,
-    "Gyeongju": 7,
+    "national park accessibility disability": 8,
+    "national park volunteer program": 8,
+    "Gayasan": 8,
+    "Gyeongju": 8,
     "Gyeryongsan": 7,
     "Naejangsan": 7,
     "Deogyusan": 7,
@@ -117,10 +116,10 @@
     "national park drone remote sensing": 8,
     "national park citizen science monitoring": 8,
     "national park wetland management": 8,
-    "national park landscape connectivity corridor": 7,
-    "national park disaster risk management": 7,
+    "national park landscape connectivity corridor": 8,
+    "national park disaster risk management": 8,
     "Dadohaehaesang": 7,
     "Chiaksan": 7
   },
-  "updated_at": "2026-12-28T10:54:01.769395"
+  "updated_at": "2026-12-29T10:30:19.322824"
 }
