@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 5972,
+    "total": 5974,
     "analyzed": 5923,
     "avg_applicability": 3.7,
     "avg_utility": 3.7,
@@ -65,7 +65,7 @@
       "2008": 158,
       "2009": 155,
       "2010": 168,
-      "2011": 194,
+      "2011": 195,
       "2012": 211,
       "2013": 259,
       "2014": 257,
@@ -80,9 +80,9 @@
       "2023": 261,
       "2024": 293,
       "2025": 353,
-      "2026": 373
+      "2026": 374
     },
-    "updated_at": "2027-01-01T10:45:06.824335"
+    "updated_at": "2027-01-02T10:00:20.911479"
   },
   "tag_index": {
     "국립공원관리": 318,
@@ -525248,6 +525248,34 @@
       "ai_analysis": null
     },
     {
+      "id": "W201685379",
+      "source": "openalex",
+      "title": "Monitoring direct and indirect climate effects on whitebark pine ecosystems at Crater Lake National park",
+      "abstract": "Whitebark pine (Pinus albicaulis) is the distinctive, often stunted, and picturesque tree line species in the American West. As a result of climate change, mountain pine beetles (Dendroctonus ponderosae) have moved up in elevation, adding to nonnative blister rust (Cronartium ribicola) disease as a major cause of mortality in whitebark pine. At Crater Lake National Park, Oregon, whitebark pine is declining at the rate of 1% per year. The Klamath Network, National Park Service, has elected to monitor whitebark pine and associated high-elevation vegetation. This program is designed to sample whitebark pine throughout the park to look for geographic patterns in its exposure to and mortality from disease and beetles. First-year monitoring has uncovered interesting patterns in blister rust distribution. Incidence of rust disease was higher on the west side of the park, where conditions are wetter and more humid than on the east side. However, correlating climate alone with rust disease is not straightforward. On the east side of the park, the odds of blister rust infection were much greater in plots having Ribes spp., shrubs that act as the alternate host for a portion of the rust's life cycle. However, on the park's west side, there was not a statistically significant increase in blister rust in plots with Ribes. This suggests that different species of Ribes associated with whitebark pine can increase pine exposure to blister rust disease. There is also convincing evidence of an association between total tree density and the incidence of blister rust. Warmer temperatures and possibly increased precipitation will affect both whitebark pine and Ribes physiology as well as tree density and mountain pine beetle numbers, all of which may interact with blister rust to cause future changes in tree line communities at Crater Lake. The Klamath Network monitoring program plans to document and study these ongoing changes.",
+      "authors": [
+        "Sean Smith",
+        "Dennis C. Odion",
+        "Daniel A. Sarr",
+        "Kathryn M. Irvine"
+      ],
+      "year": 2011,
+      "journal": "USGS Publications Warehouse",
+      "cited_by_count": 4,
+      "doi": "",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "National park",
+        "Ecosystem",
+        "Impact crater",
+        "Environmental science",
+        "Climate change",
+        "Environmental resource management"
+      ],
+      "openalex_url": "https://openalex.org/W201685379",
+      "ai_analysis": null
+    },
+    {
       "id": "W2793900124",
       "source": "openalex",
       "title": "Gyeongju: the capital of Golden Silla",
@@ -526412,6 +526440,33 @@
         "Ecosystem"
       ],
       "openalex_url": "https://openalex.org/W7253981737",
+      "ai_analysis": null
+    },
+    {
+      "id": "W7255035908",
+      "source": "openalex",
+      "title": "Effects of Trail Experience Perceptions on Trail Management Preferences in Bryce Canyon National Park",
+      "abstract": "This study examines how visitors’ perceptions of trail conditions, crowding, and recreation-related impacts influence support for trail management strategies in Bryce Canyon National Park. Using survey data collected from 1,357 visitors during the summers of 2024–2025, the research applies factor analysis and multivariate multiple regression to evaluate relationships between perceived social and biophysical impacts and preferences for management actions. Results indicate that perceived trail impacts, particularly those associated with horseback use, such as waste, odor, and dust, are the strongest predictors of support for both use limits and capacity-related strategies. Crowding also plays a significant, though weaker, role in shaping management preferences. In contrast, hiker-related impacts were not significant predictors in the overall model. Findings suggest that visitors are more responsive to visible environmental degradation than to social impacts when endorsing management interventions. The study highlights the importance of incorporating impact-based, activity-specific indicators into visitor use management frameworks.",
+      "authors": [
+        "Kathleen L. Andereck",
+        "Megha Budruk",
+        "Kelly S. Bricker"
+      ],
+      "year": 2026,
+      "journal": "Journal of Park and Recreation Administration",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.18666/jpra-2026-13609",
+      "is_oa": false,
+      "oa_url": "",
+      "concepts": [
+        "Visitor pattern",
+        "National park",
+        "Recreation",
+        "Canyon",
+        "Geography",
+        "Perception"
+      ],
+      "openalex_url": "https://openalex.org/W7255035908",
       "ai_analysis": null
     }
   ]
